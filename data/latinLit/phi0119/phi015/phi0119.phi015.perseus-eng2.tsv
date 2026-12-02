@@ -1,0 +1,1128 @@
+ref	speaker	text
+cast		Dramatis Personae HANNO, a Carthaginian. AGORASTOCLES, a young Carthaginian, living at Calydon. ANTHEMONIDES, a Captain. MILPHIO, servant of Agorastocles. COLLYBISCUS, bailiff of Agorastocles. LYCUS, a Procurer. SYNCERASTUS, servant of Lycus. A BOY. SOME ASSISTANTS. [ADVOCATI.] ADELPHASIUM, sisters, Courtesans. ANTERLASTYIS, GIDDENEME, their Nurse. A MAID-SERVANT.
+scene		(Scene—Calydon, a city of Aetolia. Before the houses of AGORASTOCLES and LYOUS, and the Temple of Venus.)
+subject		THE SUBJECT THERE were two cousins, citizens of Carthage; the daughters of one of them named Hanno, were stolen in their childhood, and being carried off to Calydon, were there purchased by Lycus, a Procurer. In the same place there is living Agorastocles, the son of the cousin of Hanno, who, having been stolen in his infancy, was sold to a wealthy old man, and finally adopted by him. Here, without knowing their relationship, Agorastocles falls in love with Adelphasium, the elder of the sisters, while Anthemonides, a military officer, entertains a passion for Anterastylis, the younger sister. The Procurer being at enmity with Agorastocles, the latter, with the assistance of his servant Milphio, devises a plan for outwitting him. Collybiscus, the bailiff of Agorastocles, is dressed up as a foreigner, and, a sum of money being given him for the purpose, pretends to take up his abode in the house of Lycus. On this being effected, by previous arrangement Agorastocles comes with witnesses, and accuses the Procurer of harbouring his slave, and encouraging him to rob his master. At this conjuncture, Hanno arrives at Calydon in search of his daughters. He discovers them, and finds that Agorastocles is the son of his deceased cousin. The play ends with the removal of the damsels from the house of Lycus, who is brought to task for his iniquities; and Adelphasium is promised by her father in marriage to Agorastocles.
+argument		THE ACROSTIC ARGUMENT. A BOY (Puer), seven years old, is stolen at Carthage. An old man, a hater (Osco) of women, adopts him when bought, and (Et) makes him his heir. His two kinswomen and their nurse (Nutrix) are also carried off. Lycus buys them and torments (Vexat) Agorastocles in love. But he palms off his bailiff with some gold upon the Procurer (Lenoni), and so convicts him of theft. Hanno, the Carthaginian, comes (Venit), discovers him to be the son of his cousin, and recognizes his own (Suas) daughters whom he had lost.
+1	PROLOGUE	I HAVE a mind to imitate the Achilles of Aristarchus from that Tragedy I’ll take for myself the opening: Be silent, and hold your tongues, and give attention. The head-manager it is who bids you listen,
+5	PROLOGUE	that with a good grace they may be seated on the benches, both those who have come hungry and those who have come well filled. You who have eaten, by far the most wisely have you done: you who have not eaten, do you be filled with the Play. But he who has something ready for him to eat, ’tis really great folly in him, for our sakes, to come here to sit fasting.
+11	PROLOGUE	Rise up, cryer! bespeak attention among the people: I’m now waiting to see if you know your duty. Exercise your voice, by means of which you subsist and find your clothes; for unless you do cry out, in your silence starvation will be creeping upon you.
+15	PROLOGUE	Well, now sit down again, that you may earn double wages. Heaven grant success! do you obey my commands. Let no worn-out debauchee be sitting in the front of the stage, nor let the lictor or his rods be noisy in the least; and let no seat-keeper be walking about before people’s faces,
+20	PROLOGUE	nor be showing any to their seats, while the actor is on the stage. Those who have been sleeping too long at home in idleness, it’s right for them now to stand contentedly, or else let them master their drowsiness. Don’t let slaves be occupying the seats, that there may be room for those who are free; or else let them pay down the money for their places; if that they cannot do,
+25	PROLOGUE	let them be off home, and escape a double evil, lest they be variegated both here with scourges, and with thongs at home, if they’ve not got things in due order when their masters come home. Let nurses keep children, baby-bantlings, at home, and let no one bring them to see the Play;
+30	PROLOGUE	lest both they themselves may be athirst, and the children may die with hunger; and that they mayn’t be squealing about here, in their hungry fits, just like kids. Let the matrons see the piece in silence, in silence laugh, and let them refrain from screaming here with their shrill voices; their themes for gossip let them carry off home,
+35	PROLOGUE	so as not to be an annoyance to their husbands both here and at home. And, as regards the managers of the performance, let not the palm of victory be given to any player wrongfully, nor by reason of favour let any be driven out of doors, in order that the inferior may be preferred to the good ones.
+40	PROLOGUE	And this, too, besides, which I had almost forgotten: while the performance is going on, do you, lacqueys, make an onset on the cookshops; now, while there’s an opportunity, now, while the tarts are smoking hot, hasten there. These injunctions, which have been given as the manager’s command,
+45	PROLOGUE	Heaven prosper them! troth now, let every one remember for himself. Now, in its turn, I wish to go back to the plot, that you may be equally knowing with myself. Its site, its limits, its boundaries I’ll now lay down; for that purpose have I been appointed surveyor.
+50	PROLOGUE	But, unless it’s troublesome, I wish to give you the name of this Comedy: but if it is an annoyance, I’ll tell you still, since I have leave from those who have the management. This Comedy is called the Carthaginian; in the Latin, Plautus has called it the Pulse-eating Kinsman.
+55	PROLOGUE	You have the name, then; now hear the rest of the story; for here will this plot be judged of by you. Its own stage is the proper place for every plot; you are the critics; I pray you lend attention. There were two cousins-german, Carthaginians,
+60	PROLOGUE	of a very high and very wealthy family. One of them is still alive, the other’s dead. The more confidently do I inform you of this, because the undertaker told me so, who anointed him for the pile.
+64	PROLOGUE	But the only son there was of that old man who died, being separated from his father, was stolen at Carthage when seven years old, six years, in fact, before his father died. When he saw that his only son was lost to him, he himself, from grief, fell sick;
+70	PROLOGUE	he made this cousin-german of his his heir; he himself departed for Acheron without taking leave. The person who stole the child, carried him off to Calydon, and sold him here to a certain rich old man for his master, one desirous of children, but a hater of women.
+75	PROLOGUE	This old man, without knowing it, bought the son of his host, that same child, and adopted him as his own son, and made him his heir when he himself departed this life. This young man is dwelling here in this house. (Pointing to the house of AGORASTOCLES.) Once more do I return to Carthage.
+80	PROLOGUE	If you want to give any commission, or anything to be managed—unless a person gives the money, he will be mistaken; but he who does give it will be very much more mistaken. But this father’s cousin of his at Carthage, the old man who is still alive, had two daughters.
+85	PROLOGUE	The one when in her fifth year, the other in her fourth, were lost, together with their nurse, from the walks in the suburbs . The person who kidnapped them, carried them off to Anactorium, and sold them all, both nurse and girls, for ready money, to a man (if a Procurer is a man)
+90	PROLOGUE	the most accursed of men, as many as the earth contains; but do you yourselves now form a conjecture what sort of man it is whose name is Lycus. He removed, not long ago, from Anactorium, where he formerly lived, to Calydon here,
+95	PROLOGUE	for the sake of his business. He dwells in that house. (Pointing to the house of LYCUS.) This young man is dying distractedly in love with one of them, his kinswoman, not knowing that fact; neither is he aware who she is, nor has he ever touched her (so much does the Procurer hamper him); neither has he hitherto ever had any improper connexion with her,
+100	PROLOGUE	nor ever taken her home to his house; nor has that Procurer been willing to send her there. Because he sees that he is in love, he wishes to touch this man for a good haul. A certain Captain, who is desperately in love with her, is desirous to buy this younger one to be his mistress. But their father, the Carthaginian, since he lost them,
+105	PROLOGUE	has been continually seeking them in every quarter, by sea and land. When he has entered any city, at once he seeks out all the courtesans, wherever each of them is living; he gives her gold, and prolongs the night in his enquiries; after that he asks whence she comes, of what country, whether she was made captive or kidnapped,
+110	PROLOGUE	born of what family, who her parents were. So diligently and so skilfully does he seek for his daughters. He knows all languages, too; but, though he knows them, he pretends not to know them: what need is there of talking? He is a Carthaginian all over. He, in the evening of yesterday, came into harbour here on board ship.
+115	PROLOGUE	The father of these girls, the same is the father’s cousin of this young man. Now d’ye take this? If you do take it, draw it out: take care not to break it asunder; pray, let it proceed. (Moving as if to go.) Dear me! I had almost forgotten to say the rest. He who adopted this young man as his own son,
+120	PROLOGUE	the same was the guest of that Carthaginian, this old man’s father. He will come here to-day, and discover his daughters here, and this person, his cousin’s son, as indeed I’ve learnt. He, I say, who’ll come to-day, will find his daughters
+125	PROLOGUE	and this his cousin’s son. But after this, farewell!—attend; I’m off; I now intend to become another man. As to what remains, some others remain who’ll explain all to you. I’ll go and dress. With kindly feelings do you then recognize me. Farewell! and give me your aid, that Salvation may prove propitious to you.
+129	AGORASTOCLES	Full oft have I entrusted many matters to you, Milphio,
+130	AGORASTOCLES	matters of doubt and necessity, and standing in need of good counsel, which you wisely, discreetly, cleverly, and skilfully have by your aid brought to completion for me. For which services I do confess that both your liberty and many kind thanks are due unto you.
+135	MILPHIO	An old adage, if you timely introduce it, is a clever thing: but your compliments are to me what are wont to be called sheer nonsense, and, upon my faith, mere bagatelles. Just now, you are full of kind speeches towards me; yesterday, without hesitation, upon my back you wore out three bulls’ hides with flogging.
+140	AGORASTOCLES	But if, being in love, I did anything by reason of my distraction, Milphio, it’s only reasonable that you should pardon me for it.
+141b	MILPHIO	I’ve seen nothing more reasonable. I, too, am now dying for love; allow me to thrash you just as you did me, for no fault at all; and then, after that, do you pardon me being thus in love.
+145	AGORASTOCLES	If you have a mind for it, or it gives you pleasure, I do permit it; tie me up, bind me, scourge me; I recommend you, I give you my permission.
+147	MILPHIO	If, hereafter, you should revoke your permission, when you are unloosed, I myself should be hung up for punishment.
+149	AGORASTOCLES	And would I venture to do that, to yourself espercially?
+150	AGORASTOCLES	On the contrary, if I see you but struck, it gives me pain immediately.
+151	MILPHIO	To me, indeed, i’ faith.
+151b	AGORASTOCLES	No, to me.
+151c	MILPHIO	I could prefer that to be the case. But what now do you wish?
+152b	AGORASTOCLES	Why need I tell a lie to you? I am desperately in love.
+153b	MILPHIO	My shoulder-blades feel that.
+154	AGORASTOCLES	But I mean with this damsel, my neighbour Adelphasium,
+155	AGORASTOCLES	the elder Courtesan that belongs to this Procurer.
+156	MILPHIO	For my own part, I’ve heard that from yourself already.
+156b	AGORASTOCLES	I’m on the rack with love for her. But than this Procurer Lycus, her master, not dirt itself is more dirty.
+159	MILPHIO	Do you wish now to present him with some mischief?
+159b	AGORASTOCLES	I should like it.
+159c	MILPHIO	Why look then, present him with me.
+160	AGORASTOCLES	Go and be hanged!
+160b	MILPHIO	But tell me seriously, do you wish to present him with a plague?
+161b	AGORASTOCLES	I should like it.
+161c	MILPHIO	Well then, present him with this selfsame me; I’d cause him to be having both a mischief and a plague.
+163	AGORASTOCLES	You are joking.
+163b	MILPHIO	Should you like this very day, without risk to yourself, to make her free?
+164b	AGORASTOCLES	I should like it, Milphio.
+165	MILPHIO	I’ll manage for you to make her so. You have indoors three hundred golden Philippean pieces.
+166b	AGORASTOCLES	Six hundred even.
+167	MILPHIO	Three hundred are enough.
+167b	AGORASTOCLES	To do what with them?
+167c	MILPHIO	Hold your peace. This day I’ll make you a present of the Procurer, whole, with all his household.
+169b	AGORASTOCLES	What to do?
+169c	MILPHIO	You shall soon know.
+170	MILPHIO	Collybiscus, your bailiff, is in the city just now. The Procurer doesn’t know him. Do you fully understand?
+172	AGORASTOCLES	I’ faith, I understand that; but what you are driving at I know not.
+173	MILPHIO	You don’t know?
+173b	AGORASTOCLES	Not I, faith.
+173c	MILPHIO	But I’ll soon let you know. The gold shall be given him, for him to take to the Procurer,
+175	MILPHIO	and say that he’s a stranger from another city; that he’s amorously inclined, and wishes to gratify his inclinations; that he wants free range to be found him, where he may secretly indulge his appetite, so that there may be no overlooker. The Procurer, greedy for the gold, will at once take him into his house;
+180	MILPHIO	he’ll conceal the man and the gold.
+180b	AGORASTOCLES	The design pleases me.
+181	MILPHIO	Do you then enquire of him whether your slave hasn’t come to him. He’ll think that I am being sought for; immediately he’ll say no to you. Have you any doubt but that the Procurer will at once have to double the gold for you, and be considered to have stolen the man?
+185	MILPHIO	Neither has he the means of raising it. When he comes to trial, the Praetor will award his whole household to you. Thus with a pitfall shall we deceive the Procurer Lycus.
+188	AGORASTOCLES	The design pleases me.
+188b	MILPHIO	Aye, when I’ve polished it up, you’ll then say so still more even; now it’s but in the rough.
+190	AGORASTOCLES	I’m going to the Temple of Venus, unless, Milphio, you wish for anything. It’s the Aphrodisia to-day.
+191b	MILPHIO	I know.
+191c	AGORASTOCLES	I wish to amuse my eyes with the harlot finery.
+193	MILPHIO	Let’s first proceed to this, the plan we have resolved upon. Let’s go in-doors, that we may instruct Collybiscus, the bailiff,
+195	MILPHIO	how to plant this cheatery.
+196	AGORASTOCLES	Although Cupid has the sway in my heart, still I’ll listen to you.
+197b	MILPHIO	I’ll cause you to be glad it’s done. (AGORASTOCLES goes into his house.) There is a speck of love upon this man’s breast, which cannot by any means be washed out without great harm;
+200	MILPHIO	this Lycus, too, the Procurer, is such a wicked person, against whom the engine of mischief is now well aimed, which before long I shall discharge from my battery. But see, here’s Adelphasium coming out, and Anterastylis. The first is the one who renders my master distracted.
+205	MILPHIO	But I’ll call him out. (Goes to the door and calls.) Hallo! Agorastocles, come out of doors if you would see most joyous sports!
+207	AGORASTOCLES	What’s this bustle, Milphio?
+207b	MILPHIO	Why, here’s your mistress, if you’d like to see her.
+208b	AGORASTOCLES	O may the Gods bestow many a blessing on you, for having presented to me a sight so charming as this!
+210	ADELPHASIUM	The man who wants to find abundance of employment for himself—a woman and a ship, these two things, let him procure; for no two things do produce more trouble, if, perchance, you begin to equip them; neither are these two things ever equipped enough,
+215	ADELPHASIUM	nor is the largest amount of equipment sufficient for them. And as I mention these things, from experience at home do I now say thus; for we two, even from daybreak up to the present hour of the day, have never ceased
+220	ADELPHASIUM	either washing, or scrubbing, or rubbing, or dressing, smoothing, polishing, painting, trimming, with all our might, and at the same time the two maid-servants, that have been provided for each of us, have been giving us their assistance in washing and cleaning; and in carrying water two men have become quite weary.
+225	ADELPHASIUM	Fie upon it! how great a plague there is in one female. But if there are two, I know full well that they are able to give to any one, the mightiest nation whatsoever, more trouble than enough, in being night and day, always, at all hours, dressing, washing, rubbing, polishing.
+230	ADELPHASIUM	In fine, there’s no moderation in women, nor do we understand how ever to set a limit to washing and scrubbing. But she who is washed clean, unless she is thoroughly dressed, in my notion at least, is just as though she were dirty.
+233	ANTERASTYLIS	I really wonder, sister, that you talk in this fashion; you who are so knowing, and discreet, and clever;
+235	ANTERASTYLIS	for when with all care we have ourselves in trim, hardly and with difficulty do we find poor pitiful admirers.
+237	ADELPHASIUM	Such is the fact; but still reflect upon this one thing; a limit is best to be observed in all things, sister; all things in excess give too much trouble to mortals of themselves.
+240	ANTERASTYLIS	Sister, prithee, do reflect that we are accounted just in the same way as pickled salt-fish is thought of—without any relish and without sweetness; unless full oft and long it is soaked in water, it smells badly, and is salt, so that you cannot touch it.
+245	ANTERASTYLIS	Just so are we. Women of this class are utterly tasteless, and devoid of grace, without dress and expense.
+248	MILPHIO	She surely is a cook, Agorastocles, according to my notion; she knows how to soak pickled fish.
+249b	AGORASTOCLES	Why are you thus troublesome?
+250	ADELPHASIUM	Sister, do, there’s a dear, forbear. It’s quite sufficient for others to say that to us, not to be ourselves as well proclaiming our foibles.
+252	ANTERASTYLIS	I’ll have done, then.
+252b	ADELPHASIUM	I thank you: but now answer me this; are all things here which ought to be provided for propitiating the Gods?
+254b	ANTERASTYLIS	I’ve taken care of everything.
+255	AGORASTOCLES	How charming and joyous a day, and full of delight, worthy of Venus, by my troth, whose Aphrodisia are celebrated to-day!
+257	MILPHIO	Any thanks for me, for calling you out of doors? Oughtn’t I now to be presented with a cask of old wine? Say it shall be given. Don’t you answer me?
+260	MILPHIO	His tongue has fallen out, I imagine. What, plague on it, have you been struck with amazement standing here?
+261b	AGORASTOCLES	Do let me love on; don’t disturb me, and do hold your peace.
+262	MILPHIO	I’ll hold my peace.
+262b	AGORASTOCLES	If you had held your peace, why then that I’ll hold my peace would not have been in existence.
+263	ANTERASTYLIS	Let’s go, my sister.
+63b	ADELPHASIUM	How now—why, prithee, are you now hastening that way?
+263c	ANTERASTYLIS	Do you ask me? Because our master is waiting for us at the Temple of Venus.
+264b	ADELPHASIUM	Let him wait, i’ faith. Do you stay;
+265	ADELPHASIUM	there’s a crowd just now at the altar. Do you wish yourself to be pushed about among those common prostitutes, the doxies of bakers, the cast-offs of the spelt-bread sellers; wretched creatures, daubed over with grease, followers of poor slaves, who stink for you of their stable and stall, their seats and very sheds; whom, in fact, not a single freeman has ever touched or taken home with him,
+270	ADELPHASIUM	the twopenny strumpets of dirty trumpery slaves?
+271	MILPHIO	Away with you to utter perdition! Do you dare, then, to despise the slaves, you hussey? As if she was a beauty, as if kings were in the habit of making her their choice. A monstrosity of a woman! Diminutive as she is, she does spit out such mighty words—seven nights with whom I wouldn’t purchase at a cupful of vapour.
+275	AGORASTOCLES	Immortal and omnipotent Divinities, what is there among you more beauteous? What have you that I should deem you more immortal than I am myself. in beholding with my eyes these delights so great? But Venus is not Venus; for my own part, her will I worship as Venus; that she may love me and prove propitious. Milphio!—hallo! Milphio, where are you?
+279b	MILPHIO	See, here I am with you.
+279c	AGORASTOCLES	But I want you boiled.
+280	MILPHIO	Why really, master, you are making merry.
+280b	AGORASTOCLES	Why, it was from yourself I learnt all this.
+281	MILPHIO	What, even to be in love with her whom you have never touched? Really, that is nonsense.
+281b	AGORASTOCLES	I’ faith, the Gods as well do I love and fear from whom, nevertheless, I keep off my hands.
+283	ANTERASTYLIS	Alas! upon my word, when I look at the dress of us both, I’m grieved at the way we are dressed out.
+284b	ADELPHASIUM	Why really, it’s quite in a proper style;
+285	ADELPHASIUM	for our master’s gain and our own we are dressed quite well enough. For no profits can result, if the outlay exceeds them, sister; therefore, that is better to be had which is enough, than that which is more than enough.
+289	AGORASTOCLES	So may the Gods love me, may she love me (I had rather she than the Gods), Milphio;
+290	AGORASTOCLES	why, this woman has it in her power to force a flint-stone to be in love with her.
+291	MILPHIO	Upon my faith, in that you certainly tell no lie, for you are more senseless than a flint-stone to be in love with her.<
+292b	AGORASTOCLES	But consider this, will you; I’ve never soiled her with a kiss.
+293	MILPHIO	I’ll run, then, somewhere to a fish-pond or a pool, and fetch some soil.
+294	AGORASTOCLES	What need is there of that?
+294b	MILPHIO	I’ll tell you; to soil her lips and yours.
+295	AGORASTOCLES	To utter perdition with you!
+295b	MILPHIO	For my part, I’m there already.
+295c	AGORASTOCLES	Do you persist?
+295d	MILPHIO	I’ll hold my tongue.
+295e	AGORASTOCLES	But I wish you to do so always.
+296	MILPHIO	Why really, master, you challenge me at my own game, and still you make fun of me.
+297	ANTERASTYLIS	At present, sister, I suppose you think yourself quite well enough drest; but when the instances of other courtesans are compared, then you will be having the heartache, if perchance you should see any one more nicely drest.
+300	ADELPHASIUM	Envy was never inbred in me, my sister, nor yet spitefulness: I had rather by far that I was adorned with a good disposition than with gold; gold is met with by luck, a good disposition is found by nature. I very much prefer for myself to be called good than fortunate. It more befits a courtesan to show modesty than purple;
+305	ADELPHASIUM	and more does it become a courtesan to show modesty than golden jewels. Evil habits soil a fine dress more than mud; good manners, by their deeds, easily set off a lowly garb.
+308	AGORASTOCLES	How now, you; would you like to play a merry and a frolicsome prank?
+308b	MILPHIO	I should like.
+309	AGORASTOCLES	Can you, then, give attention to me?
+309b	MILPHIO	I can.
+309c	AGORASTOCLES	Be off home, and go hang yourself.
+310	MILPHIO	Why?
+310b	AGORASTOCLES	Because you’ll never again hear so many words as sweet as these. What need have you to live? Only listen to me, and go hang yourself.
+312	MILPHIO	Why yes, if, like grapes that are drying, you’ll hang together with me.
+313	AGORASTOCLES	But I do love her.
+313b	MILPHIO	But I, to eat and drink.
+313c	ADELPHASIUM	How now, you? How say you—?
+313d	ANTERASTYLIS	What is it you ask me?
+314	ADELPHASIUM	Do you see? My eyes which were full of dirt, are they clear now?
+315	ANTERASTYLIS	Why, even still there’s a little dirt in the middle of the eye.
+315b	ADELPHASIUM	Lend me your right hand, please.
+316	AGORASTOCLES	And would you really touch or rub her eyes with unwashed hands?
+317	ANTERASTYLIS	Too great indolence has taken possession of us to-day.
+317b	ADELPHASIUM	For what reason, prithee?
+318	ANTERASTYLIS	Why, because we didn’t come long since, before daylight, to the Temple of Venus, to be the first to place fire upon her altar.
+319b	ADELPHASIUM	O, there’s no need for doing that;
+320	ADELPHASIUM	those who have faces suited for the night only, make haste to go and sacrifice by night; before Venus is awake, they are already hurrying with all haste to sacrifice; for if they were to come when Venus is awake, so ugly are they, upon my faith, I do believe they would drive Venus herself away from the Temple.
+324	AGORASTOCLES	Milphio!
+324b	MILPHIO	Poor Milphio, i’ faith! What do you want with me now?
+325	AGORASTOCLES	Troth now, prithee, do mark how she speaks honied wine!
+325b	MILPHIO	Nothing at all, except tile-cakes, sesamum, and poppies, wheat and parched nuts.
+327	AGORASTOCLES	Do I seem at all to be in love?
+327b	MILPHIO	In love to your loss, a thing that Mercury is by no means in love with.
+328	AGORASTOCLES	Why, really, by my troth, it befits no lover to be in love with pelf.
+329	ANTERASTYLIS	Let’s go, my sister.
+329b	ADELPHASIUM	Do, please, just as you like.
+329c	ADELPHASIUM	Follow me this way.
+329d	ANTERASTYLIS	I’ll follow.
+330	AGORASTOCLES	They are going.
+330b	AGORASTOCLES	What if we accost them?
+330c	MILPHIO	You accost them.
+330d	AGORASTOCLES	In the first place, health to you, the elder; and you, the younger, health to you in the second degree of estimation; (to the ATTENDANT) you, the third, health to you, without any place in my estimation.
+332b	ATTENDANT	In that case, faith, I’ve wasted my oil and my labour.
+333	AGORASTOCLES	Whither are you betaking yourself?
+333b	ADELPHASIUM	What I? To the Temple of Venus.
+333c	AGORASTOCLES	Why thither?
+333d	ADELPHASIUM	To propitiate Venus.
+334	AGORASTOCLES	How now? Is she angry, then? Upon my faith, she is propitious. I will even answer for her.
+335	ADELPHASIUM	What are you about?
+335b	ADELPHASIUM	Prithee, why are you annoying me?
+335c	AGORASTOCLES	Thus cruel? Alas!
+336	ADELPHASIUM	Let me go away, I beg of you.
+336b	AGORASTOCLES	Why in such a hurry? There’s a crowd there at present.
+336c	ADELPHASIUM	I know it; there are other females there whom I wish to see, and by whom to be seen.
+338	AGORASTOCLES	How can it give you pleasure to look at ugly people, and to afford one so beauteous to be looked at?
+339	ADELPHASIUM	Because to-day, at the Temple of Venus, there’s a fair for the courtesans;
+340	ADELPHASIUM	there the dealers meet; there I wish myself to be shown.
+341	AGORASTOCLES	To wares unsaleable, its right to entice the buyer of one’s own accord; good wares easily meet with a purchaser, although they may be placed in concealment. How say you? When, at my house here (pointing) will you lay your head and side by me?
+344	ADELPHASIUM	On the day on which Orcus sends away the dead from Acheron.
+345	AGORASTOCLES	I’ve got in-doors I know not how many golden coins in a state of madness.
+346	ADELPHASIUM	Bring them to me; I’ll make their madness pretty soon come to an end.
+347	MILPHIO	A nice one, upon my word!
+347b	AGORASTOCLES	Away to utter and extreme perdition with you, and go and be hanged!
+348	MILPHIO	The more I look at her, the more insignificant she is, and a mere bauble.
+349	AGORASTOCLES	Keep your prating to yourself; I’m tired of it.
+349b	AGORASTOCLES	(To ADELPHASIUM.) Come, do lift up this outer garment.
+350	ADELPHASIUM	I’m in a state of purity; prithee forbear to touch me, Agorastocles.
+351	AGORASTOCLES	What am I to do, then?
+351b	ADELPHASIUM	If you are wise, you may be saving yourself your anxiety.
+352	AGORASTOCLES	What? Me not be anxious on your account? What are you about, Milphio?
+352b	MILPHIO	See now, my aversion, this . (Aloud.) What is it you want with me?
+353b	AGORASTOCLES	Why is she angry with me?
+353c	MILPHIO	Why is she angry with you? Why should I trouble myself about that? For that is rather your own concern.
+355	AGORASTOCLES	On my word, it’s all over with you this very instant, if you don’t make her as smooth for me as the sea is at the time when the halcyon is rearing her young ones there.
+357	MILPHIO	What am I to do?
+357b	AGORASTOCLES	Entreat her, soothe, and flatter her.
+357c	MILPHIO	I’ll do so with all diligence; but see, please, that you don’t afterwards be giving this ambassador of yours a dressing with your fists.
+359	AGORASTOCLES	I’ll not do so.
+359b	ADELPHASIUM	Let’s now begone. (AGORASTOCLES stands before her.) Do you detain me still? You act badly;
+360	ADELPHASIUM	you make me many fair promises; of those many, the whole come to nothing at all. Not once, but a hundred times, have you sworn to give me my freedom. While depending on you, I have neither anywhere procured any other resources for myself, nor is this assistance of yours at all visible. And thus none the less am I still a slave. Move on, sister. (To AGORASTOCLES.) Get you gone from me!
+364b	AGORASTOCLES	Utterly undone! Come now, Milphio, what are you about?
+365	MILPHIO	My joy, my delight, my life, my pleasure, apple of my eye, my little lip, my health, my sweet kiss, my honey, my heart, my biestings, my cream-cheese—
+368	AGORASTOCLES	Am I to allow these things to be said in my presence? I’m quite distracted, wretch that I am, if I don’t order him at full speed to be hurried off to the executioner in a chariot and four!
+370	MILPHIO	Prithee, for my sake, don’t be angry with my master. I’ll make—
+370a	ADELPHASIUM	Let me alone.
+371	MILPHIO	You are too cross. He’ll pay the money for you, and make you a citizen of Attica, and a free woman.
+373	ADELPHASIUM	But why don’t you let me go away? What is it you want? Just as he wishes me well, in like manner do you wish me well.
+374	MILPHIO	If, indeed, he has deceived you before, from this time forward he shall be truthful to you.
+376	ADELPHASIUM	Get you gone hence, will you, you trepanner.
+376b	MILPHIO	I’ll obey you. But on what terms—do you understand?
+375	MILPHIO	Do let me prevail upon you; do let me take you by those little ears; do let me give you a kiss.
+377	MILPHIO	By my troth, I shall now set him a weeping, if I don’t make you kind; and (unless I do make you kind he certainly will do it) I’m dreadfully afraid lest he should beat me. I know the harsh manners of this crabbed man.
+380	MILPHIO	Wherefore, my delight, pray do let me prevail upon you.
+381	AGORASTOCLES	I’m not a man worth threepence, if I don’t tear out the eyes and teeth of that whip-scoundrel. (He beats MILPHIO.) There’s your delight for you! There’s your honey! There’s your heart! There are your biestings! There’s your health! There’s your sweet kiss!
+384	MILPHIO	Master, you are rendering yourself guilty of impiety! You are beating an ambassador.
+384b	AGORASTOCLES	More than that even still.
+385	AGORASTOCLES	(Beating him again.) I shall now add the apple of the eye, the little lip too, and the tongue.
+385b	MILPHIO	When will you be making an end?
+386	AGORASTOCLES	Was it in that fashion I requested you to plead for me?
+386b	MILPHIO	How then was I to plead?
+386c	AGORASTOCLES	Do you ask me that? Why thus you should have said, you scoundrel: his delight, I do entreat of you, his honey, his heart, his little lip, his tongue, his sweet kiss, his biestings, his sweet cream-cheese, you whip-scoundrel.
+391	AGORASTOCLES	All these things which you spoke of as yours, you should have mentioned as mine.
+392	MILPHIO	By my troth, I do entreat you, his delight and my own aversion; his full-bosomed mistress, my enemy and evil-wisher; his eye, my eyesore; his honey, my gall—
+395	MILPHIO	don’t you be angry with him; or, if that cannot be, do take a rope and hang yourself, with your master and your household: for I see that henceforth, on your account, I shall have to live upon sighing; and as it is, I’ve already got my back about as hard with weals as an oyster-shell, by reason of your amours.
+399b	ADELPHASIUM	Prithee, do you wish me to hinder him
+400	ADELPHASIUM	from beating you, rather than that he should not prove untrue towards me?
+401	ANTERASTYLIS	Do answer him in somewhat kindly terms, there’s a dear, that he mayn’t be annoying to us; for he’s detaining us from our purpose.
+403	ADELPHASIUM	That’s true. This one fault more will I pardon you for, Agorastocles. I am not angry.
+404b	AGORASTOCLES	You are not?
+404c	ADELPHASIUM	I am not.
+404d	AGORASTOCLES	That I may believe you, give me a kiss then.
+405	ADELPHASIUM	I’ll give you one by-and-by, when I return from the sacrifice.
+405b	AGORASTOCLES	Be off, then, in all haste.
+406	ADELPHASIUM	Follow me, sister.
+406b	AGORASTOCLES	And do you hear too? Pay all compliments to Venus in my name.
+407b	ADELPHASIUM	I’ll pay them.
+407c	AGORASTOCLES	Listen to this, too—
+407d	ADELPHASIUM	What is it?
+408	AGORASTOCLES	Perform the ceremony in few words. And do you hear? Look back at me. (She looks back.) She did look back. By my troth, I trust that Venus will do the same for you.
+410	AGORASTOCLES	What now do you advise me to do, Milphio?
+410b	MILPHIO	To give me a beating, and then have an auction; for (pointing to the house) really, upon my faith, with utter impunity you might put up this house for sale.
+413	AGORASTOCLES	Why so?
+413b	MILPHIO	For the greater part you make your dwelling in my mouth.
+414	AGORASTOCLES	Do have done with those expressions.
+414b	MILPHIO	What now do you wish?
+415	AGORASTOCLES	I just now gave three hundred Philippeans to the bailiff Collybiscus, before you called me out of doors. I now adjure you, Milphio, by this right hand, and by this left hand its sister, and by your eyes, and by my passion, and by my own Adelphasium,
+420	AGORASTOCLES	and by your liberty—
+420b	MILPHIO	Why, now you adjure me by nothing at all.
+421	AGORASTOCLES	My dear little Milphio, my kind occasion, my safeguard, do what you promised me you would do, that I may prove the ruin of this Procurer.
+423b	MILPHIO	Why, that’s very easy to be done. Be off, bring here with you your witnesses; meanwhile, in-doors I’ll forthwith provide your bailiff with my disguise and stratagems. Make haste and be off.
+427	AGORASTOCLES	I fly.
+427b	MILPHIO	That’s more my part than yours.
+428	AGORASTOCLES	Should I not, should I not, if you effect this adroitly—
+428b	MILPHIO	Only do begone.
+429	AGORASTOCLES	Ought I not this very day—
+429b	MILPHIO	Only do be off.
+429c	AGORASTOCLES	To give you freedom
+430	MILPHIO	Only do begone.
+430b	AGORASTOCLES	By my troth, I should not deserve—
+430c	AGORASTOCLES	ah!
+430d	MILPHIO	Bah!
+430e	MILPHIO	Only do be off.
+431	AGORASTOCLES	As many as are the dead in Acheron—
+431b	MILPHIO	Will you, then, move off?
+432	AGORASTOCLES	Nor yet as many as there are waves in the sea—
+432b	MILPHIO	Are you going to move off?
+433	AGORASTOCLES	Nor as many as there are clouds—
+433b	MILPHIO	Do you persist in going on this way?
+434	AGORASTOCLES	Nor as there are stars in heaven—
+434b	MILPHIO	Do you persist in dinning my ears?
+435	AGORASTOCLES	Neither this thing nor that; nor yet, indeed, seriously speaking—nor, by my faith, indeed. What need is there of words? And why not?—a thing that in one word—here we may say anything we please—and yet, i’ faith, not seriously in reality. D’ye see how ’tis? So may the Gods bless me!—do you wish me to tell you in honest truth?
+440	AGORASTOCLES	A thing that here we may between ourselves—so help me Jupiter— Do you see how? Look you—do you believe what I tell you?
+442	MILPHIO	If I cannot make you go away, I shall go away myself: for really, upon my faith, there’s need of an Oedipus as a diviner for this speech of yours, him who was the interpreter to the Sphinx.
+445	AGORASTOCLES	He has gone off in a passion; now must I beware, lest, through my own fault, I place an impediment in the way of my love. I’ll go and fetch the witnesses, since love commands me, a free man, to be obedient to my own slave.
+449	LYCUS	May all the Gods render him unfortunate, should any Procurer, after this day, ever immolate any victim to Venus, or should any one sacrifice a single grain of frankincense.
+452	LYCUS	For wretched I, this day, have sacrificed to my most wrathful Deities six lambs, and still I could not manage to make Venus to be propitious unto me.
+455	LYCUS	Since I could not appease her, forthwith I departed thence in a passion; I forbade the entrails to be cut, and would not examine them. Inasmuch as the soothsayer pronounced them not propitious, I deemed the Goddess not deserving. By these means I fairly played a trick upon the greedy Venus.
+458	LYCUS	When, that which was enough, she would not have to be enough, I made a pause. ’Tis thus I act, and thus it befits me to act.
+460	LYCUS	I’ll make the other Gods and Goddesses henceforth more contented, and less greedy, when they know how the Procurer put a trick upon Venus.
+463	LYCUS	The soothsayer, in manner right worthy of him, a fellow not worth threepence, said that in all the entrails misfortune and loss were portended to me, and that the Gods were angry with me.
+466	LYCUS	In what matter either divine or human is it right for me to put trust in him? Just after that, a mina of silver was given me. But where, pray, has this Captain stopped just now, who gave it me, and whom I’ve invited to breakfast?
+470	LYCUS	But look! here he comes.
+470b	ANTHEMONIDES	So, as I began to tell you, you sorry pimp, about that Pentethronic battle, in which, with my own hands, in one day, I slew sixty thousand flying men.
+474	LYCUS	Heyday! Flying men?
+474b	ANTHEMONIDES	Certainly I do affirm it.
+475	LYCUS	Prithee, are there anywhere men that fly?
+476	ANTHEMONIDES	There were; but I slew them.
+476b	LYCUS	How could you?
+477b	ANTHEMONIDES	I’ll tell you. I gave birdlime and slings to my troops; beneath it they laid leaves of coltsfoot.
+479	LYCUS	For what purpose?
+479b	ANTHEMONIDES	That the birdlime mightn’t adhere to the slings.
+480	LYCUS	Proceed. (Aside.) I faith, you do lie most egregiously. (Aloud.) What after that?
+481	ANTHEMONIDES	They placed pretty large pellets of birdlime in their slings: with which I ordered them to be taken aim at as they flew. Why many words? Each one did they hit with the birdlime—
+484_485	ANTHEMONIDES	they fell to the ground as thick as pears. As each one dropped, I straightway pierced him through the brain with his own feathers, just like a turtle-dove.
+488	LYCUS	By my troth, if ever this did take place, then may Jupiter make me to be ever sacrificing, and never propitiating him.
+490	ANTHEMONIDES	And don’t you.believe me in this?
+490b	LYCUS	I do believe, in the same degree that it is proper that I should be believed. Come, let’s go in-doors, until the entrails are brought home.
+491b	ANTHEMONIDES	I wish to relate to you a single battle more.
+492b	LYCUS	I don’t care about it.
+493	ANTHEMONIDES	Do listen.
+493b	LYCUS	Upon my faith, no.
+493c	ANTHEMONIDES	Why then I’ll break your head this instant, if you don’t listen,
+495	ANTHEMONIDES	or else be off to utter perdition!
+496	LYCUS	I’d sooner go to utter perdition!
+496b	ANTHEMONIDES	Are you determined then?
+497	LYCUS	Determined.
+497b	ANTHEMONIDES	In that case, do you, then, upon this lucky day, the Aphrodisia, make over to me the younger one of your courtesans.
+499	LYCUS	The sacred ceremony has by its omens been to me today of such a nature—I put off all serious matters from today until another day.
+501	LYCUS	I am resolved to make it really a holiday.
+502	LYCUS	Now let’s go hence in-doors. Follow me this way.
+502b	ANTHEMONIDES	I follow. For this day, then, I’m out on hire to you.
+504	AGORASTOCLES	So may the Deities love me, there’s nothing more annoying than a tardy friend,
+505	AGORASTOCLES	especially to a man in love, who’s in a hurry in everything that he does; just as I’m leading on these assistants, fellows of most crawling step; they are more slow than merchant-ships in a calm sea. And upon my faith, I really did on purpose wave my aged friends; I knew they were too slow through their years; I apprehended delay to my passion;
+510	AGORASTOCLES	in vain I selected for myself these young fellows on their preferment, timber-legged, most tardy chaps. Well (turning round to them.) if you are going to come to-day, get on, or get off hence to utter perdition! Is this the way it befits friends to give their assistance to a person in love? Why sure, this pace was bolted through a fine floursieve; unless you have been practising in fetters to creep along thus with this step.
+515	ADVOCATI	Hark you! although we seem to you of the commonalty and poor, if you don’t speak us fair, you rich man of highest rank, we are in the habit of boldly playing the mischief with the rich man; we are under no engagement to you, about what it is that you love or hate. When we paid money for our freedom, we paid our own, not yours;
+520	ADVOCATI	it’s right that we should be under no restraint. We value you at nought; don’t you fancy that we’ve been made over as slaves to your passion. It’s proper for free men to go through the city at a moderate pace; I deem it like a slave to be running along in a bustle. Especially when the state is at peace and the enemies are slain,
+525	ADVOCATI	it is not decent to make a tumult. But if you were for making greater haste, you ought to have brought us here as assistants the day before. Don’t you fancy it—not any one of us will this day be running through the streets, nor yet shall the people pelt us with stones for madmen.
+529	AGORASTOCLES	But if I had said that I was taking you to a Temple to breakfast,
+530	AGORASTOCLES	you would have surpassed a stag in speed, or a man on stilts in your steps. Now, because I have said that I am taking you as my assistants and witnesses, you are gouty, and in the slowness of your pace have been outdoing the snail.
+533	ADVOCATI	Why, really, is there not good cause for running swiftly, where you are to drink and eat at another man’s expense as much as you please, until you are full,
+535	ADVOCATI	what you need never return against your will to your host, at whose expense you have been eating? But still,in some way or other, although we are poor men, we have at home something to eat; don’t you browbeat us in such a contemptuous way. Whatever that very little is, that little of ours is all at home; we neither dun any one ourselves, nor does any one dun us.
+540	ADVOCATI	Not one of us is going to burst the veins of his lungs for your sake.
+541	AGORASTOCLES	You are too warm; really, I said this to you in joke.
+542	ADVOCATI	Consider it said in joke as well what we have said to you in answer.
+543	AGORASTOCLES	Troth now, prithee, do give me this aid of yours like a fly-boat, not a merchant-ship. Do hobble along at least, for I do not ask you to hurry.
+545	ADVOCATI	If you wish to do anything quietly and leisurely, we lend our aid; if you are in a hurry, it would be better for you to hire runners as your assistants.
+547	AGORASTOCLES	You understand (the matter I’ve informed you of), that I have need of your assistance with regard to this Procurer, who has so long trifled with me in my amour; that a scheme is to be planned against him about the gold and. my servant.
+550	ADVOCATI	All that we know already, if these Spectators know. For the sake of these Spectators it is that this Play is now being acted. ’Twere better for you to inform them, that when you do anything, they may know what it is you are doing. Don’t you trouble about us; we know the whole matter; since we all learnt it together in company with yourself, so that we can answer you.
+555	AGORASTOCLES	Such really is the fact; but come, that I may be sure then that you know it, repeat the matter at length, and tell me what I told you just now.
+557	ADVOCATI	Are you trying in this way whether we know? Do you suppose we don’t remember how you have given three hundred Philippeans to Collybiscus your bailiff, for him to bring here to the Procurer, your enemy,
+560	ADVOCATI	and to pretend that he is a foreigner from a distance, from another city? When he has brought them, you’ll go there to seek your servant together with the money.
+562b	AGORASTOCLES	You remember it by heart; you have saved me.
+563	ADVOCATI	He’ll be for denying it; he’ll suppose your Milphio is being looked for. He’ll have to pay double all the money stolen; the Procurer will be adjudged to you.
+565	ADVOCATI	In this matter you wish us to be your witnesses.
+565b	AGORASTOCLES	You’ve got the matter fast.
+566	ADVOCATI	I’ faith, hardly with the tips of our fingers, indeed; it is so very small a one.
+567	AGORASTOCLES	This must be done quickly and with expedition. Make as much haste, then, as you can.
+568	ADVOCATI	Kindly fare you well, then; it’s better for you to provide some active assistants, we are but slow ones.
+569b	AGORASTOCLES	You move very well. (Aside.) But very badly do you speak me, faith.
+570	AGORASTOCLES	(Aloud.) Moreover, I could wish your thighs to fall down into your ankles.
+571	ADVOCATI	And, i’ faith, we that your tongue had fallen into your loins, and your eyes upon the ground.
+572	AGORASTOCLES	Heyday! it’s not for you to be angry at what I said in joke.
+573	ADVOCATI	Nor for you, indeed, to be speaking ill to your friends in joke.
+574	AGORASTOCLES	Drop this. What I want to do, you understand.
+574b	ADVOCATI	We know full well:
+575	ADVOCATI	to undo the perjured Procurer, it’s that you wish.
+575b	AGORASTOCLES	You’ve got the matter right. See, Milphio and the bailiff are opportunely coming out together. He’s coming rigged out like a nobleman, and appropriately, for the plot.
+578	MILPHIO	Have you now got your instructions by heart?
+578b	COLLYBISCUS	Nicely.
+578c	MILPHIO	Take care you understand them, please.
+579	COLLYBISCUS	What need is there of talking? I won’t let my own legs understand as well.
+580	MILPHIO	Only take you care that your speeches are learnt by heart for this plot.
+581	COLLYBISCUS	Why, upon my faith, I am more perfect than tragic or comic actors are.
+582	MILPHIO	You are a capital fellow.
+582b	AGORASTOCLES	Let’s go nearer to them.
+582c	AGORASTOCLES	(Accosting MILPHIO and COLLYBISCUS.) Here are the witnesses.
+583	MILPHIO	Really you could not have brought as many men better suited for this purpose; for not one of them is tongue-tied as a witness ; they are genuine men of the law-courts;
+585	MILPHIO	there they take up their abode; there you may see them more frequently than the Praetor. At this very time there are no better cookers-up of a lawsuit, to stir up litigation, than are these men; for they, if there is no litigation, sow litigation.
+588	ADVOCATI	May the Gods confound you!
+588b	MILPHIO	You I really do commend, inasmuch as, whoever you are, still you act both worthily and kindly in giving your aid to my master thus in love.
+590	MILPHIO	(To AGORASTOCLES.) But do they now know what the business is?
+590b	AGORASTOCLES	The whole matter, all in its order.
+591	MILPHIO	In that case, do you, then, give me your attention. Do you know this Procurer Lycus?
+592b	ADVOCATI	Perfectly.
+592c	COLLYBISCUS	But, upon my faith, I don’t know him, of what appearance he is. I wish that you would point this fellow out to me.
+593b	ADVOCATI	We’ll take all care: we’ve been instructed quite enough.
+594b	AGORASTOCLES	He has got three hundred pieces counted out.
+595	ADVOCATI	Then it’s right, Agorastocles, that we should see this gold, that we may know what to say by-and-by as our testimony.
+597	AGORASTOCLES	Come and look at it.
+597b	COLLYBISCUS	Undoubtedly it’s gold, Spectators—playhouse gold ; upon this, soaked in water, in foreign lands, the cattle become fat: but, for the carrying out of this design, ’tis real Philippean gold.
+599	ADVOCATI	We’ll make believe it is so.
+600	COLLYBISCUS	But do you make believe as though I were a foreigner.
+600b	ADVOCATI	Just so; and, in fact, as though you, on your arrival to-day, had asked us to show you a spot for freedom and pleasure; where you might wench, drink, and live like a Greek.
+603b	MILPHIO	Dear me! Crafty fellows, upon my faith!
+604	AGORASTOCLES	But it was I who instructed them.
+604b	MILPHIO	And who you, in your turn?
+604c	COLLYBISCUS	Come, be of’ in-doors, Agorastocles,
+605	COLLYBISCUS	lest the Procurer should see you together with me, and some accident might befall our plan.
+606b	MILPHIO	This person is extremely prudent. (To AGORASTOCLES.) Do as he bids you.
+607b	AGORASTOCLES	Let’s be off. (To the ASSISTANTS.) But you—
+607c	AGORASTOCLES	has enough been said?
+607a	COLLYBISCUS	Do you be off.
+608	AGORASTOCLES	I’m off.
+608b	AGORASTOCLES	Immortal Gods, I beg—
+608aa	COLLYBISCUS	Nay, but why don’t you be off?
+608c	AGORASTOCLES	I’m off.
+608d	COLLYBISCUS	You do wisely. (AGORASTOCLES and MILPHIO go into the house.)
+608a	COLLYBISCUS	Hush! be quiet.
+609b	ADVOCATI	What’s the matter?
+609c	COLLYBISCUS	This door (pointing to the door of the house of LYCUS) was guilty of a great indecency just now.
+610	ADVOCATI	What indecency is that?
+610b	COLLYBISCUS	It rumbled aloud.
+610c	ADVOCATI	May the Deities confound you! Get you behind us.
+611b	COLLYBISCUS	Be it so.
+611c	ADVOCATI	We’ll walk first.
+612	COLLYBISCUS	They do what town-fellows are in the habit of doing: they put worthy men behind themselves.
+613	ADVOCATI	That man that’s coming out is the Procurer.
+613b	COLLYBISCUS	He’s a real good one; for he’s like a bad man. Even now, as he comes forth, I’ll suck out his blood at this distance.
+615	LYCUS	I’ll return here this moment, Captain. I wish to find us some fitting guests, to join us. Meanwhile, they’ll bring the entrails; and at the same time, the women, I suppose, will soon be making their appearance at home after the sacrifice. But why are such a number of people coming this way? I wonder what they are bringing?
+620	LYCUS	He, too, in the scarf, that’s following at a distance, who is he, I wonder? He is not an Aetolian.
+621	ADVOCATI	We greet you, Lycus. Although against our will, we give you this salutation, and although in a very moderate degree do we entertain good wishes for procurers.
+623	LYCUS	May you all be fortunate—a thing that I know for certain you neither will be, nor will Fortune permit it so to be.
+625	ADVOCATI	That is a treasure hoarded in the tongues of fools, to deem it gainful to speak amiss to their superiors.
+627	LYCUS	He who knows not the road by which to arrive at the sea, him it befits to seek a river as his own companion. I know not the way of speaking abusively to you.
+630	LYCUS	Now you are the rivers to me; you I’m resolved to follow. If you speak blessings, along your banks I’ll follow you; if you utter curses, along your track I’ll go.
+633	ADVOCATI	To do good to the bad is a danger just as great as to do bad to the good.
+634b	LYCUS	But why?
+634c	ADVOCATI	You shall learn.
+635	ADVOCATI	If you do any good to the bad, the benefit is lost: if you do any bad to the good, it lasts for a length of time.
+637	LYCUS	Cleverly said! But what does that matter to me?
+638	ADVOCATI	Because for the sake of your own well-doing we came hither, although in a very moderate degree do we entertain good wishes for procurers.
+640	LYCUS	If you bring anything that’s good, I give you thanks.
+641	ADVOCATI	Of our own, we neither bring nor give you anything that’s good, nor do we promise you, nor, in fact, do we wish to give it.
+643	LYCUS	I’ faith, I do believe yon; such is your kindly feeling. But what now do you wish?
+644b	ADVOCATI	This person in the scarf, whom you see,
+645	ADVOCATI	with him Mars is angered.
+645b	COLLYBISCUS	May he be so indeed with your own heads!
+646	ADVOCATI	We are now bringing him here, Lycus, to you, for tearing asunder.
+647	COLLYBISCUS	This huntsman, myself, will be going home to-day with some spoil; the dogs are cleverly driving Lycus into the toils.
+649	LYCUS	Who is this person?
+649b	ADVOCATI	We really don’t know who he is, except that some time since, after daybreak, when we went down to the harbour,
+650	ADVOCATI	at the same moment we saw him landing from a merchant-ship. Disembarking, he came up to us at once—he saluted us; we answered him.
+653b	COLLYBISCUS	The artful fellows! how cleverly they do enter upon the plot!
+655	LYCUS	What after that?
+655b	ADVOCATI	Then he joined in discourse with us: he said that he was a foreigner, unacquainted with this city: that he wanted a convenient place to be found here, for him to indulge his appetite. We brought the man to you; if the Gods are favourable to you, it’s an opportunity for you to ply your trade.
+660	LYCUS	Is he eager to that degree?
+660b	ADVOCATI	He has got gold.
+660c	LYCUS	That booty is mine.
+661	ADVOCATI	He wishes to drink and wench.
+661b	LYCUS	I’ll find him a nice place.
+662	ADVOCATI	But still he wants to be quite private, in a quiet way, that no persons may know it, and that there may be no overlookers; for he has been a soldier in Sparta, as, indeed, he himself has told us, with King Attalus;
+665	ADVOCATI	from there he fled hither, when the town was surrendered.
+666	COLLYBISCUS	Very clever that, about the soldier! about Sparta, most capital!
+667	LYCUS	May the Gods and Goddesses bestow many blessings on you, for having given me kindly information, and finding me a choice prey.
+669	ADVOCATI	Aye, and, as he himself has told us, that you may receive him the better,
+670	ADVOCATI	he has brought three hundred Philippean pieces as a provision.
+671	LYCUS	I’m a king if I can to-day entice this man to my house.
+672	ADVOCATI	Nay but, he really is your own.
+672b	LYCUS	By my troth, prithee, do persuade him to take up his abode at my house, as the best lodging.
+674	ADVOCATI	It befit us neither to persuade nor to dissuade
+675	ADVOCATI	a person who is a foreigner; you’ll transact your own business, if you are prudent. We have brought the ringdove for you, even to the trapping-ground; now it’s better for yourself to catch him, if you wish him to be caught.
+678	LYCUS	Are you going now?
+678a	COLLYBISCUS	What about the matters that I commissioned you upon, strangers?
+679	ADVOCATI	It’s better for you, young sir, to speak to him about your own concerns;
+680	ADVOCATI	he’s clever in those matters which you are enquiring about.
+681	COLLYBISCUS	But, for my part, I could like you to see when I deliver him the gold.
+682	ADVOCATI	At a distance there we shall be witnesses of that.
+683	COLLYBISCUS	You’ve given me kind assistance.
+683b	LYCUS	The profit comes to me.
+684	COLLYBISCUS	Age, just so, indeed, the way that the ass kicks with his heels.
+685	LYCUS	I’ll speak the fellow fairly. (To COLLYBISCUS.) A stranger salutes a stranger; I’m glad that you have arrived in safety.
+687	COLLYBISCUS	May the Deities grant you many blessings, since you wish me well.
+688	LYCUS	They say that you are in search of a lodging.
+688b	COLLYBISCUS	I am in search.
+689	LYCUS	So those persons told me, who left me just now,
+690	LYCUS	that you are in search of one that is free from flies.
+690b	COLLYBISCUS	By no means in the world.
+691	LYCUS	Why so?
+691b	COLLYBISCUS	Because if I had been looking for a retreat from the flies, on arriving here I should have straightway gone to gaol. I’m in search of this kind of lodging, where I may be treated more delicately than the eyes of King Antiochus are in the habit of being treated.
+695	LYCUS	Upon my faith, for sure, I can provide you a charming one, if, indeed, you can put up with yourself being in a charming room, on a couch charmingly laid, a charming damsel cuddling you.
+698b	COLLYBISCUS	You are in the right road, Procurer.
+699	LYCUS	Where, with Leucadian, Lesbian, Thasian, and Coan
+700	LYCUS	wine, toothless with old age, you may soak yourself. There I’ll quite drench you with the effusion of unguents. Why many words? I’ll cause, when you’ve bathed, the bathkeeper to set up unguent-shop there. But (speaking confidentially) all these things that I have mentioned let out their services for pay.
+705	COLLYBISCUS	Why so?
+705b	LYCUS	Because they demand ready money.
+706	COLLYBISCUS	Why, upon my faith, you are not more ready to receive than I to give.
+706a	LYCUS	Why then follow me in-doors.
+706aa	COLLYBISCUS	Lead me in-doors, then; you’ve got me devoted to your will.
+707	ADVOCATI	What if we call Agorastocles hither out of doors, that he himself may be his own witness, past all exception? (They go to the door of AGORASTOCLES and call out, in a loud whisper. Hallo! you that are to catch the thief, come out quickly, that you yourself may witness him giving the gold to the Procurer.
+711	AGORASTOCLES	What’s the matter? What is it you want, witnesses?
+711b	ADVOCATI	Look to the right hand; your servant is paying gold to the Procurer himself.
+713	COLLYBISCUS	Come, take this, will you: here are three hundred gold coins, counted out, which are called Philippeans. (Gives him the bay.) With these do you provide for me. I wish these to be spent with all speed.
+716	LYCUS	By my troth, you have found a lavish steward for yourself. Come, let’s away in-doors.
+717b	COLLYBISCUS	I follow you.
+717c	LYCUS	Well, well, walk on; and then we’ll talk together about the other matters that remain.
+719	COLLYBISCUS	As for me, I’ll tell you about the Spartan affairs.
+720	LYCUS	Why then follow me.
+720b	COLLYBISCUS	Lead me in-doors; lead me in, you have got me made over to you.
+721	AGORASTOCLES	What do you advise me now?
+721b	ADVOCATI	To be moderate.
+722	AGORASTOCLES	What if my feelings will not let me be?
+722b	ADVOCATI	Then be as they will let you.
+723	AGORASTOCLES	Did you see it, when the Procurer received the money?
+723b	ADVOCATI	We saw it.
+724	AGORASTOCLES	Did you know that he is my slave?
+724b	ADVOCATI	We knew it.
+725	AGORASTOCLES	That it is a thing against the reiterated laws of the people?
+725b	ADVOCATI	We knew it.
+726	AGORASTOCLES	Well then, all these things I wish you to keep in memory before the Praetor by-and-by, when occasion shall come.
+727b	ADVOCATI	We remember them.
+728	AGORASTOCLES	What if, while the matter has so recently happened, I knock at the door?
+728b	ADVOCATI	I think you ought.
+729	AGORASTOCLES	If I do knock, he won’t open it.
+729b	ADVOCATI	Then break the pannel.
+730	AGORASTOCLES	If the Procurer comes out, do you think I ought to enquire of the fellow whether my slave has come to him or not?
+731b	ADVOCATI	Why not?
+732	AGORASTOCLES	With two hundred golden Philippean pieces?
+732b	ADVOCATI	Why not?
+733	AGORASTOCLES	Then the Procurer will be going astray at once.
+733b	ADVOCATI	About what matter?
+733c	AGORASTOCLES	Do you ask? Because a less sum will be named by one hundred pieces.
+734b	ADVOCATI	You judge rightly.
+735	AGORASTOCLES	He’ll think that some other person is being looked after.
+735b	ADVOCATI	No doubt.
+736	AGORASTOCLES	He’ll be denying it at once.
+736b	ADVOCATI	On his oath even.
+737	AGORASTOCLES	The fellow will involve himself in the guilt of theft—
+737b	ADVOCATI	Beyond a doubt, it certainly is so.
+738	AGORASTOCLES	Of however much it is that shall have been brough to him.
+738b	ADVOCATI	Why not?
+739	AGORASTOCLES	Jupiter confound you!
+739b	ADVOCATI	Why not your own self?
+740	AGORASTOCLES	I’ll go and knock at this door.
+740b	ADVOCATI	Even so. Why not?
+741	AGORASTOCLES	It’s time to be quiet, for the door makes a noise. I see the Procurer Lycus coming out of doors; come this way, pray!
+743b	ADVOCATI	Why not? But, if you please, cover up our heads, that the Procurer mayn’t know us,
+745	ADVOCATI	who have been his decoyers into so great a calamity.
+746	LYCUS	Let all soothsayers go hang themselves now at once. Why should I believe them in future, as to what they say? For they, just now at the sacrifice, told me that evil and the greatest disaster was portended to me.
+750	LYCUS	I have since then amplified my fortune with profit.
+751	AGORASTOCLES	Save you, Procurer.
+751b	LYCUS	May the Gods bless you, Agorastocles.
+752	AGORASTOCLES	You now salute me more kindly than hitherto.
+753	LYCUS	A calm has come, as though to a ship at sea. Just as the wind is, to that quarter is the sail shifted.
+755	AGORASTOCLES	May those ladies be well in your house, to whom I wish it, but to yourself I do not wish it.
+756	LYCUS	They are well, as you desire; not for you, though.
+757	AGORASTOCLES	Send your Adelphasium to my house, to-day, please, upon this celebrated and famous festival, the Aphrodisia.
+759	LYCUS	Have you been breakfasting on a hot breakfast today? Tell me.
+760	AGORASTOCLES	Why so?
+760b	LYCUS	Because now you are only cooling your mouth, when you ask me.
+761	AGORASTOCLES	Attend to this, Procurer, will you; I’ve heard that my slave is at your house.
+762b	LYCUS	At my house? You’ll find that has never been the fact.
+763	AGORASTOCLES	You lie; for he has come to your house, and carried off some gold there. Word has been brought me to that effect, by persons I fully believe.
+765	LYCUS	You are an artful fellow: you’ve come to entrap me with your witnesses. There’s no one of your people in my house, nor anything of yours.
+767	AGORASTOCLES	Remember that, assistants.
+767b	ADVOCATI	We will remember it.
+768	LYCUS	Ha, ha, ha! I now understand how it is, I’ve this instant seen through it.
+769	LYCUS	These persons, who a short time since introduced that Spartan stranger to me, their brain is now fired at it,
+771	LYCUS	because I’m going to make a gain of these three hundred Philippean pieces; now, because they knew that this person was an enemy of mine, they have set him on to say that his slave, together with his gold, is in my house. It’s a planned contrivance
+775	LYCUS	for them to deprive me of it, and to divide it among themselves. They are wanting to get away the lamb from the wolf. They are wasting their pains.
+777	AGORASTOCLES	What, do you deny that either the gold or my slave is at your house?
+778	LYCUS	I do deny it; and, if it’s of any use, I make myself hoarse with denying it.
+779	ADVOCATI	You are undone, Procurer; for that person
+780	ADVOCATI	whom we told you was a Spartan, is his bailiff; who brought you just now the three hundred Philippean pieces; and that same gold, too, is in his purse.
+783	LYCUS	Woe unto you!
+783b	ADVOCATI	That, indeed, is close at hand for yourself.
+784	AGORASTOCLES	Come, you hang-dog, give up the purse this instant.
+785	AGORASTOCLES	You are clearly a thief; caught by me in the fact. (To the ADVOCATI.) By my troth, I do beg of you, lend me your aid, so as to see me bring my slave out of his house.
+787	LYCUS	I’ faith, I’m now undone for certain, beyond a doubt! This has been done on purpose that a snare might be laid for me. But why do I hesitate to betake me hence to utter perdition,
+790	LYCUS	before I’m dragged off to the Praetor by the throat? Alas! what soothsayers I’ve been having for my diviners, who, if they promise anything that’s fair, it comes to pass but slowly; that which they promise as unfortunate, comes directly. Now I’ll be off: I’ll consult my friends in what way—
+795	LYCUS	they deem it best in especial for me to hang myself.
+796	AGORASTOCLES	Be off you, get out you, that the witnesses may see you coining out from here. Isn’t this my servant?
+797b	COLLYBISCUS	I’ faith, I really am, Agorastocles.
+798	AGORASTOCLES	How now, villanous Procurer?
+798b	ADVOCATI	He, with whom you have the dispute, has made off.
+799b	AGORASTOCLES	I hope he’s gone hence to utter perdition.
+800	ADVOCATI	It’s proper that we should wish the same.
+800b	AGORASTOCLES	To-morrow I’ll bring my action against the fellow.
+801	COLLYBISCUS	Anything further with me—?
+801b	AGORASTOCLES	You may go; put on your own dress.
+802	COLLYBISCUS	It wasn’t for nothing that I turned soldier. I made a little booty in-doors. While the household of the Procurer was asleep, I got myself well filled with the entrails.
+805	COLLYBISCUS	I’ll be off from here in-doors.
+805b	AGORASTOCLES	’Twas kindly done by you. Assistants, you have lent me your good services. To-morrow morning I beg you’ll meet me at the court of justice. (To COLLYBISCUS.) Do you follow me in-doors. (To the ASSISTANTS.) To you, farewell!
+808b	ADVOCATI	And you, farewell! (AGORASTOCLES goes into his house, followed by COLLYBISCUS.) This fellow wants a thing that’s notoriously unfair;
+810	ADVOCATI	he thinks that we are to serve him at our own expense. But such are all these rich people of ours: if you do anything of service, their thanks are lighter than a feather; if there’s any offence, they show vengeance like lead. Let’s now go to our houses, if you like, forthwith,
+815	ADVOCATI	since we’ve effected that for which we lent our services, to ruin this corrupter of our fellow-citizens.
+817	MILPHIO	I’m awaiting in what way my plot is to proceed. I’m bent upon ruining this Procurer, since he torments my afflicted master; but he in his turn beats me, and strikes me with his fist and heels.
+820	MILPHIO	It’s a misery to be in the service of one who is in love, especially one who is debarred from the object which he woos. Heyday! I see Syncerastus, the Procurer’s servant, betaking himself from the Temple. I’ll listen to what he has to say.
+823	SYNCERASTUS	It’s quite clear that Gods and men neglect the benefit of him who has a master like a person of such character as I have for a master.
+825	SYNCERASTUS	There’s not another person anywhere in the world more perjured or more wicked than is my master, nor one so filthy or so defiled with dirt. So may the Gods bless me, I’d rather pass my life either in the stone quarries or at the mill, with my sides hampered with heavy irons, than pass this servitude with a Procurer. What a race this is!
+830	SYNCERASTUS	What corruptors of men they are! Ye Gods, by our hopes in you, every kind of men you may see there, just as though you had come to Acheron —horse and foot, a freed-man, a thief, or a runaway, if you choose, one whipped, chained, or condemned to slavery. He who has got money to pay, whatever sort of person he is—all kinds are taken in; throughout all the house, in consequence,
+835	SYNCERASTUS	are darkened spots and hiding-places: drinking and eating are going on, just as though in a cookshop, and in no less degree. There may you see epistles written in letters inscribed on pottery, and sealed with pitch: the names are upon them in letters a cubit long; such a perfect levy on vintners have we got at our house.
+839	MILPHIO	Upon my faith, it is quite wonderful, if his master doesn’t make him his heir;
+840	MILPHIO	for really, the way he soliloquizes, he’s making a speech over him as though dead and gone. I’d both like to accost the fellow, and yet I listen to him with extreme delight.
+842	SYNCERASTUS	When I see these things going on, I’m vexed that slaves, purchased at the heaviest price, should at our house be robbed of the savings which ought to go to their masters. But at last nothing is left visible: badly gotten, badly gone.
+845	MILPHIO	This man goes on talking quite as though he himself were an honest fellow, when, upon my faith, he himself is able to make worthlessness more worthless.
+847	SYNCERASTUS	Now I’m taking home these vessels from the Temple of Venus, where with his sacrifice my master has not been able to propitiate Venus on her festive day.
+849	MILPHIO	Charming Venus!
+849b	SYNCERASTUS	But our Courtesans, with their first victims, appeased Venus in an instant.
+850b	MILPHIO	O charming Venus, once again!
+851	SYNCERASTUS	Now I’ll go home.
+851b	MILPHIO	Hallo! Syncerastus!
+851c	SYNCERASTUS	Who’s calling Syncerastus?
+852	MILPHIO	Your friend.
+852b	SYNCERASTUS	You don’t act like a friend, in causing me delay when I’ve got a burden.
+853	MILPHIO	But in return for this matter I’ll lend you my aid, when you please, and when you give me your commands. Consider the agreement signed.
+854b	SYNCERASTUS	If so it is to be, I’ll give you my services in this—
+854c	MILPHIO	In what way?
+855	SYNCERASTUS	Why that, when I’m to have a beating, you yourself may substitute your hide.
+856	MILPHIO	Get along with you.
+856a	SYNCERASTUS	I don’t understand what sort of person you are.
+856b	MILPHIO	I’m good for nothing.
+856c	SYNCERASTUS	Be so to yourself, then.
+856d	MILPHIO	I want you.
+857	SYNCERASTUS	But my burden is pressing me.
+857b	MILPHIO	Then, do you set it down, and turn your face to me.
+857c	SYNCERASTUS	I’ll do so, although I have no leisure.
+858b	MILPHIO	Save you, Syncerastus.
+858c	SYNCERASTUS	O Milphio, may all the Gods and Goddesses favour—
+859b	MILPHIO	What person, pray?
+859c	SYNCERASTUS	Neither you, nor me, Milphio, nor my own master, in fact.
+860b	MILPHIO	Whom are they to favour, then?
+860c	SYNCERASTUS	Any one else they please; for not one of us is deserving of it.
+861b	MILPHIO	You speak wittily.
+861c	SYNCERASTUS	It befits me to do so.
+862	MILPHIO	What are you doing?
+862b	SYNCERASTUS	I’m doing that which, clearly, adulterers don’t generally do.
+863	MILPHIO	What’s that?
+863b	SYNCERASTUS	Bringing all off in safety.
+863c	MILPHIO	May the Gods confound you and your master!
+864	SYNCERASTUS	May they not confound me. I could make them ruin him, if I chose—
+865	SYNCERASTUS	ruin my master, did I not fear for myself, Milphio.
+865b	MILPHIO	What is it? Tell me.
+866	SYNCERASTUS	You are a bad one.
+866b	MILPHIO	I am a bad one.
+866c	SYNCERASTUS	It goes but badly with me.
+866d	MILPHIO	Just tell me, then; you ought to be in quite other plight. Why is it that it goes badly with you, who have at home in superabundance what to eat, and what to drink? You don’t give a single three-obol piece away to a mistress, and have her for nothing.
+869	SYNCERASTUS	May Jupiter so love me—
+869b	MILPHIO	I’ faith, in the degree that you deserve, to wit.
+870	SYNCERASTUS	How I do long for this family to come to ruin.
+870b	MILPHIO	If you long for it, lend your aid.
+871	SYNCERASTUS	Without feathers it isn’t easy to fly: my wings have got no feathers.
+872	MILPHIO	Troth, then, don’t pluck out any hairs; then, in the next two months, your arm-pits will be fit for flying.
+873b	SYNCERASTUS	Away to utter perdition!
+873c	MILPHIO	Away yourself, and your master!
+874	SYNCERASTUS	But, really, if a person knew him well, the fellow might soon be ruined.
+875	MILPHIO	Why so?
+875b	SYNCERASTUS	Just as though you could be silent on any matter.
+875c	MILPHIO	I’ll keep the matter more strictly secret for you than that which has been told to a dumb woman.
+877	SYNCERASTUS	I could easily bring my mind to believe you there, if I did not know you.
+878	MILPHIO	Trust me boldly at my own peril.
+878b	SYNCERASTUS	I shall trust you to my cost, and still I will trust you.
+879	MILPHIO	Don’t you know that your master is a mortal enemy of my master?
+879b	SYNCERASTUS	I know it.
+880	MILPHIO	By reason of the love affair?
+880b	SYNCERASTUS	You are losing all your pains.
+880c	MILPHIO	Why so?
+880d	SYNCERASTUS	Because you are teaching one that has been taught.
+881	MILPHIO	Why, then, do you doubt that my master will do a mischief to your master with pleasure, so far as he can do, with his deserving it? Then besides, if you lend some assistance, on that account he’ll be able to do it the more easily.
+883b	SYNCERASTUS	But I’m afraid of this, Milphio—
+884	MILPHIO	What is it that you’re afraid of?
+884b	SYNCERASTUS	That while I’m preparing the plot against my master, I may be betrayed by yourself.
+885	SYNCERASTUS	If my master knows that I’ve been talking to any individual, he’ll forthwith be making me from Syncerastus into Brokenlegs.
+887	MILPHIO	On my word, never shall any mortal be made the wiser by me; only to my master alone will I tell it; and to him, too, in such a way that he shall not disclose that this matter originated in yourself.
+889b	SYNCERASTUS	I shall trust you at my peril, and yet I will trust you.
+890	SYNCERASTUS	But do you keep this a secret to yourself.
+890b	MILPHIO	To Faith herself it is not more safely confided. Speak out boldly (there’s room and opportunity); we are here alone.
+892	SYNCERASTUS	If your master chooses to act with caution, he’ll prove the ruin of my master.
+892b	MILPHIO	How can that be?
+893	SYNCERASTUS	Easily.
+893b	MILPHIO	Then let me be acquainted with this easily, that he may know it as well.
+894	SYNCERASTUS	Because Adelphasium, whom your master dotes on is free by birth.
+894b	MILPHIO	In what way?
+895	SYNCERASTUS	In the same way that her other sister Anterastylis is.
+896	MILPHIO	But how am I to believe that?
+896b	SYNCERASTUS	Because he bought them at Anactorium, when little children, of a Sicilian pirate.
+897b	MILPHIO	For how much?
+897c	SYNCERASTUS	For eighteen minae.
+898a	MILPHIO	These two for eighteen minae ?
+898	SYNCERASTUS	And their nurse for the third.
+899	SYNCERASTUS	He, too, who sold them told him that he was selling persons who had been kidnapped:
+900	SYNCERASTUS	he said that they were free-born, and from Carthage.
+900b	MILPHIO	Ye Gods, by our hopes in you! you mention a most interesting matter; for my master Agorastocles was born in the same place; he was stolen thence when about six years old; after that, the person who stole him brought him here and sold him to my master; that person adopted him as heir to his wealth, when he departed this life.
+905	SYNCERASTUS	You mention everything that can render it the more easy; let him assert their freedom, his own countrywomen, in an action on their freedom.
+906b	MILPHIO	Only do keep silence and hold your tongue.
+907	SYNCERASTUS	He certainly will bring the Procurer to a backgammon, if he gets them away.
+908	MILPHIO	Nay but, I’ll cause him to be ruined before he moves one foot; ’tis so contrived already.
+909b	SYNCERASTUS	May the Gods grant it so, that I don’t continue the slave of this Procurer.
+910	MILPHIO	On the contrary, upon my faith, I’ll cause you to be a free man with myself, if the Gods are willing.
+911	SYNCERASTUS	May the Gods grant it so! Do you detain me for anything else, Milphio?
+912	MILPHIO	Fare you well, and may happiness attend you.
+912b	SYNCERASTUS	I’ faith, that lies in the power of yourself and your master. Farewell, and mind that these things have been told in secrecy.
+913b	MILPHIO	This has not been mentioned even. Farewell.
+914	SYNCERASTUS	But really it’s of no use, unless this is done while it is warm.
+914b	MILPHIO	You are right in your advice,
+915	MILPHIO	and so it shall be done.
+915b	SYNCERASTUS	There’s excellent material, if you provide an excellent workman.
+916	MILPHIO	Can’t you hold your tongue?
+916b	SYNCERASTUS	I’ll hold my tongue and be off.
+916c	MILPHIO	A grand opportunity you’ve made for me. (SYNCERASTUS goes into the house of LYCUS.) He’s gone from here. The immortal Gods do will my master to be preserved, and this Procurer utterly ruined; a mischief so great is impending upon him. Is it not the fact, before one weapon has been launched, then another presses upon him?
+920	MILPHIO	I’ll go in-doors, that I may recount these matters to my master. For if I were to call him out hither before the house, and, what you’ve (to the AUDIENCE) just heard, if I were now here to repeat the same, it would be folly. I’d rather in-doors be an annoyance to my master singly, than be so here to all of you. Immortal Gods, what misfortunes, what great calamities do this day await this Procurer. But now there’s no reason why I should delay.
+925	MILPHIO	This business is resolved upon; no pausing is allowed; for both this must be cleverly managed, which has just now been entrusted to me, and that plan as well which was formed at home must be attended to. If there’s any delay, he who sends me a heavy mischance will be acting rightly. Now I’ll off in-doors; until my master comes from the Forum, I’ll wait at home.
+930	HANNO	Hyth alonim vualonuth sicorathi si ma com sith, Chi mach chumyth mumys tyal mictibariim ischi, Lipho canet luth bynuthi ad aedin bynuthii. Birnarob syllo homalonin uby misyrthoho Bythym mothym noctothii velech Antidasmachon.
+935	HANNO	Yssidele berim thyfel yth chylys chon, tern, lyphul Uth bynim ysdibut thinno cuth ru Agorastocles Ythe manet ihy chyrsae lycoch sith naso Byuni id chil luhili gerbylim lasibit thym Bodyalyth herayn nyn nuys lym moncoth lusim.
+940	HANNO	[Exalonim volanus succuratim mistim Atticum esse Concubitum a bello cutim beant lalacant chona Enus es huiec silec panesse Athidamascon Alem induberte felono buthume Celtum comucro lueni, at enim avoso uber Bent hyach Aristoclem et se te aneche nasoctelia Elicos alemus [in] duberter mi comps vespiti Aodeanee lictor bodes jussum limnicolus.]
+961	AGORASTOCLES	Do you say, Milphio, that Syncerastus told you that both of these women were freeborn, and stolen away from Carthage?
+963b	MILPHIO	I do say so; and if you were willing to act wisely, you’d at once assert their liberty by an action on their freedom.
+965	MILPHIO	For it’s a disgrace to you for you to allow your own country-people to be slaves before your eyes, who were free women at home.
+967	HANNO	O ye immortal Gods, I do entreat your aid! What speech is this that my ears devour! Surely the words of these persons are made of chalk;
+970	HANNO	how have they cleansed away all the dark spots of woe from me!
+971	AGORASTOCLES	If you’ve got witnesses of this matter, I’ll do as you bid me.
+972	MILPHIO	Why speak you to me about witnesses? Why don’t you stoutly insist upon it? Some way or other, Fortune will be your assistant.
+974	AGORASTOCLES	It’s much more easy to begin a thing than to bring it about.
+975	MILPHIO	But what bird is this, pray, that’s coming hither with the tunic on? Is he from the baths, I wonder, enveloped in his cloak?
+977	MILPHIO	I’ faith, the countenance is surely Carthaginian.
+977b	MILPHIO	The man’s a Gugga. I’ faith, he certainly has got some ancient and antiquated servants.
+979	AGORASTOCLES	How do you know?
+979b	MILPHIO	Don’t you see the fellows following, loaded with luggage?
+980	MILPHIO	And, as I fancy, they’ve got no fingers on their hands.
+981	AGORASTOCLES	Why so?
+981b	MILPHIO	Why, because they go with their rings in their ears.
+982	MILPHIO	I’ll approach them, and address them in the Punic language: if they answer, I’ll continue to speak in the Punic tongue if not, then I’ll adapt my language to their usage.
+985	MILPHIO	How say you, do you still remember anything of the Punic language?
+986	AGORASTOCLES	Nothing at all, i’ faith; for tell me, how could I know, who was but six years old when I was stolen away from Carthage?
+988	HANNO	O ye immortal Gods! very many freeborn children have been lost from Carthage after this manner.
+990	MILPHIO	How say you?
+990b	AGORASTOCLES	What do you want?
+990c	MILPHIO	Should you like me to address this person in the Punic tongue?
+991	AGORASTOCLES	Do you understand it?
+991b	MILPHIO	No Punic man this day is a better Punic than I.
+992	AGORASTOCLES	Go and address him, as to what he wants, why he’s come, who he is, of what country, and whence he comes. Don’t be sparing of your questions.
+994	MILPHIO	Avo! Of what country are you, or from what city?
+995	HANNO	Hanno Muthumballe bachaëdreanech.
+996	AGORASTOCLES	What does he say?
+996b	MILPHIO	He says that he is Hanno from Carthage, a Carthaginian, son of Muthumbal.
+998	HANNO	Avo!
+998b	MILPHIO	He salutes us.
+998c	HANNO	Donni.
+998d	MILPHIO	He intends to present you with some donation out of this; what, I don’t know. Don’t you hear him promise?
+1000	AGORASTOCLES	Salute him again in Punic, in my name.
+1001	MILPHIO	Avo donni he tells me to say to you in his name.
+1002	HANNO	Mehar bocca!
+1002b	MILPHIO	Be that for yourself rather than me!
+1003	AGORASTOCLES	What does he say?
+1003b	MILPHIO	He declares that his box for his teeth is painful. Perhaps he takes us to be doctors.
+1005	AGORASTOCLES	If it is so, tell him that we are not; I don’t wish a stranger to be mistaken.
+1006	MILPHIO	Hear you.
+1006b	MILPHIO	Rufen nuco istam.
+1006c	AGORASTOCLES	This is my wish, that in fact everything should be explained to him just as it is. Ask him whether he has need of anything.
+1008b	MILPHIO	You who have got no girdle, why have you come to this city, or what is it you seek?
+1010	HANNO	Muphursa.
+1010b	AGORASTOCLES	What is it he says?
+1010c	HANNO	Moin lechianna.
+1010d	AGORASTOCLES	Why has he come?
+1011	MILPHIO	Don’t you hear? He declares that he is wishful to give African mice to the Aediles as a show at the games.
+1013	HANNO	Lalech lachananim liminichot.
+1013b	AGORASTOCLES	What does he say now?
+1014	MILPHIO	He says he has brought latchets, water-channels, and nuts;
+1015	MILPHIO	he’s now begging that you’ll lend him your assistance in having them sold.
+1016	AGORASTOCLES	He is a merchant, I suppose?
+1016b	HANNO	Is amar binam.
+1016c	AGORASTOCLES	What is it he says?
+1017	HANNO	Palum erga dectha .
+1017b	AGORASTOCLES	Milphio, what is he saying now?
+1018	MILPHIO	He says that he has got spades and forks given him for sale,
+1020	MILPHIO	for digging the garden and reaping the corn.
+I	AGORASTOCLES	What is that to me?
+1021b	MILPHIO	He wishes you to be informed of it, so that you mayn’t suppose that he has taken anything secretly and by stealth. He has really, I do believe, been sent here to your harvesting.
+1023	HANNO	Muphonium sucoraim.
+1023b	MILPHIO	So there! do take care, please, how you do what he’s begging of you.
+1024b	AGORASTOCLES	What is he saying, or what is he begging? Explain it.
+1025	MILPHIO	For you to order him to be placed beneath a hurdle, and for many stones to be heaped upon it, so as to put him to death.
+1027	HANNO	Gunebel balsamen ierasan!
+1027b	AGORASTOCLES	Tell me what it is that he’s saying.
+1028b	MILPHIO	I’ faith, now I really don’t at all know.
+1029	HANNO	But that you may know, now from this moment henceforth will I speak Latin.
+1030	HANNO	(To MILPHIO.) Upon my faith, you must be a worthless and bad servant, to be laughing at a person, a foreigner and a stranger.
+1032	MILPHIO	But, i’ faith, at yourself a person that’s both a swindler and a cheat, who have come here to take us in, you half-and-half Lybian, you double-tongue, just like a crawling reptile.
+1035	AGORASTOCLES	Away hence with your abusiveness! do restrain your tongue. You’ll keep it from uttering abuse, if you are prudent; I don’t want you to be speaking harshly to my kinsmen. I was born at Carthage; do you remember that.
+1039	HANNO	O my fellow-countryman, greetings to you!
+1039b	AGORASTOCLES	And you, troth, whoever you are;
+1040	AGORASTOCLES	and if you have need of anything, pray mention it, and command me for the sake of our common country.
+1041b	HANNO	I return you thanks; but I’ve got a place of entertainment here; I’m in search of the son of Antidamas; do point me out Agorastocles, if you know him. Do you know any young man here named Agorastocles?
+1045	AGORASTOCLES	If, indeed, you are in search of the adopted son of Antidamas, I am the very person whom you are in search of.
+1046b	HANNO	Hah! what’s that I hear?
+1047	AGORASTOCLES	That I am the son of Antidamas.
+1047b	HANNO	If so it is, if you would like to compare the token of hospitality, see here, I’ve brought it.
+1049	AGORASTOCLES	Come then, show it here. (He takes it in his hand, and looks at it.) It is exactly true; for I’ve got the counterpart at home.
+1050	HANNO	O my host, hail to you right earnestly; for it was your father, then, Antidamas, that was my own and my father’s guest; this was my token of hospitality with him.
+1053	AGORASTOCLES	Then here at my house shall hospitality be shown you; for I don’t reject either Hospitality or Carthage,
+1055	AGORASTOCLES	from which I sprang.
+1055b	HANNO	May the Gods grant you all you may desire. How say you? How could it happen that you were born at Carthage, but had a father of Aetolia here?
+1058	AGORASTOCLES	I was stolen away from there; this Antidamas, your guest, bought me, and adopted me as his son.
+1060	HANNO	He himself, likewise, was adopted by Demarchus, But about him I say no more, and return to you. Tell me, do you at all remember the names of your parents?
+1063b	AGORASTOCLES	I remember my father and my mother’s name.
+1063c	HANNO	Repeat them, then, to me, to see if I know them, perchance, or if they are relatives of mine.
+1065	AGORASTOCLES	Ampsigura was my mother, and Iachon my father.
+1066	HANNO	I could wish that your father and mother were alive.
+1067	AGORASTOCLES	Are they dead?
+1067b	HANNO	So it is, a thing which I bore with much grief; for your mother Ampsigura was my cousin-german; your father—he was my uncle’s son,
+1070	HANNO	and when he died he made me his heir; of whom being deprived by death, I am greatly affected. But if it is the fact that you really are the son of Sachon, there ought to be a mark upon your left hand, a bite which an ape gave you when a child, playing with it.
+1075	HANNO	Show it, that I may look at it;
+1075b	HANNO	open your hand.
+1075c	AGORASTOCLES	Look, if you like; see, there it is.
+1076	AGORASTOCLES	My kinsman, welcome to you!
+1076b	HANNO	And welcome to you, Agorastocles! I seem to myself to be born again, in having found you.
+1078	MILPHIO	By my troth, I’m delighted that this matter has fallen out so happily for you. (To HANNO.) And would you decline to take advice?
+1079b	HANNO	Really, I should wish to be advised.
+1080	MILPHIO	His father’s property ought to be restored to the son; it’s fair that he should have the property which his father possessed.
+1082	HANNO	I wish no otherwise; everything shall be restored. I’ll give his own property to him all safe, when he comes there.
+1084	MILPHIO	Take care and restore it, will you, even though he should live here still.
+1085	HANNO	Nay but, he shall have my own as well, if anything should happen to me.
+1086	MILPHIO	A pleasant project has just now come into my mind,
+1087	HANNO	What’s that?
+1087b	MILPHIO	There’s need of your assistance.
+1087c	HANNO	Tell me what you wish. Really, you shall have my services just as you please. What is the business?
+1089b	MILPHIO	Can you act the cheat?
+1090	HANNO	Towards an enemy, I can; to a friend, it would be mere folly.
+1091	MILPHIO	I’ faith, it is an enemy of his.
+1091b	HANNO	I could do him a mischief with pleasure.
+1092	MILPHIO	He’s in love with a person who belongs to a Procurer.
+1092b	HANNO	I deem that he acts discreetly.
+1093	MILPHIO	This Procurer lives close at hand.
+1093b	HANNO	I could do him a mischief with pleasure.
+1094	MILPHIO	He has two slave girls, courtesans,
+1095	MILPHIO	sisters; one of these he is desperately in love with, nor has he ever taker any liberties with her.
+1096b	HANNO	It’s an unhappy kind of passion.
+1097	MILPHIO	The Procurer plays upon him.
+1097b	HANNO	He’s enhancing his own profits thereby.
+1098	MILPHIO	He wishes to do him an evil turn.
+1098b	HANNO	He’s right, if he does do it.
+1099	MILPHIO	Now I adopt this plan, and prepare this contrivance,
+1100	MILPHIO	that we should cite you; you are to affirm that they are your daughters, and that they were stolen when little from Carthage, and to maintain the cause of both in an action on their freedom, as though they were both your own daughters. Do you understand?
+1104	HANNO	On my faith, I do understand; for I likewise did have two daughters
+1105	HANNO	who were stolen away when little children, together with their nurse.
+1106	MILPHIO	Upon my word, you do feign it cleverly. At the very commencement this amuses me.
+1107	HANNO	Much more, i’ troth, than I could wish.
+1107b	MILPHIO	Dear me! a subtle person, upon my word, artful and knowing, both tricky and crafty! How he does whimper, in order that with his gestures he may effect this all the more easily.
+1110	MILPHIO	Even myself, now, the master-workman, does he excel in skill.
+1111	HANNO	But their nurse, of what appearance was she? Tell me.
+1112	MILPHIO	Of stature not tall, of a dusky complexion.
+1112b	HANNO	’Tis the very person.
+1113	MILPHIO	Of agreable form, with a small mouth, and very dark eyes.
+1114	HANNO	I’ faith, you really have depicted her form exactly in your words.
+1115	MILPHIO	Should you like to see her?
+1115b	HANNO	I’d rather see my daughters. Still, go and call her out of doors. If they are my daughters, if she is their nurse, she’ll recognize me at once.
+1118	MILPHIO	Hallo there! is there any one here? Tell Giddeneme to come out of doors; there’s a person wants to see her.
+1120	GIDDENEME	Who is it that knocks?
+1120b	MILPHIO	One that’s a near acquaintance of yours.
+1120c	GIDDENEME	What do you want?
+1120d	MILPHIO	Come now (pointing to HANNO.) do you know that person in the tunic, who it is?
+1122	GIDDENEME	Why, whom do I behold? O supreme Jupiter! this sure is my master, the father of my foster-children, Hanno, the Carthaginian!
+1124b	MILPHIO	Now, do see the cunning hussey this Carthaginian is really a clever juggler; he has brought all over to his own opinion.
+1127	GIDDENEME	O my master! welcome to you, Hanno! most unhoped for by myself and your daughters, welcome to you! But look you, don’t be wondering, or gazing so intently upon me.
+1130	GIDDENEME	Don’t you know Giddeneme, your female slave?
+1131	HANNO	I know her. But where are my daughters? That I’m longing to know.
+1132	GIDDENEME	At the Temple of Venus.
+1132b	HANNO	What are they doing there? Tell me.
+1133	GIDDENEME	To-day is the Aphrodisia, the festive day of Venus! they have gone there to entreat the Goddess to be propitious to them.
+1135	MILPHIO	I’ faith, they’ve fully prevailed, I’m sure, inasmuch as he has arrived here.
+1136	AGORASTOCLES	How now, are these his daughters?
+1136b	GIDDENEME	Just as you say. (To HANNO.) Your kindness has clearly come to our rescue, in your having arrived here to-day at the very time; for this day their names were to have been changed,
+1140	GIDDENEME	and they were to have made a livelihood, disgraceful to their station, by their persons.
+1141	A BOY	Haudones illi.
+1141b	GIDDENEME	Havon bene si illi, in mustine.
+1142	GIDDENEME	Me ipsi et eneste dum et alamna cestinum.
+1143	AGORASTOCLES	What is it they are saying among themselves? Tell me.
+1144	MILPHIO	He’s saluting his mother, and she this her son.
+1145	HANNO	Hold your peace, and let alone the woman’s gear.
+1146	MILPHIO	What gear is that?
+1146b	HANNO	Loud talking
+1146c	HANNO	without limit.
+1147	HANNO	(To MILPHIO.) Do you lead these people in-doors (pointing to his SERVANTS.) and bid this nurse to come away together with you to your house.
+1148b	AGORASTOCLES	Do as he requests.
+1149	GIDDENEME	But who’s to point them out to you?
+1149b	AGORASTOCLES	I will, right skilfully.
+1150	GIDDENEME	I’ll go away then.
+1150b	AGORASTOCLES	I’d only rather that you would do so, than say so.
+1169	MILPHIO	Upon my faith, I do think that this day the very thing that I said by way of joke
+1170	MILPHIO	will be coming to pass both soberly and seriously,
+1171	MILPHIO	that these will be discovered to-day to be his daughters.
+1172	AGORASTOCLES	Troth, that very thing is quite certain now. Do you, Milphio, take them (pointing to the SERVANTS) in-doors; we’ll wait here for these damsels.
+1151	AGORASTOCLES	I wish a dinner to be got ready for my kinsman on his arrival.
+1152	MILPHIO	Lachananim you! (aside to the SERVANTS.) whom I’ll just now be packing off to the mill-stones, and from there after that to the dungeon and the oaken log. I’ll give you reason to praise your treatment here but slightly.
+1155	AGORASTOCLES	Do you hear, kinsman? I say, don’t you revoke what has been said; promise me your elder daughter in marriage.
+1157	HANNO	Consider the thing as agreed on.
+1157b	AGORASTOCLES	Do you promise her, then?
+1157c	HANNO	I do promise her.
+1158	AGORASTOCLES	My kinsman, blessings on you! for now you are mine beyond a doubt; now at length shall I converse with her without restraint.
+1160	AGORASTOCLES	Now, kinsman, if you wish to see your daughters, follow me.
+1161b	HANNO	Why, really, this long time I’ve been longing for it, and I’ll follow you.
+1162	AGORASTOCLES	What if we go and meet them?
+1162b	HANNO	But I’m afraid lest we should pass them on the road. Great Jupiter, do now reinstate my fortunes for me as being certain instead of uncertain!
+1165	AGORASTOCLES	I trust that my charmer will be my own. But look, I catch sight of them.
+1166b	HANNO	What, are these my daughters? How tall from being such little creatures have they now become!
+1167b	AGORASTOCLES	Do you know how it is? These are Grecian columns; they are wont to be erect.
+1174	ADELPHASIUM	’Twas worth the while, to-day, of him who has a taste for loveliness
+1175	ADELPHASIUM	to afford a feast to his eyes, in coming hither to the Temple this day to see the sights. Upon my faith, I was charmed there to-day with the most elegant offerings of the courtesans, worthy of Venus, the most handsome Goddess; nor did I despise her worship this day; so great an abundance of beauteous objects was there there, each nicely arranged in its own place.
+1179	ADELPHASIUM	The odours of Arabia and of myrrh filled everything. The festive day seemed to be affected with no gloom, Venus, nor did thy Temple; so great a throng of her dependants was there, who had come to Venus of Calydon.
+1181a	ANTERASTYLIS	But certainly, as far indeed as regarded us two, sister, we were all-powerful in our prayers, beauteous and gainers of her favour; neither were we there held in ridicule by the young men, which, i’ faith, sister, happened to all the rest.
+1184	ADELPHASIUM	I’d rather that it should so appear to other persons, than that you, sister, should praise yourself.
+1185	ANTERASTYLIS	Indeed, I trust so.
+1185b	ADELPHASIUM	Troth, and so do I, when I reflect of what breeding we and the others are. We were born in that station, that it befits us to be unblemished by faultiness.
+1187	HANNO	Jupiter, who dost preserve and feed the race of men, through whom we pass this mortal life, in whose hands are the hopes of life in all men, prithee, do grant this day as a prosperous one
+1189	HANNO	for my fortunes! Those whom I’ve missed for many years,
+1190	HANNO	and whom when little I lost from their native land, to them restore their liberty, that I may be sure that for an indomitable sense of duty there is a reward.
+1191	AGORASTOCLES	I’ll engage that Jove shall do it all; for to me he is indebted, and stands in awe of me.
+1191b	HANNO	Prithee, do hold your peace.
+1191a	AGORASTOCLES	Kinsman, do not weep.
+1192	ANTERASTYLIS	As it is a pleasure for a man, my sister, if he succeeds in anything, to have the credit of victory, just so did we this day among the rest excel them all in beauty.
+1194	ADELPHASIUM	Sister, you are more silly than I could wish. Prithee, do you really think yourself a beauty,
+1195	ADELPHASIUM	if your face has not been besmeared with soot?
+1195b	AGORASTOCLES	O kinsman! O kinsman, dearest of all kinsmen to me!
+1195c	HANNO	What is it, son of my cousin? My son, tell me, what is it you wish?
+1196b	AGORASTOCLES	Why, really, I do wish you to attend to this.
+1196c	HANNO	Why, really, I am attending to it.
+1197	AGORASTOCLES	Kinsman, kinsman, dearest of all kinsmen to me!
+1197b	HANNO	What’s the matter?
+1197c	AGORASTOCLES	She’s a clever and a nice girl. How shrewd she is!
+1198	HANNO	She has her father’s disposition in being shrewd.
+1199	AGORASTOCLES	How’s that? This long time, i’ faith, she has surely used up your shrewdness.
+1200	AGORASTOCLES	’Tis from here (pointing to himself) she now derives her shrewdness; ’tis from here her sense; whatever she does shrewdly, through my love does she act so shrewdly.
+1201	ADELPHASIUM	We are not born of that rank, although we are slaves, sister, that it should befit us to do anything which any man may laugh at. Many are the faults of women; but of the many, this one is the greatest, to please themselves too much, and to give their attention too little to pleasing the men.
+1205	ANTERASTYLIS	It was a very great delight that was portended in our sacrifice of the entrails, sister, and what the soothsayer said about us both—
+1206b	AGORASTOCLES	I wish he had said something about me!
+1207	ANTERASTYLIS	That we should be free in a few days, in spite of our owner. I don’t know why I should hope for that, unless the Gods or our parents do something.
+1209	AGORASTOCLES	’Twas through confidence in me, kinsman, upon my faith, that the soothsayer promised them
+1210	AGORASTOCLES	liberty, I’m sure of it, because he knows I’m in love with her.
+1210b	ADELPHASIUM	Sister, follow me this way.
+1210c	ANTERASTYLIS	I follow.
+1211	HANNO	Before you go away, I want you both. Unless it’s inconvenient, stop.
+1212	ADELPHASIUM	Who’s calling us back?
+1212b	AGORASTOCLES	One who wishes to do you a kindness.
+1212c	ADELPHASIUM	There’s opportunity for doing it. But who is the person?
+1213b	AGORASTOCLES	A friend of yours.
+1213c	ADELPHASIUM	One who is not an enemy, in fact.
+1214	AGORASTOCLES	This is a good man, my love.
+1214b	ADELPHASIUM	I’ faith, I should prefer him rather than a bad one.
+1215	AGORASTOCLES	If, indeed, friendship must be engaged in, with such a person ought it to be engaged in.
+1215b	ADELPHASIUM	I don’t beg for it.
+1216	AGORASTOCLES	He wishes to do you many services.
+1216b	ADELPHASIUM	Being good yourself you will be doing good to the good.
+1217	HANNO	I will cause you joy—
+1217b	ADELPHASIUM	And, i’ faith, we pleasure to you.
+1218	HANNO	And liberty.
+1218b	ADELPHASIUM	At that price you’ll easily make us your own.
+1219	AGORASTOCLES	My kinsman, so may the Gods bless me, if I were Jupiter,
+1220	AGORASTOCLES	upon my faith I’d at once marry her for my wife, and pack Juno out of doors. How quietly did she utter her words, how considerately and becomingly! how modestly did she frame her speech! certainly she is my own!
+1222b	HANNO	But how skilfully I accosted her!
+1223b	AGORASTOCLES	Cleverly and becomingly, upon my faith.
+1224	HANNO	Am I still to go on testing them?
+1224b	AGORASTOCLES	Compress it in a few words; the people who are sitting here are getting thirsty.
+1225	HANNO	Well, why don’t we proceed to do that which was to be done? (To the WOMEN.) I summon you to justice.
+1226	AGORASTOCLES	Seize hold of this one, kinsman, if you are wise. Should you like me to catch hold of her?
+1227	ADELPHASIUM	Is this person your kinsman, Agorastocles?
+1227b	AGORASTOCLES	I’ll soon let you know. Now, by my word, I’ll be nicely revenged on you; for I’ll make—you my bride.
+1229	HANNO	Come before a court of justice; don’t delay!
+1230	AGORASTOCLES	Summon me as your witness, and take me; I’ll be a witness for you; and after that, her (pointing to ADELPHASIUM) will I love and embrace. But ’twas this, indeed, I intended to say—why yes, I did say that which I intended to say.
+1232	HANNO	You are lingering. I summon you to justice, unless it is more becoming for you to be dragged thither.
+1233	ADELPHASIUM	Why do you summon us to justice? What are we in your debt?
+1233b	AGORASTOCLES	He’ll tell it there.
+1234	ADELPHASIUM	Are even my own dogs barking at me?
+1234b	AGORASTOCLES	Then, troth, do you caress me;
+1235	AGORASTOCLES	give me a kiss in place of a piece of meat; present your lips in place of a bone : that way I’ll render this dog more smooth for you than oil.
+1237	HANNO	Come on, if you are coming.
+1237b	ADELPHASIUM	What have we done to you?
+1237c	HANNO	You are thieves, both of you.
+1238	ADELPHASIUM	What, we, as regards you?
+1238b	HANNO	You, I say.
+1238c	AGORASTOCLES	And I know it.
+1238d	ADELPHASIUM	What theft is this?
+1238e	AGORASTOCLES	Enquire of him.
+1239	HANNO	Because for many years you have been concealing my daughters from me,
+1240	HANNO	and, in fact, persons free-born, and free, and born of the highest rank.
+1241	ADELPHASIUM	I’ faith, you’ll never find that villany to have been committed by us.
+1242	AGORASTOCLES	Make a bet of a kiss now, if you are not forsworn, which is to give it to the other.
+1243	ADELPHASIUM	I’ve nothing to do with you; prithee, get you gone.
+1243b	AGORASTOCLES	But, i’ faith, I’ve got something to do with you; for he is my kinsman; it’s necessary for me to be his advocate.
+1245	AGORASTOCLES	And I’ll inform him how you are guilty of many a theft, and in what way you have got his daughters as slaves at your house, whom you know to be free women stolen from their native land.
+1248	ADELPHASIUM	Where are these, or who are they, prithee?
+1248b	AGORASTOCLES	They have been teased sufficiently.
+1249	HANNO	Why not speak out, then?
+1249b	AGORASTOCLES	I’ faith, I’m of that opinion, kinsman.
+1249c	ADELPHASIUM	I’m dreadfully afraid
+1250	ADELPHASIUM	what this business can mean, my sister; so astounded am I, I stand here without my senses.
+1251	HANNO	Damsels, give me your attention. In the first place, if it could possibly come to pass, for the Gods not to send upon the innocent what is undeserved, that could I have wished to happen; now for the good the Gods bestow upon me, upon yourselves and upon your nurse, ’tis due that we should give to the Deities our endless thanks,
+1255	HANNO	since the immortal Gods approve and reward our piety. You are my daughters, both of you, and this is your relation, Agorastocles, the son of my cousin.
+1257b	ADELPHASIUM	Prithee, are they deluding us with imaginary joys?
+1258b	AGORASTOCLES	Really, so may the Deities preserve me, this is your father. Give him your hands.
+1259b	ADELPHASIUM	Welcome, father! unhoped-for by us, allow us to embrace you!
+1260b	ANTERASTYLIS	Welcome, father! much wished and longed for!
+1261b	ANTERASTYLIS	We are both your daughters;
+1261c	ANTERASTYLIS	we both embrace you.
+1262	AGORASTOCLES	Who’ll be for embracing me in the next place?
+1262b	HANNO	Now am I happy! Now with this delight do I allay the miseries of many a year.
+1264	ADELPHASIUM	We hardly seem to believe this.
+1264b	HANNO	I’ll tell you something to make you believe it the more:
+1265	HANNO	why, it was your nurse who recognized me first.
+1265b	ADELPHASIUM	Prithee, where is she?
+1266	HANNO	She’s at his house.
+1266b	AGORASTOCLES	Pray, why does it please you to clasp his neck so long,
+1268	AGORASTOCLES	before he has betrothed you to me?
+1268c	AGORASTOCLES	Dear one, much longed-for, blessings on you!
+1267	ADELPHASIUM	Do leave off your salutations!
+1268b	AGORASTOCLES	I will leave off.
+1267a	AGORASTOCLES	And you the other one.
+1267b	ANTERASTYLIS	I don’t want that; you torment me to death!
+1269	HANNO	Let us each clasp the other in our arms,
+1270	HANNO	than whom is there anything on earth more happy?
+1270b	AGORASTOCLES	Blessings befall the deserving.
+1271	AGORASTOCLES	(Pointing to HANNO.) At last his wishes are realized!
+1271b	AGORASTOCLES	O Apelles! O Zeuxis the painter! why did you die too soon? Would that you could paint a subject after this! For I don’t care for other common painters to be treating subjects of this description.
+1274	HANNO	Gods and Goddesses all! I return you deservedly extreme thanks,
+1275	HANNO	for having blest me with this gladness so supreme and with these joys so great; as my daughters have returned to me and into my possession.
+1277	ADELPHASIUM	My father, your own piety has clearly come to our aid.
+1278	AGORASTOCLES	Kinsman, take care and keep it in memory that you’ve betrothed your elder daughter to me—
+1279b	HANNO	I remember it.
+1279c	AGORASTOCLES	The portion, too, that you promised.
+1280	ANTHEMONIDES	If I don’t take full revenge for that mina which I gave to the Procurer, then really may the townspeople make a butt of me! This most rascally fellow even brought me to his house to breakfast. He himself went away out of doors, and left me as his chamberlain in the house. When neither the Procurer nor these women came back, nor anything was given me to eat,
+1285	ANTHEMONIDES	for the best part of the breakfast I took a pledge, and came out of doors. This way I’ll pay him. I’ll touch up the rascally Procurer in the military way of payment. He did get hold of a person for him to bamboozle out of a mina of silver! But I wish that my mistress would now come in my way while thus enraged. Then, by my troth, with my fists I’d make her quite black all over;
+1290	ANTHEMONIDES	I’d cover her so with swarthiness, that she should be much more swarthy than the Egyptians, or than those who carry the buckets at the games in the Circus.
+1292	ADELPHASIUM	Do hold me fast, please, my love; I sadly fear the kites; this is an evil animal—lest perchance he may carry me off, your chick.
+1294	ANTERASTYLIS	I cannot clasp you fast enough, my father!
+1294b	ANTHEMONIDES	I’m delaying.
+1295	ANTHEMONIDES	(Looking in his hand.) I can now pretty nearly cater a breakfast for myself with this. (Raising his eyes.) But what’s this? How’s this? What’s this? What’s this I see? How now? What means this strange conjunction? What’s this coupling together? Who’s this fellow with the long skirts, just like a tavern-boy? Do I quite see with my eyes? Isn’t this my mistress, Anterastylis?
+1300	ANTHEMONIDES	Why, surely it is she. For some time past I’ve perceived that I’m set at nought. Isn’t the girl ashamed to be hugging a tawny fellow in the middle of the street? I faith, I shall give him up forthwith to the executioner to be tortured all over. Surely this is a womanish race, with their tunics hanging down to their heels. But I’m determined to accost this African female lover.
+1305	ANTHEMONIDES	(To HANNO.) Hallo! you woman, I say, are you not ashamed? What business have you with her, pray? Tell me.
+1307	HANNO	Young man, greetings to you.
+1307b	ANTHEMONIDES	I don’t want them; that’s nothing to you. What business have you to touch her with a finger?
+1308b	HANNO	Because I choose.
+1309	ANTHEMONIDES	You choose?
+1309b	HANNO	I say so.
+1309c	ANTHEMONIDES	Away to utter perdition, you shoe-latchet!
+1310	ANTHEMONIDES	What, do you dare to be acting the lover here, you great toe of a man, or to be meddling with an object which masculine men are fond of, you skinnea pilchard, you deformed image of Serapis, you half-apron, you sheepskin-jacket, you pot of stinking sea-salt; more crammed, too, to boot, with leeks and garlick than the Roman rowers?
+1315	AGORASTOCLES	Young man, do your jaws or your teeth itch, that you are annoying this person, or are you in search of a heavy mishap?
+1317	ANTHEMONIDES	Why didn’t you use a drum while you were saying that? For I take you to be more of an effeminate wretch than a real man.
+1319	AGORASTOCLES	Do you understand what sort of effeminate wretch I am? (Calling aloud.) Servants, come out of doors,
+1320	AGORASTOCLES	bring out some cudgels!
+1320b	ANTHEMONIDES	Hark you, if I have said anything in a joke, don’t you be for taking it seriously.
+1322	ANTERASTYLIS	Prithee, what pleasure have you, Anthemonides, in speaking rudely to our kinsman and father? For this is our father; he has just now recognized us,
+1325	ANTERASTYLIS	and him as the son of his cousin.
+1325b	ANTHEMONIDES	So may Jupiter kindly bless me, I heartily rejoice that it is so, and I am delighted, if, in fact, any great misfortune befalls this Procurer, and since a fortune awaits you equal to your merits.
+1329	ANTERASTYLIS	I’ faith, he says what’s worthy of belief; do believe him, my father.
+1330_1331	HANNO	I do believe him.
+1330_1331b	AGORASTOCLES	And I believe him. But look (pointing.) I espy the Procurer Lycus,
+1332	AGORASTOCLES	the worthy fellow; look, there he is—he’s betaking himself homeward.
+1333	HANNO	Who is this?
+1333b	AGORASTOCLES	He’s which you please, both the Procurer and Lycus. He has been keeping your daughters in servitude,
+1335	AGORASTOCLES	and from myself he has stolen some gold.
+1335b	HANNO	A pretty fellow for you to be acquainted with!
+1336	AGORASTOCLES	Let’s bring him to justice.
+1336b	HANNO	By no means.
+1336c	AGORASTOCLES	For what reason?
+1336d	HANNO	Because ’twere better for an action of damages to be brought against him.
+1338	LYCUS	No one, in my opinion at least, is deceived, who rightly states his case to his friends.
+1340	LYCUS	But by all my friends the one same thing is agreed upon, that I ought to hang myself, so as not to be adjudged to Agorastocles.
+1342	AGORASTOCLES	Procurer, let’s away to the court of justice.
+1342b	LYCUS	I do entreat you, Agorastocles, that I may be at liberty to hang myself.
+1343b	HANNO	I summon you to justice.
+1344	LYCUS	But what have you to do with me?
+1344b	HANNO	Because I affirm that both of these are my daughters, free women, and free by birth,
+1346	HANNO	who, when little, were kidnapped together with their nurse.
+1347	LYCUS	Indeed, I knew that already, and I wondered that no one came to assert their freedom; they really are none of mine, indeed.
+1349b	ANTHEMONIDES	Procurer, you must come to justice.
+1350	LYCUS	You are talking about the breakfast; it is owing to you; I’ll give it.
+1351	AGORASTOCLES	Twofold compensation I must have for the theft.
+1351b	LYCUS	Take it out of this, then.
+1352	HANNO	And I require a full satisfaction.
+1352b	LYCUS	Take out of this whatever you please.
+1353	ANTHEMONIDES	And I, indeed, a mina of silver.
+1353b	LYCUS	Take out of this whatever you please. I’ll at once settle the matter for all with my neck, just like a porter.
+1355	AGORASTOCLES	Do you refuse me in any way?
+1355b	LYCUS	Not a word, in fact.
+1356	AGORASTOCLES	Go in-doors, then, damsels. But (to HANNO.) my kinsman, betroth me your daughter, as you promised.
+1358	HANNO	I should not venture to do otherwise.
+1358b	ANTHEMONIDES	Kindly farewell!
+1358c	AGORASTOCLES	And kindly farewell to you!
+1359	ANTHEMONIDES	Procurer, I take this as a pledge with me for my mina.
+1360	LYCUS	By heavens, I am ruined!
+1360b	AGORASTOCLES	Why yes, before very long, when you’ve come to justice.
+1361	LYCUS	Nay but, I own myself your slave. What need of the Praetor have we? But I beseech you that I may be allowed to pay the simple sum, three hundred Philippeans. I think it can be scraped together; to-morrow I’ll have an auction.
+1364b	AGORASTOCLES	On condition, then,
+1365	AGORASTOCLES	that you shall be in wooden custody at my house.
+1366	LYCUS	So be it.
+1366b	AGORASTOCLES	Follow me in-doors, my kinsman, that we may keep this festive day in joyousness, upon his misfortune and our good fortune. (To the AUDIENCE.) Heartily fare you well. To great length have we gone; at last all these misfortunes fall upon the Procurer.
+1370	AGORASTOCLES	Now—that which is the last seasoning for our Play—if it has pleased you, our Comedy asks applause.
+1372	AGORASTOCLES	What is it you are about, Captain? Why does it please you to speak rudely to my relative? Don’t be surprised that the damsels do follow after him; he has just now discovered that both of them are his own daughters.
+1375b	LYCUS	Hah! what speech was it that reached my ears? Now I am undone!
+1376b	LYCUS	(To AGORASTOCLES.) From what house were these females lost?
+1377	AGORASTOCLES	They are Carthaginians.
+1377b	LYCUS	Then I am ruined. I was always in dread of that, lest some one should recognize them, a thing which has now come to pass. Woe unto wretched me!
+1380	LYCUS	My eighteen minae are lost, I guess, which I paid for them.
+1381b	AGORASTOCLES	And you yourself are lost, Lycus.
+1382	HANNO	Who is this?
+1382b	AGORASTOCLES	Which you please, he’s either the Procurer or Lycus. He has been keeping your daughters in servitude, and from myself he has stolen some gold.
+1384b	HANNO	A pretty fellow for you to be acquainted with!
+1385	AGORASTOCLES	Procurer, I always deemed you to be avaricious, but they know you to be a thief as well, who know more of you.
+1387	LYCUS	I’ll approach him. (He falls on the ground before AGORASTOCLES.) By your knees I do beseech you, and by him (pointing to HANNO.) whom I understand to be your relative; since you are deserving persons, as it befits deserving persons to do,
+1390	LYCUS	do then come to the aid of your suppliant! Indeed, already did I know them to be free women, and was waiting for some one to claim their freedom, for really they are none of mine. Then besides, I’ll restore your gold that I’ve got in my house, and I’ll make oath
+1395	LYCUS	that I have done nothing, Agorastocles, with ill intent.
+1396	AGORASTOCLES	As it’s right for me to do, I shall still consult my own notions. Let go of my knees.
+1397b	LYCUS	I’ll let them go, if such is your determination.
+1398	AGORASTOCLES	Hark you! Procurer.
+1398b	LYCUS	What do you want with a Procurer amid business?
+1399	AGORASTOCLES	You to restore me my money before I take you hence to be laid in fetters.
+1400	LYCUS	May the Gods grant better things!
+1400b	AGORASTOCLES	Even so; you’ll be dining away from home. I see Gold, silver, and your neck, Procurer, the three things are you now owing to me all at once.
+1402	HANNO	What it befits me to do in this matter, I’m considering with myself. If I should attempt to take vengeance on this fellow, I shall be engaging in litigation in a strange city. So far as I hear, his disposition and manners, of the nature that they are—
+1405	ADELPHASIUM	My father, do have no dealings with this man, I conjure you.
+1406	ANTERASTYLIS	Do listen to my sister. Come, put an end to your strife with the rascal.
+1407	HANNO	Attend to this, will you, Procurer. Although I know that you deserve to come to ruin, I’ll not try the matter with you.
+1408b	AGORASTOCLES	Nor I, if you restore me my gold; Procurer, when let go from the fetters—you may get thrust into prison.
+1410	LYCUS	What, your old habit still?
+1410b	ANTHEMONIDES	Carthaginian, I wish to excuse myself to you. If I have said anything in my passion against the inclination of your feelings, I beg that you will pardon it; and as you have found these daughters of yours, so may the Deities bless me, it is a pleasure to me.
+1413b	HANNO	I both forgive and believe you.
+1414	ANTERLASTYIS	Procurer, do you take care either to find me a mistress, or return me the mina of gold.
+1415	LYCUS	Should you like to have my music-girl?
+1415b	ANTHEMONIDES	I don’t care for a music-girl; you don’t know which is the greater, their cheeks or their bosoms.
+1417	LYCUS	I’ll find one to please you.
+1417b	ANTHEMONIDES	Mind that.
+1417c	LYCUS	To-morrow I’ll bring back your gold to your house.
+1418	AGORASTOCLES	Take care that you keep that in memory.
+1418b	AGORASTOCLES	Captain, follow me.
+1418c	ANTHEMONIDES	Yes, I’ll follow you.
+1419	AGORASTOCLES	How say you, kinsman? When are you thinking of leaving here for Carthage?—
+1420	AGORASTOCLES	for I’m determined to go together with you.
+1420b	HANNO	As soon as ever I can, that instant I shall go.
+1421	AGORASTOCLES	It’s necessary for you to stop here some days, until I’ve had an auction.
+1422	HANNO	I’ll do just as you wish.
+1422b	AGORASTOCLES	Come, please, let’s be off; let’s enjoy ourselves. (To the AUDIENCE.) Grant us your applause.]

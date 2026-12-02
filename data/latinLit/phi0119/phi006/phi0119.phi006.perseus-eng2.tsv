@@ -1,0 +1,753 @@
+ref	speaker	text
+cast		Dramatis Personae STALINO, an aged Athenian. CHALINUS, the armour-bearer of Euthynicus, son of . OLYMPIO, bailiff of . ALCESIMUS, a neighbour of . A COOK. MALE SLAVES. CLEOSTRATA, wife of . PARDALISCA, her maid-servant. MYRRHINA, wife of Alcesimus. TWO MAID-SERVANTS of Cleostrata.
+scene		(Scene— Athens before the houses of STALINO and ALCESIMUS)
+subject		THE SUBJECT. A SERVANT, having obtained from a woman a female infant which was about to be exposed, brings it to his mistress, Cleostrata, who brings it up with the greatest care. The child is called Casina; and when she grows up, both Stalino, the husband, and Euthynicus, the son of Cleostrata, fall in love with her. Cleostrata, being aware of this, and favouring the passion of Euthynicus, is desirous to give Casina in marriage to Chalinus, his armour-bearer, as a covert method of putting her in the power of Euthynicus. On the other hand, Stalino wishes her to be married to Olympio, the bailiff of his farm, as a means of getting her into his own possession. It is at last arranged that the matter shall be decided by lot, which being drawn, Olympio is the winner. Cleostrata then resorts to a stratagem to defeat her husband’s plan. With the assistance of Myrrhina and her own female servants, she dresses up Chalinus to represent Casina, who is taken by the bridegroom Olympio to a house in the vicinity, which has been secretly engaged by Stalino. The Play concludes with Olympio and Stalino rushing out of the house in dismay, after having been soundly beaten by Chalinus. Stalino implores pardon of his wife, which, at the intercession of Myrrhina, is granted. It is then discovered that Casina is really the daughter of Alcesimus, and the Audience is informed that she is to be given in marriage to Euthynicus.
+argument		THE ACROSTIC ARGUMENT. Two fellow-servants seek their fellow-servant (Conservam) as a wife; the old man prompts the one (Alium), his son the other. A decision by lot (Sors) favours the old man; but he is deceived by a stratagem; and so (Ita) for him, in place of the damsel, a rascally (Nequam) servant is substituted, who thrashes his master and the bailiff. The young man (Adolescens) marries Casina, when known to be a citizen.
+1	THE PROLOGUE	I bid you, most worthy Spectators, welcome; who most highly esteem the Goddess Faith, and Faith esteems you. If I have said the truth, then give me loud applause, that even now, from the very beginning forward, I may know that you are favourably disposed towards me.
+5	THE PROLOGUE	Those who make use of aged wine, I deem to be wise; and those as well, who, through choice, are the spectators of ancient Plays. Since antique works and words are pleasing to you, ’tis just that ancient Plays should in preference please you; for the new Comedies which come out now-a-days
+10	THE PROLOGUE	are much more worthless than the new-coined money. We, since we have heard the report in public, that you ardently wish for the Plays of Plautus, have brought forward this ancient Comedy of his, which you, who are among the older ones, have formerly approved.
+15	THE PROLOGUE	But I am aware that those who are among the younger ones are not acquainted with it; still, that they may make acquaintance with it, we will carefully use our best endeavours. When this was first represented, it surpassed all other Plays. In those days there was the very elite of the poets, who have now departed hence to the place common to all.
+20	THE PROLOGUE	But though departed, yet do they prove of advantage to those who are still existing. All of you, with the greatest earnestness, I would have entreated that you’ll kindly lend attention to this our company. Dismiss from your thoughts cares and monies due; let no man stand in dread of his duns.
+25	THE PROLOGUE	’Tis a holiday this—to the bankers a holiday has been given. ’Tis now a calm; about the Forum these are Halcyon days. Reasonably do they act: during the games they ask no man for money; but during the games to no one do they pay. If your ears are disengaged, give me your attention;
+30	THE PROLOGUE	I wish to mention to you the name of the Play. Clerumenae this Comedy is called in Greek; in Latin, Sortientes. Diphilus wrote it in Greek, and after that, over again, Plautus with the barking name in Latin afresh.
+35	THE PROLOGUE	An old married man is living here; he has a son; he, with his father, is dwelling in this house. He has a certain slave, who with disease is confined—aye, faith, to his bed, he really is, that I may tell no lie. But sixteen years ago, it happened that on a time this servant,
+40	THE PROLOGUE	at early dawn, beheld a female child being exposed. He went at once to the woman who was exposing it, and begged her to give it to himself. He gained his request: he took it away, and carried it straight home. He gave it to his mistress, and entreated her to take care of it, and bring it up.
+45	THE PROLOGUE	His mistress did so; with great care she brought it up, as though it had been her own daughter, not much different. Since then she has grown up to that age to be able to prove an attraction to the men; but this old gentleman loves this girl distractedly, and, on the other hand, so does his son as well.
+50	THE PROLOGUE	Each of them now, on either side, is preparing his legions, both father and son, each unknown to the other. The father has deputed his bailiff to ask her as his wife; he hopes that, if she’s given to him, an attraction out of doors will be, unknown to his wife, provided for him.
+55	THE PROLOGUE	But the son has deputed his armour-bearer to ask her for himself as a wife. He knows that if he gains that request, there will be an object for him to love, within his abode. The wife of the old gentleman has found out that he is gratifying his amorousness; for that reason, she is making common cause together with her son.
+60	THE PROLOGUE	But this father, when he found out that his son was in love with this same woman, and was a hindrance to him, sent the young man hence upon business abroad. His mother, understanding this, still lends him, though absent, her assistance. Don’t you expect it; he will not, in this Play, to-day,
+65	THE PROLOGUE	return to the city. Plautus did not choose it: he broke down the bridge that lay before him in the way. There are some here, who, I fancy, are now saying among themselves, Prithee, what means this, i’ faith?—the marriage of a slave Are slaves to be marrying wives, or asking them for themselves?
+70	THE PROLOGUE	They’ve introduced something new—a thing that’s done nowhere in the world. But I affirm that this is done in Greece , and at Carthage, and here in our own country, and in the Apulian country; and that the marriages of slaves are wont to be solemnized there with more fuss than even those of free persons.
+75	THE PROLOGUE	If this is not the fact, if any one pleases, let him bet with me a stake towards a jug of honied wine, so long as a Carthaginian is the umpire in my cause, or a Greek in fact, or an Apulian. (A pause.) What now? You don’t take it? No one’s thirsty, I find. I’ll return to that foundling girl,
+80	THE PROLOGUE	whom the two slaves are, with all their might, contending for as a wife. She’ll be found to be both chaste and free, of freeborn parents, an Athenian girl, and assuredly of no immodesty at all will she be guilty in this Comedy at least. But i’ faith, for sure, directly afterwards, when the Play is over,
+85	THE PROLOGUE	if any one offers the money, as I guess, she’ll readily enter into matrimony with him, and not wait for good omens. Thus much I have to say. Farewell; be prosperous in your affairs, and conquer by true valour, as hitherto you’ve done.
+89	OLYMPIO	Isn’t it to be allowed me for myself to speak and think about my own affairs by myself, just as I choose, without you as an overlooker? Why the plague are you following me about?
+91b	CHALINUS	Because I’m resolved, just like your shadow, wherever you go, to follow you about. Why troth, even if you are ready to go to the cross, I’m determined to follow you. Hence judge of the sequel,
+95	CHALINUS	whether you can or not, by your artifices, slily deprive me of Casina for a wife, just as you are attempting.
+97	OLYMPIO	What business have you with me?
+97b	CHALINUS	What say you, impudence? Why are you creeping about in the city, you bailiff, so very valuable in this place?
+99	OLYMPIO	Because I choose.
+99b	CHALINUS	But why ain’t you in the country, at your post of command?
+100	CHALINUS	Why don’t you rather pay attention to the business that has been entrusted to you, and keep yourself from meddling in city matters? Have you come hither to deprive me of my betrothed? Be off to the country—be off to your place of command, and be hanged to you.
+104	OLYMPIO	Chalinus, I have not forgotten my duty.
+105	OLYMPIO	I’ve given charge to one who will still take care that all’s right in the country. When I’ve got that for which I came hither to the city, to take her as my wife whom you are dying for—the fair and charming Casina, your fellow-servant—when I’ve carried her off with myself into the country as my wife,
+110	OLYMPIO	I’ll then stick fast in the country, at my post of command.
+111	CHALINUS	What, you marry her? By my faith, ’twere better I should die by a halter, than that you should be the winner of her.
+113	OLYMPIO	She’s my prize; do you put yourself in a halter at once.
+114	CHALINUS	Fellow, dug up from your own dunghill, is she to be your prize?
+115	OLYMPIO	You’ll find that such is the fact.
+115b	OLYMPIO	Woe be unto you!
+115c	OLYMPIO	in what a many ways, if I only live, I’ll have you tormented at my wedding!
+117	CHALINUS	What will you do to me?
+117b	OLYMPIO	What will I do to you? In the first place of all, you shall hold the lighted torch for this new-made bride of nine; that always, in future, you may be worthless, and not esteemed.
+120	OLYMPIO	Then next after that, when you get to the country-house, a single pitcher shall be found you, and a single path, a single spring, a single brass cauldron, and eight casks; and unless these shall be always kept filled, I’ll load you with lashes. I’ll make you so thoroughly bent with carrying water,
+125	OLYMPIO	that a horse’s crupper might be manufactured out of you. And then, in future, unless in the country you either feed on pulse, or, like a worm, upon the soil, should you require to taste of any better food, never, upon my faith, is hunger as full of hungriness as I’ll make you to be in the country.
+130	OLYMPIO	After that, when you’re tired out, and starved with famine, care shall be taken that, at night, you go to bed as you deserve.
+132	CHALINUS	What will you do?
+132b	OLYMPIO	You shall be shut up fast in a nook with bars, where you can listen while I’m caressing her, while she is saying to me, My soul, my own Olympio,
+135	OLYMPIO	my life, my sweet, my delight, do let me kiss your dear eyes, my love! do, there’s a dear, let yourself be loved! my own day of happiness, my sparrow-chick, my own dove, my leveret! When these expressions shall be being uttered to me, then will you, you villain,
+140	OLYMPIO	be wriggling about like a mouse in the middle of the wall. Now, that you mayn’t be trying to give me an answer, I’ll off in-doors; I’m tired of your talk.
+142b	CHALINUS	I’ll follow you. Here, indeed, on my word, assuredly you shall do nothing without me for an overlooker.
+144	CLEOSTRATA	Seal fast the store-rooms, bring back the signet to me.
+145	CLEOSTRATA	I’m going here to my next door neighbour; if my husband wants me for anything, take care and send for me thence.
+147	PARDALISCA	The old gentleman ordered a breakfast to be got ready for him to-day.
+148	CLEOSTRATA	Tut! Hold your tongue, and be off. (PARDALISCA goes into the house.) I don’t prepare it, and it shan’t be cooked; since he sets himself against myself and his son,
+150	CLEOSTRATA	for the sake of his passion and his appetite. A disgraceful fellow that! I’ll punish this lover with hunger, I’ll punish him with thirst, with abuse, with hardships.
+153_155	CLEOSTRATA	By my faith, I’ll thoroughly worry him with disagreable speeches; I’ll make him to pass a life in future just as he deserves—fit food for Acheron, a hunter after iniquity, a stable of infamy!
+160	CLEOSTRATA	Now I’ll away hence to my neighbours, to lament my lot. But the door makes a noise; and see, she’s coming out of doors herself. On my word, I’ve not started for my call at a convenient time.
+163_165	MYRRHINA	Follow me, my attendants, here next door. You there! Does any one hear this that I say? I shall be here, if my husband or any person shall seek me. Did I order my distaff to be taken there? For when I’m at home alone, drowsiness takes effect upon my hand.
+168_170b	CLEOSTRATA	Myrrhina, good morrow.
+171	MYRRHINA	Good morrow, my dear Cleostrata. But, prithee, why are you sad?
+172_175	CLEOSTRATA	So all are wont to be who are unfortunately married; at home and abroad, there’s always enough to make them sad. But I was going to your house.
+177b	MYRRHINA	And, troth, I was coming here to yours. But what is it that now distresses your mind? For the thing that distresses you, that same is a trouble to me.
+181	CLEOSTRATA	On my word, I do believe you. For with good reason no female neighbour of mine do I love better than yourself, nor any one with whom I have more ties of intimacy, to afford me pleasure.
+183_185	MYRRHINA	I thank you kindly, and I long to know what this is.
+186	CLEOSTRATA	My husband has put slights upon me in a most unworthy manner.
+187	MYRRHINA	Hah! What is it? Prithee, repeat that same again; for, on my word, I don’t in my mind sufficiently comprehend your complaints.
+189	CLEOSTRATA	My husband has put slights upon me in a most unworthy manner,
+190	CLEOSTRATA	and I have not the advantage of enjoying my own rights.
+191	MYRRHINA	’Tis surprising, if you say the truth; for husbands can scarce obtain from their wives what’s their own right.
+193	CLEOSTRATA	Why, against my will, he demands a female servant of me, who belongs to myself, and was brought up at my own expense,
+195	CLEOSTRATA	for him to give to his bailiff. But he is in love with her himself.
+196b	MYRRHINA	Pray, do hold your tongue.
+197b	CLEOSTRATA	But here we may speak at present; we are alone—
+198b	MYRRHINA	It is so. But whence did you get her? For a good wife ought to have no property
+200	MYRRHINA	unknown to her husband; and she who has got any, it is not to her credit, for she must either have purloined it from her husband, or obtained it by unfaithfulness. Whatever is your own, all that I take to be your husband’s.
+203	CLEOSTRATA	Surely, you’re saying all this out of opposition to your friend.
+204_205	MYRRHINA	Do hold your tongue, will you, simpleton, and attend to me. Do you forbear to oppose him, will you. Let him love on; that which he chooses let him do, so long as nothing’s denied you at home.
+207_210	CLEOSTRATA	Are you quite in your senses? For really, you are saying these things against your own interest.
+207_210b	MYRRHINA	Silly creature, do you always take care and be on guard against this expression from your husband—
+211b	CLEOSTRATA	What expression?
+211c	MYRRHINA	Woman! out of doors with you!
+212	CLEOSTRATA	’St! be quiet.
+212b	MYRRHINA	What’s the matter?
+212c	CLEOSTRATA	Hush!
+212d	MYRRHINA	Who is it that you see?
+212e	CLEOSTRATA	Why look, my husband’s coming; go you in-doors. Make all haste; be off, there’s a dear.
+213b	MYRRHINA	You easily prevail; I’m off.
+214_215	CLEOSTRATA	At a future time, when you and I shall have more leisure, then I’ll talk to you. For the present, adieu!
+216b	MYRRHINA	Adieu! (Goes into her house. CLEOSTRATA stands aside.)
+217	STALINO	I do believe that love excels all things and delights that are exquisite. It is not possible for anything to be mentioned, that has more relish and more that’s delicious in it. Really, I do much wonder at the cooks, who employ sauces so many,
+220	STALINO	that they don’t employ this one seasoning, which excels them all. For where love shall be the seasoning, that I do believe will please every one; nor can there be anything relishing or sweet, where love is not mixed with it. The gall which is bitter, that same it will make into honey; a man from morose into one cheerful and pleasant. This conjecture do I form rather from myself at home than from anything I’ve heard;
+225	STALINO	who, since I’ve been in love with Casina, more than in my young days have excelled Neatness herself in neatness; I give employment to all the perfumers; wherever an unguent is excellent, I perfume myself, that I may please her. And I do please her, as I think. But inasmuch as she keeps living on, my wife’s a torment. (Catches sight of his WIFE, and speaks in a low voice.) I espy her standing there in gloominess. This plaguy baggage must be addressed by me with civility. (Going towards her.) My own wife and my delight, what are you about?
+229b	CLEOSTRATA	Get you gone, and keep your hand off!
+230	STALINO	O fie! my Juno. You shouldn’t be so cross to your own Jupiter. Where art come now?
+231b	CLEOSTRATA	Let me alone. (Moves as if going.)
+231c	STALINO	Do stay.
+231d	CLEOSTRATA	I shan’t stay.
+231e	STALINO	I’ troth, then I’ll follow you. (Follows her.)
+232	CLEOSTRATA	Prithee, are you in your senses?
+232b	STALINO	In my senses, inasmuch as I love you.
+233	CLEOSTRATA	I don’t want you to love me.
+233b	STALINO	You can’t have your way there.
+233c	CLEOSTRATA	You plague me to death.
+234	STALINO	I only wish you spoke the truth.
+234b	CLEOSTRATA	There I believe you. (Moves on.)
+235	STALINO	Do look back, O my sweet one.
+235b	CLEOSTRATA	About as much, I suppose, as you are to me. Whence is this strong smell of perfumes, prithee?
+236b	STALINO	O dear, I’m undone; to my misfortune, I’m caught in the fact. Why delay to rub it off my head with my cloak? (Rubs his head with his cloak.) May good Mercury confound you, you perfumer, who provided me with this.
+239	CLEOSTRATA	How now, you worthless grey gnat! I can hardly restrain myself from saying what you deserve.
+240	CLEOSTRATA	In your old age, good-for-nothing, are you walking along the streets reeking with perfumes?
+241	STALINO	I’ faith, I lent my company to a certain friend of mine, while he was purchasing some perfumes.
+241b	CLEOSTRATA	How readily he did trump that up. Are you ashamed of anything?
+242b	STALINO	Of everything that you like.
+242c	CLEOSTRATA	In what dens of iniquity have you been lying?
+243	STALINO	I, in dens of iniquity?
+243b	CLEOSTRATA	I know more than you think I do.
+243c	STALINO	What is it that you know?
+244	CLEOSTRATA	That not one among all the old men is more worthless than yourself, an old man.
+245	CLEOSTRATA	Whence come you, good-for-nothing? Where have you been? In what den amusing yourself? Where have you been drinking? You are come, on my word; look at his cloak, how it’s creased. (Points at it.)
+246b	STALINO	May the Gods confound both me and yourself, if I this day have put a drop of wine into my mouth.
+247b	CLEOSTRATA	Very well then; just as you like:
+248_250	CLEOSTRATA	drink, eat, and squander away your property!
+248_250b	STALINO	Hold, wife; there’s now enough of it; you din me too much. Do leave a little of your talk, that you may wrangle with me to-morrow. But what say you? Have you by this time subdued your temper, so as to do that in preference which your husband wishes to be done, rather than strive against him?
+253b	CLEOSTRATA	About what matter are you speaking?
+253c	STALINO	Do you ask me? About the handmaid Casina—that she may be given in marriage to our bailiff,
+255	STALINO	an honest servant, where she’ll be well off, in wood, warm water, food, and clothing, and where she may properly bring up the children which she may have, in preference to that rascally servant of an armour-bearer, a good-for-nothing and dishonest, a fellow that hasn’t this day a leaden dump of money his own.
+259	CLEOSTRATA	Upon my faith, I am surprised that in your old age you
+260	CLEOSTRATA	do not remember your duty.
+260b	STALINO	How so?
+260c	CLEOSTRATA	Because if you were to act rightly or becomingly, you’d let me manage the maid-servants, which is my own province.
+262	STALINO	Why the plague do you wish to give her to a fellow that carries a shield?
+262b	CLEOSTRATA	Because it’s our duty to gratify our only son.
+263b	STALINO	But although he is an only one, not a bit the more is he my only son than I am his only father.
+265	STALINO	It’s more becoming for him to conform to me, than for me to him.
+266	CLEOSTRATA	By my troth, sir, you’re providing for yourself a serious piece of trouble.
+266b	STALINO	She suspects it, I find that. (To his wife.) What, I, do you mean?
+267b	CLEOSTRATA	You; but why do. you stammer so? Why do you wish for this with such anxiety?
+268	STALINO	Why, that she may rather be given to a servant that’s honest, than to a servant that’s dishonest.
+269	CLEOSTRATA	What if I prevail upon, and obtain of the bailiff, that for my sake
+270	CLEOSTRATA	he’ll give her up to the other one?
+270b	STALINO	But what if I prevail upon the armour-bearer to give her up to the other one? And I think that I can prevail upon him in this.
+272	CLEOSTRATA	That’s agreed upon. Should you like that, in your name, I should call Chalinus hither out of doors? Do you beg of him, and I’ll beg of the bailiff.
+273b	STALINO	I’m quite willing.
+274	CLEOSTRATA	He’ll be here just now. Now we’ll make trial which of us two is the most persuasive. (She goes into the house.)
+275	STALINO	May Hercules and the Gods confound her!—a thing that now I’m at liberty to say. I’m wretchedly distracted with love; but she, as though on purpose, thwarts me. My wife has some suspicion now of this that I’m planning; for that reason is she purposely lending her assistance to the armour-bearer.
+279	STALINO	May all the Gods and Goddesses confound him!
+279b	CHALINUS	Your wife said that you were calling me.
+280b	STALINO	Why yes, I did order you to be sent for.
+280c	CHALINUS	Tell me what you want.
+281	STALINO	In the first place, I want you to speak to me with a more cheerful countenance.
+282	CHALINUS	It would be folly for me to be morose toward you whose rule is the strongest.
+283	STALINO	Indeed! I consider you to be an honest fellow.
+283b	CHALINUS	So I find.
+284_285	CHALINUS	But if you think so, why don’t you give me my freedom?
+294_285b	STALINO	Why so I wish to do; but it’s of no use for me to wish a thing to be done, unless you aid me with your actions.
+287	CHALINUS	What you wish, I only wish myself to be acquainted with it.
+287b	STALINO	Listen then; I’ll tell you. I’ve promised to give Casina as a wife to our bailiff.
+289	CHALINUS	But your wife and your son have promised her to me.
+289b	STALINO	I know it;
+290	STALINO	but whether now would you prefer yourself to be single and a free man, or, as a married man, to pass your lives, yourself and your children, in slavery? This choice is your own: whichever condition of these two you prefer, take it.
+293	CHALINUS	If I am free, I live at my own cost; at present I live at yours. As to Casina, I’m resolved to give way to no born man.
+295	STALINO	Go in-doors, and at once be quick and call my wife here, out of doors; and bring hither together with you an urn, with some water, and the lots.
+296b	CHALINUS	I’m quite agreable.
+297	STALINO	I’ faith, in some way or other I’ll now ward off this weapon of yours; for if, as it is, I shall not be able to prevail by persuasion, at least I’ll try it by lot. There I shall take vengeance upon you and your abettors.
+299b	CHALINUS	Still, for all that the lot will fall to me—
+300b	STALINO	Aye, faith, for you to go to perdition with direful torments.
+301	CHALINUS	She shall marry me, contrive what you will, in any way you please.
+302	STALINO	Won’t you away hence from my sight?
+302b	CHALINUS	Unwillingly you look upon me, still I shall live on. (Goes into the house.)
+303	STALINO	Am I not a wretched man? Don’t all things go quite contrary with me? I’m now afraid that my wife will prevail upon Olympio not to
+305	STALINO	marry Casina. If that’s done, why look, it’s all over with me in my old age! If she does not prevail, there is still some tiny hope in the lots. But if the lots fail me, I’ll make a pillow of a sword, and lay me down upon it. But see, most opportunely Olympio’s coming out of doors.
+309	OLYMPIO	By my faith, all in an instant shut me up in a hot furnace,
+310	OLYMPIO	and parch me there for a hard-baked biscuit, good mistress, before you shall gain that point of me which you desire.
+312	STALINO	I’m all right. My hope’s realized, according as I hear his words.
+313	OLYMPIO	But why do you frighten me about liberty? Why, even though you should oppose it, and your son as well,
+315	OLYMPIO	against your wills and in spite of you both, for a single penny I can become free.
+317	STALINO	What’s this? Who are you wrangling with, Olympio?
+318	OLYMPIO	With the same person that you always are.
+318b	STALINO	What, with my wife?
+319	OLYMPIO	What wife are you speaking of to me? Really you are a hunter, as it were:
+320	OLYMPIO	your nights and days you pass with a female cur.
+321	STALINO	What does she say? What’s she talking to you about?
+321b	OLYMPIO	She’s begging and entreating of me that I won’t be taking Casina as my wife.
+322b	STALINO	What did you say after that?
+323	OLYMPIO	Why, I declared that I wouldn’t give way to Jupiter himself, if he were to entreat me.
+324b	STALINO	May the Gods preserve you for me!
+325	OLYMPIO	She’s now all in a ferment; she’s swelling so against me.
+326	STALINO	By my troth, I could like her to burst in the middle.
+327	OLYMPIO	I’ faith, I fancy she will, if indeed you manage cleverly. But your amorousness, i’ faith, is a cause of trouble to me; your wife is at enmity with me, your son at enmity,
+330	OLYMPIO	my fellow-servants at enmity.
+330b	STALINO	What matters that to you? So long as (pointing to himself) this Jupiter only is propitious to you, do you take care and esteem the lesser Gods at a straw’s value.
+333	OLYMPIO	That’s great nonsense; as if you didn’t know how suddenly your human Jupiters take to dying.
+335	OLYMPIO	So after all, if you, my Jupiter, are dead and gone, when your realm devolves upon the lesser Gods, who shall then come to the rescue of my back, or head, or legs?
+338	STALINO	Affairs will go with you better than you expect, if I obtain this—the enjoyment of my Casina.
+340	OLYMPIO	I’ faith, I do not think it possibly can be; so earnestly is your wife striving that she shall not be given to me.
+341b	STALINO	But this way I’ll proceed: I’ll put the lots in an urn, and draw the lots for yourself and Chalinus. I find that the business has come to this pass; it’s necessary to fight with swords hand to hand.
+345	OLYMPIO	What, if the lot should turn out different from what you wish?
+346	STALINO	Speak with good omen. I rely upon the Gods; we’ll trust in the Gods.
+347	OLYMPIO	That expression I wouldn’t purchase at a rotten thread, for all people are relying upon the Gods; but still I’ve frequently seen many of those deceived who relied upon the Gods.
+350	STALINO	But hold your tongue a little while. (Pointing.)
+350b	OLYMPIO	What is it you mean?
+350c	STALINO	Why look; here’s Chalinus coming from the house, out here, with the urn and the lots. Now, with standards closing, we shall fight.
+353	CLEOSTRATA	Let me know, Chalinus, what my husband wants with me.
+354	CHALINUS	By my troth, he wants to see you burning outside of the Metian gate.
+355	CLEOSTRATA	I’ faith, I believe he does want that.
+355b	CHALINUS	But, by my troth, I don’t believe it, but I know it for certain.
+356	STALINO	I’ve got more men of business than I imagined: I’ve got this fellow, a Diviner, in my house. What, if we move our standards nearer, and go to meet them? Follow me. (Goes up to CLEOSTRATA and CHALINUS.) What are you about?
+358b	CHALINUS	All the things are here which you ordered; your wife, the lots, the urn, and myself.
+359b	STALINO	By yourself only, there is more here than I want.
+360	CHALINUS	I’ faith, so it seems to you indeed. I’m a stinger to you now; I’m pricking that dear little heart of yours; even now it’s palpitating from alarm.
+361a	STALINO	Whip-knave—
+362	CLEOSTRATA	Hold your tongue, Chalinus,
+362b	OLYMPIO	Do make that fellow be quiet.
+362c	CHALINUS	No, that fellow rather (pointing to OLYMPIO), who has learned to misbehave.
+363	STALINO	Set the urn down here. (CHALINUS puts it down.) Give me the lots: lend your attention now. But I did think, my wife, that I could have prevailed upon you thus far,
+365	STALINO	for Casina to be given me as my wife, and even now I think so.
+366	OLYMPIO.	She, given to you?
+366b	STALINO	Why yes, to me—dear me, I didn’t mean to say that. While I meant for myself, I said him; (aside) why really, while I’m wanting her for myself, I’ve already, i’ faith, been chattering at random.
+368b	CLEOSTRATA	Upon my word, you really have; and you are still doing so.
+369	STALINO	For him—no, no; for myself, i’ faith. Plague take it, at last, with great difficulty, I’ve got into the right road!
+370	CLEOSTRATA	Very often, i’ faith, you are making your mistakes.
+370b	STALINO	Such is the case when you desire anything very much. But each of us, both he (pointing to OLYMPIO) and I, apply to you for our rights—
+371b	CLEOSTRATA	How’s that?
+372	STALINO	Why, I’ll tell you, my sweet. As to this Casina, you must make a present of her to this bailiff of ours.
+373b	CLEOSTRATA	But, i’ faith, I neither do make it, nor do I in tend it.
+374	STALINO	In that case, then, I’ll divide the lots between them.
+374b	CLEOSTRATA	Who forbids you?
+375	STALINO	I judge with reason that that is the best and fairest way. In fine, if that happens which we desire, we shall be glad; but if otherwise, we’ll bear it with equanimity. (Giving a lot to OLYMPIO.) Take, this lot—take it; see what’s written on it.
+378b	OLYMPIO	Number one.
+378c	CHALINUS	It isn’t fair, be cause that fellow has got one before me.
+379	STALINO	Take this, will you.
+379b	CHALINUS	Give it me. Stop though; one thing has just now come into my mind.
+380	CHALINUS	Do you see that there’s no other lot in there by chance at the bottom of the water.
+380b	STALINO	Whip-rascal! do you take me to be your own self?
+381b	STALINO	There is none; only set your feelings at rest.
+382	OLYMPIO	May it prove lucky and fortunate to me, a great mischance to you!
+382b	CHALINUS	I’ faith, it will certainly fall to you, I fancy; I know your pious ways. But stop a bit; is that lot of yours of poplar or of fir?
+385	OLYMPIO	Why do you trouble yourself about that?
+385b	CHALINUS	Why, because I’m afraid that it may float on the surface of the water. (They go up to the urn.)
+386	STALINO	Capital!—take care! Now then, both of you, throw your lots in here. (Pointing to the urn.) Look now, wife, all’s fair. (They throw them in.)
+387b	OLYMPIO	Don’t you trust your wife.
+387c	STALINO	Be of good courage.
+388	OLYMPIO	Upon my faith, I do believe that she’ll lay a spell upon the lots this very day, if she touches them.
+388b	STALINO	Hold your tongue.
+389	OLYMPIO	I’ll hold my tongue. I pray the Gods—
+389b	CHALINUS	Aye,that this day you may have to endure the chain and the bilboes.
+390	OLYMPIO	That the lot may fall to me.
+390b	CHALINUS	Aye, faith, that you may hang up by the feet.
+391	OLYMPIO	Aye, that you may blow your eyes out of your head through your nose.
+392	CHALINUS	What are you afraid of? It must be ready by this— (Turning to OLYMPIO.) A halter for you, I mean.
+393	OLYMPIO	You’re undone!
+393b	STALINO	Give attention, both of you.
+393c	OLYMPIO	I’ll be mum.
+393d	STALINO	Now you, Cleostrata, that you may not say that anything has been done cheatingly by me in this matter, or suspect it,
+395	STALINO	I give you leave, do you yourself draw the lots.
+395b	OLYMPIO	You are ruining me.
+395c	CHALINUS	He’s gaining an advantage rather.
+396	CLEOSTRATA	You do what’s fair.
+396b	CHALINUS	I pray the Gods that your lot say run away out of the urn.
+397	OLYMPIO	Say you so? Because you are a runaway yourself, do you wish all to follow your example? I wish, indeed, that that lot of yours, as they say that of the descendants of Hercules once did, may melt away while the lots are drawing.
+400	CHALINUS	And you, that you may melt away yourself, and just now be made hot with twigs.
+401	STALINO	Attend, will you, to the business in hand, Olympio!
+401b	OLYMPIO	Yes, if this thrice-dotted fellow ’ll let me.
+402	STALINO	May this prove lucky and fortunate to me.
+402b	OLYMPIO	Yes indeed; to me as well.
+403	CHALINUS	Not so.
+403b	OLYMPIO	By my troth, yes, I say.
+403c	CHALINUS	By my troth, yes, for myself, I say.
+403d	STALINO	He’ll be the winner; you’ll live in wretchedness.
+404	STALINO	Do you give him a punch in the face this instant! Well, what are you about?
+404a	CLEOSTRATA	Don’t you raise your hand.
+405	OLYMPIO	With clenched or open hand am I to strike him?
+405b	STALINO	Do just as you please.
+405c	OLYMPIO	There’s for you, take that!
+406	CLEOSTRATA	What business have you to touch him?
+406b	OLYMPIO	Because my Jupiter (pointing to STALINO) commanded me.
+407	CLEOSTRATA	Do you slap him in the face in return.
+407b	OLYMPIO	I’m being murdered, I’m being punched with his fists, Jupiter!
+408	STALINO	What business had you to touch him?
+408b	CHALINUS	Because this Juno of mine (pointing to CLEOSTRATA) ordered me.
+409	STALINO	I must put up with it, since, as long as I live, my wife will have the mastery.
+410	CLEOSTRATA	He (pointing to CHALINUS) ought to be allowed to speak as much as that fellow.
+410b	OLYMPIO	Why by his talk does he occasion me an unlucky omens
+411b	STALINO	I think, Chalinus, you should be on your guard against a mishap.
+412	CHALINUS	Full time, after my face has been battered!
+412b	STALINO	Come, wife, now then draw the lots. (To the SERVANTS.) Do you give your attention. (To CLEOSTRATA.) And give it, you, as well.
+414	OLYMPIO	Where I am I know not. I’m undone, I’ve got my heart full of maggots, I think; it’s jumping about already;
+415	OLYMPIO	with its throbbing it beats against my breast.
+415b	CLEOSTRATA	I’ve got hold of a lot.
+415c	STALINO	Draw it out, then.
+416	CHALINUS	Are you not dead now?
+416b	OLYMPIO	Show it. (She shows it.) It’s mine.
+416c	CHALINUS	Really this is an unlucky mishap.
+417	CLEOSTRATA	You are beaten, Chalinus.
+417b	STALINO	Then I’m glad that we are to survive after all, Olympio.
+418b	OLYMPIO	Through my own piety and that of my forefathers has it happened.
+419	STALINO	Wife, go in-doors and make ready for the wedding.
+419b	CLEOSTRATA	I’ll do as you bid me.
+420	STALINO	Do you know that it’s to a distance in the country, at the farm-house,that he is to take her?
+420b	CLEOSTRATA	I know.
+421	STALINO	Go in-doors,and although this is disagreable to you, still take care and attend to it.
+421b	CLEOSTRATA	Very well. (Goes into the house.)
+422	STALINO	Let us, as well, go in-doors; let’s entreat them to make all haste.
+422b	OLYMPIO	Am I delaying at all?
+423	OLYMPIO	For in his presence (pointing to CHALINUS) I don’t want there to be any further conversation. (They go into the house.)
+424	CHALINUS	If now I were to hang myself, I should be losing my pains,
+425	CHALINUS	and besides my pains, putting myself to the expense of purchasing a rope, and doing a pleasure to my evil-wishers. What need is there for me, who, indeed, am dead even as it is? At the lots I’m beaten; Casina’s to be married to the bailiff. And this now is not so much to be regretted, that the bailiff has got the better,
+430	CHALINUS	as the fact that the old man so vehemently desired that she shouldn’t be given me, and should marry him. How frightened he was, how in his misery he did bustle about, how he did caper about after the bailiff had won. By-the-bye, I’ll step aside here; I hear the door opening.
+435	CHALINUS	My well-wishers and friendsare coming out. Here in ambush I’ll lay in wait against them.
+437	OLYMPIO	Only let him come into the country; I’ll send the fellow back into the city to you with his porter’s knot, as black as a collier.
+439	STALINO	So it ought to be.
+439b	OLYMPIO	I’ll have that done and well taken care of.
+440	STALINO	I intended, if he had been at home, to send Chalinus to cater with you; that, even in his sadness, I might, in addition,inflict this misfortune upon our foe.
+443	CHALINUS	I’ll betake me back again to the wall; I’ll imitate the crab. Their conversation must be secretly picked up by me;
+445	CHALINUS	for the one of them is tormenting me, the other wasting me with anguish. Why, this whip-rascal is marching along in his white garb, a very receptacle for stripes. My own death I defer; I’m determined to send this fellow to Acheron before me.
+449	OLYMPIO	How obsequious have I been found to you! A thing that you especially
+450	OLYMPIO	desired, that same have I put in your power; this day the object that you love shall be with you, unknown to your wife.
+451b	STALINO	Hush! So may the Deities kindly bless me, I can hardly withhold my lips from kissing you on account of this, my own delight!
+454	CHALINUS	What? Kiss him? What’s the meaning of this? What’s this delight of yours?
+456	OLYMPIO	Do you love me at all now?
+456b	STALINO	Aye, by my faith, myself even less than you. May I embrace you?
+457c	OLYMPIO	You may.
+458	STALINO	How, when I touch you, I do seem to myself to be tasting honey!
+455	CHALINUS	I really do think he intends to choke the bailiff.
+459	OLYMPIO	Away with you, you lover; get off, with your too close acquaintanceship!
+465	CHALINUS	I’ faith, I think that this very day they’ll be making terms. Surely,this old fellow is an universal admirer.
+460	CHALINUS	This is the reason, this is it why he made him his bailiff; some time ago, too, when I came in his way, he wanted to make me his chamberlain upon the like terms.
+463	OLYMPIO	How subservient have I proved to you to-day, how attentive to your pleasure!
+464	STALINO	How surely, so long as I live, will I prove more of a well-wisher to you than to my own self!
+467	STALINO	How will I this day give full many a kiss to Casina! How will I, unknown to my wife, right pleasantly enjoy myself!
+468b	CHALINUS	Oho! Now, faith,at last I’ve got into the right track.
+470	CHALINUS	It’s himself that’s dying for Casina. I’ve caught the fellows.
+471	STALINO	Even now, by my troth, am I longing to embrace her; even now to be kissing her.
+472	OLYMPIO	Do let her be brought out first from the house. Why the plague are you in such a hurry?
+472b	STALINO	I’m in love.
+473	OLYMPIO	But I don’t think that this can possibly be managed to-day.
+473b	STALINO	It can, if, indeed, you think that you can possibly receive your freedom to-morrow.
+475	CHALINUS	Why, really, I must make still better use here of my ears; now, in one thicket, I shall be cleverly catching two boars.
+477	STALINO	At the house of this friend and neighbour of mine there’s a place provided; I have confided to him all my amorousness: he said that he would find me a room.
+480	OLYMPIO	What will his wife do? Where will she be?
+480b	STALINO	I’ve cleverly contrived that: my wife will invite her here, to her own house, to the wedding; to be here with her, to help her, to sleep with her. I have requested it, and my wife has said that she will do so. She’ll be sleeping here: I’ll take care her husband is away from home.
+485	STALINO	You shall take your wife home into the country; that country shall be this house, for a period, until I’ve had my marriage with Casina. Hence,before daylight, you shall afterwards take her home to-morrow.Isn’t it very skilfully managed?
+488b	OLYMPIO	Cleverly!
+488c	CHALINUS	Only do proceed; contrive away. By my troth, to your own mischance are you so clever.
+490	STALINO	Do you know what you must do now?
+490b	OLYMPIO	Tell me.
+490c	STALINO	Take this purse. Be off and buy some provisions: make haste. But I want it nicely done: delicate eatables, just as she herself is a delicate bit.
+492b	OLYMPIO	Very well.
+493	STALINO	Buy some cuttle-fish, mussels, calamaries, barley-fish.
+494b	CHALINUS	Aye, wheaten fish, if you know what you’re about.
+495	STALINO	Some sole-fish.
+495b	CHALINUS	Prithee, why those rather than soles of wood, with which your head may be banged, you most vile old fellow?
+497	OLYMPIO	Should you like some tongue-fish?
+497b	STALINO	What need is there, since my wife’s at home? She is our tongue-fish, for she’s never silent.
+499	OLYMPIO	While I’m about it, I must make choice out of the supply of fish what to purchase.
+500b	STALINO	You say what’s good: be off. I don’t care to spare for cost; provide abundantly. But it’s requisite also that I should see this neighbour of mine, that he may attend to what I’ve requested.
+503b	OLYMPIO	Am I to go now?
+503c	STALINO	I wish you.
+504	CHALINUS	By three freedoms I could not be induced
+505	CHALINUS	this day to do other than provide a heavy retribution for them, and at once disclose all this matter to my mistress. I’ve caught and fully detected my enemies in their guilt. But if my mistress is ready now to do her duty, the cause is all our own: I’ll cleverly be beforehand with the fellows.
+510	CHALINUS	With omens in our favour the day proceeds: just conquered, we are the conquerors. I’ll go indoors, that that which another cook has seasoned, I now, in my turn, may season after another fashion; and that for him for whom it was prepared, it may really not be prepared; and that that may be prepared for him, which before was not prepared.
+515	STALINO	Now, Alcesimus, I shall know whether you are the very picture of friend or foe to me; now is the proof upon view; now is the contest going on. But why do I do so; forbear to correct me; save yourself all that. With your hoary head, at an age unfit; save yourself that as well. One who has a wife; save yourself that like wise.
+520	ALCESIMUS	I never saw a person more distracted with love than yourself.
+521	STALINO	Do take care that the house is clear.
+521b	ALCESIMUS	Why, faith, men-servants, maid-servants, all of them I’m determined to send out of the house to yours.
+522b	STALINO	Heyday! with your adroitness you are very adroit! But only take care and remember the lines which Colax repeats ; take care that every one comes with his own provisions, as if they were going to Sutrium.
+525	ALCESIMUS	I’ll remember it.
+525b	STALINO	Why now there’s no public ordinance better ordered than yourself, in fact. Attend to this. I’m now going to the Forum; I shall be here just now.
+526b	ALCESIMUS	Luck go with you.
+527	STALINO	Take care that your house gets a tongue.
+527b	ALCESIMUS	Why so?
+527c	STALINO	That when I come, it may invite me.
+528	ALCESIMUS	Pooh, pooh! you area person that stands in good need of a basting; you’re making too free with your fun.
+529	STALINO	Of what use is it for me to be in love, unless I’m quite ready and talkative?
+530	STALINO	But take you care that you haven’t to be sought for by me.
+530b	ALCESIMUS	I’ll be at home all the while.
+531	CLEOSTRATA	This was the reason, then, i’ faith, why my husband entreated me, with such great earnestness, to make haste and invite my female neighbour to our house— that the house might be clear for him to be taking Casina there. Now, therefore, I shall by no means invite her,
+535	CLEOSTRATA	so that liberty of free range shan’t be any way given to worn-out bell-wethers. (ALCESIMUS is coming out of his house.) But look, the pillar of the Senate’s coming forward, the safeguard of the public, my neighbour, the person who is finding free range for my husband. I’ faith, the measure of wit that has been sold to him, was purchased at no cheap rate.
+539	ALCESIMUS	I’m wondering that my wife, who’s already waiting at home, dressed out, to be sent for, hasn’t been invited by this to my neighbour’s here.
+541	ALCESIMUS	But see, here she is; she’s come to fetch her, I guess. (Going up to CLEOSTRATA.) Good day, Cleostrata!
+541b	CLEOSTRATA	And you the same, Alcesimus. Where’s your wife?
+542b	ALCESIMUS	She’s waiting in-doors for you to send for her; for your husband requested me to send her to help you. Do you wish me to call her?
+544b	CLEOSTRATA	Let it alone; I don’t care; if she’s busy.
+544c	ALCESIMUS	She’s at leisure.
+545	CLEOSTRATA	I don’t care about it; I don’t want to be troublesome to her; I’ll see her at a future time.
+546	ALCESIMUS	Are you not getting ready for a wedding there at your house?
+546b	CLEOSTRATA	I am getting ready and making preparations.
+547	ALCESIMUS	Don’t you require an assistant then?
+547b	CLEOSTRATA	We have enough at home. When the marriage has taken place, then I’ll call upon her; for the present, farewell, and bid her the same from me. (Goes into her house.)
+549	ALCESIMUS	What am I to do now? To my sorrow. I’ve done a most disgraceful action
+550	ALCESIMUS	for the sake of that vile and toothless goat, who has engaged me in this. I’ve promised the aid of my wife out of doors, as though to go lick dishes like a dog. A worthless fellow, to tell me that his wife was going to send for her, whereas she herself declares that she does not want her. And upon my faith, it’s a wonder if this female neighbour of mine hasn’t already her suspicions of this.
+555	ALCESIMUS	But yet, on the other hand, when I reflect with myself on this notion, if there were anything of that, there would have been enquiries of me. I’ll go in-doors, that I may lay up the ship again in the dockyard.
+558	CLEOSTRATA	Now he has been finely made a fool of. In what a bustle are these unfortunate old fellows. Now I do wish that that good-for-nothing decrepit husband of mine would come,
+560	CLEOSTRATA	that I might make a fool of him in his turn, after I have thus fooled the other one. For I long to make a bit of a quarrel between these two. But look, he’s coming. Why, when you see him so serious, you’d think him a decent person. (She stands on one side, unseen.)
+563	STALINO	It’s a great folly, to my notion at least, for any man that’s in love to go to the Forum
+565	STALINO	on that day on which the object which he loves is close at hand; as I in my folly have been doing; I’ve spent the day, standing pleading for a certain relative of mine, who, faith, I’m very delighted has lost his cause; so that he hasn’t for nothing chosen me as his advocate to-day.
+570	STALINO	He ought first to ask and make enquiry, whether his mind is at home or not at home, whom he’s choosing for his advocate; if he says it isn’t, without his mind he should send him off home. (Catches sight of his wife.) But look, there’s my wife before the house! Alas! wretch that I am!
+575	STALINO	I’m afraid that she isn’t deaf, and has heard this.
+576	CLEOSTRATA	By my troth, I have heard it to your great cost.
+577	STALINO	I’ll go nearer to her. (Goes up to CLEOSTRATA.) What are you about, my delight?
+578	CLEOSTRATA	I’ faith, I was waiting for you.
+578b	STALINO	Are the things ready now? Have you by this brought over here to our house this female neighbour of yours,
+580	STALINO	who was to assist you?
+580b	CLEOSTRATA	I sent for her as you requested me; but this companion of yours, your very good friend, was in a pet with his wife about something, I don’t know what; he said, when I went to fetch her, that he wouldn’t send her.
+584	STALINO	That’s your greatest fault; you are not courteous enough.
+585	CLEOSTRATA	It’s not the part of matrons, but of harlots, to be showing courtesies, my husband, to the husbands of others. Go yourself and fetch her; I wish to attend in-doors, my husband, to what is requisite to be done.
+588b	STALINO	Make haste then.
+588c	CLEOSTRATA	Very well. (Aside.) Now, faith, I shall inspire some apprehensions in his heart.
+590	CLEOSTRATA	I’ll this day render this lovesick man completely miserable.
+591	ALCESIMUS	I’ll go see here if the lover has come back home from the Forum, who, an old ghost, has been making fools of myself and my wife. But see, there he is before his house. (Addressing STALINO.) I’ faith, ’twas just in good time I was coming to your house.
+594	STALINO	And, i’ faith, I to yours. How say you, you good-for-nothing fellow? What did I enjoin you? What did I beg of you?
+595b	ALCESIMUS	What’s the matter?
+596	STALINO	How nicely you’ve had your house empty for me! How well you have sent your wife over to our house here! Isn’t it through yourself that I and the opportunity are lost, both of us?
+599	ALCESIMUS	Why don’t you go hang yourself? Why, ’twas you yourself said that
+600	ALCESIMUS	your wife would come and fetch mine from our house?
+601	STALINO	Then she declares that she has been to fetch her, and that you said you wouldn’t let her go.
+602b	ALCESIMUS	But she herself, of her own accord, said to me that she didn’t care for her assistance.
+604	STALINO	But ’tis she herself who has deputed me to come and fetch her.
+605	ALCESIMUS	But I don’t care for that.
+605b	STALINO	But you are proving my ruin.
+605c	ALCESIMUS	But that’s as it should be. But I shall still go on delaying; but I very much long for—
+607	STALINO	But—
+607b	ALCESIMUS	nothing but to do you some mischief;
+607c	ALCESIMUS	but I’ll do it with pleasure. Never this day shall you have a but the more than I.
+609	ALCESIMUS	But, in fine, really, upon my faith, may the Gods confound you.
+610	STALINO	What now? Are you going to send your wife to my house?
+611	ALCESIMUS	You may take her, and be off to utter and extreme perdition, both with her and with that one of yours, and with that mistress of yours as well. A way with you, and attend to something else; I’ll at once bid my wife to pass thither through the garden to your wife.
+615	STALINO	Now you are proving yourself a friend to me in genuine style! (ALCESIMUS goes into his house.) Under what auspices am I to say that this passion was inflicted upon me, or what have I ever done amiss towards Venus, that when I’m thus in love crosses so many should befall me in my path? (A noise is heard.) Hey day!
+620	STALINO	what’s that noise, prithee, that’s going on in our house?
+621	PARDALISCA	I’m undone, I’m undone, I’m utterly, utterly ruined! My heart is deadened with fear. My limbs, in my misery, are all a-trembling! I know not whence to obtain or look for any assistance, safety, or refuge for myself, or any means of relief:
+625	PARDALISCA	things so surprising, in a manner so surprisingly done, have I just now witnessed in-doors, a new and unusual piece of audacity. Be on your guard, Cleostrata! prithee do get away from her,lest amid such transports she may be doing you some mischief! Tear away that sword from her, who’s not in possession of her senses!
+630	STALINO	Why, what is the matter—that she, frightened and half dead with fear, rushes hither out of doors? Pardalisca!
+631b	PARDALISCA	Whence do my ears catch the sound?
+632	STALINO	Just look back at me.
+632b	PARDALISCA	My master!
+632c	STALINO	What’s the matter? What?
+632d	PARDALISCA	I’m undone.
+633	STALINO	How undone?
+633b	PARDALISCA	I’m undone, and you are undone.
+633c	STALINO	Disclose it, what’s the matter with you?
+634	PARDALISCA	Woe to you!
+634b	STALINO	Aye, and the same to yourself.
+634c	PARDALISCA	That I mayn’t fall down, prithee do hold, hold me.
+635	STALINO	Whatever it is, tell me quickly.
+635b	PARDALISCA	Do support my throbbing breast, prithee do make a little air with your cloak.
+636b	STALINO	I’m in alarm as to what is the matter; (aside) unless this woman has been somewhere upsetting herself with the pure cream of Bacchus.
+641	PARDALISCA	Hold my ears, pray do.
+641b	STALINO	Away to utter perdition; breast, ears, head, and yourself, may the Gods confound! For, unless I quickly learn from you this matter, whatever it is, I’ll forth with be knocking your brains out, you viper,
+645	STALINO	you hussey, who have thus far been making a laughing-stock of me.
+646	PARDALISCA	My master!
+646b	STALINO	What do you want, my servant?
+646c	PARDALISCA	You are too angry.
+646d	STALINO	You are saying so too soon. But whatever this is, tell it; relate in a few words what has been the disturbance in-doors.
+648b	PARDALISCA	You shall know.
+649_650	PARDALISCA	Hear this most foul crime which just now in-doors at our house your female slave began to attempt after this fashion, a thing that does not befit the regulations lations of Attica.
+653	STALINO	What is it?
+653b	PARDALISCA	Fever prevents the use of my tongue.
+654	STALINO	What is it? Can I possibly learn from you what is the matter?
+654b	PARDALISCA	I’ll tell you. Your female slave, she whom you intend to give as a wife to your bailiff, in-doors she—
+656b	STALINO	In-doors what? What is it?
+657	PARDALISCA	Is imitating the wicked practices of wicked women, in threatening her husband—
+659	STALINO	What then?
+659b	PARDALISCA	Ah!
+659c	STALINO	What is it?
+659d	PARDALISCA	She says that she intends to take her husband’s life.
+660	PARDALISCA	A sword—
+660b	STALINO	Hah!
+660c	PARDALISCA	A sword—
+660d	STALINO	What about that sword?
+661	PARDALISCA	She has got one.
+661b	STALINO	Ah! wretch that I am! Why has she got it?
+662	PARDALISCA	She is pursuing them all at home all over the house, and she won’t allow any person to approach her; and so, all, hiding in chests and under beds,
+665	PARDALISCA	are mute with fear.
+665b	STALINO	I’m murdered and ruined outright! What malady is this that has so suddenly befallen her?
+667	PARDALISCA	She is mad.
+667b	STALINO	I do think that I am the most unfortunate of men!
+668	PARDALISCA	Aye, and if you were to know the speeches she uttered to-day.
+669	STALINO	I long to know about what she said.
+669b	PARDALISCA	Listen.
+670	PARDALISCA	By all the Gods and Goddesses she swore that she would murder the person with whom she should bed.
+672	STALINO	Will she murder me?
+672b	PARDALISCA	Does that bear reference to yourself in any way?
+672c	STALINO	Pshaw!
+673	PARDALISCA	What business have you with her?
+673b	STALINO	I made a mistake; him, the bailiff, I meant to say.
+675	PARDALISCA	It’s on purpose that you are turning aside from the high road into bye-paths.
+676	STALINO	Does she threaten anything against myself?
+676b	PARDALISCA	She is hostile to you individually more than any person.
+677b	STALINO	For what reason?
+677c	PARDALISCA	Because you have given her as a wife to Olympio; she says that she’ll neither suffer your life, nor her own, nor that of her husband,
+679_680	PARDALISCA	to be prolonged until the morrow. I have been sent hither to tell you this, that you might beware of her.
+681b	STALINO	By my troth, to my misery I’m quite undone!
+682	STALINO	There neither is nor ever was any old man in love so wretched as I.
+683_685b	PARDALISCA	Don’t I play him off cleverly? For everything that I’ve been telling him as taking place, I’ve been telling him falsely. My mistress and she who lives next door have concocted this scheme. I’ve been sent to fool him.
+688b	STALINO	Hark you, Pardalisca!
+689	PARDALISCA	What is it?
+689b	STALINO	There is —
+689c	PARDALISCA	What?
+689d	STALINO	There is something that I want to enquire of you about.
+690	PARDALISCA	You are causing me delay.
+690b	STALINO	Why, you are causing me sorrow. But has Casina got that sword even still?
+692	PARDALISCA	She has; but two of them.
+692b	STALINO	Why two?
+692c	PARDALISCA	She says that this very day she’ll murder you with the one, the bailiff with the other.
+694	STALINO	I am now the most utterly murdered of all people that do exist.
+695	STALINO	I’ll put on me a coat of mail; I think that’s the best. What did my wife do? Didn’t she go and take them away from her?
+697	PARDALISCA	No person dares go near her.
+697b	STALINO	She should have prevailed on her.
+697c	PARDALISCA	She is entreating her. She declares that assuredly she will lay them down on no other terms, unless she understands that she shall not be given to the bailiff.
+700	STALINO	But whether she likes it or no, because she refuses, she shall marry him this day. For why shouldn’t I carry this out that I’ve begun, for her to marry me?—that, indeed, I didn’t intend to say—but, our bailiff?
+703b	PARDALISCA	You’re making your mistakes pretty often.
+704	STALINO	It’s alarm that impedes my words. But, prithee,
+705	STALINO	do tell my wife, that I entreat her to prevail upon her to put down the sword, and allow me to return in-doors.
+706b	PARDALISCA	I’ll tell her.
+707	STALINO	And do you entreat her.
+707b	PARDALISCA	And I’ll entreat her.
+707c	STALINO	And in soft language, in your usual way. But do you hear me? If you manage this, I’ll give you a pair of shoes and a gold ring for your finger, and plenty of nice things.
+710	PARDALISCA	I’ll do my best.
+710b	STALINO	Take care and prevail.
+711	PARDALISCA	Now then I’ll be off; unless you detain me for anything.
+712b	STALINO	Be off, and take care.
+713_719	PARDALISCA	Look, his assistant is returning, at last, with the provisions; he’s bringing a train after him. (She goes into the house.)
+720	OLYMPIO	See, you thief, that you lead on your briars beneath their banners.
+720b	A COOK	But how are they briars?
+721	OLYMPIO	Because that which they have touched, they instantly seize hold of; if you go to snatch it from them, they instantly rend it; so, wherever they come, wherever they are, with a twofold loss do they mulct their masters.
+723	A COOK	Heyday, indeed!
+723b	OLYMPIO	Well, well! This way I’m delaying to go meet my master with a magnificent, patrician, and patronizing air. (He struts along.)
+724_725	STALINO	My good man, save you.
+724_725b	OLYMPIO	I admit that so I am.
+724_725c	STALINO	How goes it?
+724_725d	OLYMPIO	You are in love, but I’m hungering and thirsting.
+726	STALINO	You have come capitally provided.
+726b	OLYMPIO	Pooh! pooh!
+727	STALINO	But stop you, although you do hold me in contempt—
+727b	OLYMPIO	O dear, O dear! your converse has a bad smell to me. (Moving away.)
+728	STALINO	What’s the matter?
+728b	OLYMPIO	That’s the matter.
+728a	STALINO	Will you not stop there?
+728aa	OLYMPIO	Why, really, you are causing me ennui .
+729	STALINO	I shall be giving you a grand coup , I fancy, if you don’t stand still forthwith. (Catches hold of him.)
+730b	OLYMPIO	O mon Dieu! Can’t you get away from me, unless you would like me to be sick just now?
+732	STALINO	Do stop a bit.
+732b	OLYMPIO	How’s this? (Staring at him.) What person’s this?
+733_735	STALINO	I’m your master.
+733_735b	OLYMPIO	What master?
+733_735c	STALINO	He whose slave you are.
+733_735d	OLYMPIO	I, a slave?
+733_735e	STALINO	Aye, and mine.
+736	OLYMPIO	Am I not a free man? Remember! remember!
+737b	STALINO	Stop and stay you there!
+737c	OLYMPIO	Let me alone.
+738	STALINO	I am your slave.
+738b	OLYMPIO	That’s very good.
+738c	STALINO	My dear little Olympio, my father, my patron, I do beg of you—
+739b	OLYMPIO	Well, you certainly are in your senses.
+740b	STALINO	Of course I am your slave.
+741	OLYMPIO	What need have I of so worthless a slave?
+742	STALINO	Well now, how soon are you going to provide me some amusement ?
+743	OLYMPIO	If the dinner were but drest.
+744	STALINO	Then let them be off this instant in-doors.
+744b	STALINO	Go you into the house and despatch with all haste.
+746	STALINO	I’ll come in just now. Have the dinner charmingly sauced up for me; I want to have a charming meal. I really don’t care, now, to be eating in the style of your sumptuous foreigners. Be off, will you; but for the present, however, I take up my abode here.
+748a	OLYMPIO	Is there anything that detains you here?
+749	STALINO	The servant-maid says that Casina has got a sword in-doors, to deprive you and me of life with it.
+750	OLYMPIO	I understand it. Just let her alone with it. They are imposing on you: I know these worthless baggages. However, do you now go into the house with me.
+754b	STALINO	But, i’ faith, I’m fearful of mischief:
+755	STALINO	only do you go. Reconnoitre, first, what’s going on within.
+756	OLYMPIO	My life’s as dear to me as yours is to you.
+758	STALINO	But only do go now.
+758b	OLYMPIO	If you’ll go yourself, I’ll go in with you.
+759	PARDALISCA	Upon my faith, I do not believe that at Nemea, nor do I think that at Olympia,
+760	PARDALISCA	or anywhere else, there ever where such funny games as these ridiculous games that are going on in-doors here with our old gentleman and our bailiff Olympio. In-doors, all over the house, all are in a bustle; the old man is bawling away in the kitchen, and urging on the cooks.
+765	PARDALISCA	Why don’t you go to work at once? Why don’t you serve up, if you are going to serve up? Make haste; the dinner ought to have been cooked by this. And then this bailiff is strutting about with his chaplet, clothed in white and finely rigged out. And then these women are dressing up the armour-bearer in the bedroom,
+770	PARDALISCA	to give him to be married to our bailiff in place of Casina; but the artful baggages very cleverly conceal what the upshot of this is really to be. Then too, in a manner quite worthy of them, the cooks are very cleverly doing their best to the end that the old gentleman mayn’t get his dinner. They are upsetting the pots, and putting out the fire with the water.
+775	PARDALISCA	At the request of these ladies they are so doing; they, too, are determined to bundle the old fellow dinnerless out of doors, that they by themselves may blow out their own stomachs. I know these female gluttons; a merchant-ship full of victuals they can devour. But the door is opening.
+780	STALINO	If you are wise, wife, you’ll dine, after all, when the dinner’s cooked. I shall dine in the country, for I’m desirous to attend the new-made husband and the newly-made bride into the country (I know the mischievous habits of persons), that no one may carry her off. Do you people indulge your appetite.
+785	STALINO	But do make haste and send him and her out immediately, that at least we may get there in daylight. I shall be here tomorrow; to-morrow, wife, I’ll be having a banquet still.
+788	PARDALISCA	’Tis as I said it would be; the women are packing the old fellow dinnerless out of doors.
+789b	STALINO	What are you doing here?
+790	PARDALISCA	I’m going whither she sent me.
+790b	STALINO	Really?
+790c	PARDALISCA	Seriously.
+791	STALINO	What are you looking for here?
+791b	PARDALISCA	Really I’m looking for nothing at all.
+791c	STALINO	Be off; you are loitering here; the others are bustling about in-doors.
+792b	PARDALISCA	I’m off.
+793	STALINO	Be off, then, will you, away from here, you jade of jades. (PARDALISCA goes into the house.) Is she gone then? I may now say here anything I please.
+795	STALINO	He that’s in love, i’ faith, even if he is hungry, isn’t hungry at all. But see, the bailiff, my associate, companion, and husband-in-copartnership, is coming out of doors with wreath and torch.
+798	OLYMPIO	Come, piper, while they are escorting the new-made bride out of doors, make the whole of this street resound with a sweet wedding-tune.
+800	OLYMPIO	Io Hymen hymenaee! Io Hymen!
+801	STALINO	How fare you, my preserver?
+801b	OLYMPIO	I’m very hungry, faith; and, in fact, I’m not thirsty a little.
+802	STALINO	But I’m in love.
+802b	OLYMPIO	Still, upon my faith, love, I shan’t be making any trial of you. For some time past my inside has been grumbling with emptiness.
+804	STALINO	But why is she now delaying so long in-doors, just as though on purpose?
+805	STALINO	The greater the haste I’m in, in so much the less is she.
+806	OLYMPIO	What if I were even to trill an hymeneal lay?
+807	STALINO	I agree to that; and I’ll help you at these our common nuptials.
+808	OLYMPIO	Hymen hymenaee! Io Hymen!
+809	STALINO	Upon my faith, I’m dreadfully done up; one may burst one’s self with singing this hymeneal lay; if I do burst this way, I can’t burst any other, that I may make sure of.
+811	OLYMPIO	Upon my faith, for sure, if you were a horse, you’d never be broken in.
+812	STALINO	On what grounds?
+812b	OLYMPIO	You are too hard-mouthed.
+812c	STALINO	Have you ever found me so?
+813	OLYMPIO	The Gods forbid! But the door makes a noise; they are coming out.
+814	STALINO	I’ troth, the Gods do will me to be preserved at last. I already smell Casina at a distance. (They move to a distance.)
+815	TWO MAID-SERVANTS	Move on, and raise your feet a little over the threshold, newly-married bride; prosperously commence this journey, that you may always be alive for your husband, that you may be his superior in power, and the conqueror, and that your rule may gain the upper hand. Let your husband find you in clothes; you plunder your husband;
+820	TWO MAID-SERVANTS	by night and day to be tricking your husband, prithee, do remember.
+822_825	OLYMPIO	Upon my faith, at her downright peril, the instant she offends me ever so little!
+826	STALINO	Hold your tongue.
+826b	OLYMPIO	I shall not hold my tongue.
+826c	STALINO	What’s the matter
+826d	OLYMPIO	These wicked jades are wickedly teaching her wicked lessons.
+827	STALINO	Instead of being all ready, they’ll be bringing this matter all into confusion for me. They are striving at that, wishing for it, that they may have it all undone.
+829	TWO MAID-SERVANTS	Come, Olympio, as soon as you please, receive this wife of yours from us.
+831	OLYMPIO	Hand her to me then, if you are going to hand her to me at all to-day.
+832	STALINO	Be off in-doors.
+832b	TWO MAID-SERVANTS	Prithee, do deal gently with her who is so young and inexperienced.
+833b	STALINO	It shall be so.
+834b	STALINO	Farewell; be off now.
+834	TWO MAID-SERVANTS	Farewell.
+835	STALINO	Is my wife now gone?
+835b	OLYMPIO	She’s in the house; don’t be afraid.
+835c	STALINO	Hurra! Now, faith, I’m free at last. (Addressing himself to CHALINUS as CASINA.) My sweetheart, my spring-flower, my little honey!
+837b	OLYMPIO	But, hark you! you’ll beware, if you are wise, of some mishap: she’s mine.
+839b	STALINO	I know that; but mine’s the first enjoyment.
+840	OLYMPIO	Hold this torch for me.
+840b	STALINO	Why, no, I’ll hold her in my arms in preference. All-powerful Venus, a happy existence hast thou given me in giving me the possession of her! A dear little body! a dear little honey! (Hugs CHALINUS, who pretends to struggle.)
+842b	OLYMPIO	O my dear little wife! (Jumps about on one leg.)
+845	STALINO	What’s the matter?
+845b	OLYMPIO	She has trod upon my toes.
+846b	STALINO	I’ll compliment her, as it were. A mist is not so soft as is— her breast.
+848	STALINO	A pretty little bosom, upon my faith. (CHALINUS gives him a thrust with his elbow, on which he roars out.) Woe to unfortunate me!
+849	OLYMPIO	What’s the matter?
+849b	STALINO	She struck me in the breast with her elbow.
+850	OLYMPIO	Why then, pray, do you maul her about? But she does not do so to me, who touch her gently.
+852	OLYMPIO	O me!
+852b	STALINO	What’s the matter?
+852c	OLYMPIO	Prithee, how robust she is! she has almost laid me flat with her elbow.
+853b	STALINO	She wishes, then, to go to bed.
+854	OLYMPIO	Nay but, why don’t we be off?
+854b	STALINO	My pretty, pretty little dear!
+855	MYRRHINA	Having been well and handsomely entertained indoors, we’ve come out here in the street to see the wedding-sports.
+859	MYRRHINA	I’d like to know how Chalinus gets on—the newly-married bride with her new-made husband.
+857	MYRRHINA	Never, upon my faith, any day did I laugh so much, nor in the time that’s to come do I think I shall laugh more;
+860	MYRRHINA	and no poet ever did con trive a more artful plot than this was skilfully contrived by us.
+862	MYRRHINA	I’d now very much like the old fellow to come out, with his face well battered, than whom there is not a more wicked old man alive.
+864	MYRRHINA	Not even him do I deem to be more wicked who finds the room for him. Now, Pardalisca, do you be guard here (pointing to the door of her house); that whoever comes out from here, you may have some sport with him.
+869	PARDALISCA	I’ll do it with pleasure, and in my usual way.
+870	MYRRHINA	Observe from here everything that’s going on indoors.
+871	PARDALISCA	Prithee, get behind me.
+871b	MYRRHINA	You have liberty, too, to say freely and boldly to him anything you like.
+872b	PARDALISCA	Be quiet; your door makes a noise. (They hide themselves.)
+875	OLYMPIO	Neither where to fly to, nor where to conceal myself, nor how to hide this disgrace, do I know; so much have my master and myself been supereminently disgraced at these nuptials of ours. I’m now so ashamed, and now so afraid, and so ridiculous are we both. But, a simpleton, I’m now doing what’s new to me: I’m ashamed at that which has never shamed me before. (To the AUDIENCE.) Lend me your attention, while I repeat my exploits; it’s worth your while to catch them with your ears;
+880	OLYMPIO	so ridiculous to be heard, to be repeated, are these mishaps which I have met with in the house. [When straightway I had led my new-made bride into the room, I fastened the bolt; but, however, the gloom there was just like the night. I placed, I propped things against the door; I struggled hard that before the old fellow with my bride.
+885	OLYMPIO	Then I began to be slow in my proceedings, for I looked behind me every now and then, lest the old fellow should break in , a kiss, that provocative to lust, I asked of her first. She pushed back my hand, and allowed me not to give her a kiss in a quiet way.
+889_890	OLYMPIO	But then the more anxious was I, the more desirous to assert my privilege with Casina, and I longed to do the old fellow out of that task. The door I blocked up, so that the old man might not over-power me. (from the house.)
+892	MYRRHINA	Come now, you accost him. (Pointing to OLYMPIO.)
+892b	CLEOSTRATA	Where is your newly-made bride?
+893_895	OLYMPIO	By heavens, I’m utterly undone; the thing’s all out.
+893_895b	CLEOSTRATA	It’s right, then, that you should relate the whole affair as it happened. What’s going on in-doors? How fares Casina? Is she quite obsequious to your will?
+897b	OLYMPIO	I’m ashamed to tell it.
+898	CLEOSTRATA	Relate it in its order just as you proceeded.
+899_900	OLYMPIO	Upon my faith, I am ashamed.
+899_900b	CLEOSTRATA	Proceed boldly. After you went to bed, I want you to tell what took place after that.
+902	OLYMPIO	But it’s a disgraceful matter.
+902b	CLEOSTRATA	I’ll take care that those who hear it shall be on their guard as to mentioning it.
+903	OLYMPIO	That’s the principal thing.
+903b	CLEOSTRATA	You kill me with weariness. Why don’t you proceed?
+903c	OLYMPIO	—Ubi us subtus porro
+906	OLYMPIO	quid.
+906b	OLYMPIO	Babae!
+906c	CLEOSTRATA	Quid?
+906d	OLYMPIO	Papae!
+907	OLYMPIO	quid est?
+907b	OLYMPIO	Oh, erat maximum. Gladium ne haberet metui; id quaerere occœpi. Dum, gladiumne habeat, quaero, arripio capulum.
+910	OLYMPIO	Sed, quom cogito, non habuit gladium; nam id esset frigidius.
+911	CLEOSTRATA	Eloquere.
+911b	OLYMPIO	At pudet.
+911c	CLEOSTRATA	Num radix fuit?
+911d	OLYMPIO	Non fuit.
+911e	CLEOSTRATA	Num cucumis?
+912	OLYMPIO	Profecto hercle non fuit quidquam olerum; Nisi quidquid erat, calamitas profecto attigerat nunquam. Ita, quidquid erat, grande erat.
+915	MYRRHINA	Quid fit denique? Edisserta.
+921a	OLYMPIO	—sepit veste id, quî estis. Ubi illum saltum video obseptum; Rogo, ut altero sinat ire. Ita, quidquid erat, grande erat. Tollo ut obvortam cubitissim Ullum mutire
+925	OLYMPIO	Surge, ut ineam in Atque illam in
+927	MYRRHINA	Perlepide narrat
+915b	OLYMPIO	When I addressed Casina, Casina, said I, my dear wife, why do you slight your husband in this fashion? Really, upon my faith, you do this quite without my deserving it, inasmuch as I have given you the preference as my wife.
+921	OLYMPIO	She answered not a word.
+928	OLYMPIO	When I attempted a kiss, a beard pricked my lips just like briars.
+930	OLYMPIO	Forthwith, as I was upon my knees, she struck my head with her feet. I tumbled headlong from the bed; she leapt down upon me and punched my face. From there in silence out of doors I came in this guise; by your leaves I say it; may the old fellow drink of the same cup that I have been drinking of.
+933b	CLEOSTRATA	Most excellent. But where’s your cloak?
+934b	OLYMPIO	I left it here in-doors.
+935	CLEOSTRATA	Well now; hasn’t a very nice trick been played you?
+935b	OLYMPIO	Yes, and deservedly. Hush! the door makes a noise. What, is she following me, I wonder? (They go to a distance.)
+937	STALINO	I’m branded with the greatest disgrace, nor what, under my circumstances to do, do I know. Nor yet how to look my wife in the face; so utterly undone am I! All my misdeeds are discovered.
+940	STALINO	In every way, to my confusion, I am ruined! So clearly am I hooked fast by the jaws! nor know I in what way to clear myself before my wife; wretch that I am, to have been stripped of my cloak! These clandestine nuptials are all discovered.
+945	STALINO	I judge it best for me She taught my wife the way But who is there, what person would be ready to undertake this office
+950	STALINO	for me? What now to do I know not, except to imitate worthless slaves, and fly from the house; for there’s no safety for my shoulder-blades if I return home. I may tell lies there; i’ faith, I shall get a basting, though much against my will, although I have earned my punishment.
+955	STALINO	I’ll at once betake myself in this direction in flight.
+955b	OLYMPIO	Hallo there! Stop, this instant, you amorous one!
+956_962	STALINO	I’m utterly undone! I’m being called back. I’ll be off, as though I didn’t hear.
+963	CHALINUS	Where are you, you who imitate the morals of the Massilians? Now, if you wish to be taking liberties with me, is a good opportunity
+965	CHALINUS	[ at your risk. By my troth, you are undone. Come, only step this way. Now I fancy that when a witness out of I’ll find thus out of the street I order a murmur I
+970	STALINO	Now am I in extreme danger, between the stone and the sacrifice, nor know I which way to fly The wolf-dogs it was
+972	CHALINUS	I’ faith, I do think old there now like new.]
+973	STALINO	I’ll go this way. I trust that the omen of a bitch’s barking will prove the better.
+974b	CLEOSTRATA	What are you doing, my husband, my good man? Whence come you in this guise?
+975	CLEOSTRATA	What have you done with your walking-stick, or how disposed of the cloak you had?
+976	TWO MAID-SERVANTS	While he was playing his loving pranks with Casina, he lost it, I fancy.
+977	STALINO	Utterly undone!
+977b	CHALINUS	Shall we go to bed again? I am Casina.
+977c	STALINO	Away with you to utter perdition!
+978	CHALINUS	Don’t you love me?
+978b	CLEOSTRATA	Nay, but answer me; what has become of your cloak?
+979	STALINO	[Upon my faith, wife, the Bacchantes!
+979b	STALINO	Bacchantes!
+979c	STALINO	Bacchantes!
+979d	TWO MAID-SERVANTS	He’s making pretence on purpose
+980	TWO MAID-SERVANTS	for, upon my word, no Bacchantes are exhibiting at the present time.
+980b	STALINO	I forgot that. But still, the Bacchantes!—
+981b	CLEOSTRATA	How, the Bacchantes?
+981c	CLEOSTRATA	Why, that cannot be.
+982	TWO MAID-SERVANTS	By my troth, you are in a fright.
+982b	STALINO	What I?
+982c	CLEOSTRATA	I’ faith, do tell no lies, for it’s quite clear. ]
+991	OLYMPIO	[ who even made a notorius man of me with his flagrant acts.]
+992	STALINO	Won’t you hold your tongue?
+992b	OLYMPIO	I’ troth, I certainly shall not hold my tongue; for with the greatest earnestness you begged me to ask for Casina as my wife.
+994_995b	STALINO	That I did
+994_995	STALINO	on account of my love for you.
+994c	CLEOSTRATA	I’ faith, of her rather. (Turning to CHALINUS.)
+996	CLEOSTRATA	He’d have been making an attack upon you, in fact.
+996b	STALINO	I been doing these things that you mention?
+997	CLEOSTRATA	And do you ask me that?
+997b	STALINO	If indeed I have done so, I’ve been doing wrong.
+998	CLEOSTRATA	Just come back in-doors here; I’ll remind you, if you have forgotten anything.
+999	STALINO	Troth, I think, I’ll believe you in preference as to what you say.
+1000	STALINO	But, wife, do grant pardon to your husband for this; Myrrhina, do entreat Cleostrata! If ever, from this time forward, I love Casina, or even think of it, should I love her, I say, should I ever hereafter, in fact, be guilty of such a thing, there’s no reason, wife, why you shouldn’t lash me with twigs as I hang up by the arms.
+1004	MYRRHINA	On my word, I do think that forgiveness may be granted for this.
+1004b	CLEOSTRATA	I’ll do as you request me.
+1005	CLEOSTRATA	On this account with the less difficulty do I now grant you this pardon, that, from being a long one, we mayn’t be making this Play still longer.
+1007	STALINO	You are not angry?
+1007b	CLEOSTRATA	I am not angry.
+1007c	STALINO	Am I to trust your word?
+1007d	CLEOSTRATA	You may my word.
+1008	STALINO	No person ever did have a more amiable wife than I’ve got.
+1009	CHALINUS	Keep to her, then.
+1009a	CLEOSTRATA	Come you, give him back his walking-stick and cloak.
+1009b	CHALINUS	Take them, if you wish.
+1010	CHALINUS	Upon my faith, a great injustice has really been most egregiously done me; I’ve been married to two husbands; neither has behaved to me as to a new-made bride.
+1012	The PLAYERS.	Spectators, what’s to be done within, we’ll tell you here. This Casina will be discovered to be the daughter of this person next door, and she’ll be married to Euthynicus, our master’s son.
+1015	The PLAYERS.	Now it’s only fair that with your deserving hands you should give us deserved applause. He who does so, may he always keep his mistress without the knowledge of his wife. But he who doesn’t with his hands clap as loud as he can, in place of a mistress, may a he-goat, soused in bilge-water, be palmed off upon him.

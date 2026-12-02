@@ -1,0 +1,312 @@
+# sourcePRcandidates.txt
+# Editions whose canonical Perseus TEI-XML shows deficiencies that should
+# be corrected in the upstream PerseusDL canonical-greekLit / canonical-latinLit
+# repos. Maintained by tools/validate.py --save-source-prs (entries are
+# merged across runs, keyed by edition URN; remove an entry once fixed)
+# and re-verified/pruned by tools/validate.py --prune-source-prs.
+urn:cts:greekLit:tlg0003.tlg001.1st1K-eng1 (data/tlg0003/tlg001/tlg0003.tlg001.1st1K-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|chapter|section walked=book+chapter|chapter+paragraph|section); normalize one or the other
+urn:cts:greekLit:tlg0003.tlg001.1st1K-ger4 (data/tlg0003/tlg001/tlg0003.tlg001.1st1K-ger4.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|chapter walked=book|chapter|section); normalize one or the other
+urn:cts:greekLit:tlg0007.tlg034.perseus-grc2 (data/tlg0007/tlg034/tlg0007.tlg034.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=chapter|section+chapter); normalize one or the other
+urn:cts:greekLit:tlg0012.tlg003.perseus-eng1 (data/tlg0012/tlg003/tlg0012.tlg003.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=epigram|line walked=line); normalize one or the other
+urn:cts:greekLit:tlg0012.tlg003.perseus-grc1 (data/tlg0012/tlg003/tlg0012.tlg003.perseus-grc1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=epigram|line walked=line); normalize one or the other
+urn:cts:greekLit:tlg0014.tlg062.perseus-eng2 (data/tlg0014/tlg062/tlg0014.tlg062.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=exordium|section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0014.tlg062.perseus-grc2 (data/tlg0014/tlg062/tlg0014.tlg062.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=exordium|section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0020.tlg001.perseus-eng2 (data/tlg0020/tlg001/tlg0020.tlg001.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=card walked=line); normalize one or the other
+urn:cts:greekLit:tlg0028.tlg002.perseus-eng2 (data/tlg0028/tlg002/tlg0028.tlg002.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=tetralogy|section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0028.tlg002.perseus-grc2 (data/tlg0028/tlg002/tlg0028.tlg002.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=tetralogy|section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0028.tlg003.perseus-eng2 (data/tlg0028/tlg003/tlg0028.tlg003.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=tetralogy|section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0028.tlg003.perseus-grc2 (data/tlg0028/tlg003/tlg0028.tlg003.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=tetralogy|section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0028.tlg004.perseus-eng2 (data/tlg0028/tlg004/tlg0028.tlg004.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=tetralogy|section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0028.tlg004.perseus-grc2 (data/tlg0028/tlg004/tlg0028.tlg004.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=tetralogy|section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0035.tlg005.perseus-grc2 (data/tlg0035/tlg005/tlg0035.tlg005.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=tetralogy|section walked=poem|line); normalize one or the other
+urn:cts:greekLit:tlg0036.tlg003.perseus-grc2 (data/tlg0036/tlg003/tlg0036.tlg003.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=tetralogy|section walked=poem|line); normalize one or the other
+urn:cts:greekLit:tlg0057.tlg010.perseus-eng2 (data/tlg0057/tlg010/tlg0057.tlg010.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|chapter walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0057.tlg010.perseus-grc2 (data/tlg0057/tlg010/tlg0057.tlg010.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|chapter walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0062.tlg068.perseus-eng4 (data/tlg0062/tlg068/tlg0062.tlg068.perseus-eng4.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section walked=book|section|section+paragraph|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0081.tlg004.perseus-grc2 (data/tlg0081/tlg004/tlg0081.tlg004.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section walked=chapter); normalize one or the other
+urn:cts:greekLit:tlg0081.tlg008.perseus-grc2 (data/tlg0081/tlg008/tlg0081.tlg008.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0081.tlg009.perseus-grc2 (data/tlg0081/tlg009/tlg0081.tlg009.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section walked=chapter|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0085.tlg001.perseus-eng2 (data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=l walked=line); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg003.perseus-grc2 (data/tlg0086/tlg003/tlg0086.tlg003.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section|subsection walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg009.perseus-eng2 (data/tlg0086/tlg009/tlg0086.tlg009.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section|subsection walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg010.perseus-eng2 (data/tlg0086/tlg010/tlg0086.tlg010.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section|subsection walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg025.perseus-eng2 (data/tlg0086/tlg025/tlg0086.tlg025.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section|subsection walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg029.perseus-eng2 (data/tlg0086/tlg029/tlg0086.tlg029.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section|subsection walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg029.perseus-grc2 (data/tlg0086/tlg029/tlg0086.tlg029.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section|subsection walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg034.digicorpus-grc2 (data/tlg0086/tlg034/tlg0086.tlg034.digicorpus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|subchapter walked=chapter|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg034.perseus-eng2 (data/tlg0086/tlg034/tlg0086.tlg034.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|subchapter walked=chapter|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg034.perseus-grc2 (data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|subchapter walked=chapter|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg035.perseus-eng2 (data/tlg0086/tlg035/tlg0086.tlg035.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|bekker_page walked=book|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0086.tlg035.perseus-grc2 (data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|bekker_page walked=book|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0284.tlg056.perseus-grc2 (data/tlg0284/tlg056/tlg0284.tlg056.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|chapter|section|subsection walked=book|chapter|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0533.tlg003.perseus-grc2 (data/tlg0533/tlg003/tlg0533.tlg003.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=epigram|line walked=line); normalize one or the other
+urn:cts:greekLit:tlg0533.tlg004.perseus-grc2 (data/tlg0533/tlg004/tlg0533.tlg004.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=epigram|line walked=line); normalize one or the other
+urn:cts:greekLit:tlg0551.tlg002.perseus-eng2 (data/tlg0551/tlg002/tlg0551.tlg002.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=fragment walked=fragment|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0551.tlg002.perseus-grc2 (data/tlg0551/tlg002/tlg0551.tlg002.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=fragment walked=fragment|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0551.tlg012.perseus-eng2 (data/tlg0551/tlg012/tlg0551.tlg012.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=section); normalize one or the other
+urn:cts:greekLit:tlg0551.tlg013.perseus-eng2 (data/tlg0551/tlg013/tlg0551.tlg013.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=chapter|card|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0551.tlg017.perseus-grc2 (data/tlg0551/tlg017/tlg0551.tlg017.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section|section walked=book|chapter|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0612.tlg001.perseus-grc2 (data/tlg0612/tlg001/tlg0612.tlg001.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=speech|section walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0627.tlg006.perseus-eng3 (data/tlg0627/tlg006/tlg0627.tlg006.perseus-eng3.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section|subsection walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0627.tlg006.perseus-eng4 (data/tlg0627/tlg006/tlg0627.tlg006.perseus-eng4.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section|subsection walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0627.tlg006.perseus-grc2 (data/tlg0627/tlg006/tlg0627.tlg006.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section|subsection walked=book|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0627.tlg012.perseus-eng2 (data/tlg0627/tlg012/tlg0627.tlg012.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section|aphorism walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0627.tlg012.perseus-grc2 (data/tlg0627/tlg012/tlg0627.tlg012.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section|aphorism walked=section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0627.tlg013.perseus-eng4 (data/tlg0627/tlg013/tlg0627.tlg013.perseus-eng4.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:greekLit:tlg0627.tlg013.perseus-eng5 (data/tlg0627/tlg013/tlg0627.tlg013.perseus-eng5.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:greekLit:tlg0627.tlg013.perseus-grc2 (data/tlg0627/tlg013/tlg0627.tlg013.perseus-grc2.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:greekLit:tlg0638.tlg004.perseus-grc2 (data/tlg0638/tlg004/tlg0638.tlg004.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section  walked=page|paragraph); normalize one or the other
+urn:cts:greekLit:tlg0638.tlg005.perseus-grc2 (data/greekLit/tlg0638/tlg005/tlg0638.tlg005.perseus-grc2.xml)
+  issue: subtype value leaked into n (n='work' on textpart divs); citation scheme is malformed
+urn:cts:greekLit:tlg0646.tlg004.perseus-eng1 (data/tlg0646/tlg004/tlg0646.tlg004.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|chapter walked=chapter|section); normalize one or the other
+urn:cts:greekLit:tlg1216.tlg001.perseus-eng1 (data/tlg1216/tlg001/tlg1216.tlg001.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=epistle|chapter walked=chapter|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg1216.tlg001.perseus-grc2 (data/tlg1216/tlg001/tlg1216.tlg001.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=epistle|chapter walked=chapter|section); normalize one or the other
+urn:cts:greekLit:tlg1311.tlg001.perseus-eng1 (data/tlg1311/tlg001/tlg1311.tlg001.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=epistle|chapter walked=chapter|section); normalize one or the other
+urn:cts:greekLit:tlg1389.tlg001.perseus-grc2 (data/tlg1389/tlg001/tlg1389.tlg001.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=letter|entry walked=letter|paragraph); normalize one or the other
+urn:cts:greekLit:tlg1443.tlg001.perseus-eng1 (data/tlg1443/tlg001/tlg1443.tlg001.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=epistle|chapter|section walked=chapter|section|paragraph); normalize one or the other
+urn:cts:greekLit:tlg1484.tlg001.perseus-eng1 (data/tlg1484/tlg001/tlg1484.tlg001.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|chapter walked=chapter|section); normalize one or the other
+urn:cts:greekLit:tlg1622.tlg001.perseus-eng1 (data/tlg1622/tlg001/tlg1622.tlg001.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=epistle|chapter walked=chapter|section); normalize one or the other
+urn:cts:greekLit:tlg1799.tlg001.perseus-eng2 (data/tlg1799/tlg001/tlg1799.tlg001.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|type|number walked=book|paragraph); normalize one or the other
+urn:cts:greekLit:tlg1799.tlg001.perseus-grc2 (data/tlg1799/tlg001/tlg1799.tlg001.perseus-grc2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|type|number walked=book|paragraph); normalize one or the other
+urn:cts:greekLit:tlg4036.tlg023.cypria-grc1 (data/tlg4036/tlg023/tlg4036.tlg023.cypria-grc1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book walked=work|section); normalize one or the other
+urn:cts:greekLit:tlg7000.tlg001.perseus-grc10 (data/tlg7000/tlg001/tlg7000.tlg001.perseus-grc10.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|epigram walked=book|line); normalize one or the other
+urn:cts:greekLit:tlg7000.tlg001.perseus-grc6 (data/tlg7000/tlg001/tlg7000.tlg001.perseus-grc6.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|epigram walked=book|chapter|line); normalize one or the other
+urn:cts:greekLit:tlg7000.tlg001.perseus-grc7 (data/tlg7000/tlg001/tlg7000.tlg001.perseus-grc7.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|epigram walked=book|line); normalize one or the other
+urn:cts:greekLit:tlg7000.tlg001.perseus-grc8 (data/tlg7000/tlg001/tlg7000.tlg001.perseus-grc8.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|epigram walked=book|line+paragraph); normalize one or the other
+urn:cts:greekLit:tlg7000.tlg001.perseus-grc9 (data/tlg7000/tlg001/tlg7000.tlg001.perseus-grc9.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|epigram walked=book|line); normalize one or the other
+urn:cts:latinLit:phi0119.phi001.perseus-eng2 (data/phi0119/phi001/phi0119.phi001.perseus-eng2.xml)
+  issue: non-numeric n values on cited elements e.g. ['cast', 'subject', 'argument', '1034_sp1', '1034_sp2']
+urn:cts:latinLit:phi0119.phi007.perseus-eng2 (data/phi0119/phi007/phi0119.phi007.perseus-eng2.xml)
+  issue: non-numeric n values on cited elements e.g. ['cast', 'scene', 'subject', 'argument']
+urn:cts:latinLit:phi0134.phi001.perseus-lat2 (data/phi0134/phi001/phi0134.phi001.perseus-lat2.xml)
+  issue: non-numeric n values on cited elements e.g. ['cast', 'subject_1', 'subject_2', 'production']
+urn:cts:latinLit:phi0472.phi001.perseus-eng3 (data/phi0472/phi001/phi0472.phi001.perseus-eng3.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=poem|line+lg+ababc+section|line); normalize one or the other
+urn:cts:latinLit:phi0472.phi001.perseus-eng4 (data/phi0472/phi001/phi0472.phi001.perseus-eng4.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=poem+line|line); normalize one or the other
+urn:cts:latinLit:phi0474.phi005.perseus-eng2 (data/phi0474/phi005/phi0474.phi005.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=actio|book|section walked=book|section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi005.perseus-lat2 (data/phi0474/phi005/phi0474.phi005.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=actio|book|section walked=book|section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi006.perseus-lat2 (data/phi0474/phi006/phi0474.phi006.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter walked=section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi011.perseus-eng2 (data/phi0474/phi011/phi0474.phi011.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=speech|section walked=section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi011.perseus-lat2 (data/phi0474/phi011/phi0474.phi011.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi013.perseus-eng2 (data/phi0474/phi013/phi0474.phi013.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=speech|section walked=section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi013.perseus-lat2 (data/phi0474/phi013/phi0474.phi013.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi035.perseus-eng1 (data/phi0474/phi035/phi0474.phi035.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=speech|chapter walked=chapter|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi035.perseus-lat2 (data/phi0474/phi035/phi0474.phi035.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=speech|section walked=section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi036.perseus-lat2 (data/phi0474/phi036/phi0474.phi036.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=book|section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi037.perseus-lat2 (data/phi0474/phi037/phi0474.phi037.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=book|section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi049.perseus-lat2 (data/phi0474/phi049/phi0474.phi049.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=book|section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi051.perseus-eng1 (data/phi0474/phi051/phi0474.phi051.perseus-eng1.xml)
+  issue: body encodes zero textpart divs; bare p/l elements carry no n values despite
+urn:cts:latinLit:phi0474.phi053.perseus-eng1 (data/phi0474/phi053/phi0474.phi053.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=book|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi055.perseus-eng1 (data/phi0474/phi055/phi0474.phi055.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=chapter|section walked=book|paragraph); normalize one or the other
+urn:cts:latinLit:phi0474.phi056.perseus-eng1 (data/phi0474/phi056/phi0474.phi056.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:phi0474.phi057.perseus-eng1 (data/phi0474/phi057/phi0474.phi057.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:phi0474.phi058.perseus-eng1 (data/phi0474/phi058/phi0474.phi058.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:phi0474.phi059.perseus-eng1 (data/phi0474/phi059/phi0474.phi059.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:phi0478.phi003.perseus-eng1 (data/phi0478/phi003/phi0478.phi003.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:phi0478.phi003.perseus-lat2 (data/phi0478/phi003/phi0478.phi003.perseus-lat2.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:phi0550.phi001.perseus-eng1 (data/phi0550/phi001/phi0550.phi001.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|line walked=book|card|paragraph); normalize one or the other
+urn:cts:latinLit:phi0690.phi002.perseus-eng2 (data/phi0690/phi002/phi0690.phi002.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|line walked=book|card|line); normalize one or the other
+urn:cts:latinLit:phi0690.phi002.perseus-lat2 (data/phi0690/phi002/phi0690.phi002.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=book|line); normalize one or the other
+urn:cts:latinLit:phi0690.phi003.perseus-eng2 (data/phi0690/phi003/phi0690.phi003.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|line walked=book|card|line); normalize one or the other
+urn:cts:latinLit:phi0845.phi002.perseus-eng1 (data/phi0845/phi002/phi0845.phi002.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=book|chapter|section|paragraph); normalize one or the other
+urn:cts:latinLit:phi0959.phi004.perseus-eng2 (data/phi0959/phi004/phi0959.phi004.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|line walked=book|card|line); normalize one or the other
+urn:cts:latinLit:phi0959.phi006.perseus-eng3 (data/phi0959/phi006/phi0959.phi006.perseus-eng3.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|line walked=book|card|line); normalize one or the other
+urn:cts:latinLit:phi0959.phi006.perseus-eng4 (data/phi0959/phi006/phi0959.phi006.perseus-eng4.xml)
+  issue: inconsistent hierarchy tagging - mixed unit names at same depth (complex layer_names; see index/complex_layering.jsonl); text correct, internal citation scheme inconsistent
+urn:cts:latinLit:phi0969.phi001.perseus-lat2 (data/phi0969/phi001/phi0969.phi001.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=line); normalize one or the other
+urn:cts:latinLit:phi0972.phi001.perseus-eng1 (data/phi0972/phi001/phi0972.phi001.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:phi0972.phi001.perseus-lat1 (data/phi0972/phi001/phi0972.phi001.perseus-lat1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:phi0975.phi001.perseus-eng1 (data/phi0975/phi001/phi0975.phi001.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|poem|line walked=book|poem|line+section|line); normalize one or the other
+urn:cts:latinLit:phi1002.phi001.perseus-eng2 (data/phi1002/phi001/phi1002.phi001.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|chapter|section walked=book|chapter+section|section|paragraph); normalize one or the other
+urn:cts:latinLit:phi1014.phi002.perseus-lat1 (data/phi1014/phi002/phi1014.phi002.perseus-lat1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|chapter walked=book|chapter+section|section+paragraph); normalize one or the other
+urn:cts:latinLit:phi1017.phi011.perseus-eng2 (data/phi1017/phi011/phi1017.phi011.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section walked=card|paragraph); normalize one or the other
+urn:cts:latinLit:phi1056.phi001.perseus-eng2 (data/phi1056/phi001/phi1056.phi001.perseus-eng2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|book|section walked=book|chapter|section|paragraph); normalize one or the other
+urn:cts:latinLit:phi1212.phi002.perseus-eng1 (data/phi1212/phi002/phi1212.phi002.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=book|paragraph); normalize one or the other
+urn:cts:latinLit:phi1221.phi007.perseus-lat1 (data/phi1221/phi007/phi1221.phi007.perseus-lat1.xml)
+  issue: work directory ships __cts__.xml metadata but no TEI XML files (text missing upstream); yields an empty TSV
+urn:cts:latinLit:phi1242.phi001.perseus-lat1 (data/phi1242/phi001/phi1242.phi001.perseus-lat1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|topic|chapter|section walked=book|chapter|section|paragraph); normalize one or the other
+urn:cts:latinLit:phi1345.phi001.perseus-lat2 (data/phi1345/phi001/phi1345.phi001.perseus-lat2.xml)
+  issue: duplicate n values at the same citation level e.g. ['11.453', '11.454', '11.455', '11.456', '11.457']
+urn:cts:latinLit:phi2003.phi001.perseus-lat1 (data/phi2003/phi001/phi2003.phi001.perseus-lat1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=book|chapter); normalize one or the other
+urn:cts:latinLit:stoa0023.stoa001.perseus-eng3 (data/stoa0023/stoa001/stoa0023.stoa001.perseus-eng3.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=book+section|chapter+paragraph|paragraph); normalize one or the other
+urn:cts:latinLit:stoa0040.stoa011.perseus-eng1 (data/stoa0040/stoa011/stoa0040.stoa011.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=section|section|paragraph); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa001.perseus-lat2 (data/stoa0045/stoa001/stoa0045.stoa001.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=section|paragraph+line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa002.perseus-lat2 (data/stoa0045/stoa002/stoa0045.stoa002.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=book+poem|poem+section|line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa004.perseus-lat2 (data/stoa0045/stoa004/stoa0045.stoa004.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=section|line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa005.perseus-lat2 (data/stoa0045/stoa005/stoa0045.stoa005.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=line walked=section|paragraph+line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa006.perseus-lat2 (data/stoa0045/stoa006/stoa0045.stoa006.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=line walked=section|paragraph+line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa009.perseus-lat2 (data/stoa0045/stoa009/stoa0045.stoa009.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=line walked=poem|paragraph+line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa010.perseus-eng1 (data/stoa0045/stoa010/stoa0045.stoa010.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=letter); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa011.perseus-eng1 (data/stoa0045/stoa011/stoa0045.stoa011.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=letter); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa011.perseus-lat2 (data/stoa0045/stoa011/stoa0045.stoa011.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=letter|line walked=letter|paragraph+line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa012.perseus-lat2 (data/stoa0045/stoa012/stoa0045.stoa012.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=poem|paragraph+line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa014.perseus-eng1 (data/stoa0045/stoa014/stoa0045.stoa014.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=poem); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa015.perseus-lat2 (data/stoa0045/stoa015/stoa0045.stoa015.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=paragraph+section|line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa016.perseus-lat2 (data/stoa0045/stoa016/stoa0045.stoa016.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=section|paragraph+line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa019.perseus-lat2 (data/stoa0045/stoa019/stoa0045.stoa019.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=section|line+paragraph); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa022.perseus-lat2 (data/stoa0045/stoa022/stoa0045.stoa022.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=section|paragraph+line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa025.perseus-lat2 (data/stoa0045/stoa025/stoa0045.stoa025.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|line walked=section|line+paragraph); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa026.perseus-lat2 (data/stoa0045/stoa026/stoa0045.stoa026.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|line walked=poem|line); normalize one or the other
+urn:cts:latinLit:stoa0045.stoa028.perseus-lat2 (data/stoa0045/stoa028/stoa0045.stoa028.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=section|paragraph+line); normalize one or the other
+urn:cts:latinLit:stoa0054.stoa006.perseus-eng1 (data/stoa0054/stoa006/stoa0054.stoa006.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=book|chapter+paragraph|paragraph); normalize one or the other
+urn:cts:latinLit:stoa0058.stoa001.perseus-eng1 (data/stoa0058/stoa001/stoa0058.stoa001.perseus-eng1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=book|chapter|paragraph); normalize one or the other
+urn:cts:latinLit:stoa0058.stoa001.perseus-lat2 (data/stoa0058/stoa001/stoa0058.stoa001.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|section walked=book|section|line+paragraph); normalize one or the other
+urn:cts:latinLit:stoa0058.stoa003.perseus-eng1 (data/stoa0058/stoa003/stoa0058.stoa003.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:stoa0058.stoa006.perseus-eng1 (data/stoa0058/stoa006/stoa0058.stoa006.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:stoa0058.stoa023.perseus-eng1 (data/stoa0058/stoa023/stoa0058.stoa023.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:stoa0058.stoa025.perseus-eng1 (data/stoa0058/stoa025/stoa0058.stoa025.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:stoa0058.stoa028.perseus-eng1 (data/stoa0058/stoa028/stoa0058.stoa028.perseus-eng1.xml)
+  issue: legacy encoding without CTS-compliant citation structure (pre-CTS div1-style or fragment-only content); yields an empty TSV
+urn:cts:latinLit:stoa0079.stoa001.perseus-lat1 (data/stoa0079/stoa001/stoa0079.stoa001.perseus-lat1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=text|book|chapter|section walked=chapter); normalize one or the other
+urn:cts:latinLit:stoa0089.stoa001.perseus-lat2 (data/stoa0089/stoa001/stoa0089.stoa001.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|line walked=poem|line+section+poem|line); normalize one or the other
+urn:cts:latinLit:stoa0089.stoa004.perseus-lat2 (data/stoa0089/stoa004/stoa0089.stoa004.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|line walked=book|line+poem|line); normalize one or the other
+urn:cts:latinLit:stoa0089.stoa008.perseus-lat2 (data/stoa0089/stoa008/stoa0089.stoa008.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|line walked=book|line+poem|line); normalize one or the other
+urn:cts:latinLit:stoa0238.stoa002.perseus-lat2 (data/stoa0238/stoa002/stoa0238.stoa002.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section|line walked=line+section|line); normalize one or the other
+urn:cts:latinLit:stoa0238.stoa006.perseus-lat2 (data/stoa0238/stoa006/stoa0238.stoa006.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=section|line walked=line+section|line); normalize one or the other
+urn:cts:latinLit:stoa0261.stoa001.perseus-lat1 (data/stoa0261/stoa001/stoa0261.stoa001.perseus-lat1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=poem|section walked=poem|line+section|line); normalize one or the other
+urn:cts:latinLit:stoa0261.stoa002.perseus-lat1 (data/stoa0261/stoa002/stoa0261.stoa002.perseus-lat1.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|poem|section walked=book|poem+letter|section|paragraph); normalize one or the other
+urn:cts:latinLit:stoa0261.stoa002.perseus-lat2 (data/stoa0261/stoa002/stoa0261.stoa002.perseus-lat2.xml)
+  issue: refsDecl declares a different citation scheme than the encoded div hierarchy (declared=book|letter|section walked=book|letter|paragraph); normalize one or the other

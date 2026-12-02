@@ -1,0 +1,29 @@
+{
+  "strip_elements": [
+    "note"
+  ],
+  "citation_subtypes": [
+    "book",
+    "poem",
+    "card",
+    "chapter",
+    "section",
+    "part",
+    "fragment",
+    "page",
+    "jebb_page",
+    "work",
+    "letter",
+    "paragraph",
+    "sentence",
+    "verse"
+  ],
+  "hidden_styles": [
+    "hidden"
+  ],
+  "entity_overrides": {},
+  "strip_escaped_tags": [
+    "hi",
+    "ab"
+  ]
+}

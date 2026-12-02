@@ -1,0 +1,996 @@
+ref	speaker	text
+1	Palinvrvs	Quo ted hoc noctis dicam proficisci foras
+2	Palinvrvs	Cum istoc ornatu cumque hac pompa, Phaedrome?
+3	Phaedromvs	Quo Venus Cupidoque imperat, suadet Amor:
+4	Phaedromvs	si media nox est sive est prima vespera,
+5	Phaedromvs	si status condictus cum hoste intercedit dies,
+6	Phaedromvs	tamen est eundum quo imperant ingratiis.
+7	Palinvrvs	At tandem, tandem—
+7b	Phaedromvs	Tandem es odiosus mihi.
+8	Palinvrvs	Istuc quidem nec bellum est nec memorabile:
+9	Palinvrvs	tute tibi puer es, lautus luces cereum.
+10	Phaedromvs	Egon apicularum congestum opera non feram,
+11	Phaedromvs	ex dulci oriundum melculo dulci meo?
+12	Palinvrvs	Nam quo te dicam ego ire?
+12b	Phaedromvs	Si tu me roges,
+13	Phaedromvs	dicam ut scias.
+13b	Palinvrvs	Si rogitem, quid respondeas?
+14	Phaedromvs	Hoc Aesculapi fanum est.
+14b	Palinvrvs	Plus iam anno scio.
+15	Phaedromvs	Huic proxumum illud ostiumst oculissimum.
+16	Phaedromvs	salve, valuistin?
+16b	Palinvrvs	Ostium occlusissimum,
+17	Palinvrvs	caruitne febris te herí vel nudiustertius
+18	Palinvrvs	et heri cenavistine?
+18b	Phaedromvs	Deridesne me?
+19	Palinvrvs	Quid tu ergo, insane, rogitas valeatne ostium?
+20	Phaedromvs	Bellissimum hercle vidi et taciturnissimum,
+21	Phaedromvs	numquam ullum verbum muttit: cum aperitur tacet,
+22	Phaedromvs	cum ílla noctu clanculum ad me exit, tacet.
+23	Palinvrvs	Numquid tu quod te aut genere indignum sit tuo
+24	Palinvrvs	facis aut inceptas facinus facere, Phaedrome?
+25	Palinvrvs	num tu pudicae cuipiam insidias locas
+26	Palinvrvs	aut quam pudicam ésse oportet?
+26b	Phaedromvs	Nemini,
+27	Phaedromvs	nec me ille sirit Iuppiter.
+27b	Palinvrvs	Ego item volo.
+28	Palinvrvs	ita tuom conferto amare semper, si sapis,
+29	Palinvrvs	ne id quod ames populus si sciat, tibi sit probro.
+30	Palinvrvs	semper curato ne sis intestabilis.
+32	Phaedromvs	Quid istúc est verbi?
+32b	Palinvrvs	Caute ut incedas via:
+31	Palinvrvs	quod amas amato testibus praesentibus.
+33	Phaedromvs	Quin leno hic habitat.
+33b	Palinvrvs	Nemo hinc prohibet nec vetat,
+34	Palinvrvs	quin quod palam est venale, si argentum est, emas.
+35	Palinvrvs	nemo ire quemquam publica prohibet via;
+36	Palinvrvs	dum ne per fundum saeptum facias semitam,
+37	Palinvrvs	dum ted abstineas nupta, vidua, virgine,
+38	Palinvrvs	iuventúte et pueris liberis, ama quid lubet.
+39	Phaedromvs	Lenonis hae sunt aedes.
+39b	Palinvrvs	Male istis evenat.
+40	Phaedromvs	Qui?
+40b	Palinvrvs	Quia scelestam servitutem serviunt.
+41	Phaedromvs	Obloquere.
+41b	Palinvrvs	Fiat maxume.
+41c	Phaedromvs	Etiam taces?
+42	Palinvrvs	Nempe obloqui me iusseras.
+42b	Phaedromvs	At nunc veto.
+43	Phaedromvs	sed ita uti occepi dicere: ei ancillula est.
+44	Palinvrvs	Nempe huic lenoni qui hic habitat?
+44b	Phaedromvs	Recte tenes.
+45	Palinvrvs	Minus fórmidabo, ne excidat.
+45b	Phaedromvs	Odiosus es.
+46	Phaedromvs	eam vólt meretricem facere. éa me deperit,
+47	Phaedromvs	ego autem cum illa facere nolo mutuom.
+48	Palinvrvs	Quid ita?
+48b	Phaedromvs	Quia proprium facio: amo pariter simul.
+49	Palinvrvs	Malus clándestinus est amor, damnumst merum.
+50	Phaedromvs	Est hercle ita ut tu dicis.
+50b	Palinvrvs	Iamne ea fert iugum?
+51	Phaedromvs	Tam a me pudica est quasi soror mea sit, nisi
+52	Phaedromvs	si est osculando quippiam impudicior.
+53	Palinvrvs	Semper tu scito, flamma fumo est proxima;
+54	Palinvrvs	fumo comburi nil potest, flamma potest.
+55	Palinvrvs	qui é nuce nuculeum esse volt, frangit nucem:
+56	Palinvrvs	qui volt cubare, pandit saltum saviis.
+57	Phaedromvs	At illa ést pudica neque dum cubitat cum viris.
+58	Palinvrvs	Credam, pudor si cuiquam lenoni siet.
+59	Phaedromvs	Immo ut illam censes? ut quaeque illi occasiost,
+60	Phaedromvs	subripere se ad me; ubi savium oppegit, fugit.
+61	Phaedromvs	id eo fit, quia hic leno, hic qui aegrotus incubat
+62	Phaedromvs	in Aesculapi fano, is me excruciat.
+62b	Palinvrvs	Quid est?
+63	Phaedromvs	Alias me poscit pro illa triginta minas,
+64	Phaedromvs	alias talentum magnum; neque quicquam queo
+65	Phaedromvs	aequi bonique ab eo impetrare.
+65b	Palinvrvs	Iniuriu's iniurius es ,
+66	Palinvrvs	qui quod lenoni nulli est id ab eo petas.
+67	Phaedromvs	Nunc hinc parasitum in Cariam misi meum
+68	Phaedromvs	petitum argentum a meo sodali mutuom.
+69	Phaedromvs	quod si non affert, quo me vortam nescio.
+70	Palinvrvs	Si deos salutas, dextrovorsum censeo.
+71	Phaedromvs	Nunc ara Veneris haec est ante horunc fores;
+72	Phaedromvs	me inferre Veneri vovi ieientaculum.
+73	Palinvrvs	Quid? tu te pones Veneri ieientaculo?
+74	Phaedromvs	Me, te atque hosce omnis.
+74b	Palinvrvs	Tum tu Venerem vomere vis.
+75	Phaedromvs	Cedo, puere, sinum.
+75b	Palinvrvs	Quid facturu's facturus es ?
+75c	Phaedromvs	Iam scies.
+76	Phaedromvs	anus hic solet cubitare custos ianitrix,
+77	Phaedromvs	nomen Leaenae est, multibiba atque merobiba.
+78	Palinvrvs	Quasi tu lagoenam dicas, ubi vinum Chium
+79	Palinvrvs	solet ésse.
+79b	Phaedromvs	Quid opust verbis? vinosissima est;
+80	Phaedromvs	eaque extemplo ubi ego vino has conspersi fores,
+81	Phaedromvs	de odore adesse me scit, aperit ilico.
+82	Palinvrvs	Eine hic cum vino sinus fertur?
+82b	Phaedromvs	Nisi nevis.
+83	Palinvrvs	Nolo hercle, nam istunc qui fert afflictum velim;
+84	Palinvrvs	ego nobis afferri cénsui.
+84b	Phaedromvs	Quin tu taces?
+85	Phaedromvs	si quid super illi fuerit, id nobis sat est.
+86	Palinvrvs	Quisnam istic fluviust, quem non recipiat mare?
+87	Phaedromvs	Sequere hac, Palinure, me ad fores, fi mi obsequens.
+88	Palinvrvs	Ita faciam.
+88b	Phaedromvs	Agite bibite, festivae fores;
+89	Phaedromvs	potate, fite mihi volentes propitiae.
+90	Palinvrvs	Voltisne olivas aut pulpamentum aut capparim?
+91	Phaedromvs	Exsuscitate vostram huc custodem mihi.
+92	Palinvrvs	Profundis vinum: quae te res agitant?
+92b	Phaedromvs	Sine.
+93	Phaedromvs	viden út aperiuntur aedes festivissumae?
+94	Phaedromvs	num muttit cardo? est lepidus.
+94b	Palinvrvs	Quin das savium?
+95	Phaedromvs	Tace, occultemus lumen et vocem.
+95b	Palinvrvs	Licet.
+96	Leaena	Flós veteris vini meis náribus obiectust,
+97	Leaena	éius amor cupidam me huc prólicit per tenebras.
+98	Leaena	ubi ubi ést, prope me est. euáx, habeo.
+99	Leaena	salve, ánime mi, Líberi lepos.
+100	Leaena	ut véteris vetus tui cúpida sum.
+101	Leaena	nam ómnium unguéntum odor praé tuo naútea est,
+102	Leaena	tú mihi stácta, tu cínnamum, tú rosa,
+103	Leaena	tú crocinum et casia es, tu télinum,
+104	Leaena	nam ubi tú profusu's profusus es , íbi ego me pérvelim sepultam.
+105	Leaena	séd quom adhuc náso odos óbsecutúst meo,
+106	Leaena	da vicissim meo gutturi gaudium.
+107	Leaena	nil ago tecum: ubi est ipsus? ipsum expeto
+108	Leaena	tangere, invergere in me liquores tuos,
+109	Leaena	sine, ductim. sed hac abiit, hac persequar.
+110	Phaedromvs	Sitit haéc anus.
+110b	Palinvrvs	Quantillúm sitit?
+110c	Phaedromvs	Modica ést, capit quadrántal.
+111	Palinvrvs	Pol ut praédicas, vindémia haec huic ánui non sat est sóli.
+112	Palinvrvs	canem esse hánc quidem magis pár fuit: sagax násum habet.
+112b	Leaena	Amábo,
+112a	Leaena	cúia vox sonát procul?
+113	Phaedromvs	Cénseo hanc áppellandam anum.
+114	Phaedromvs	adíbo. redi ét respice ád me, Leaéna.
+115	Leaena	Imperatór quis est?
+116	Phaedromvs	Vínipollens lépidus Liber,
+117	Phaedromvs	tibí qui screánti, siccaé, semisómnae
+118	Phaedromvs	adfért potiónem et sitím iam sedátum it.
+119	Leaena	Quám longe a me abest?
+119b	Phaedromvs	Lúmen hoc vide.
+120	Leaena	Grándiorém gradum ergó fac ad me, óbsecro.
+121	Phaedromvs	Sálve.
+121b	Leaena	Egon sálva sim, quaé siti sícca sum?
+121c	Phaedromvs	At iám bibes.
+121d	Leaena	Diu fit.
+122	Phaedromvs	Ém tibi anus lepida.
+122b	Leaena	Sálve, oculissime homo.
+123	Palinvrvs	Age, effúnde hoc cito in barathrúm, propere
+124	Palinvrvs	prolúe cloacam.
+124b	Phaedromvs	Tace. Nólo huic male dicí.
+124c	Palinvrvs	Faciam igitur mále potius.
+125	Leaena	Venús, de paulo paúlulum hoc tíbi dabo haud lubénter.
+126	Leaena	nam tíbi amantes própitiantes vínum potantés danunt
+127	Leaena	omnés, mihi haud saepe évenunt talés hereditátes.
+128	Palinvrvs	Hoc víde ut ingurgitat ímpura in se mérum avariter, faucíbus plenis.
+129	Phaedromvs	Perii hércle, huic quid primúm dicam nesció.
+129b	Palinvrvs	Em istuc, quod míhi dixti.
+130	Phaedromvs	Quid id ést?
+130b	Palinvrvs	Periisse ut té dicas.
+130c	Phaedromvs	Male tibi di faciant.
+130d	Palinvrvs	Díc isti.
+131	Leaena	Ah.
+131b	Palinvrvs	Quíd est? ecquid lubet?
+131c	Leaena	Lúbet.
+131d	Palinvrvs	Etiam mihi quóque stimulo foderé lubet te.
+132	Phaedromvs	Tace, né—
+132b	Palinvrvs	Noli, taceo. écce autem bibit árcus, pluet credo hércle hodie.
+133	Phaedromvs	Iamne égo huic dico?
+133b	Palinvrvs	Quid díces?
+133c	Phaedromvs	Me periísse.
+133d	Palinvrvs	Age dice.
+133e	Phaedromvs	Anus, aúdi.
+134	Phaedromvs	hóc volo scíre te: pérditus súm miser.
+135	Leaena	At pól ego oppidó servata.
+136	Leaena	séd quid est? quid lubet pérditum dícere
+137	Leaena	te essé?
+137b	Phaedromvs	Quia id quod amo cáreo.
+138	Leaena	Phaedrome mi, ne plora amabo.
+139	Leaena	tu mé curato né sitiam, ego tibi quód amas iam huc addúcam.—
+140	Phaedromvs	Tibine égo, si fidem servás mecum, vineám pro aurea statuá statuam,
+140a	Phaedromvs	quae tuó gutturí sit monumentum.
+141	Phaedromvs	qui me ín terra aeque fórtunatus erít, si illa ad me bítet,
+142	Phaedromvs	Palinúre?
+142b	Palinvrvs	Edepol qui amát, si eget, misera ádficitur, ere, aerúmna.
+143	Phaedromvs	Non íta res est, nam cónfido parasítum hodie adventúrum
+144	Phaedromvs	cum argénto ad me.
+144b	Palinvrvs	Magnum ínceptas, si id éxpectas quod núsquamst.
+145	Phaedromvs	Quid si ádeam ad fores atque óccentem?
+145b	Palinvrvs	Si lúbet, neque veto neque iúbeo,
+146	Palinvrvs	quando égo te video immútatis moribus esse, ere, atque ingénio.
+147	Phaedromvs	Péssuli, heus péssuli, vós salutó lubens,
+148	Phaedromvs	vos amo, vos volo, vos peto atque obsecro,
+149	Phaedromvs	gérite amantí mihi mórem, amoeníssumi,
+150	Phaedromvs	fite causa mea ludii barbari,
+151	Phaedromvs	sussilite, obsecro, et mittite istanc foras,
+152	Phaedromvs	quae mihi misero amanti ebibit sanguinem.
+153	Phaedromvs	hoc vide ut dormiunt pessuli pessumi
+154	Phaedromvs	nec mea gratia commovent se ocius.
+155	Phaedromvs	re spicio, nihili meam vos gratiam facere.
+156	Phaedromvs	st tace, tace.
+156b	Palinvrvs	Taceo hercle equidem.
+156c	Phaedromvs	Sentio sonitum.
+157	Phaedromvs	tandem edepol mihi morigeri pessuli fiunt.
+158	Leaena	Plácide egredere et sónitum prohibe fórium et crepitum cárdinum,
+159	Leaena	ne quod hic agimus erus percipiat fieri, mea Planesium.
+160	Leaena	mane, suffundam aquolam.
+160b	Palinvrvs	Viden ut anus tremula medicinam facit?
+161	Palinvrvs	eapse merum condidicit bibere, foribus dat aquam quam bibant.
+162	Planesivm	Vbi tu es, qui me convadatu's convadatus es Veneriis vadimoniis?
+163	Planesivm	sisto ego tibi me et mihi contra itidem tu te ut sistas suadeo.
+164	Phaedromvs	Assum; nam si absim, haud recusem quin mihi male sit, mel meum.
+165	Planesivm	Anime mi, me procul amantem abesse haud consentaneumst.
+166	Phaedromvs	Palinure, Palinure.
+166b	Palinvrvs	Eloquere, quid est quod Palinurum voces?
+167	Phaedromvs	Est lepida.
+167b	Palinvrvs	Nimis lepida.
+167c	Phaedromvs	Sum deus.
+167d	Palinvrvs	Immo homo haud magni preti.
+168	Phaedromvs	Quid vidisti aut quid videbis magis dis aequiparabile?
+169	Palinvrvs	Male valere te, quod mi aegrest.
+169b	Phaedromvs	Male mi morigeru's morigerus es , tace.
+170	Palinvrvs	Ipsus se excruciat qui homo quod amat videt nec potitur dum licet.
+171	Phaedromvs	Recte obiurgat. sane haud quicquamst, magis quod cupiam iam diu.
+172	Planesivm	Tene me, amplectere ergo.
+172b	Phaedromvs	Hoc etiam est quam ob rem cupiam vivere.
+173	Phaedromvs	quia te prohibet erus, clam ero potior.
+173b	Planesivm	Prohibet? nec prohibere quit,
+174	Planesivm	nec prohibebit nisi mors méum animum aps te abalienaverit.
+175	Palinvrvs	Enim vero nequeo durare quin ego erum accusem meum:
+176	Palinvrvs	nam bonum est pauxillum amare sane, insane non bonum est;
+177	Palinvrvs	verum totum insanum amare, hóc est quod meus erus facit.
+178	Phaedromvs	Sibi sua habeant regna reges, sibi divitias divites,
+179	Phaedromvs	sibi honores, sibí virtutes, sibi pugnas, sibi proelia:
+180	Phaedromvs	dum mi abstineant invidere, sibi quisque habeant quod suom est.
+181	Palinvrvs	Quid tu? Venerin pervigilare te vovisti, Phaedrome?
+182	Palinvrvs	nam hoc quidem edepol haud multo post luce lucebit.
+182b	Phaedromvs	Tace.
+183	Palinvrvs	Quid, taceam? quin tu is dormitum?
+183b	Phaedromvs	Dormio, ne occlamites.
+184	Palinvrvs	Tu quidem vígilas.
+184b	Phaedromvs	At meo more dormio: hic somnust mihi.
+185	Palinvrvs	Heus tu, mulier, male mereri de inmerente inscitia est.
+186	Planesivm	Irascere, si te edentem hic a cibo abigat.
+186b	Palinvrvs	Ilicet,
+187	Palinvrvs	pariter hos perire amando video, uterque insaniunt.
+188	Palinvrvs	viden ut misere moliuntur? nequeunt complecti satis.
+189	Palinvrvs	etiam dispertimini?
+189b	Planesivm	Nullum homini est perpetuom bonum:
+190	Planesivm	iam huic voluptati hoc adiunctum est odium.
+190b	Palinvrvs	Quid ais, propudium?
+191	Palinvrvs	tun etiam cum noctuinis oculis odium me vocas?
+192	Palinvrvs	ebrióla, persollae nugae.
+192b	Phaedromvs	Tun meam Venerem vituperas?
+193	Phaedromvs	† quod quidem mihi polluctus virgis servos sermonem serat?
+194	Phaedromvs	at ne tu hercle cum cruciatu magno dixisti id tuo.
+195	Phaedromvs	em tibi male dictis pro istis, dictis moderari ut queas.
+196	Palinvrvs	Tuam fidem, Venus noctuvigila.
+196b	Phaedromvs	Pergin etiam, verbero?
+197	Planesivm	Noli, amabo, verberare lapidem, ne perdas manum.
+198	Palinvrvs	Flagitium probrumque magnum, Phaedrome, expergefacis:
+199	Palinvrvs	bene monstrantem pugnis caedis, hanc amas, nugas meras.
+200	Palinvrvs	hocine fieri, ut inmodestis hic te moderes moribus?
+201	Phaedromvs	Auro contra cedo modestum amatorem: a me aurum accipe.
+202	Palinvrvs	Cedo mihi contra aurichalco cui ego sano serviam.
+203	Planesivm	Bene vale, ocule mi, nam sonitum et crepitum claustrorum audio,
+204	Planesivm	aeditumum aperire fanum quo usque, quaeso, ad hunc modum
+205	Planesivm	inter nos amore utemur semper surrepticio?
+206	Phaedromvs	Minime, nam parasitum misi nudiusquartus Cariam
+207	Phaedromvs	petere argentum, is hodie hic aderit.
+207b	Planesivm	Nimium consultas diu.
+208	Phaedromvs	Ita me Venus amet, ut ego te hoc triduom numquam sinam
+209	Phaedromvs	in domo esse istac, quin ego te liberalem liberem.
+210	Planesivm	Facito ut memineris. tene etiam, prius quam hinc abeo, savium.
+211	Phaedromvs	Siquidem herclé mihi regnum detur, numquam id potius persequar.
+212	Phaedromvs	quando ego te videbo?
+212b	Planesivm	Em istoc verbo vindictam para:
+213	Planesivm	sí amas, eme, ne rogites, facito ut pretio pervincas tuo.
+214	Planesivm	bene vale.
+214b	Phaedromvs	Iamne ego relinquor? pulcre, Palinure, occidi.
+215	Palinvrvs	Ego quidem, qui et vapulando et somno pereo.
+215b	Phaedromvs	Sequere me.—
+216	Cappadox	Migrare certumst iam nunc e fano foras,
+217	Cappadox	quando Aesculapi ita sentio sententiam,
+218	Cappadox	ut qui me nihili faciat nec salvom velit.
+219	Cappadox	valetudo decrescit, adcrescit labor;
+220	Cappadox	nam iam quasi zona liene cinctus ambulo,
+221	Cappadox	geminos in ventre habere videor filios.
+222	Cappadox	nil metuo nisi ne medius disrumpar miser.
+223	Palinvrvs	Si recte facias, Phaedrome, auscultes mihi
+224	Palinvrvs	atque istam exturbes ex animo aegritudinem.
+225	Palinvrvs	paves, parasitus quia non rediit Caria:
+226	Palinvrvs	adferre argentum credo; nam si non ferat,
+227	Palinvrvs	tormento non retineri potuit ferreo,
+228	Palinvrvs	quin reciperet se huc esum ad praesepem suam.
+229	Cappadox	Quis hic est qui loquitur?
+229b	Palinvrvs	Quoiam vocem ego audio?
+230	Cappadox	Estne hic Palinurus Phaedromi?
+230b	Palinvrvs	Quis hic est homo
+231	Palinvrvs	cum collativo ventre atque oculis herbeis?
+232	Palinvrvs	de forma novi, de colore non queo
+233	Palinvrvs	novisse. iam iam novi: leno est Cappadox.
+234	Palinvrvs	congrediar.
+234b	Cappadox	Salve, Palinure.
+234c	Palinvrvs	O scelerum caput,
+235	Palinvrvs	salveto. quid agis?
+235b	Cappadox	Vivo.
+235c	Palinvrvs	Nempe ut dignus es.
+236	Palinvrvs	sed quid tibi est?
+236b	Cappadox	Lien enecat, renes dolent,
+237	Cappadox	pulmones distrahuntur, cruciatur iecur,
+238	Cappadox	radices cordis pereunt, hirae omnes dolent.
+239	Palinvrvs	Tum te igitur morbus agitat hepatiarius.
+240	Cappadox	Facile est miserum inridere.
+240b	Palinvrvs	Quin tu aliquot dies
+241	Palinvrvs	perdura, dum intestina exputescunt tibi,
+242	Palinvrvs	nunc dum salsura sat bonast: si id feceris,
+243	Palinvrvs	venire poteris intestinis vilius.
+244	Cappadox	Lien díerectust.
+244b	Palinvrvs	Ambula, id lieni optumumst.
+245	Cappadox	Aufér istaec, quaeso, atque hoc responde quod rogo.
+246	Cappadox	potin cóniecturam facere, si narrem tibi
+247	Cappadox	hac nocte quod ego somniavi dormiens?
+248	Palinvrvs	Vah, solus hic homost qui sciat divinitus.
+249	Palinvrvs	quin coniectores a me consilium petunt:
+250	Palinvrvs	quod eis respondi, ea omnes stant sententia.
+251	Cocvs	Palinure, quid stas? quin depromuntur mihi
+252	Cocvs	quae opus súnt, parasito ut sit paratum prandium,
+253	Cocvs	quom veniat?
+253b	Palinvrvs	Mane sis, dum huic conicio somnium.
+254	Cocvs	Tute ipse, si quid somniasti, ad me refers.
+255	Palinvrvs	Fateór.
+255b	Cocvs	Abi, déprome.
+255c	Palinvrvs	Age tu interea huic somnium
+256	Palinvrvs	narra, meliorem quam ego sum suppono tibi.
+257	Palinvrvs	nam quod scio omne ex hoc scio.
+257b	Cappadox	Operam ut det.
+257c	Palinvrvs	Dabit.—
+258	Cappadox	Facit hic quod pauci, ut sit magistro óbsequens.
+259	Cappadox	da mi igitur operam.
+259b	Cocvs	Tam etsi non novi, dabo.
+260	Cappadox	Hac nocte in somnis visus sum viderier
+261	Cappadox	procul sedere longe a me Aesculapium,
+262	Cappadox	neque eum ad me adire neque me magni pendere
+263	Cappadox	visumst.
+263b	Cocvs	Item alios deos facturos scilicet:
+264	Cocvs	sane illi inter se congruont concorditer.
+265	Cocvs	nihil est mirandum, melius si nil fit tibi,
+266	Cocvs	namque incubare satius te fuerat Iovi,
+267	Cocvs	qui tibi auxilio in iure iurando fuit.
+268	Cappadox	Siquidem íncubare vélint qui periuraverint,
+269	Cappadox	locus nón praeberi potis est in Capitolio.
+270	Cocvs	Hoc animum advorte: pacem ab Aesculapio
+271	Cocvs	petas, ne forte tibi évenat magnum malum,
+272	Cocvs	quod in quiete tibi portentumst.
+272b	Cappadox	Bene facis.
+273	Cappadox	ibo atque orabo.—
+273b	Cocvs	Quae res male vortat tibi.—
+274	Palinvrvs	Pro di immortales, quem conspicio? quis illic est?
+275	Palinvrvs	estne hic parasitus qui missust in Cariam?
+276	Palinvrvs	heus Phaedrome, exi, exi, exi, inquam, ocius.
+277	Phaedromvs	Quid istíc clamorem tollis?
+277b	Palinvrvs	Parasitum tuom
+278	Palinvrvs	video currentem ellum usque in plátea ultima.
+279	Palinvrvs	hinc auscultemus quid agat.
+279b	Phaedromvs	Sane censeo.
+280	Cvrcvlio	Dáte viam mihi, nóti atque ignoti, dúm ego hic officiúm meum
+281	Cvrcvlio	facio: fugite omnes, abite et de via decedite,
+282	Cvrcvlio	ne quem in cursu capite aut cubito aut pectore offendam aut genu.
+283	Cvrcvlio	ita nunc subito, propere et celere obiectumst mihi negotium,
+284	Cvrcvlio	nec homo quisquamst tám opulentus, qui mi obsistat in via,
+285	Cvrcvlio	nec strategus nec tyrannus quisquam, nec agoranomus,
+286	Cvrcvlio	nec demarchus nec comarchus, nec cum tanta gloria,
+287	Cvrcvlio	quin cadat, quin capite sistat in via de semita.
+288	Cvrcvlio	tum isti Graeci palliati, capite operto qui ambulant,
+289	Cvrcvlio	qui incedunt suffarcinati cum libris, cum sportulis,
+290	Cvrcvlio	constant, conferunt sermones inter sese drapetae,
+291	Cvrcvlio	obstant, obsistunt, incedunt cum suis sententiis,
+292	Cvrcvlio	quos semper videas bibentes esse in thermipolio,
+293	Cvrcvlio	ubi quid subripuere: operto capitulo calidum bibunt,
+294	Cvrcvlio	tristes atque ebrioli incedunt: eos ego si offendero,
+295	Cvrcvlio	ex unoquoque eorum exciam crépitum polentarium.
+296	Cvrcvlio	tum isti qui ludunt datatim servi scurrarum in via,
+297	Cvrcvlio	et datores et factores omnis subdam sub solum.
+298	Cvrcvlio	proin se domi contineant , vitent infortunio.
+299	Phaedromvs	Recte hic monstrat, si imperare possit. nam ita nunc mos viget,
+300	Phaedromvs	ita nunc servitiumst: profecto modus haberi non potest.
+301	Cvrcvlio	Ecquis est qui mihi commonstret Phaedromum genium meum?
+302	Cvrcvlio	ita res subita est, celeriter mihi hoc hómine convento est opus.
+303	Palinvrvs	Te ille quaerit.
+303b	Phaedromvs	Quid si adeamus? heus, Curculio, te volo.
+304	Cvrcvlio	Quis vocat? quis nominat me?
+304b	Phaedromvs	Qui te conventum cupit.
+305	Cvrcvlio	Haud magis me cupis quam ego te cupio.
+305b	Phaedromvs	O mea opportunitas,
+306	Phaedromvs	Curculio exoptate, salve.
+306b	Cvrcvlio	Salve.
+306c	Phaedromvs	Salvom gaudeo
+307	Phaedromvs	te advenire. cedo tuam mi dexteram. ubi sunt spes meae?
+308	Phaedromvs	eloquere, obsecro hércle.
+308b	Cvrcvlio	Eloquere, te óbsecro, ubi súnt meae?
+309	Phaedromvs	Quid tibist?
+309b	Cvrcvlio	Tenebrae oboriuntur, genua inedia succidunt.
+310	Phaedromvs	Lassitudine hercle credo.
+310b	Cvrcvlio	Retine, retine me, obsecro.
+311	Phaedromvs	Viden ut expálluit? datin isti sellam, ubi assidat, cito
+312	Phaedromvs	et aqualem cum aqua? properatin ocius?
+312b	Cvrcvlio	Animo male est.
+313	Palinvrvs	Vin aquam?
+313b	Cvrcvlio	Si frustulenta est, da, obsecro hercle, obsorbeam.
+314	Palinvrvs	Vae capiti tuo.
+314b	Cvrcvlio	Obsecro hercle, facite ventum ut gaudeam.
+315	Palinvrvs	Maxume.
+315b	Cvrcvlio	Quid facitis, quaeso?
+315c	Palinvrvs	Ventum.
+315d	Cvrcvlio	Nolo equidem mihi
+316	Cvrcvlio	fieri ventulum.
+316b	Phaedromvs	Quid igitur vis?
+316c	Cvrcvlio	Esse, ut ventum gaudeam.
+317	Palinvrvs	Iuppiter te dique perdant.
+317b	Cvrcvlio	Perii, prospicio parum,
+318	Cvrcvlio	gramarum habeo dentes plenos, lippiunt fauces fame,
+319	Cvrcvlio	ita cibi vacivitate venio lassis lactibus.
+320	Phaedromvs	Iám edes aliquid.
+320b	Cvrcvlio	Nolo hercle aliquid: certum quam aliquid mavolo.
+321	Palinvrvs	Immo si scias, reliquiae quae sint.
+321b	Cvrcvlio	Scire nímis lubet
+322	Cvrcvlio	ubi sient, nam illis conventis sane opus est meis dentibus.
+323	Phaedromvs	Pernam, abdomen, sumen sueris, glandium—
+323b	Cvrcvlio	Ain tu omnia haec?
+324	Cvrcvlio	in carnario fortasse dicis.
+324b	Phaedromvs	Immo in lancibus,
+325	Phaedromvs	quae tibi sunt parata, postquam scimus venturum.
+325b	Cvrcvlio	Vide
+326	Cvrcvlio	ne me ludas.
+326b	Phaedromvs	Ita me amabit quám ego amo, ut ego haud mentior.
+327	Phaedromvs	sed quod te misi, nihilo sum certior.
+327b	Cvrcvlio	Nihil attuli.
+328	Phaedromvs	Perdidisti me.
+328b	Cvrcvlio	Invenire possum, si mi operam datis.
+329	Cvrcvlio	postquam tuo iussu profectus sum, perveni in Cariam,
+330	Cvrcvlio	video tuom sodalem, argenti rogo uti faciat copiam.
+331	Cvrcvlio	scires velle gratiam tuam, noluit frustrarier,
+332	Cvrcvlio	ut decet velle hominem amicum amico, atque opitularier:
+333	Cvrcvlio	respondit mihi paucis verbis, atque adeo fideliter,
+334	Cvrcvlio	quod tibi est item sibi esse, magnam argenti ínopiam.
+335	Phaedromvs	Perdis me tuis dictis.
+335b	Cvrcvlio	Immo servo et servatum volo.
+336	Cvrcvlio	postquam mihi responsum est, abeo ab illo maestus ad forum
+337	Cvrcvlio	med illo frustra advenisse. forte aspicio militem.
+338	Cvrcvlio	aggredior hominem, saluto adveniens. salve inquit mihi,
+339	Cvrcvlio	prendit dexteram, seducit, rogat quid veniam Cariam;
+340	Cvrcvlio	dico me illo advenisse animi causa. ibi me interrogat,
+341	Cvrcvlio	ecquem in Epidauro Lyconem tarpezitam noverim.
+342	Cvrcvlio	dico me novisse. quid? lenonem Cappadocem? annuo
+343	Cvrcvlio	visitasse. sed quid eum vis? “quia de illo emi virginem
+344	Cvrcvlio	triginta minis, vestem, aurum; et pro ís decem coáccedunt minae.”
+345	Cvrcvlio	dédisti tu argentum? inquam. “ímmo ápud trapezitam situm est
+346	Cvrcvlio	illum quem dixi Lyconem, atque ei mandavi, qui anulo
+347	Cvrcvlio	meo tabellas obsignatas attulisset, ut daret
+348	Cvrcvlio	operam, ut mulierem a lenone cum auro et veste abduceret.”
+349	Cvrcvlio	postquam hoc mihi narravit, abeo ab illo. revocat me ilico,
+350	Cvrcvlio	vocat me ad cenam; religio fuit, denegare nolui.
+351	Cvrcvlio	quid si abeamus ac décumbamus? inquit. consilium placet:
+352	Cvrcvlio	neque diem decet morari, neque nocti nocerier.
+353	Cvrcvlio	omnis res paratast. et nos, quibus paratum est, assumus.
+354	Cvrcvlio	postquam cenati atque appoti, talos poscit síbi in manum,
+355	Cvrcvlio	provocat me in aleam, ut ego ludam: pono pallium;
+356	Cvrcvlio	ille suom amiculum opposivit, invocat Planesium.
+357	Phaedromvs	Meosne amores?
+357b	Cvrcvlio	Tace parumper. iacit volturios quattuor.
+358	Cvrcvlio	talos arripio, invoco almam meam nutricem Hérculem,
+359	Cvrcvlio	iacto basilicum; propino magnum poclum: ille ebibit,
+360	Cvrcvlio	caput deponit, condormiscit. ego ei subduco anulum,
+361	Cvrcvlio	deduco pedes de lecto clam, ne miles sentiat.
+362	Cvrcvlio	rogant me servi quó eam: dico me ire quo saturi solent.
+363	Cvrcvlio	ostium ubi conspexi, exinde me ilico protinam dedi.
+364	Phaedromvs	Laudo.
+364b	Cvrcvlio	Laudato quando illud quod cupis effecero.
+365	Cvrcvlio	eamus nunc intro, ut tabellas consignemus.
+365b	Phaedromvs	Num moror?
+366	Cvrcvlio	Atque aliquid prius obstrudamus, pernam, sumen, glandium,
+367	Cvrcvlio	haec sunt ventris stabilimenta, pane et assa bubula,
+368	Cvrcvlio	poculum grande, aula magna, ut satis consilia suppetant.
+369	Cvrcvlio	tu tabellas consignato, híc ministrabit, égo edam.
+370	Cvrcvlio	dicam quem ad modum conscribas. sequere me hac intro.
+370b	Phaedromvs	Sequor.—
+371	Lyco	Beatus videor: subduxi ratiunculam,
+372	Lyco	quantum aeris mihi sit quantumque alieni siet:
+373	Lyco	dives sum, si non reddo eis quibus debeo.
+374	Lyco	si reddo illis quibus debeo, plus alieni est.
+375	Lyco	verum hercle vero cum belle recogito,
+376	Lyco	si magis me instabunt, ad praetorem sufferam.
+377	Lyco	habent hunc morem plerique argentarii,
+378	Lyco	ut alius alium poscant, reddant nemini,
+379	Lyco	pugnis rem solvant, si quis poscat clarius.
+380	Lyco	qui homo mature quaesivit pecuniam,
+381	Lyco	nisi eam mature parsit, mature esurit.
+382	Lyco	cupio aliquem emere puerum, qui usurarius
+383	Lyco	nunc mihi quaeratur. usus est pecunia.
+384	Cvrcvlio	Nil tu me saturum monueris. memini et scio.
+385	Cvrcvlio	ego hoc effectum lepide tibi tradam. tace.
+386	Cvrcvlio	edepol ne ego hic med intus explevi probe,
+387	Cvrcvlio	et quidem reliqui in ventre cellae uni locum,
+388	Cvrcvlio	ubi reliquiarum reliquias reconderem.
+389	Cvrcvlio	quis hic est qui operto capite Aesculapium
+390	Cvrcvlio	salutat? attat, quem quaerebam. sequere me.
+391	Cvrcvlio	simulabo quasi non noverim. heus tu, te volo.
+392	Lyco	Vnocule, salve.
+392b	Cvrcvlio	Quaeso, deridesne me?
+393	Lyco	De Coclitum prosapia te esse arbitror,
+394	Lyco	nam ei sunt unoculi.
+394b	Cvrcvlio	Catapulta hoc ictum est mihi
+395	Cvrcvlio	apud Sicyonem.
+395b	Lyco	Nam quid id refert mea,
+396	Lyco	an aula quassa cum cinere effossus siet?
+397	Cvrcvlio	Superstitiosus hic quidem est, véra praedicat;
+398	Cvrcvlio	nam illaec catapultae ád me crebro commeant.
+399	Cvrcvlio	adulescens, ob rem publicam hoc intus mihi
+400	Cvrcvlio	quod insigne habeo, quaeso ne me incomities.
+401	Lyco	Licetne ínforare, si incomitiare non licet?
+402	Cvrcvlio	Non inforabis me quidem, nec mihi placet
+403	Cvrcvlio	tuom profecto nec forum nec comitium.
+404	Cvrcvlio	sed hunc, quem quaero, commonstrare si potes,
+405	Cvrcvlio	inibis a me solidam et grandem gratiam.
+406	Cvrcvlio	Lyconem quaero tarpezitam.
+406b	Lyco	Dic mihi,
+407	Lyco	quid eum nunc quaeris? aut cuiati's cuiatis es ?
+407b	Cvrcvlio	Eloquar.
+408	Cvrcvlio	ab Therapontigono Platagidoro milite.
+409	Lyco	Novi edepol nomen, nam mihi istoc nomine,
+410	Lyco	dum scribo, explevi totas ceras quattuor.
+411	Lyco	sed quid Lyconem quaeris?
+411b	Cvrcvlio	Mandatumst mihi,
+412	Cvrcvlio	ut has tabellas ad eum ferrem.
+412b	Lyco	Quis tu homo es?
+413	Cvrcvlio	Libertus illius, quem omnes Summanum vocant.
+414	Lyco	Summane, salve. qui Summanu's Summanus es ? fac sciam.
+415	Cvrcvlio	Quia vestimenta, ubi obdormivi ebrius,
+416	Cvrcvlio	summano, ob eam rem me omnes Summanum vocant.
+417	Lyco	Alibi te meliust quaerere hospitium tibi:
+418	Lyco	apud mé profecto nihil est Summano loci.
+419	Lyco	sed istúm quem quaeris ego sum.
+419b	Cvrcvlio	Quaeso, tune is es,
+420	Cvrcvlio	Lyco trapezita?
+420b	Lyco	Ego sum.
+420c	Cvrcvlio	Multam me tibi
+421	Cvrcvlio	salutem iussit Therapontigonus dicere,
+422	Cvrcvlio	et has tabellas dare me iussit.
+422b	Lyco	Mihin?
+422c	Cvrcvlio	Ita.
+423	Cvrcvlio	cape, signum nosce. nostin?
+423b	Lyco	Quidni noverim?
+424	Lyco	clupeatus elephantum ubi machaera dissicit.
+425	Cvrcvlio	Quod istic scriptum est, id te orare iusserat
+426	Cvrcvlio	profecto ut faceres, suam si velles gratiam.
+427	Lyco	Concede, inspiciam quid sit scriptum.
+427b	Cvrcvlio	Maxime,
+428	Cvrcvlio	tuo arbitratu, dum auferam abs te id quod peto.
+429	Lyco	“Miles Lyconi ín Epidauro hospiti
+430	Lyco	suo Thérapontigonus Platagidorus plurimam
+431	Lyco	salutem dicit.”
+431b	Cvrcvlio	Meus hic est, hamum vorat.
+432	Lyco	“Tecum oro et quaeso, qui has tabellas adferet
+433	Lyco	tibi, ut ei detur quam istic emi virginem,
+434	Lyco	quod te praesente isti egi teque interprete,
+435	Lyco	et aurum et vestem. iam scis ut convenerit:
+436	Lyco	argentum des lenoni, is huic det virginem.”
+437	Lyco	ubi ipsus? cur non venit?
+437b	Cvrcvlio	Ego dicam tibi:
+438	Cvrcvlio	quia nudiusquartus venimus in Cariam
+439	Cvrcvlio	ex India; ibi nunc statuam volt dare auream
+440	Cvrcvlio	solidam faciundam ex auro Philippo, quae siet
+441	Cvrcvlio	septempedalis, factis monumentum suis.
+442	Lyco	Quam ob rem istuc?
+442b	Cvrcvlio	Dicam. quia enim Persas, Paphlagones,
+443	Cvrcvlio	Sinopes, Arabes, Cares, Cretanos, Syros,
+444	Cvrcvlio	Rhodiam atque Lyciam, Perediam et Perbibesiam,
+445	Cvrcvlio	Centauromachiam et Classiam Vnomammiam,
+446	Cvrcvlio	† Libyamque oram omnem Conterebromniam,
+447	Cvrcvlio	dimidiam partem nationum usque omnium
+448	Cvrcvlio	subegit solus intra viginti dies.
+449	Lyco	Vah.
+449b	Cvrcvlio	Quid mirare?
+449c	Lyco	Quia enim in cavea si forent
+450	Lyco	conclusi, ítidem ut pulli gallinacei,
+451	Lyco	ita non potuere uno anno circumirier.
+452	Lyco	credo hercle te esse ab illo, ita nugas blatis.
+453	Cvrcvlio	Immo etiam porro, si vis, dicam.
+453b	Lyco	Nil moror.
+454	Lyco	sequere hac, te absolvam qua advenisti gratia.
+455	Lyco	atque eccum video. leno, salve.
+455b	Cappadox	Di te ament.
+456	Lyco	Quid hoc quod ad te venio?
+456b	Cappadox	Dicas quid velis.
+457	Lyco	Argentum accipias, cum illo mittas virginem.
+458	Cappadox	Quid quod iuratus sum?
+458b	Lyco	Quid id refert tua,
+459_460	Lyco	dum argentum accipias?
+459_460a	Cappadox	Qui monet quasi adiuvat.
+461	Cappadox	sequimini.
+461b	Cvrcvlio	Leno, cave in té sit mora mihi.—
+462	Choragvs	Edepol nugatorem lepidum lepide hunc nactust Phaedromus.
+463	Choragvs	halapantam an sycophantam mágis esse dicam nescio.
+464	Choragvs	ornamenta quae locavi metuo ut possim recipere;
+465	Choragvs	quamquam cum istoc mihi negoti nihil est: ipsi Phaedromo
+466	Choragvs	credidi; tamen asservabo. sed dum hic egreditur foras,
+467	Choragvs	commonstrabo, quo in quemque hominem facile inveniatis loco,
+468	Choragvs	ne nimio opere sumat operam si quem conventum velit,
+469	Choragvs	vel vitiosum vel sine vitio, vel probum vel improbum.
+470	Choragvs	qui periurum convenire volt hominem ito in comitium;
+471	Choragvs	qui mendacem et gloriosum, ápud Cloacinae sacrum,
+472	Choragvs	ditis damnosos maritos sub basilica quaerito.
+473	Choragvs	ibidem erunt scorta exoleta quique stipulari solent,
+474	Choragvs	symbolarum collatores apud forum piscarium.
+475	Choragvs	in foro infimo boni homines atque dites ambulant,
+476	Choragvs	in medio propter canalem, ibi ostentatores meri;
+477	Choragvs	confidentes garrulique et malevoli supera lacum,
+478	Choragvs	qui alteri de nihilo audacter dicunt contumeliam
+479	Choragvs	et qui ipsi sat habent quod in se possit vere dicier.
+480	Choragvs	sub veteribus, ibi sunt qui dant quique accipiunt faenore.
+481	Choragvs	pone aedem Castoris, ibi sunt subito quibus credas male.
+482	Choragvs	in Tusco vico, ibi sunt homines qui ipsi sese venditant,
+483	Choragvs	in Velabro vel pistorem vel lanium vel haruspicem
+484	Choragvs	vel qui ipsi vorsant vel qui aliis ubi vorsentur praebeant.
+485	Choragvs	ditis damnosos maritos apud Leucadiam Oppiam.
+486	Choragvs	sed interim fores crepuere: linguae moderandum est mihi.—
+487	Cvrcvlio	I tú prae, virgo: nón queo quod póne me est serváre.
+488	Cvrcvlio	et aurum et vestem omnem suam esse aiebat quam haec haberet.
+489	Cappadox	Nemo it infitias.
+489b	Cvrcvlio	At tamen meliusculum est monere.
+490	Lyco	Memento promisisse te, si quisquam hanc liberali
+491	Lyco	causa manu assereret, mihi omne argentum redditum iri,
+492	Lyco	minas triginta.
+492b	Cappadox	Meminero, de istoc quietus esto.
+493	Cappadox	et nunc idem dico.
+493b	Cvrcvlio	Et quidem meminisse ego haec volam te.
+494	Cappadox	Memini, et mancupio tibi dabo.
+494b	Cvrcvlio	Egon ab lenone quicquam
+495	Cvrcvlio	mancupio accipiam, quibus sui nihil est nisi una lingua,
+496	Cvrcvlio	qui abiurant si quid creditum est? alienos mancupatis,
+497	Cvrcvlio	alienos manu emittitis alienisque imperatis,
+498	Cvrcvlio	nec vobis auctor ullus est nec vosmet estis ulli.
+499	Cvrcvlio	item genus est lenonium inter homines meo quidem animo
+500	Cvrcvlio	ut muscae, culices, cimices pedesque pulicesque:
+501	Cvrcvlio	odio et malo et molestiae, bono usui estis nulli,
+502	Cvrcvlio	nec vobiscum quisquam in foro frugi consistere audet;
+503	Cvrcvlio	qui constitit, culpant eum, conspicitur vituperatur,
+504	Cvrcvlio	eum rem fidemque perdere, tam etsi nil fecit, aiunt.
+505	Lyco	Edepol lenones meo animo novisti, lusce, lepide.
+506	Cvrcvlio	Eodem hércle vos pono et paro: parissimi estis hibus:
+507	Cvrcvlio	hi saltem in occultis locis prostant, vos in foro ipso;
+508	Cvrcvlio	vos faenore homines, hi male suadendo et lustris lacerant.
+509	Cvrcvlio	rogitationis plurimas propter vos populus scivit,
+510	Cvrcvlio	quas vos rogatas rumpitis: aliquam reperitis rimam;
+511	Cvrcvlio	quasi aquam ferventem frigidam esse, ita vos putatis leges.
+512	Lyco	Tacuisse mavellem.
+512b	Cappadox	Hau male meditate maledicax es.
+513	Cvrcvlio	Indignis si male dicitur, male dictum id esse dico,
+514	Cvrcvlio	verum si dignis dicitur, bene dictumst meo quidem animo.
+515	Cvrcvlio	ego mancupem te nil moror nec lenonem alium quemquam.
+516	Cvrcvlio	Lyco, numquid vis?
+516b	Lyco	Bene vale.
+516c	Cvrcvlio	Vale.
+516d	Cappadox	Heus tu, tibi ego dico.
+517	Cvrcvlio	Eloquere, quid vis?
+517b	Cappadox	Quaeso, ut hanc cures, ut bene sit isti.
+518	Cappadox	bene ego istam eduxi meae domi et pudice.
+518b	Cvrcvlio	Si huius miseret,
+519	Cvrcvlio	ecquid das qui bene sit?
+519b	Cappadox	Malúm.
+519c	Cvrcvlio	Opust hóc qui te procures.
+520	Cappadox	Quid stulta ploras? ne time, bene hercle vendidi égo te;
+521	Cappadox	fac sis bonae frugi sies, sequere istum bella belle.
+522	Lyco	Summane, numquid nunciam me vis?
+522b	Cvrcvlio	Vale atque salve,
+523	Cvrcvlio	nam et operam et pecuniam benigne praebuisti.
+524	Lyco	Salutem multam dicito patrono.
+524b	Cvrcvlio	Nuntiabo.—
+525	Lyco	Numquid vis, leno?
+525b	Cappadox	Istas minas decem, qui me procurem,
+526	Cappadox	dum melius sit mihi, des.
+526b	Lyco	Dabuntur, cras peti iubeto.—
+527	Cappadox	Quando bene gessi rem, volo hic in fano supplicare.
+528	Cappadox	nam illam minis olim decem puellam parvolam emi,
+529	Cappadox	sed eum qui mi illam vendidit numquam postilla vidi;
+530	Cappadox	periisse credo. quíd id mea refert? ego argentum habeo.
+531	Cappadox	quoi hómini di sunt propitii, lucrum ei profecto obiciunt.
+532	Cappadox	nunc rei divinae operam dabo. certumst bene me curare.—
+533	Therapontigonvs	Nón ego nunc medíocri incedo irátus iracúndia,
+534	Therapontigonvs	sed eapse illa qua excidionem facere condidici oppidis.
+535	Therapontigonvs	nunc nisi tu mihi propere properas dare iam triginta minas,
+536	Therapontigonvs	quas ego apud te deposivi, vitam propera ponere.
+537	Lyco	Non edepol nunc ego te mediocri macto infortunio,
+538	Lyco	sed eopse illo quo mactare soleo quoi nil debeo.
+539	Therapontigonvs	Ne te mi facias ferocem aut supplicare censeas.
+540	Lyco	Nec tu me quidem umquam subiges, redditum ut reddam tibi,
+541	Lyco	nec daturus súm.
+541b	Therapontigonvs	Idem ego istuc quom credebam credidi,
+542	Therapontigonvs	te nihil esse redditurum.
+542b	Lyco	Quor nunc a me igitur petis?
+543	Therapontigonvs	Scire volo quoi reddidisti.
+543b	Lyco	Lusco liberto tuo,
+544	Lyco	is Summanum se vocari dixit, éi reddidi.
+545	Lyco	qui has tabellas obsignatas attulit.
+545b	Therapontigonvs	Quas tu mihi tabellas?
+546	Therapontigonvs	quos tu mihi luscos libertos, quos Summanos somnias?
+547	Therapontigonvs	nec mihi quidém libertus ullust.
+547b	Lyco	Fácis sapientius
+548	Lyco	quam pars † lenonum, libertos quí habent et eos deserunt.
+549	Therapontigonvs	Quid feci †
+549b	Lyco	Quod mandasti feci, túi honoris gratia,
+550	Lyco	tuom qui signum ad me attulisset, nuntium ne spernerem.
+551	Therapontigonvs	Stultior stulto fuisti, qui tabellis crederes.
+552	Lyco	Quis res publica et privata geritur, nonne eis crederem?
+553	Lyco	ego abeo, tibi res solutast recte. bellator, vale.
+554	Therapontigonvs	Quid valeam?
+554b	Lyco	Aut tu aegrota aetatem, si lubet, per me quidem.—
+555	Therapontigonvs	Quid ego nunc faciam? quid refert me fecisse regibus
+556	Therapontigonvs	ut mi oboedirent, si hic me hodie umbraticus deriserit?
+557	Cappadox	Quoi homini di sunt propitii, ei non esse iratos puto.
+558	Cappadox	postquam rem divinam feci, venit in mentem mihi,
+559	Cappadox	ne trapezita exulatum abierit, argentum ut petam,
+560	Cappadox	ut ego potius comedim quam ille.
+560b	Therapontigonvs	Iusseram salvere te.
+561	Cappadox	Therapontigone Platagidore, salve; salvos quom advenis
+562	Cappadox	in Epidaurum, hic hodie apud me—numquam delinges salem.
+563	Therapontigonvs	Bene vocas, verum locata res est—ut male sit tibi.
+564	Therapontigonvs	sed quid agit meum mercimonium ápud te?
+564b	Cappadox	Nil apud mé quidem,
+565	Cappadox	ne facias testis, neque equidem debeo quicquam.
+565b	Therapontigonvs	Quid est?
+566	Cappadox	Quod fui iuratus feci.
+566b	Therapontigonvs	Reddin an non virginem,
+567	Therapontigonvs	prius quam te huic meae machaerae óbicio, mastigia?
+568	Cappadox	Vapulare ego te vehementer iubeo: ne me territes.
+569	Cappadox	illa abductast, tu auferere hinc a me, si perges mihi
+570	Cappadox	male loqui, profecto, cuí ego nisi malum nil debeo.
+571	Therapontigonvs	Mihin malum minitare?
+571b	Cappadox	Atque edepol non minitabor, sed dabo,
+572	Cappadox	mihi si perges mólestus esse.
+572b	Therapontigonvs	Leno minitatur mihi,
+573	Therapontigonvs	meaeque pugnae proeliares plurimae optritae iacent?
+574	Therapontigonvs	at ita me machaera et clupeus
+575	Therapontigonvs	bene iuvent pugnantem in acie: nisi mi virgo redditur,
+576	Therapontigonvs	iam ego te faciam ut hic formicae frustillatim differant.
+577	Cappadox	At ita me volsellae, pecten, speculum, calamistrum meum
+578	Cappadox	bene me amassint meaque axitia linteumque extersui,
+579	Cappadox	ut ego tua magnifica verba néque istas tuas magnas minas
+580	Cappadox	non pluris facio quam ancillam meam quae latrinam lavat.
+581	Cappadox	ego illam reddidi qui argentum a te attulit.
+581b	Therapontigonvs	Quis is est homo?
+582	Cappadox	Tuom libertum ésse aiebat sese Summanum.
+582b	Therapontigonvs	Meum?
+583	Therapontigonvs	attat, Curculio hercle verba mihi dedit, cum cogito.
+584	Therapontigonvs	is mihi anulum subripuit.
+584b	Cappadox	Perdidistin tu anulum?
+585	Cappadox	miles pulchre centuriatus est expuncto in manipulo.
+586	Therapontigonvs	Vbi nunc Curculionem inveniam?
+586b	Cappadox	In tritico facillume,
+587	Cappadox	vel quingentos curculiones pro uno faxo reperias.
+588	Cappadox	ego abeo, vale atque salve.—
+588b	Therapontigonvs	Male vale, male sit tibi.
+589	Therapontigonvs	quid ego faciam? maneam an abeam? sicin mi esse os oblitum?
+590	Therapontigonvs	cupio dare mercedem qui illunc ubi sit commonstret mihi.
+591	Cvrcvlio	Antiquom poëtam audivi scripsisse in tragoedia,
+592	Cvrcvlio	mulieres duas peiores esse quam unam. res itast.
+593	Cvrcvlio	verum mulierem peiorem quam haec amica est Phaedromi
+594	Cvrcvlio	non vidi aut audivi, neque pol dici nec fingi potest
+595	Cvrcvlio	peior quam haec est: quae ubi me habere hunc conspicatast anulum,
+596	Cvrcvlio	rogat unde habeam. quid id tu quaeris? quia mi quaesitost opus.
+597	Cvrcvlio	nego me dicere. ut eum eriperet, manum arripuit mordicus.
+598	Cvrcvlio	vix foras me abripui atque effugi. apage istanc canículam.
+599	Planesivm	Phaedrome, propera.
+599b	Phaedromvs	Quid properem?
+599c	Planesivm	Parasitum ne amiseris.
+600	Planesivm	magna res est.
+600b	Phaedromvs	Nulla est mihi, nam quam habui absumpsi celeriter.
+601	Planesivm	Teneo.
+601b	Phaedromvs	Quid negotist?
+601c	Planesivm	Rogita unde istunc habeat anulum.
+602	Planesivm	pater istum meus gestitavit
+602b	Cvrcvlio	At mea matertera.
+603	Planesivm	Mater ei utendum dederat.
+603b	Cvrcvlio	Pater † uois rusum tibi.
+604	Planesivm	Nugas garris.
+604b	Cvrcvlio	Soleo, nam propter eas vivo facilius.
+605	Planesivm	Quid nunc? obsecro, parentes ne meos mihi prohibeas.
+606	Cvrcvlio	Quid ego? sub gemmane abstrusos habeo tuam matrem et patrem?
+607	Planesivm	Libera ego sum nata.
+607b	Cvrcvlio	Et alii multi qui nunc serviunt.
+608	Phaedromvs	Enim vero irascor.
+608b	Cvrcvlio	Dixi equidem tibi, unde ad me hic pervenerit.
+609	Cvrcvlio	quotiens dicendum est? elusi militem, inquam, in alea.
+610	Therapontigonvs	Salvos sum, eccum quem quaerebam. quid agis, bone vir?
+610b	Cvrcvlio	Audio.
+611	Cvrcvlio	si vis tribus bolis, vel in chlamydem.
+611b	Therapontigonvs	Quin tu is in malam crucem
+612	Therapontigonvs	cum bolis, cum bulbis? redde mihi iam argentum aut virginem.
+613	Cvrcvlio	Quod argentum, quas tu mihi tricas narras? quam tu virginem
+614	Cvrcvlio	me reposcis?
+614b	Therapontigonvs	Quam ab lenone ábduxti hodie, scelus viri.
+615	Cvrcvlio	Nullam abduxi.
+615b	Therapontigonvs	Certe eccistam video.
+615c	Phaedromvs	Virgo haec libera est.
+616	Therapontigonvs	Mean ancilla libera ut sit, quam ego numquam emisi manu?
+617	Phaedromvs	Quis tibi hanc dedit mancipio? aut unde emisti? fac sciam.
+618	Therapontigonvs	Ego quidem pro istac rem solvi áb trapezita meo.
+619	Therapontigonvs	quam ego pecuniam quadruplicem ábs te et lenone auferam.
+620	Phaedromvs	Qui scis mercari furtivas atque ingenuas virgines,
+621	Phaedromvs	ambula in ius.
+621b	Therapontigonvs	Non eo.
+621c	Phaedromvs	Licet te antestari?
+621d	Therapontigonvs	Non licet.
+622	Phaedromvs	Iuppiter te, miles, perdat, intestatus vivito;
+623	Phaedromvs	at ego, quem licet, te. accede huc.
+623b	Therapontigonvs	Servom antestari?
+623c	Cvrcvlio	Vide.
+624_625	Cvrcvlio	em ut scias me liberum esse. ergo ambula in ius.
+624_625b	Therapontigonvs	Em tibi.
+626	Cvrcvlio	O cives, cives.
+626b	Therapontigonvs	Quid clamas?
+626c	Phaedromvs	Quid tibi istum tactio est?
+627	Therapontigonvs	Quia mihi lubitum est.
+627b	Phaedromvs	Accede huc tu, ego illum tibi dedam, tace.
+628	Planesivm	Phaedrome, obsecro serva me.
+628b	Phaedromvs	Tamquam me et genium meum.
+629	Phaedromvs	miles, quaeso te ut mihi dicas unde illum habeas anulum,
+630	Phaedromvs	quem parasitus hic te elusit.
+630b	Planesivm	Per tua genua te obsecro,
+631	Planesivm	ut nos facias certiores.
+631b	Therapontigonvs	Quid istuc ad vos attinet?
+632	Therapontigonvs	quaeratis chlamydem et machaeram hanc unde ad me pervenerit.
+633	Cvrcvlio	Vt fastidit gloriosus.
+633b	Therapontigonvs	Mitte istum, ego dicam omnia.
+634	Cvrcvlio	Nihil est quod ille dicit.
+634b	Planesivm	Fac me certiorem, óbsecro.
+635	Therapontigonvs	Ego dícam, surge. hanc rem ágite atque animum advórtite.
+636	Therapontigonvs	pater meus habuit Periplanes †Planesium
+637	Therapontigonvs	is prius quam moritur mihi dedit tamquam suo,
+638	Therapontigonvs	ut aequom fuerat, filio.
+638b	Planesivm	Pro Iuppiter.
+639	Therapontigonvs	Et istó me heredem fecit.
+639b	Planesivm	O Pietas mea,
+640	Planesivm	serva me, quando ego te servavi sedulo.
+641	Planesivm	frater mi, salve.
+641b	Therapontigonvs	Qui credam ego istuc? cedo,
+642	Therapontigonvs	si vera memoras, quae fuit mater tua?
+643	Planesivm	Cleobula.
+643b	Therapontigonvs	Nutrix quae fuit?
+643c	Planesivm	Archestrata.
+644_645	Planesivm	ea me spectatum tulerat per Dionysia.
+646	Planesivm	postquam illo ventum est, iam, ut me collocaverat,
+647	Planesivm	exoritur ventus turbo, spectacla ibi ruont,
+648	Planesivm	ego pertimesco: tum ibi mé nescio quis arripit
+649	Planesivm	timidam atque pavidam, nec vivam nec mortuam.
+650	Planesivm	nec quo me pacto abstulerit possum dicere.
+651	Therapontigonvs	Memini istanc turbam fieri. sed tu dic mihi,
+652	Therapontigonvs	ubi is est homó qui te surripuit?
+652b	Planesivm	Nescio.
+653	Planesivm	verum hunc servavi semper mecum una anulum;
+654	Planesivm	cum hoc olim perii.
+654b	Therapontigonvs	Cedo, ut inspiciam.
+654c	Cvrcvlio	Sanan es,
+655	Cvrcvlio	quae isti committas?
+655b	Planesivm	Sine modo.
+655c	Therapontigonvs	Pro Iuppiter,
+656	Therapontigonvs	hic est quem egó tibi misi natali die.
+657	Therapontigonvs	tam facile novi quam me. salve, mea soror.
+658	Planesivm	Frater mi, salve.
+658b	Phaedromvs	Deos volo bene vortere
+659	Phaedromvs	istam rem vobis.
+659b	Cvrcvlio	Et ego nobis omnibus:
+660	Cvrcvlio	tu ut hodie adveniens cenam des sororiam,
+661	Cvrcvlio	hic nuptialem cras dabit. promittimus.
+662	Therapontigonvs	Tace tú.
+662b	Cvrcvlio	Non taceo, quando res vortit bene.
+663	Cvrcvlio	tu istanc desponde huic, miles. ego dotem dabo.
+664	Therapontigonvs	Quid dotis?
+664b	Cvrcvlio	Egone? ut semper, dum vivat, me alat.
+665	Cvrcvlio	verum hercle dico.
+665b	Therapontigonvs	Me lubente feceris.
+666	Therapontigonvs	sed leno hic debet nobis triginta minas.
+667	Phaedromvs	Quam ob rem istuc?
+667b	Therapontigonvs	Quia ille íta repromisit mihi:
+668	Therapontigonvs	si quisquam hanc liberali asseruisset manu,
+669	Therapontigonvs	sine controversia omne argentum reddere.
+670	Therapontigonvs	nunc eamus ad lenonem.
+670b	Cvrcvlio	Laudo.
+670c	Phaedromvs	Hoc prius volo,
+671	Phaedromvs	meam rem ágere.
+671b	Therapontigonvs	Quid id est?
+671c	Phaedromvs	Vt mihi hanc despondeas.
+672	Cvrcvlio	Quid cessas, miles, hanc huic uxorem dare?
+673	Therapontigonvs	Si haec volt.
+673b	Planesivm	Mi frater, cupio.
+673c	Therapontigonvs	Fiat.
+673d	Cvrcvlio	Bene facis.
+674	Phaedromvs	Spondesne, miles, mi hanc uxorem?
+674b	Therapontigonvs	Spondeo.
+675	Cvrcvlio	Et ego hoc idem una spondeo.
+675b	Therapontigonvs	Lepide facis.
+676	Therapontigonvs	sed eccúm lenonem, incedit, thensaurum meum.
+679	Cappadox	Argentariis male credi qui aiunt, nugas praedicant:
+680	Cappadox	nam et bene et male credi dico; id adeo ego hodie expertus sum.
+681	Cappadox	non male creditur qui numquam reddunt, sed prorsum perit.
+682	Cappadox	vel ille, décem minas dum solvit, omnis mensas transiit.
+683	Cappadox	postquam nil fit, clamore hominem posco: ille in ius me vocat;
+684	Cappadox	pessume metui, ne mihi hodie ápud praetorem solveret.
+685	Cappadox	verum amici compulerunt: reddit argentum domo.
+686	Cappadox	nunc domum properare certumst.
+686b	Therapontigonvs	Heus tu, leno, te volo.
+687	Phaedromvs	Et ego te volo.
+687b	Cappadox	At ego vos nolo ambos.
+687c	Therapontigonvs	Sta sis ilico,
+688	Therapontigonvs	atque argentum propere propera vomere.
+688b	Cappadox	Quid mecum est tibi?
+689	Cappadox	aut tibi?
+689b	Therapontigonvs	Quía ego ex te hódie faciam pilum catapultarium
+690	Therapontigonvs	atque ita te nervo torquebo, ítidem ut catapultae solent.
+691	Phaedromvs	Delicatum te hodie faciam, cum catello ut accubes,
+692	Phaedromvs	ferreo ego dico.
+692b	Cappadox	At ego vos ambo in robusto carcere
+693	Cappadox	ut pereatis.
+693b	Phaedromvs	Collum obstringe, abduce istum in malam crucem.
+694	Therapontigonvs	Quidquid est, ipse ibit potius.
+694b	Cappadox	Pro deum atque hominum fidem,
+695	Cappadox	hocine pacto indemnatum atque intestatum me abripi?
+696	Cappadox	obsecro, Planesium, et te, Phaedrome, auxilium ut feras.
+697	Planesivm	Frater, obsecro te, noli hunc condemnatum perdere.
+698	Planesivm	bene et pudice me domi habuit.
+698b	Therapontigonvs	Haud voluntate id sua:
+699	Therapontigonvs	Aesculapio huic habeto, quom pudica es, gratiam;
+700	Therapontigonvs	nam si valuisset, iam pridem quoquo posset mitteret.
+701	Phaedromvs	Animum advortite, ego si possum hoc inter vos componere.
+702	Phaedromvs	mitte istunc. accede huc, leno. dicam meam sententiam,
+703	Phaedromvs	siquidem voltis quod decrero facere.
+703b	Therapontigonvs	Tibi permittimus:
+704	Cappadox	Dum quidem hercle ita iudices, ne quisquam a me argentum auferat.
+705	Therapontigonvs	Quódne promisti?
+705b	Cappadox	Qui promisi?
+705c	Phaedromvs	Lingua.
+705d	Cappadox	Eadem nunc nego.
+706	Cappadox	dicendi, non rem perdendi gratia haec nata est mihi.
+707	Phaedromvs	Nihil agit, collum obstringe homini.
+707b	Cappadox	Iam iam faciam ut iusseris.
+708	Therapontigonvs	Quando vir bonus es, responde quod rogo.
+708b	Cappadox	Roga quód lubet.
+709	Therapontigonvs	Promistin, si liberali quisquam hanc assereret manu,
+710	Therapontigonvs	te omne argentum redditurum?
+710b	Cappadox	Non commemini dicere.
+711	Therapontigonvs	Quid? negas?
+711b	Cappadox	Nego hercle vero. quo praesente? quo in loco?
+712	Therapontigonvs	Me ipso praesente et Lycone tarpezita.
+712b	Cappadox	Non taces?
+713	Therapontigonvs	Non taceo.
+713b	Cappadox	Non ego te flocci facio; ne me territes.
+714	Therapontigonvs	Me ipso praesente et Lycone factum est.
+714b	Phaedromvs	Satis credo tibi.
+715	Phaedromvs	nunc adeo, ut tu scire possis, leno, meam sententiam:
+716	Phaedromvs	libera haec est, hic huius frater est, haec autem illius soror, †
+717	Phaedromvs	haec mihi nubet: tu huic argentum redde. hoc iudicium meum est.
+718	Therapontigonvs	Tu autem in nervo iam iacebis, nisi mi argentum redditur.
+719	Cappadox	Hercle istam rem iudicasti perfidiose, Phaedrome.
+720	Cappadox	et tibi oberit et te, miles, di deaeque perduint.
+721	Cappadox	tu me sequere.
+721b	Therapontigonvs	Quo sequar te?
+721c	Cappadox	Ad trapezitam meum
+722	Cappadox	ad praetorem. nam inde rem solvo omnibus quibus debeo.
+723	Therapontigonvs	Ego te in nervom, haud ad praetorem hinc rapiam, ni argentum refers.
+724	Cappadox	Ego te vehementer perire cupio, ne tu me nescias.
+725	Therapontigonvs	Itane vero?
+725b	Cappadox	Ita hercle vero.
+725c	Therapontigonvs	Novi ego hos pugnos meos.
+726	Cappadox	Quid tum?
+726b	Therapontigonvs	Quid tum, rogitas? hisce ego, si tu me irritaveris,
+727	Therapontigonvs	placidum te hodie reddam.
+727b	Cappadox	Age ergo, recipe áctutum.
+727c	Therapontigonvs	Licet.
+728	Phaedromvs	Tu, miles, apud me cenabis. hodie fient nuptiae.
+729	Therapontigonvs	Quae res bene vortat mi et vobis. spectatores, plaudite.

@@ -1,0 +1,832 @@
+ref	speaker	text
+1	Selenivm	Cum ego ántehac te amávi et mi amícam esse crévi,
+2	Selenivm	mea Gýmnasium, et mátrem tuám, tum id mihi hódie
+3	Selenivm	apéruistis, tu átque haec: sorór si mea ésses,
+4	Selenivm	qui mágis potuerítis mihi honórem ire habitum,
+5	Selenivm	néscio, nisi, ut meus est animus, fieri non posse arbitror;
+6	Selenivm	íta omnibus relictis rebus mihi frequentem operam dedistis.
+7	Selenivm	éo ego vos amo ét eo á me magnam iniistis gratiam.
+8	Gymnasivm	Pol isto quidem nos pretio facile est frequentare
+9	Gymnasivm	tibi utilisque habere:
+10	Gymnasivm	ita in prándio nos lepide ác nitide
+11	Gymnasivm	accépisti apúd te, ut sempér meminerímus.
+12	Selenivm	Lubénti edepol ánimo factum ét fiet á me,
+13	Selenivm	quae vós arbitrábor velle, éa ut expetéssam.
+14	Lena	Quód ille dixit, quí secundo vénto vectus ést tranquilló mari,
+15	Lena	véntum gaudeo—écastor ad téd, ita hodie híc acceptaé sumus
+16	Lena	suávibus modis,
+17	Lena	néc nisi disciplina apud te fuit quicquam ibi quin mihi placeret.
+18	Selenivm	Quid ita, amabo?
+18b	Lena	Raro nimium dabat quod biberem, id merum infuscabat.
+19_20	Gymnasivm	Amábo, hicine ístud decét?
+19_20b	Lena	Iusque fásque est:
+21	Lena	nemo álienus híc est.
+21b	Selenivm	Meritó vostro amó vos,
+22	Selenivm	quía me colitis et mágni facitis.
+22b	Lena	Decet pol, mea Selenium,
+23	Lena	hunc ésse ordiném benevoléntis intér se
+24	Lena	béneque amicitia útier,
+25	Lena	ubi istás videas summó genere natás, summatis mátronas,
+26	Lena	ut amícitiam colunt átque ut eam iunctám bene habent intér se.
+27	Lena	si idem istúd nos faciamús, si idém imitémur, itá tamen víx vivimús
+28	Lena	cum invídia summa. suárum opum nos vólunt esse indigéntes.
+29_30	Lena	nostrá copiá nil volúnt nos potésse
+31	Lena	suíque omniúm rerum nós indigére,
+32	Lena	út sibi simus súpplices.
+33	Lena	éas si ádeas, abitum quam aditum malis, ita nostro ordini
+34	Lena	palám blandiúntur, clam, si óccasio usquam est,
+35	Lena	aquám frigidám subdolé suffúndunt.
+36	Lena	virís cum suís praedicánt nos solére,
+37	Lena	suás paelicés esse aiúnt, eunt depréssum.
+38	Lena	quia nós libertinaé sumus, et ego ét tua mater, ámbae
+39	Lena	meretrices fuimus: illa te, ego hanc mihi educavi
+40	Lena	ex patribus conventiciis. neque ego hanc superbiai
+41	Lena	causa pepuli ad meretricium quaestum, nisi ut ne ésurirem.
+42	Selenivm	At satius fuerat eam viro dare nuptum potius.
+42b	Lena	Heia,
+43	Lena	haec quidem ecastor cottidie viro núbit, nupsitque hodie,
+44	Lena	nubet mox noctu: numquam ego hanc viduam cubare sivi.
+45	Lena	nam si haec non nubat, lugubri fame familia pereat.
+46	Gymnasivm	Necesse est, quo tu me modo voles esse, ita esse, mater.
+47	Lena	Ecastor haud me paenitet, si ut dicis ita futura es.
+48	Lena	nam si quidem ita eris ut volo, numquam senecta fies
+49	Lena	semperque istam quam nunc habes aetatulam optinebis,
+50	Lena	multisque damno et mihi lucro siné meo saepe eris sumptu.
+51	Gymnasivm	Di faxint.
+51b	Lena	Sine opera tua di horunc nil facere possunt.
+52	Gymnasivm	Equidem hercle addam operam sedulo; sed tu aufer istaec verba.
+53	Gymnasivm	meus oculus, mea Selenium, numquam ego te tristiorem
+54	Gymnasivm	vidi esse. quid, cedo, te obsecro tam abhorret hilaritudo?
+55	Gymnasivm	neque munda adaeque es, ut soles (hoc sis vide, ut petivit
+56	Gymnasivm	suspiritum alte) et pallida es. eloquere utrumque nobis,
+57	Gymnasivm	et quid tibi est et quid velis nostram operam, ut nos sciamus.
+58	Gymnasivm	noli, obsecro, lacrumis tuis mi exercitum imperare.
+59	Selenivm	Méd excrucio, mea Gymnasium: male mihi est, male maceror;
+60	Selenivm	doleo ab animo, doleo ab oculis, doleo ab aegritudine.
+61	Selenivm	quid dicam, nisi stultitia mea me in maerorem rapi?
+62	Gymnasivm	Indidem unde oritur facito ut facias stultitiam sepelibilem.
+63	Selenivm	Quid faciam?
+63b	Gymnasivm	In latebras abscondas pectore penitissimo.
+64	Gymnasivm	tuam stultitiam sola facito ut scías sine aliis arbitris.
+65	Selenivm	At mihi cordolium est.
+65b	Gymnasivm	Quid? id unde est tibi cor? commemora obsecro;
+66	Gymnasivm	quod neque ego habeo neque quisquam alia mulier, ut perhibent viri.
+67	Selenivm	Siquid est quod doleát, dolet; si aútem non est—tamen hoc hic dolet.
+68	Gymnasivm	Amat haec mulier.
+68b	Selenivm	Eho an amare occipere amarum est, obsecro?
+69	Gymnasivm	Namque ecastor Amor et melle et felle est fecundissimus;
+70	Gymnasivm	gustui dat dulce, amarum ad satietatem usque oggerit.
+71	Selenivm	Ad istam faciem est morbus, qui me, mea Gymnasium, macerat.
+72	Gymnasivm	Perfidiosus est Amor.
+72b	Selenivm	Ergo in mé peculatum facit.
+73	Gymnasivm	Bono animo es, erit isti morbo melius.
+73b	Selenivm	Confidam fore,
+74	Selenivm	si medicus veniat qui huic morbo facere medicinam potest.
+75	Gymnasivm	Veniet.
+75b	Selenivm	Spissum istuc amanti est verbum, veniet, nisi venit.
+76	Selenivm	sed ego mea culpa et stultitia peius misera maceror,
+77	Selenivm	quom ego illum unum mi exoptavi, quicum aetatem degerem.
+78	Lena	Matronae magis cónducibilest istuc, mea Selenium,
+79	Lena	unum amare et cúm eo aetatem exigere quoi nuptast semel.
+80	Lena	verum enim méretrix fortunati est oppidi simillima:
+81	Lena	non potest suam rem obtinere sola sine multis viris.
+82	Selenivm	Hoc volo agatis. qua accersitae causa ad me estis, eloquar.
+83	Selenivm	nam mea mater, quia ego nolo me meretricem dicier,
+84	Selenivm	obsecutast de ea re, gessit morem morigerae mihi,
+85	Selenivm	ut me, quém ego amarem graviter, sineret cúm eo vivere.
+86	Lena	Stulte ecastor fecit. sed tu enumquam cum quiquam viro
+87	Lena	consuevisti?
+87b	Selenivm	Nisi quidem cum Alcesimarcho, nemine,
+88	Selenivm	neque pudícitiam meam mi álius quisquam imminuit.
+88b	Lena	Obsecro,
+89	Lena	quó is homo insinuavit pacto se ad te?
+89b	Selenivm	Per Dionysia
+90	Selenivm	mater pompam me spectatum duxit. dum redeo domum,
+91	Selenivm	conspicillo consecutust clanculum me usque ad fores.
+92	Selenivm	inde in amicitiam insinuavit cum matre et mecum simul
+93	Selenivm	blanditiis, muneribus, donis.
+93b	Lena	Mihi istunc vellem hominem dari,
+94	Lena	ut ego illum vorsarem!
+94b	Selenivm	Quid opust verbis? consuetudine
+95	Selenivm	coepi amare contra ego illum, et ille me.
+95b	Lena	O mea Selenium,
+96	Lena	adsimulare amare oportet. nam si ames, extempulo
+97	Lena	melius illi multo, quém ames, consulas quam rei tuae.
+98	Selenivm	At ille conceptis iuravit verbis apud matrem meam,
+99	Selenivm	me uxorem ducturum esse: ei nunc alia ducendast domum,
+100	Selenivm	sua cognata Lemniensis, quae habitat hic in proxumo.
+101	Selenivm	nam eúm pater eius subégit. nunc mea mater iratast mihi,
+102	Selenivm	quia non redierim domum ad se, postquam hanc rem resciverim,
+103	Selenivm	eum uxorem ducturum esse aliam.
+103b	Lena	Nihil amori iniuriumst.
+104	Selenivm	Nunc te amabo ut hanc hic unum triduom hoc solum sinas
+105	Selenivm	esse et hic servare apud me. nam ad matrem accersita sum.
+106	Lena	Quamquam istud mihi erit molestum triduom, et damnum dabis,
+107	Lena	faciam.
+107b	Selenivm	Facis benigne et amice. sed tu, Gymnasium mea,
+108	Selenivm	si me absente Alcesimarchus veniet, nolito acriter
+109	Selenivm	eum inclámare (utut erga me est meritus, mihi cordi est tamen),
+110	Selenivm	sed, amabo, tranquille: ne quid, quod illi doleat, dixeris.
+111	Selenivm	accipias clavis: si quid opus tibi erit prompto, promito.
+112	Selenivm	ego volo ire.
+112b	Gymnasivm	Vt mi excivisti lacrimas.
+112c	Selenivm	Gymnasium mea,
+113	Selenivm	bene vale.
+113b	Gymnasivm	Cura te, amabo. sicine immunda, obsecro,
+114	Gymnasivm	ibis?
+114b	Selenivm	Immundas fortunas aequom est squalorem sequi.
+115	Gymnasivm	Amiculum hoc sustolle saltem.
+115b	Selenivm	Sine trahi, cum egomet trahor.
+116	Gymnasivm	Quando ita tibi lubet, vale atque salve.
+116b	Selenivm	Si possim, velim.—
+117	Gymnasivm	Numquid me vis, mater, intro quin eam? ecastor mihi
+118	Gymnasivm	visa amare.
+118b	Lena	Istoc ergo auris graviter obtundo tuas,
+119	Lena	ne quem ames. abi intro.
+119b	Gymnasivm	Numquid me vis?
+119c	Lena	Vt valeas.
+119d	Gymnasivm	Vale.—
+120	Lena	Idem míhi magnae quod parti est vitium mulierum
+121	Lena	quae hunc quaestum facimus: quae ubi saburratae sumus,
+122	Lena	largiloquae extemplo sumus, plus loquimur quam sat est.
+123	Lena	nam ego illanc olim, quae hinc flens abiit, parvolam
+124	Lena	puellám proiectam ex angiportu sustuli.
+125	Lena	adulescens quidam hic est adprime nobilis
+126	Lena	quin ego nunc quia sum onusta mea ex sententia
+127	Lena	quiaque adeo me complevi flore Liberi,
+128	Lena	magis líbera uti lingua conlibitum est mihi,
+129	Lena	tacere nequeo misera quod tacito usus est.
+130	Lena	Sicyone, summo genere; ei vivit pater.
+131	Lena	is amore misere hanc deperit mulierculam,
+132	Lena	quae hinc modo flens abiit. contra amore eum haec deperit.
+133	Lena	eam meae ego amicae dono huic meretrici dedi,
+134	Lena	quae saepe mecum mentionem fecerat,
+135	Lena	puerum aut puellam alicunde ut reperirem sibi,
+136	Lena	recens natum, eapse quod sibi supponeret.
+137	Lena	ubi mihi potestas primum evenit, ilico
+138	Lena	feci eius ei quod me oravit copiam.
+139	Lena	postquam eam puellam á me accepit, ilico
+140	Lena	eandem puellam peperit quam a me acceperat,
+141	Lena	sine obstetricis opera et sine doloribus,
+142	Lena	item ut aliae pariunt, quae malum quaerunt sibi.
+143	Lena	nam amatorem aibat esse peregrinum sibi
+144	Lena	suppositionemque eius facere gratia.
+145	Lena	id duae nos solae scimus: ego quae illi dedi
+146	Lena	et illa quae a me accepit, praeter vos quidem.
+147	Lena	haec sic res gesta est. si quid usus venerit,
+148	Lena	meminisse ego hanc rem vos volo. ego abeo domum.—
+149	Avxilivm	Vtrumque haec, et multiloqua et multibiba, est anus.
+150	Avxilivm	satin víx reliquit deo quod loqueretur loci,
+151	Avxilivm	itá properavit de puellae proloqui
+152	Avxilivm	suppositione. quod si tacuisset, tamen
+153	Avxilivm	ego eram dicturus, deus, qui poteram planius.
+154	Avxilivm	nam mihi Auxilio est nomen. nunc operam date,
+155	Avxilivm	ut ego argumentum hoc vobis plane perputem.
+156	Avxilivm	fuere Sicyoni iam diu Dionysia.
+157	Avxilivm	mercator venit huc ad ludos Lemnius,
+158	Avxilivm	isque hic compressit virginem, adulescentulus,
+159	Avxilivm	vi, vinulentus multa nocte in via.
+160	Avxilivm	is ubi malam rem scit se meruisse, ilico
+161	Avxilivm	pedibus perfugium peperit, in Lemnum aufugit,
+162	Avxilivm	ubi habitabat tum. ílla quam compresserat
+163	Avxilivm	decumo post mense exacto hic peperit filiam.
+164	Avxilivm	quoniam reum eius facti nescit qui siet,
+165	Avxilivm	paternum servom sui participat consili,
+166	Avxilivm	dat eam puellam ei servo exponendam ad necem.
+167	Avxilivm	is eam proiecit. haec puellam sustulit.
+168	Avxilivm	ille clam óbservavit servos qui eam proiecerat
+169	Avxilivm	quo aut quas in aedis haec puellam deferat.
+170	Avxilivm	ut eampse vos audistis confiterier,
+171	Avxilivm	dat eam puellam meretrici Melaenidi,
+172	Avxilivm	eaque educavit eam sibi pro filia
+173	Avxilivm	bene ac pudice. tum illic autem Lemnius
+174	Avxilivm	propinquam uxorem duxit, cognatam suam.
+175	Avxilivm	ea diem suom obiit, facta morigera est viro.
+176	Avxilivm	postquam ille uxori iusta fecit, ilico
+177	Avxilivm	huc commigravit; duxit uxorem hic sibi
+178	Avxilivm	eandem quam olim virginem hic compresserat,
+179	Avxilivm	et eam cognoscit esse, quam compresserat;
+180	Avxilivm	illa illi dicit, eius se ex iniuria
+181	Avxilivm	peperisse gnatam átque eam se servo ilico
+182	Avxilivm	dedisse exponendam. ille extemplo servolum
+183	Avxilivm	iubet illum eundem persequi, si qua queat
+184	Avxilivm	reperire quae sustulerit. ei rei nunc suam
+185	Avxilivm	operam usque assiduo servos dat, si possiet
+186	Avxilivm	meretricem illam invenire, quam olim tollere,
+187	Avxilivm	cum ipse exponebat, ex insidiis viderat.
+188	Avxilivm	nunc quod relicuom restat volo persolvere,
+189	Avxilivm	ut expungatur nomen, ne quid debeam.
+190	Avxilivm	adulescens hic est Sicyoni, ei vivit pater;
+191	Avxilivm	is amore proiecticiam illam deperit
+192	Avxilivm	quae dudum flens hinc abiit ad matrem suam,
+193	Avxilivm	et illa hunc contra, qui est amor suavissimus.
+194	Avxilivm	ut sunt humana, nihil est perpetuom datum.
+195	Avxilivm	pater adulescenti dare volt uxorem; hoc ubi
+196	Avxilivm	mater rescivit, iussit accersi eam domum.
+197	Avxilivm	haec sic res gesta est. bene valete et vincite
+198	Avxilivm	virtute vera, quod fecistis antidhac;
+199	Avxilivm	servate vostros socios, veteres et novos,
+200	Avxilivm	augete auxilia vostra iustis legibus,
+201	Avxilivm	perdite perduelles, parite laudem et lauream,
+202	Avxilivm	ut vobis victi Poeni poenas sufferant.—
+203	Alcesimarchvs	Credo égo Amorem primum ápud homines carníficinam comméntum.
+204	Alcesimarchvs	hanc égo de me coniécturam domi fácio, ni foris quaéram,
+205	Alcesimarchvs	qui omnés homines supero atque ántideo cruciábilitatibus ánimi.
+206	Alcesimarchvs	iactór crucior agitor stimulór, versor
+207	Alcesimarchvs	in amóris rota, miser éxanimor,
+208	Alcesimarchvs	feror dífferor distrahor díripior,
+209_210	Alcesimarchvs	ita núbilam mentem animi hábeo.
+211	Alcesimarchvs	ubi sum, íbi non sum, úbi non sum, íbist animus,
+212	Alcesimarchvs	ita mi ómnia sunt ingénia;
+213	Alcesimarchvs	quod lúbet, non lubet iam id cóntinuo,
+214_215	Alcesimarchvs	ita me Amor lassum animi lúdificat,
+216	Alcesimarchvs	fugat, ágit, appetit, raptát, retinet,
+217	Alcesimarchvs	lactát, largitur: quód dat non dat; déludit:
+218	Alcesimarchvs	modo quód suasit, id díssuadet,
+219_220	Alcesimarchvs	quod díssuasit, id osténtat.
+221	Alcesimarchvs	maritúmis moribus mecum experitur
+222	Alcesimarchvs	ita méum frangit amantem ánimum;
+223	Alcesimarchvs	neque, nísi quia miser non eó pessum,
+224	Alcesimarchvs	mihi úlla abest perdito pérmities.
+225	Alcesimarchvs	ita páter apud villam détinuit
+226	Alcesimarchvs	me hos diés sex ruri cóntinuos,
+227	Alcesimarchvs	neque lícitum interea est méam amicam visére
+228	Alcesimarchvs	estne hóc miserum memorátu?
+230_frg1	Alcesimarchvs	nudiussextus
+231_frg2	(Alcesimarchvs)	Pótine tu homo facinus facere strenuom?
+231_frg2b	(Servvs)	Aliorum affatim est
+232	(Servvs)	qui faciant. sane ego me nolo fortem perhiberi virum.
+234	Alcesimarchvs	Quia vivo.
+234b	Servvs	Facile id quidem edepol possum, si tu vis.
+234c	Alcesimarchvs	Volo.
+235	Servvs	At enim ne tu exponas pugno os metuo in imperio meo.
+236	Alcesimarchvs	Numquam edepol faciam.
+236b	Servvs	Fidem da.
+236c	Alcesimarchvs	Do, non facturum esse me.
+237	Alcesimarchvs	sed ego primum, tot qui ab amica abesse potuerim dies,
+238	Alcesimarchvs	sum nihili.
+238b	Servvs	Nihili hercle vero es.
+238c	Alcesimarchvs	perdite,
+239	Alcesimarchvs	quae me amaret contra.
+239b	Servvs	Dignus hercle es infortunio.
+240	Alcesimarchvs	Ei me tot tam acerba facere in corde.
+240b	Servvs	Frugi nunquam eris.
+241	Alcesimarchvs	Praesertim quae coniurasset mecum et firmasset fidem,
+242	Servvs	Neque deos neque homines aequom est facere tibi posthac bene.
+243	Alcesimarchvs	Quae esset aetatem exactura mecum in matrimonio,
+244	Servvs	Compedes te capere oportet neque eas unquam ponere.
+245	Alcesimarchvs	Quae mihi esset commendata et meae fidei concredita,
+246	Servvs	Hercle te verberibus multum caedi oportere arbitror.
+247	Alcesimarchvs	Quae mellillam me vocare et suavium solitast suom.
+248	Servvs	Ob istuc unum verbum dignu's dignus es , deciens qui furcam feras.
+249	Alcesimarchvs	Egomet laetor. sed quid auctor nunc mihi es?
+249b	Servvs	Dicam tibi:
+250	Servvs	Supplicium illi des, suspendas te, ne tibi suscenseat.
+251	Alcesimarchvs	Quian
+252	Servvs	Quid tu ergo te manuleo
+273	(Alcesimarchvs)	Quid si amo?
+273b	(Tertia)	est amor
+274	(Tertia)	atque illam quam te amare intellego
+275	(Tertia)	si conclusos vos me habere in carcere
+276	(Tertia)	amoris noctesque et dies
+277	(Tertia)	ni emórtuos
+278	(Tertia)	mihi nunquam quisquam
+279	(Tertia)	Immo maxumus.
+280	(Tertia)	nam quí amant stulte atque inmodeste atque inprobe
+281	(Tertia)	ne ament.
+283	(Alcesimarchvs)	ubi tu es?
+283b	Servvs	Ecce me.
+284	Alcesimarchvs	I, adfer mihi arma ét loricam adducito.
+285	Servvs	Loricam adducam?
+286	Alcesimarchvs	I, curre, equom adfer.
+286b	Servvs	Hercle hic insanit miser.
+287	Alcesimarchvs	Abi atque hastatos multos, multos velites,
+288	Alcesimarchvs	multos cum multis—nil moror precario.
+289	Alcesimarchvs	ubi sunt quae iussi?
+289b	Servvs	Sanus hic non est satis.
+290	Tertia	Ab anu esse credo nocitum, cum illaec sic facit.
+291	Servvs	Vtrum deliras, quaeso, an astans somnias,
+292	Servvs	qui equom me adferre iúbes, loricam adducere,
+293	Servvs	multos hastatos, post id multos velites,
+294	Servvs	multos cum multis? haec tu pervorsario
+295	Servvs	mihi fabulatu's fabulatus es .
+295b	Alcesimarchvs	Dixin égo istaec, obsecro?
+296	Servvs	Modó quidem hercle haec dixisti.
+296b	Alcesimarchvs	Non praesens quidem.
+297	Servvs	Praestigiator, siquidem hic non es atque ades.
+298	Tertia	Video ego te Amoris valde tactum toxico,
+299	Tertia	adulescens; eo te magis volo monitum.
+299b	Alcesimarchvs	Mone.
+300	Tertia	Cave sís cum Amore tu unquam bellum sumpseris.
+301	Alcesimarchvs	Quid faciam?
+301b	Tertia	Ad matrem eius devenias domum,
+302	Tertia	expurges, iures, ores blande per precem
+303	Tertia	eamque exores ne tibi suscenseat.
+304	Alcesimarchvs	Expurigabo hercle omnia ad raucam ravim.
+305_frg3	Senex	prohibét divitiis máximis, dóte áltili atque opíma.
+306	Senex	muliérculam exornatulam. quidem hercle scita.
+307	Senex	quamquam vetus cantherius sum, etiam nunc, ut ego opinor,
+308	Senex	adhinnire equolam possum ego hanc, si detur sola soli.
+309	Gymnasivm	Nimis opportune mi evenit rediisse Alcesimarchum;
+310	Gymnasivm	nam sola nulla invitior solet esse.
+310b	Senex	Me vocato,
+311	Senex	ne sola sis: ego tecum ero, volo ego agere, ut tú agas aliquid.
+312	Gymnasivm	Nimis lépide exconcinnavit hasce aedis Alcesimarchus.
+313	Senex	Vt quom Venus adgreditur, placet; lepidumst amare semper.
+314	Gymnasivm	Venerem meram haec aedes olent, quia amator expolivit.
+315	Senex	Non modo ipsa lepidast, commode quoque hercle fabulatur.
+316	Senex	sed cum dicta huius intérpretor, haec herclest, ut ego opinor,
+317	Senex	meum quaé corrumpit filium. suspiciost eam esse,
+318	Senex	utpote quam nunquam viderim; de opinione credo.
+319	Senex	nam hasce aedis conductas habet meus gnatus, haec ubi astat:
+320	Senex	hoc hanc eam esse opiniost; nam haec illum nominavit.
+321	Senex	quid si adeam atque appellem. mali damnique inlecebra, salve.
+322	Gymnasivm	vapulabis.
+323	Senex	volo apud te.
+330	Gymnasivm	Intro abeo,
+331	Gymnasivm	nam méretricem astare in via solam prostibuli sanest.
+362	Gymnasivm	quid vis.
+363	Senex	Volo éx te scire quidquid est
+364	Senex	quid ego usquam male feci tibi aut meus quisquam, id edisserta,
+365	Senex	quam ob rem me meumque filium quom matre remque nostram
+366	Senex	habes pérditui et praedatui?
+366b	Gymnasivm	Miser errat, ut ego dixi.
+367	Gymnasivm	lepidast materies, ludam ego hunc, nam occasio videtur.
+368	Gymnasivm	potin operam inique equidem malam ut ne des innocenti?
+369	Senex	Sed obsecro te, nullusnest tibi amator alius quisquam,
+370	Senex	nisi meus modo unus filius?
+370b	Gymnasivm	Quem quidem ego amem, alius nemo est.
+371	Senex	At ego
+371b	Gymnasivm	Nil moror: damno sunt tui mihi similes.
+372	Senex	Quid
+372b	(Gymnasivm)	isne est id arbitratus?
+373_frg4	(Gymasivm)	datores
+373a	(Gymasivm)	negotioli bellissimi senices soletis esse.
+374_frg5	Lena	Me respondere postulas? iniurium est.
+375	Lena	stipulari semper me ultro oportet a viris,
+376	Lena	eum quaestum facio, nil viris promittere.
+377_frg6	Lena	siquidem ímperes pro copia, pro recula
+378_frg7	Lena	Quin is, si itura es? nimium is vegrandi gradu.
+379_frg8	Gymnasivm	Pol ad cubituram, mater, magis sum exercita
+380	Gymnasivm	fere quam ad cursuram. eo sum tardiuscula.
+381_frg9	Gymnasivm	meminere officium suom.
+382_frg10	Gymnasivm	ita mustulentus ventus nares attigit.
+383_frg11	Gymnasivm	capillo scisso atque excissatis auribus
+384_frg12	Gymnasivm	quae quasi carnificis angiporta purigans
+405	Gymnasivm	non quasi nunc haec sunt hic, limaces, lividae,
+406	Gymnasivm	febriculosae, miserae amicae, ósseae,
+407	Gymnasivm	diobolares, schoeniculae, miraculae,
+408	Gymnasivm	cum extritis talis, cum todillis crusculis
+449	Selenivm	Molestus es.
+450	Alcesimarchvs	Meae issula sua aedes egent. ad me sine ducam.
+450b	Selenivm	Aufer manum.
+451	Alcesimarchvs	Germana mea sororcula.
+451b	Selenivm	Repudio te fraterculum.
+452	Alcesimarchvs	Tum tu igitur, mea matercula.
+452b	Melaenis	Repudio te † fraterculum.
+453	Alcesimarchvs	Opsecro te
+453b	Selenivm	Valeas.
+453c	Alcesimarchvs	Vt sinas
+453d	Selenivm	Nil moror.
+453e	Alcesimarchvs	Expurigare me.
+454b	Alcesimarchvs	Sine dicám.
+454c	Melaenis	Satis sapit mihi tuis periuriis.
+455	Melaenis	at nunc non potest.
+455b	Alcesimarchvs	Supplicium polliceri volo.
+456	Selenivm	At mi aps te accipere non libet.
+456b	Alcesimarchvs	Em omnia
+457	Alcesimarchvs	patior iure infelix.
+457b	Selenivm	Volup est neque tis misereri decet.
+458	Selenivm	quamquam hominem
+459	Selenivm	verba dare
+460	Selenivm	non illa qui frangant foedera
+461	Selenivm	eos
+462	(Selenivm)	dabis.—
+463	Alcesimarchvs	At egó nec do néque te amíttam hodie, nisi quaé volo tecúm loqui
+464	Alcesimarchvs	das mihi operam.
+465	Melaenis	Pótin ut mihi molestus ne sis?
+465b	Alcesimarchvs	Quin id est nomen mihi,
+466	Alcesimarchvs	omnes mortales vocant molestum.
+467	Alcesimarchvs	obsecro.
+467b	Melaenis	At frustra obsecras.
+469	Melaenis	quia sine omni
+469b	Alcesimarchvs	Dabo
+470	Alcesimarchvs	ius iurandum.
+471	Melaenis	At ego nunc ab illo mihi caveo iure iurando tuo;
+472	Melaenis	similest ius iurandum amantum quasi ius confusicium.
+473	Alcesimarchvs	Nescia
+474b	(Melaenis)	nugas agis.
+477	Alcesimarchvs	Supplicium dabo
+478	Alcesimarchvs	quo modo ego
+479b	(Melaenis)	quia es nactus novam,
+480	(Melaenis)	quae quaedam quasi tu nescias.
+481b	Alcesimarchvs	Di deaeque illam perdant † pariter.
+482	Alcesimarchvs	umquam, si hoc fallo.
+482b	Melaenis	Nil moror
+483	Melaenis	falsum fallis, eo te ignorat fides.
+484	Melaenis	postremo, si mihi dedisses verba, deis numquam dares.
+485	Alcesimarchvs	Quin equidem illam ducam uxorem.
+485b	Melaenis	Ducas, si
+486	Melaenis	nunc hoc si tibi commodumst, quae
+487	Alcesimarchvs	Instruxi illi aurum atque vestem.
+488	(Melaenis)	siquidem amabas, illi instrui.
+489	(Melaenis)	sed sino. iam hoc mihi responde quod ego te rogavero:
+490	(Melaenis)	instruxisti
+491	(Melaenis)	tibi ita ut voluisti
+491b	(Alcesimarchvs)	quod volo.
+492	Melaenis	Eo facetu's facetus es quia tibi aliast sponsa locuples Lemnia.
+493	Melaenis	habeas. neque nos factione tanta quanta tu sumus
+494	Melaenis	neque opes nostrae tam sunt validae quam tuae; verum tamen
+495	Melaenis	hau metuo ne ius iurandum nostrum quisquam culpitet:
+496	Melaenis	tu iam, si quid tibi dolebit, scies qua doleat gratia.
+497	Alcesimarchvs	Di me perdant—
+497b	Melaenis	Quodcumque optes, tibi velim contingere.
+498	Alcesimarchvs	Si illam uxorem duxero umquam, mihi quam despondit pater.
+499	Melaenis	Et me, si umquam tibi uxorem filiam dedero meam.
+500	Alcesimarchvs	Patierin me periurare?
+500b	Melaenis	Pol te aliquanto facilius,
+501	Melaenis	quam me meamque rem perire et ludificari filiam.
+502	Melaenis	alibi quaere ubi iuri iurando tuo satis sit subsidi:
+503	Melaenis	hic apud nós iam, Alcesimarche, confregisti tesseram.
+504	Alcesimarchvs	Face semel periclum.
+504b	Melaenis	Feci saepe, quod factum queror.
+505	Alcesimarchvs	Redde mi illam.
+505b	Melaenis	Inter novam rem verbum usurpabo vetus:
+506	Melaenis	quod dedi datum non vellem, quod relicuomst non dabo.
+507	Alcesimarchvs	Non remissura es mihi illam?
+507b	Melaenis	Pro me responsas tibi.
+508	Alcesimarchvs	Non remittes?
+508b	Melaenis	Scis iam dudum omnem meam sententiam.
+509	Alcesimarchvs	Satin istuc tibi in corde certumst?
+509b	Melaenis	Quin ego commentor quidem.
+510	Alcesimarchvs	Non edepol ego istaec tua dicta nunc in auris recipio.
+511	Melaenis	Non? hem, quid agis igitur? animum advorte iam, ut quid agas scias.
+512	Alcesimarchvs	At ita me di deaeque, superi atque inferi et medioxumi,
+513	Alcesimarchvs	itaque me Iuno regina et Iovis supremi filia
+514	Alcesimarchvs	itaque me Saturnus eius patruos—
+514b	Melaenis	Ecastor pater.
+515	Alcesimarchvs	Itaque me Ops opulenta illius avia—
+515b	Melaenis	Immo mater quidem.
+516	Alcesimarchvs	Iuno filia et Saturnus patruos et summus Iuppiter—
+517	Alcesimarchvs	tu me delenis, propter te haec pecco.
+517b	Melaenis	Perge dicere.
+518	Alcesimarchvs	Anne etiam, ut quid consultura sis sciam, pérgis eloqui?
+519	Melaenis	Non remittam. definitumst.
+519b	Alcesimarchvs	Enim vero ita me Iuppiter
+520	Alcesimarchvs	itaque me Iuno itaque Ianus ita—quid dicam nescio.
+521	Alcesimarchvs	iam scio. immo, mulier, audi, meam ut scias sententiam.
+522	Alcesimarchvs	di me omnes, magni minuti, ét etiam patellarii
+523	Alcesimarchvs	faxint, ne ego dem vivae vivos savium Selenio,
+524	Alcesimarchvs	nisi ego teque tuamque † filiam meque hodie obtruncavero,
+525	Alcesimarchvs	poste autem cum primo luci cras nisi ambo occidero,
+526	Alcesimarchvs	et equidem hercle nisi pedatu tertio † omnis efflixero,
+527	Alcesimarchvs	nisi tu illam remittis ad me. dixi quae volui. vale.—
+528	Melaenis	Abiit intro iratus. quid ego nunc agam? si redierit
+529	Melaenis	illa ad hunc, ibidem loci res erit: ubi odium occeperit,
+530	Melaenis	illam extrudet, tum hanc uxorem Lemniam ducet domum.
+531	Melaenis	sed tamen ibo et persequar: amens ne quid faciat, cauto opust.
+532	Melaenis	postremo, quando aequa lege pauperi cum divite
+533	Melaenis	non licet, perdam operam potius quam carebo filia.
+534	Melaenis	sed quis hic est qui recta platea cursum huc contendit suom?
+535	Melaenis	et illud paveo et hoc formido, ita tota sum misera in metu.
+536	Lampadio	Anum sectatus sum clamore per vias,
+537	Lampadio	miserrumam habui. ut illaec hodie quot modis
+538	Lampadio	moderatrix linguae fuit atque immemorabilis.
+539	Lampadio	quot illí blanditias, quid illi promisi boni,
+540	Lampadio	quot admoenivi fabricas, quot fallacias
+541	Lampadio	in quaestione. vix exculpsi ut diceret,
+542	Lampadio	quia ei promisi dolium vini dare.
+543	Phanostrata	Audire vocem visa sum ante aedis modo
+544	Phanostrata	mei Lampadisci servi.
+544b	Lampadio	Non surda es, era:
+545	Lampadio	recte audivisti.
+545b	Phanostrata	Quid agis hic?
+545c	Lampadio	Quod gaudeas.
+546	Phanostrata	Quid id est?
+546b	Lampadio	Hinc ex hisce aedibus paulo prius
+547	Lampadio	vidi exeuntem mulierem.
+547b	Phanostrata	Illam quae meam
+548	Phanostrata	gnatam sustulerat?
+548b	Lampadio	Rem tenes.
+548c	Phanostrata	Quid postea?
+549	Lampadio	Dico éi, quo pacto eam ab hippodromo viderim
+550	Lampadio	erilem nostram filiam sustollere.
+551	Lampadio	extimuit tum illa.
+551b	Melaenis	Iam horret corpus, cor salit.
+552	Melaenis	nam mihi ab hippodromo memini adferri parvolam
+553	Melaenis	puellam eamque me mihi supponere.
+554	Phanostrata	Age perge, quaeso. ánimus audire expetit
+555	Phanostrata	ut gesta res sit.
+555b	Melaenis	Vtinam audire non queas.
+556	Lampadio	Pergo illam onerare dictis: “illaec ted anus
+557	Lampadio	fortunis ex secundis ad miseras vocat.
+558	Lampadio	nam illaec tibi nutrix est, ne matrem censeas.
+559	Lampadio	ego te reduco et revoco ad summas ditias,
+560	Lampadio	ubi tu locere in luculentam familiam,
+561	Lampadio	unde tíbi talenta magna viginti pater
+562	Lampadio	det dotis; non enim hic, ubi ex Tusco modo
+563	Lampadio	tute tibi indigne dotem quaeras corpore.”
+564	Phanostrata	An, amabo, meretrix illa est quae illam sustulit?
+565	Lampadio	Immo meretrix fuit; sed ut sit dé ea re, eloquar.
+566	Lampadio	iam perducebam illam ad me suadela mea:
+567	Lampadio	anus éi amplexa est genua, plorans, obsecrans,
+568	Lampadio	ne deserat se: eam suam esse filiam,
+569	Lampadio	seque eam peperisse sancte adiurabat mihi.
+570	Lampadio	istanc quam quaeris inquit “ego amicae meae
+571	Lampadio	dedi, quae éducaret eam pro filiola sua;
+572	Lampadio	et vivit” inquit. ubi ea est? inquam extempulo.
+573	Phanostrata	Servate di med obsecro.
+573b	Melaenis	At me perditis.
+574	Phanostrata	Quoi illam dedisset exquisisse oportuit.
+575	Lampadio	Quaesivi, et dixit meretrici Melaenidi.
+576	Melaenis	Meum elocutust nomen, interii oppido.
+577	Lampadio	Vbi elocuta est, ego continuo anum interrogo;
+578	Lampadio	ubi habitat? inquam duc ac demonstra mihi.
+579	Lampadio	avecta est inquit peregre hinc habitatum.
+579b	Melaenis	Obsipat
+580	Melaenis	aculam.
+580b	Lampadio	Quo avecta est, eo sequemur. sicine
+581	Lampadio	agis núgas? periisti hercle, ni
+582	Lampadio	non hoc longe destiti
+583	Lampadio	instare, usque adeo donec se adiurat anus
+584	Lampadio	iam mihi monstrare.
+584b	Phanostrata	Át non missam oportuit.
+585	Lampadio	Servatur. sed illaec se quandam aibat mulierem
+586	Lampadio	suam bene volentem convenire etiam prius,
+587	Lampadio	commune quacum id esset sibi negotium.
+588	Lampadio	et scio venturam.
+588b	Melaenis	Me indicabit, et suas
+589_590	Melaenis	ad meas miserias † alias faciem consciam.
+591	Phanostrata	Quid nunc vis facere me?
+591b	Lampadio	Intro abi atque animo bono es.
+592	Lampadio	vir tuos si veniet, iube domi opperirier,
+593	Lampadio	ne in quaestione mihi sit, si quid eum velim.
+594	Lampadio	ego ad ánum recurro rursum.
+594b	Phanostrata	Lampadio, obsecro,
+595	Phanostrata	cura.
+595b	Lampadio	Perfectum ego hoc dabo negotium.
+596	Phanostrata	Deos téque spero.—
+596b	Lampadio	Eosdem ego, uti abeas domum.
+597	Melaenis	Adulescens, asta atque audi.
+597b	Lampadio	Men, mulier, vocas?
+598	Melaenis	Te.
+598b	Lampadio	Quid negoti est? nam occupatus sum ampliter.
+599	Melaenis	Quis istic habitat?
+599b	Lampadio	Demipho dominus meus.
+600	Melaenis	Nempe istic est, qui Alcesimarcho filiam
+601	Melaenis	suam despondit in divitias maxumas?
+602	Lampadio	Is ipsust.
+602b	Melaenis	Eho tu, quam vos igitur filiam
+603	Melaenis	nunc quaeritatis alteram?
+603b	Lampadio	Ego dicam tibi:
+604	Lampadio	non ex uxore natam uxoris filiam.
+605	Melaenis	Quid istuc est verbi?
+605b	Lampadio	Ex priore muliere
+606	Lampadio	nata, inquam, meo ero est filia.
+606b	Melaenis	Certe modo
+607	Melaenis	huius, quaé locuta est, quaerere aibas filiam.
+608	Lampadio	Huius ergo quaero.
+608b	Melaenis	Quo modo igitur, obsecro,
+609	Melaenis	haec est prior, quae nupta nunc est?
+609b	Lampadio	Conteris
+610	Lampadio	tu tua me oratione, mulier, quisquis es.
+611	Lampadio	medioxumam quam duxit uxorem, ex ea
+612	Lampadio	nata est haec virgo, Alcesimarcho quae datur.
+613	Lampadio	ea uxór diem obiit. iam scis?
+613b	Melaenis	Teneo istuc satis.
+614	Melaenis	sed ego illud quaero confragosum, quo modo
+615	Melaenis	prior pósterior sit et posterior sit prior?
+616	Lampadio	Prius hanc compressit quam uxorem duxit domum,
+617	Lampadio	prius grávida facta est priusque peperit filiam;
+618	Lampadio	eam póstquam peperit, iussit parvam proici:
+619	Lampadio	ego eam proieci, ália mulier sustulit,
+620	Lampadio	ego inspectavi. érus hanc duxit postibi.
+621	Lampadio	eam núnc puellam filiam eius quaerimus.
+622	Lampadio	quid nunc supina susum in caelum conspicis?
+623	Melaenis	Ei nunciam istuc quo properabas, nil moror.
+624	Melaenis	nunc intellexi.
+624b	Lampadio	Dis hercle habeo gratiam,
+625	Lampadio	nam ni intellexes, numquam, credo, amitteres.—
+626	Melaenis	Nunc mihi bonae necessumst esse ingratiis,
+627	Melaenis	quamquam esse nolo. rem palam esse intellego:
+628	Melaenis	nunc egomet potius hanc inibo gratiam
+629	Melaenis	ab illis, quam illaec me indicet. ibo domum,
+630	Melaenis	atque ad parentes redducam Selenium.—
+631	Melaenis	Rem élocuta sum tibi omnem; sequere hac me, Selenium,
+632	Melaenis	ut eorum quoiam esse oportet te sis potius quam mea.
+633	Melaenis	quamquam invita te carebo, ánimum ego inducam tamen
+634	Melaenis	ut illud quem ad modum tuam in rem bene conducat consulam.
+635	Melaenis	nam hic crepundia insunt, quibuscum te illa olim ad me detulit,
+636	Melaenis	quae mihí dedit, parentes te ut cognoscant facilius.
+637	Melaenis	accipe hanc cistellam, Halisca. ágedum pulta illas fores.
+638	Melaenis	dic me orare ut aliquis intus prodeat propere ocius.
+639	Alcesimarchvs	Recipe me ad te, Mors, amicum et benevolum.
+639_640	Selenivm	Mater mea,
+641	Selenivm	periimus miseraé.
+641b	Alcesimarchvs	Vtrum hac me feriam an ab laeva latus?
+642	Melaenis	Quid tibi est?
+642b	Selenivm	Alcesimarchum non vides? ferrum tenet.
+643	Alcesimarchvs	Ecquid agis? remorare. lumen linque.
+643b	Selenivm	Amabo, accurrite,
+644	Selenivm	ne se interemat.
+644b	Alcesimarchvs	O Salute méa salus salubrior,
+645	Alcesimarchvs	tu nunc, si ego volo seu nolo, sola me ut vivam facis.
+646	Melaenis	Haud voluisti istuc severum facere.
+646b	Alcesimarchvs	Nil mecum tibi,
+647	Alcesimarchvs	mortuos tibi sum: hanc ut habeo certum est non amittere;
+648	Alcesimarchvs	nam hercle iam ad me adglutinandam totam decretum est dare.
+649	Alcesimarchvs	ubi estis, servi? occludite aedis pessulis, repagulis
+650	Alcesimarchvs	ilico: hanc ego tetulero intra limen.—
+650b	Melaenis	Abiit, abstulit
+651	Melaenis	mulierem. ibo, persequar iam illum intro, ut haec ex me sciat
+652	Melaenis	éadem, si possum tranquillum facere ex irato mihi.
+653	Lampadio	Nullam ego me vidisse credo magis anum excruciabilem
+654	Lampadio	quam illaec est, quae dudum fassa est mihi quaene infitias eat.
+655	Lampadio	sed eccam eram video. sed quíd hoc est, haec quod cistella hic iacet
+656	Lampadio	cum crepundiis? nec quemquam conspicor alium in via.
+657	Lampadio	faciundum est puerile officium: conquiniscam ad cistulam.
+658	Phanostrata	Quid agis, Lampadio?
+658b	Lampadio	Haec cistella numnam hinc ab nobis domo est?
+659	Lampadio	nam hinc ab ostio iacentem sustuli.
+659b	Phanostrata	Quid nuntias
+660	Phanostrata	super anu?
+660b	Lampadio	Scelestiorem in terra nullam esse alteram.
+661	Lampadio	omnia infitiatur ea quae dudum confessa est mihi.
+662	Lampadio	nam hercle ego quam illam anum inridere me ut sinam, satiust mihi
+663	Lampadio	quovis exitio interire.
+663b	Phanostrata	Di, obsecro vostram fidem.
+664	Lampadio	Quid deos obsecras?
+664b	Phanostrata	Servate nos.
+664c	Lampadio	Quid est?
+664d	Phanostrata	Crepundia
+665	Phanostrata	haec sunt, quibuscum tu extulisti nostram filiolam ad necem.
+666	Lampadio	Sanane es?
+666b	Phanostrata	Haec sunt profecto.
+666c	Lampadio	Pergin?
+666d	Phanostrata	Haec sunt.
+666e	Lampadio	Si mihi
+667	Lampadio	alia mulier istoc pacto dicat, dicam esse ebriam.
+668	Phanostrata	Non ecastor falsa memoro.
+668b	Lampadio	Nam, obsecro, unde haec gentium?
+669	Lampadio	aut quis deus obiecit hanc ante ostium nostrum, quasi
+670	Lampadio	dedita opera, in tempore ipso?
+670b	Phanostrata	Spes mihi sancta subveni.
+671	Halisca	Nisi quíd mi opis di dant, dísperii, neque unde aúxilium expetam hábeo.
+672	Halisca	itaque † petulantia mea me animi miseram habet.
+673	Halisca	quae in térgum meúm ne veniánt, male formído,
+674	Halisca	si era méa me sciát tam socórdem esse quám sum.
+675	Halisca	quamne ín manibus ténui atque accépi hic ante aédis
+676	Halisca	cistéllam, ubi ea sít nesció, nisi ut opínor
+677	Halisca	loca haec circiter excidit mihi.
+678	Halisca	mei hómines, mei spectátores, facite índicium, si quís vidit,
+679	Halisca	quis eam ábstulerit quisve sústulerit et utrum hác an illac iter ínstiterit.
+680	Halisca	non súm scitiór, quae hos rogem aút quae fatígem,
+681	Halisca	qui sémper maló muliebrí sunt lubéntes.
+682	Halisca	nunc véstigia híc si qua súnt noscitábo.
+683	Halisca	nam sí nemo hac praéter iít, postquam intro ábii,
+684	Halisca	cistélla hic iacéret. quid híc? perii, opínor.
+685	Halisca	actum ést, ilicét me infelícem et sceléstam.
+686	Halisca	nulla ést, neque ego sum úsquam. perdíta perdidít me.
+687	Halisca	sed pérgam ut coépi tamén, quaeritábo.
+688	Halisca	nam et intús paveo et foris fórmido,
+688a	Halisca	ita núnc utrubique metús me agitat.
+689	Halisca	ita súnt homines miseré miseri:
+690	Halisca	ílle nunc laétus est, quísquis est, qui íllam habet,
+691	Halisca	quaé neque illa ílli quicquam úsui et mi exítio est.
+692	Halisca	sed mémet morór, quom hoc agó setius.
+693	Halisca	Halísca, hoc age, ad térram aspice ét despice,
+694	Halisca	oculís investíges, astúte augura.
+695	Lampadio	Era.
+695b	Phanostrata	Hém quid est?
+695c	Lampadio	Haec ést.
+695d	Phanostrata	Quis est?
+695e	Lampadio	Quoi haec éxcidit cistélla.
+696	Phanostrata	Certe est, eum locum signat, ubí ea excidit: apparet.
+697	Halisca	Sed is hác iit, hac soccí video
+698	Halisca	vestígium in pulvere, pérsequar hac.
+699	Halisca	in hoc iám loco cum altero cónstitit. hic
+699a	Halisca	meis túrba oculis modo se óbiecit:
+700	Halisca	neque prórsum iit hac: hic stétit, hinc illo
+700a	Halisca	exiít. hic conciliúm fuit.
+701	Halisca	ad duós attinet, liquidúmst. attat,
+701a	Halisca	singulúm video vestígium.
+702	Halisca	sed is hác abiit. contémplabor. hinc húc iit, hinc nusquam ábiit.
+703	Halisca	actám rem ago. quod periít, periit: meum córium cum cistélla.
+704	Halisca	redeo íntro.
+704b	Phanostrata	Muliér, mane. sunt quí volunt té conventam.
+705	Halisca	Quis mé revocat?
+705b	Lampadio	Bona femina et malus masculus volunt te.
+706	Halisca	postremo ille
+707	Halisca	plus qui vocat scit quod velit, quam ego quae vocor. revortor.
+708	Halisca	ecquem vidisti † quaerere hic, amabo, in hac regione
+709	Halisca	cistellam cum crepundiis, quam ego hic amisi misera?
+710	Halisca	nam dudum ut accucurrimus ad Alcésimarchum, ne se
+711	Halisca	vita interemeret, tum éam mihi opinor excidisse.
+712	Lampadio	Cistellam haec mulier perdidit. taceamus, era, parumper.
+713	Halisca	Disperii misera. quid ego erae dicam? quae me opere tanto
+714	Halisca	servare iussit, qui suos Selenium parentes
+715	Halisca	facilius posset noscere, quae erae meae supposita est parva,
+716	Halisca	quam quaedam meretríx ei dedit.
+716b	Lampadio	Nostram haec rem fabulatur,
+717	Lampadio	hanc scire oportet, filia tua ubí sit, signa ut dicit.
+718	Halisca	Nunc eam volt suae matri et patri, quibus nata est, reddere ultro.
+719	Halisca	mi homo, obsecro, alias res geris, ego tibi meas res mando.
+720	Lampadio	Istuc ago, atque istic mihi cibus est, quod fabulare,
+721	Lampadio	sed inter rém agendam istam erae huic respondi quod rogabat.
+722	Lampadio	nunc ad te redeo: si quid est opus, dic, impetratumst.
+723	Lampadio	quid quaeritabas?
+723b	Halisca	Mí homo et mea mulier, vos saluto.
+724	Phanostrata	Et nos te. sed quid quaeritas?
+724b	Halisca	Vestigium hic requiro,
+725	Halisca	qua aufugit quaedam aestio
+725b	Lampadio	Quid id? quid nam est?
+726	Halisca	Alienum et maerorem familiarem.
+727	Lampadio	Mala mers, era, haec et callida est.
+727b	Phanostrata	Ecastor ita videtur.
+728	Lampadio	Imitatur nequam bestiam et damnificam.
+728b	Phanostrata	Quamnam, amabo?
+729	Lampadio	Involvolum, quae in pampini folio intorta implicat se:
+730	Lampadio	itidem haec exorditur sibi intortam orationem.
+731	Lampadio	quid quaeritas?
+731b	Halisca	Cistellula hinc mi, adulescens, evolavit.
+732	Lampadio	In caveam latam oportuit.
+732b	Halisca	Non edepol praeda magna.
+733	Lampadio	Mirum quin grex venalium in cistella infuerit una.
+734	Phanostrata	Sine dicat.
+734b	Lampadio	Si dicat quidem.
+734c	Phanostrata	Age lóquere tu quid ibi infuerit.
+735	Halisca	Crepundia una.
+735b	Lampadio	Est quidam homo, qui illam ait se scire ubi sit.
+736	Lampadio	at pol ille a quadam muliere, si eam monstret, gratiam ineat.
+737	Lampadio	At sibi ille quidam volt dari mercedem.
+737b	Halisca	At pol illa quaedam,
+738	Halisca	quae illam cistellam perdidit, quoidam negat esse quod det.
+739	Lampadio	At enim ille quidam operam bonam magis expetit quam argentum.
+740	Halisca	At pol illi quoidam mulieri nulla opera gratuita est.
+741	Phanostrata	Commodule quaedam. tu tibi nunc prodes. confitemur
+742	Phanostrata	cistellam habere.
+742b	Halisca	At vos Salus servassit. ubi ea nunc est?
+743	Phanostrata	Salvam eccam. sed ego rem meam magnam confabulari
+744	Phanostrata	tecum volo: sóciam te mihi adopto ad meam salutem.
+745	Halisca	Quid istúc negoti est? aut quis es?
+745b	Phanostrata	Egó sum illius mater,
+746	Phanostrata	quae haec gestitavit.
+746b	Halisca	Hicine tu ergo habitas?
+746c	Phanostrata	Hariolare.
+747	Phanostrata	sed quaéso, ambages, mulier, mitte atque hoc age.
+748	Phanostrata	eloquere, unde haec sunt tibi, cito, crepundia.
+749	Halisca	Mea haec erilis gestitavit filia.
+750	Lampadio	Mentiris, nam mea gestitavit, non tua.
+751	Phanostrata	Ne obloquere.
+751b	Lampadio	Taceo.
+751c	Phanostrata	Mulier, perge dicere.
+752	Phanostrata	ubi ea est, quae gestitavit?
+752b	Halisca	Hic in proximo.
+753	Phanostrata	Istic quidem edepol mei virí habitat gener.
+753b	Phanostrata	Ne obloquere rusus. perge porro dicere.
+755	Phanostrata	quot annos nata dicitur?
+755b	Halisca	Septemdecim.
+756	Phanostrata	Mea est.
+756b	Lampadio	East: u numerus annorum attulit.
+757	Halisca	Quid qua tibi causa haec dixi? iam quaero meam.
+758	Lampadio	At pol ego sunt, quaero tertiam.
+759	Phanostrata	Quod quaeritabam, filiam inveni meam.
+760	Halisca	Aequom est reponi per fidem quod creditum est,
+761	Halisca	ne bene merenti sit malo benignitas.
+762	Halisca	nostra haec alumna est, tua profecto filia:
+762b	Halisca	et redditura est tuam tibi, et ea gratia
+762c	Halisca	domo profecta est. ceterum ex ipsa, obsecro,
+765	Halisca	exquaeritote: ego serva sum.
+765b	Phanostrata	Aequom postulas.
+766	Halisca	Illius égo istanc esse malo gratiam.
+767	Halisca	sed istánc cistellam te opsecro ut reddas mihi.
+768	Phanostrata	Quid fit, Lampadio?
+768b	Lampadio	Quod tuom est teneas tuom.
+769	Phanostrata	At me huius miseret.
+769b	Lampadio	Sic faciundum censeo:
+770	Lampadio	da isti cistellam et intro abi cum istac semul.
+771	Phanostrata	Tibi auscultabo. tene tu cistellam tibi,
+772	Phanostrata	abeamus intro. sed quid est nomen tuae
+773	Phanostrata	dominae?
+773b	Halisca	Melaenis.
+773c	Phanostrata	I prae, iám ego te sequar.—
+774	Demipho	Quíd hoc negoti est, quód omnes homines fabulantur per vias
+775	Demipho	mihi esse filiam inventam? et Lampadionem me in foro
+776	Demipho	quaesivisse aiunt.
+776b	Lampadio	Ere, unde is?
+776c	Demipho	Ex senatu.
+776d	Lampadio	Gaudeo
+777	Lampadio	tibi mea opera liberorum esse amplius.
+777b	Demipho	Enim non placet.
+778	Demipho	nil moror aliena mi opera fieri pluris liberos.
+779	Demipho	sed quid istúc est?
+779b	Lampadio	Propera ire intro húc ad adfinem tuom,
+780	Lampadio	filiam tuam iám cognosces intus. íbidem uxor tua est.
+781	Lampadio	abi cito.
+781b	Demipho	Praevorti hoc certumst rebus aliis omnibus.—
+782	Caterva	Ne exspectetis, spectatores, dum illi huc ad vos exeant:
+783	Caterva	nemo exibit, omnes intus conficient negotium.
+784	Caterva	ubi id erit factum, ornamenta ponent; postidea loci
+785	Caterva	qui deliquit vapulabit, qui non deliquit bibet.
+786	Caterva	nunc quod ad vos, spectatores, relicuom relinquitur,
+787	Caterva	more maiorum date plausum postrema in comoedia.

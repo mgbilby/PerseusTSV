@@ -1,0 +1,6 @@
+# Excluded from the full-corpus gate:
+#   python3 tools/validate.py --corpus --exclude tools/corpus_exclude.txt
+#
+# (empty — no exclusions currently needed; add entries here only for
+# editions with known, upstream-owned deficiencies that are faithfully
+# mirrored, and remove them once corrected)

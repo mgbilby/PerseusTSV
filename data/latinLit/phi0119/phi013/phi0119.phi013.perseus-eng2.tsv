@@ -1,0 +1,990 @@
+ref	speaker	text
+cast		Dramatis Personae THEUROPIDES, a merchant of . SIMO, an aged Athenian, his neighbour. PHILOLACHES, son of Theuropides. CALLIDAMATES, a young Athenian, friend of Philolaches TRANIO, servant of Philolaches. GRUMIO, servant of Theuropides. PHANISCUS, servant of Callidamates. ANOTHER SERVANT of Callidamates. A BANKER. A BOY. PHILEMATIUM, a music-girl, mistress of Phiolaches. SCAPHA, her attendant. DELPHIUM, mistress of Callidamates.
+scene		(Scene—Athens; before the houses of THEUROPIDES and SIMO.)
+subject		THE SUBJECT. WHILE Theuropides is absent from home on business, his son Philolaches leads a dissolute life at home with his friend Callidamates and his own servant Tranio While they are in the midst of their carousals, the father of Philolaches unexpectedly arrives at Athens. Their first impulse is to leave the house immediately, but, Callidamates being in a state of helpless intoxication, they are prevented from so doing. In this dilemma, Tranio undertakes to rescue them. He requests them to remain perfectly quiet in the house, and not to stir out of it. The house is then shut up, and he sallies forth to meet Theuropides. He pretends to him that the house has been shut up for some months past, in consequence of its being haunted. In the midst of the conversation, he is accosted by a Banker, who duns him for the interest of some money which Philolaches has borrowed of him for the purpose of procuring the freedom of Philematium, his mistress. Theuropides enquires what the money was borrowed for, on which Tranio says that Philolaches has purchased a house with it. On Theuropides making further enquiries, Tranio says that he has bought the house in which Simo is living. On this, Theuropides wishes to examine this new purchase, and sends Tranio to request Simo to allow him to do so, if not inconvenient. Tranio obtains the permission, Simo being ignorant of the object, and they go over the house, Theuropides being much pleased with his son’s bargain. Tranio is then sent by Theuropides into the country to fetch Philolaches thence, he having pretended that he is there. Shortly after, a servant of Callidamates comes to the house that is shut up to fetch his master home. Theuropides questions him, and then finds out the deception that has been practised upon him; and on receiving further information from Simo, who declares that he has not sold his own house, he resolves to punish Tranio. The latter, on finding this to be the case, runs to an altar for refuge. Callidamates, who is now sober, and has got out of the house by the back-gate, now makes his appearance, and, at his earnest intercession, pardon is granted by Theuropides to Philolaches and Tranio.
+argument		THE ACROSTIC ARGUMENT. PHILOLACHES has given liberty to (Manumisit) his mistress who has been bought by him, and he consumes all (Omnem) his substance in the absence of his father. When he returns, Tranio deceives the old man (Senem); he says that frightful (Terrifica) apparitions have been seen in the house, and (Et) that at once they had removed from it. A Usurer, greedy of gain (Lucripeta), comes up in the meantime, asking for the interest of some money, and again the old man is made sport of (Lusus); for the servant says that a deposit for a house which has been bought has been taken up (Acceptum) on loan. The old man enquires (Requirit) which it is; he says that of the neighbour next door. He then looks over (Inspectat) it. Afterwards he is vexed that he has been laughed at; still by (Ab) the companion of his son he is finally appeased.
+1	GRUMIO	Get out of the kitchen, will you; out of it, you whip-scoundrel, who are giving me your cavilling talk amid the platters; march out of the house, you ruin of your master. Upon my faith, if I only live, I’ll be soundly revenged upon you in the country. Get out, I say, you steam of the kitchen.
+5	GRUMIO	Why are you skulking thus?
+6	TRANIO	Why the plague are you making this noise here before the house? Do you fancy yourself to be in the country? Get out of the house; be off into the country. Go and hang yourself. Get away from the door.
+9_10	TRANIO	(Striking him.) There now, was it that you wanted?
+9_10b	GRUMIO	I’m undone! Why are you beating me?
+11	TRANIO	Because you want it.
+11b	GRUMIO	I must endure it. Only let the old gentleman return home; only let him come safe home, whom you are devouring in his absence.
+13	TRANIO	You don’t say what’s either likely or true, you blockhead, as to any one devouring a person in his absence.
+15	GRUMIO	Indeed, you town wit, you minion of the mob, do you throw the country in my teeth? Really, Tranio, I do believe that you feel sure that before long you’ll be handed over to the mill. Within a short period, i’ faith, Tranio, you’ll full soon be adding to the iron-bound race in the country.
+20	GRUMIO	While you choose to, and have the opportunity, drink on, squander his property, corrupt my master’s son, a most worthy young man, drink night and day, live like Greeks, make purchase of mistresses, give them their freedom, feed parasites, feast yourselves sumptuously.
+25	GRUMIO	Was it thus that the old gentleman enjoined you when he went hence abroad? Is it after this fashion that he will find his property well husbanded? Do you suppose that this is the duty of a good servant, to be ruining both the estate and the son of his master? For I do consider him as ruined, when he devotes himself to these goings on.
+30	GRUMIO	A person, with whom not one of all the young men of Attica was before deemed equally frugal or more steady, the same is now carrying off the palm in the opposite direction. Through your management and your tutoring has that been done.
+34	TRANIO	What the plague business have you with me or with what I do?
+35	TRANIO	Prithee, haven’t you got your cattle in the country for you to look to? I choose to drink, to intrigue, to keep my wenches; this I do at the peril of my own back, and not of yours
+38	GRUMIO	Then with what assurance he does talk! (Turning away in disgust.) Faugh!
+38b	TRANIO	But may Jupiter and all the Deities confound you; you stink of garlick,
+40	TRANIO	you filth unmistakeable, you clod, you he-goat, you pig-sty, you mixture of dog and she-goat.
+41b	GRUMIO	What would you have to be done? It isn’t all that can smell of foreign perfumes, if you smell of them; or that can take their places at table above their master,
+44_45	GRUMIO	or live on such exquisite dainties as you live upon. Do you keep to yourself those turtle-doves, that fish, and poultry; let me enjoy my lot upon garlick diet. You are fortunate; I unlucky. It must be endured.
+49_50	GRUMIO	Let my good fortune be awaiting me, your bad yourself.
+51	TRANIO	You seem, Grumio, as though you envied me, because I enjoy myself and you are wretched. It is quite my due. It’s proper for me to make love, and for you to feed the cattle; for me to fare handsomely, you in a miserable way.
+55	GRUMIO	O riddle for the executioner, as I guess it will turn out; they’ll be so pinking you with goads, as you carry your gibbet along the streets one day, as soon as ever the old gentleman returns here.
+58	TRANIO	How do you know whether that mayn’t happen to yourself sooner than to me?
+59	GRUMIO	Because I have never deserved it; you have deserved it, and you now deserve it.
+60	TRANIO	Do cut short the trouble of your talking, unless you wish a heavy mischance to befall you.
+62	GRUMIO	Are you going to give me the tares for me to take for the cattle? If you are not, give me the money. Go on, still persist in the way in which you’ve commenced! Drink, live like Greeks,
+65	GRUMIO	eat, stuff yourselves, slaughter your fatlings!
+66	TRANIO	Hold your tongue, and be off into the country; I intend to go to the Piraeus to get me some fish for the evening. To-morrow I’ll make some one bring you the tares to the farm. What’s the matter? Why now are you staring at me, gallows-bird?
+70	GRUMIO	I’ faith, I’ve an idea that will be your own title before long.
+71	TRANIO	So long as it is as it is, in the meantime I’ll put up with that before long.
+72	GRUMIO	That’s the way; and understand this one thing, that that which is disagreable comes much more speedily than that which you wish for.
+74	TRANIO	Don’t you be annoying; now then, away with you into the country, and betake yourself off.
+75	TRANIO	Don’t you deceive yourself, henceforth you shan’t be causing me any impediment. (Exit.)
+76	GRUMIO	Is he really gone? Not to care one straw for what I’ve said! O immortal Gods, I do implore your aid, do cause this old gentleman of ours, who has now been three years absent from here, to return hither as soon as possible, before everything
+80	GRUMIO	is gone, both house and land. Unless he does return here, remnants to last for a few months only are left. Now I’ll be off to the country; but look! I see my master’s son, one who has been corrupted from having been a most excellent young man. (Exit.)
+84	PHILOLACHES	I’ve often thought and long reflected on it,
+85	PHILOLACHES	and in my breast have held many a debate, and in my heart (if any heart I have) have revolved this matter, and long discussed it, to what thing I’m to consider man as like, and what form he has when he is born?
+90	PHILOLACHES	I’ve now discovered this likeness. I think a man is like unto a new house when he is born. I’ll give my proofs of this fact. (To the AUDIENCE.) And does not this seem to you like the truth? But so I’ll manage that you shall think it is so.
+95	PHILOLACHES	Beyond a doubt I’ll convince you that it is true what I say. And this yourselves, I’m sure, when you have heard my words, will say is no otherwise than just as I now affirm that it is. Listen while I repeat my proofs of this fact;
+100	PHILOLACHES	I want you to be equally knowing with myself upon this matter. As soon as ever a house is built up, nicely polished off, carefully erected, and according to rule, people praise the architect and approve of the house, they take from it each one a model for himself. Each one has something similar, quite at his own expense; they do not spare their pains.
+105	PHILOLACHES	But when a worthless, lazy, dirty, negligent fellow betakes himself thither with an idle family, then is it imputed as a fault to the house, while a good house is being kept in bad repair. And this is often the case; a storm comes on and breaks the tiles and gutters; then
+110	PHILOLACHES	a careless owner takes no heed to put up others. A shower comes on and streams down the walls; the rafters admit the rain; the weather rots the labours of the builder; then the utility of the house becomes diminished; and yet this is not the fault of the builder. But a great part
+115	PHILOLACHES	of mankind have contracted this habit of delay; if anything can be repaired by means of money, they are always still putting it off, and don’t do it until the walls come tumbling down; then the whole house has to be built anew. These instances from buildings I’ve mentioned; and now I wish to inform you how you are to suppose that men are like houses.
+120	PHILOLACHES	In the first place then, the parents are the builders-up of the children, and lay the foundation for the children; they raise them up, they carefully train them to strength, and that they may be good both for service and for view before the public. They spare not either their own pains or their cost,
+125	PHILOLACHES	nor do they deem expense in that to be an expense. They refine them, teach them literature, the ordinances, the laws; at their own cost and labour they struggle, that others may wish for their own children to be like to them. When they repair to the army, they then find them some relation of theirs as a protector.
+131	PHILOLACHES	At that moment they pass out of the builder’s hands. One year’s pay has now been earned; at that period, then, a sample is on view how the building will turn out. But I was always discreet and virtuous, just as long as I was under the management of the builder.
+135	PHILOLACHES	After I had left him to follow the bent of my own inclinations, at once I entirely spoiled the labours of the builders. Idleness came on; that was my storm; on its arrival, upon me it brought down hail and showers, which overthrew my modesty and the bounds of virtue, and untiled them for me in an instant.
+141	PHILOLACHES	After that I was neglectful to cover in again; at once passion like a torrent entered my heart; it flowed down even unto my breast, and soaked through my heart. Now both property, credit, fair fame, virtue, and honor
+145	PHILOLACHES	have forsaken me; by usage have I become much worse, and, i’ faith (so rotten are these rafters of mine with moisture), I do not seem to myself to be able possibly to patch up my house to prevent it from falling down totally once for all, from perishing from the foundation, and from no one being able to assist me. My heart pains me, when I reflect how I now am and how I once was,
+150	PHILOLACHES	than whom in youthful age not one there was more active in the arts of exercise, with the quoit, the javelin, the ball, racing, arms, and horses. I then lived a joyous life; in frugality and hardihood I was an example to others;
+155	PHILOLACHES	all, even the most deserving, took a lesson from me for themselves. Now that I’m become worthless, to that, indeed, have I hastened through the bent of my inclinations. (He stands apart.)
+157	PHILEMATIUM	On my word, for this long time I’ve not bathed in cold water with more delight than just now; nor do I think that I ever was, my dear Scapha, more thoroughly cleansed than now.
+159	SCAPHA	May the upshot of everything be unto you like a plenteous year’s harvest.
+160b	PHILEMATIUM	What has this harvest got to do with my bathing?
+161	SCAPHA	Not a bit more than your bathing has to do with the harvest.
+161b	PHILOLACHES	O beauteous Venus, this is that storm of mine which stripped off all the modesty with which I was roofed; through which Desire and Cupid poured their shower into my breast; and never since have I been able to roof it in.
+165	PHILOLACHES	Now are my walls soaking in my heart; this building is utterly undone.
+166	PHILEMATIUM	Do look, my Scapha, there’s a dear, whether this dress quite becomes me. I wish to please Philolaches my protector, the apple of my eye.
+168	SCAPHA	Nay but, you set yourself off to advantage with pleasing manners, inasmuch as you yourself are pleasing. The lover isn’t in love with a woman’s dress, but with that which stuffs out the dress.
+170	PHILOLACHES	So may the Gods bless me, Scapha is waggish; the hussy’s quite knowing. How cleverly she understands all matters, the maxims of lovers too!
+172	PHILEMATIUM	Well now?
+172b	SCAPHA	What is it?
+172c	PHILEMATIUM	Why look at me and examine, how this becomes me.
+173	SCAPHA	Thanks to your good looks, it happens that whatever you put on becomes you.
+174	PHILOLACHES	Now then, for that expression, Scapha, I’ll make you some present or other to-day,
+175	PHILOLACHES	and I won’t allow you to have praised her for nothing who is so pleasing to me.
+176	PHILEMATIUM	I don’t want you to flatter me.
+176b	SCAPHA	Really you are a very simple woman. Come now, would you rather be censured undeservedly, than be praised with truth? Upon my faith, for my own part, even though undeservedly, I’d much rather be praised than be found fault with with reason, or that other people should laugh at my appearance.
+181	PHILEMATIUM	I love the truth; I wish the truth to be told me; I detest a liar.
+182	SCAPHA	So may you love me, and so may your Philolaches love you, how charming you are.
+183	PHILOLACHES	How say you, you hussy? In what words did you adjure? So may I love her? Why wasn’t So may she love me added as well? I revoke the present.
+185	PHILOLACHES	What I just now promised you is done for; you have lost the present.
+186	SCAPHA	Troth, for my part I am surprised that you, a person so knowing, so clever, and so well educated, are not aware that you are acting foolishly.
+187b	PHILEMATIUM	Then give me your advice, I beg, if I have done wrong in anything.
+188	SCAPHA	I’ faith, you certainly do wrong, in setting your mind upon him alone, in fact, and humouring him in particular in this way and slighting other men.
+190	SCAPHA	It’s the part of a married woman, and not of courtesans, to be devoted to a single lover.
+191	PHILOLACHES	O Jupiter! Why, what pest is this that has befallen my house? May all the Gods and Goddesses destroy me in the worst of fashions, if I don’t kill this old hag with thirst, and hunger, and cold.
+194	PHILEMATIUM	I don’t want you, Scapha, to be giving me bad advice.
+194b	SCAPHA	You are clearly a simpleton, in thinking that he’ll for everlasting be your friend and well-wisher. I warn you of that; he’ll forsake you by reason of age and satiety.
+197	PHILEMATIUM	I hope not.
+197b	SCAPHA	Things which you don’t hope happen more frequently than things which you do hope. In fine, if you cannot be persuaded by words to believe this to be the truth, judge of my words from facts; consider this instance, who I now am, and who I once was.
+200	SCAPHA	No less than your are now, was I once beloved, and I devoted myself to one, who, faith, when with age this head changed its hue, forsook and deserted me. Depend on it, the same will happen to yourself.
+203	PHILOLACHES	I can scarcely withhold myself from flying at the eyes of this mischief-maker.
+204	PHILEMATIUM	I am of opinion that I ought to keep myself alone devoted to him,
+205	PHILEMATIUM	since to myself alone has he given freedom for himself alone.
+206	PHILOLACHES	O ye immortal Gods! what a charming woman, and of a disposition how chaste! By heaven, ’tis excellently done, and I’m rejoiced at it, that it is for her sake I’ve got nothing left.
+208	SCAPHA	On my word you really are silly.
+208b	PHILEMATIUM	For what reason?
+208c	SCAPHA	Because you care for this, whether he loves you.
+209b	PHILEMATIUM	Prithee, why should I not care for it?
+209c	SCAPHA	You now are free.
+210	SCAPHA	You’ve now got what you wanted; if he didn’t still love you, as much money as he gave for your liberty, he’d lose.
+212	PHILOLACHES	Heavens, I’m a dead man if I don’t torture her to death after the most shocking fashion. That evil-persuading enticer to vice is corrupting this damsel.
+214	PHILOLACHES	Scapha, I can never return him sufficient thanks for what he deserves of me;
+215	PHILOLACHES	don’t you be persuading me to esteem him less.
+216	SCAPHA	But take care and reflect upon this one thing, if you devote yourself to him alone, while now you are at this youthful age, you’ll be complaining to no purpose in your aged years.
+218	PHILOLACHES	I could wish myself this instant changed into a quinsy, that I might seize the throat of that old witch, and put an end to the wicked mischief-maker.
+220	PHILEMATIUM	It befits me now to have the same grateful feelings since I obtained it, as formerly before I acquired it, when I used to lavish caresses upon him.
+222	PHILOLACHES	May the Gods do towards me what they please, if for that speech I don’t make you free over again, and if I don’t torture Scapha to death.
+224	SCAPHA	If you are quite assured that you will have a provision to the end,
+225	SCAPHA	and that this lover will be your own for life, I think that you ought to devote yourself to him alone, and assume the character of a wife.
+227	PHILEMATIUM	Just as a person’s character is, he’s in the habit of finding means accordingly; if I keep a good character for myself I shall be rich enough.
+229	PHILOLACHES	By my troth, since selling there must be, my father shall be sold much sooner
+230	PHILOLACHES	than, while I’m alive, I’ll ever permit you to be in want or go a-begging.
+231	SCAPHA	What’s to become of the rest of those who are in love with you?
+231b	PHILEMATIUM	They’ll love me the more when they see me displaying gratitude to one who has done me services.
+233	PHILOLACHES	I do wish that news were brought me now that my father’s dead, that I might disinherit myself of my property, and that she might be my heir.
+235	SCAPHA	This property of his will certainly soon be at an end; day and night there’s eating and drinking, and no one displays thriftiness; ’tis downright cramming.
+237	PHILOLACHES	I’ faith, I’m determined to make trial on yourself for the first to be thrifty; for you shall neither eat nor drink anything at my house for the next ten days.
+239	PHILEMATIUM	If you choose to say anything good about him, you shall be at liberty to say it;
+240	PHILEMATIUM	if you speak otherwise than well, on my word you shall have a beating instantly.
+241	PHILOLACHES	Upon my faith, if I had paid sacrifice to supreme Jove with that money which I gave for her liberty, never could I have so well employed it. Do see, how, from her very heart’s core, she loves me! Oh, I’m a fortunate man; I’ve liberated in her a patron to plead my cause for me.
+245	SCAPHA	I see that, compared with Philolaches, you disregard all other men; now, that on his account I mayn’t get a beating, I’ll agree with you in preference, if you are quite satisfied that he will always prove a friend to you.
+248	PHILEMATIUM	Give me the mirror, and the casket with my trinkets, directly, Scapha, that I may be quite dressed when Philolaches, my delight, comes here.
+250	SCAPHA	A woman who neglects herself and her youthful age has occasion for a mirror; what need of a mirror have you, who yourself are in especial a mirror for a mirror.
+252	PHILOLACHES	For that expression, Scapha, that you mayn’t have said anything so pretty in vain, I’ll to-day give something for your savings—to you, my Philematium.
+254	PHILEMATIUM	Will you see that each hair is nicely arranged in its own place?
+255	SCAPHA	When you yourself are so nice, do believe that your hair must be nice.
+256	PHILOLACHES	Out upon it! what worse thing can possibly be spoken of than this woman? Now the jade’s a flatterer, just now she was all contradictory.
+258	PHILEMATIUM	Hand me the ceruse.
+258b	SCAPHA	Why, what need of ceruse have you?
+258c	PHILEMATIUM	To paint my cheeks with it.
+259	SCAPHA	On the same principle, you would want to be making ivory white with ink.
+260	PHILOLACHES	Cleverly said that, about the ink and the ivory! Bravo! I applaud you, Scapha.
+261	PHILEMATIUM	Well then, do you give me the rouge.
+261b	SCAPHA	I shan’t give it. You really are a clever one. Do you wish to patch up a most clever piece with new daubing? It’s not right that any paint should touch that person, neither ceruse, nor quince-ointment, nor any other wash.
+265	SCAPHA	Take the mirror, then. (Hands her the glass.)
+265b	PHILOLACHES	Ah wretched me!—she gave the glass a kiss. I could much wish for a stone, with which to break the head of that glass.
+267	SCAPHA	Take the towel and wipe your hands.
+267b	PHILEMATIUM	Why so, prithee?
+268	SCAPHA	As you’ve been holding the mirror, I’m afraid that your hands may smell of silver; lest Philolaches should suspect you’ve been receiving silver somewhere.
+270	PHILOLACHES	I don’t think that I ever did see any one procuress more cunning. How cleverly and artfully did it occur to the jade’s imagination about the mirror!
+272	PHILEMATIUM	Do you think I ought to be perfumed with unguents as well?
+272b	SCAPHA	By no means do so.
+273	PHILEMATIUM	For what reason?
+273b	SCAPHA	Because, i’ faith, a woman smells best when she smells of nothing at all. For those old women who are in the habit of anointing themselves with unguents, vampt up creatures,
+275	SCAPHA	old hags, and toothless, who hide the blemishes of the person with paint, when the sweat has blended itself with the unguents, forthwith they stink just like when a cook has poured together a variety of broths; what they smell of, you don’t know, except this only, that you understand that badly they do smell.
+279	PHILOLACHES	How very cleverly she does understand everything! There’s nothing more knowing than this knowing woman!
+280	PHILOLACHES	(To the AUDIENCE.) This is the truth, and a very great portion, in fact, of you know it, who have old women for wives at home who purchased you with their portions.
+282	PHILEMATIUM	Come now, examine my golden trinkets and my mantle; does this quite become me, Scapha?
+283	SCAPHA	It befits not me to concern myself about that.
+283b	PHILEMATIUM	Whom then, prithee?
+283c	SCAPHA	I’ll tell you;
+284_285	SCAPHA	Philolaches; so that he may not buy anything except that which he fancies will please you. For a lover buys the favours of a mistress for himself with gold and purple garments. What need is there for that which he doesn’t want as his own, to be shown him still? Age is to be enveloped in purple; gold ornaments are unsuitable for a woman. A beautiful woman will be more beautiful naked than drest in purple.
+290	SCAPHA	Besides, it’s in vain she’s well-drest if she’s ill-conducted; ill-conduct soils fine ornaments worse than dirt. But if she’s beauteous, she’s sufficiently adorned.
+292b	PHILOLACHES	Too long have I withheld my hand. (Coming forward.) What are you about here?
+293b	PHILEMATIUM	I’m decking myself out to please you.
+293c	PHILOLACHES	You are dressed enough. (To SCAPHA.) Go you hence in-doors, and take away this finery. (SCAPHA goes into the house.) But, my delight,
+295	PHILOLACHES	my Philematium, I have a mind to regale together with you.
+296	PHILEMATIUM	And, i’ faith, so I have with you; for what you have a mind to, the same have I a mind to, my delight.
+297b	PHILOLACHES	Ha! at twenty mine that expression were cheap.
+298	PHILEMATIUM	Give me ten, there’s a dear; I wish to let you have that expression bought a bargain.
+299	PHILOLACHES	You’ve already got ten minae with you; or reckon up the account:
+300	PHILOLACHES	thirty minae I gave for your freedom—
+300b	PHILEMATIUM	Why reproach me with that?
+301	PHILOLACHES	What, I reproach you with it? Why, I had rather that I myself were reproached with it; no money whatever for this long time have I ever laid out equally well.
+303	PHILEMATIUM	Surely, in loving you, I never could have better employed my pains.
+304	PHILOLACHES	The account, then, of receipts and expenditure fully tallies between ourselves;
+305	PHILOLACHES	you love me, I love you. Each thinks that it is so deservedly. Those who rejoice at this, may they ever rejoice at the continuance of their own happiness. Those who envy, let not any one henceforth be ever envious of their blessings.
+308	PHILEMATIUM	Come, take your place, then. (At the door, to a SERVANT, who obeys.) Boy, bring some water for the hands; put a little table here. See where are the dice. Would you like some perfumes? (They recline on the couch.)
+309b	PHILOLACHES	What need is there? Along with myrrh I am reclining.
+310	PHILOLACHES	But isn’t this my friend who’s coming hither with his mistress? ’Tis he; it’s Callidamates; look, he’s coming. Capital! my sweet one, see, our comrades are approaching; they’re coming to share the spoil.
+313	CALLIDAMATES	I want you to come for me in good time to the house of Philolaches; listen you; well then! those are your orders. (Exit SERVANT.)
+315	CALLIDAMATES	For from the place where I was, thence did I betake myself off; so confoundedly tired was I there. with the entertainment and the discourse. Now I’ll go to Philolaches to have a bout there he’ll receive us with jovial feelings and handsomely. Do I seem to you to be fairly drenched, my bubsy?
+320	DELPHIUM	You ought always to live pursuing this course of life.
+322	CALLIDAMATES	Should you like, then, for me to hug you, and you me?
+323	DELPHIUM	If you’ve a mind to do so, of course.
+323b	CALLIDAMATES	You are a charming one. (He stumbles.) Do hold me up, there’s a dear.
+324b	DELPHIUM	Take care you don’t fall. Stand up.
+325	CALLIDAMATES	O! you are the apple of my eye. I’m your fosterling, my honey.
+326	DELPHIUM	Only do take care that you don’t recline in the street, before we get to a place where a couch is ready laid.
+328	CALLIDAMATES	Do let me fall.
+328b	DELPHIUM	Well, I’ll let you. (Lets go.)
+330	CALLIDAMATES	But that as well which I’ve got hold of in my hand.
+331	DELPHIUM	If you fall, you shan’t fall without me falling with you. Then some one shall pick us both up as we lie (Aside.) The man’s quite drenched.
+331b	CALLIDAMATES	Do you say that I am drenched, my bubsy?
+332	DELPHIUM	Give me your hand; I really do not want you hurt.
+333	CALLIDAMATES	There now, take it.
+333b	DELPHIUM	Come, move on with me.
+333c	CALLIDAMATES	Where am I going, do you know?
+333d	DELPHIUM	I know.
+334	CALLIDAMATES	It has just come into my head:
+335	CALLIDAMATES	why, of course I’m going home for a booze.
+335ab	DELPHIUM	Why yes, really now I do remember that.
+336	PHILOLACHES	Won’t you let me go to find them, my life? Of all persons I wish well to him especially. I’ll return just now.
+338b	PHILEMATIUM	That just now is a long time to me.
+339	CALLIDAMATES	Is there any person here?
+339b	PHILOLACHES	’Tis he.
+339c	CALLIDAMATES	Bravo! Philolaches,
+340	CALLIDAMATES	good day to you, most friendly to me of all men.
+341	PHILOLACHES	May the Gods bless you. (Pointing to a couch.) Take your place, Callidamates. (He takes his place.) Whence are you betaking yourself?
+342b	CALLIDAMATES	Whence a drunken man does.
+343	PHILOLACHES	Well said. But, my Delphium, do take your place, there’s a dear.
+344	CALLIDAMATES	Give her something to drink.
+344b	CALLIDAMATES	I shall go to sleep directly.
+345	PHILOLACHES	He doesn’t do anything wonderful or strange.
+346	PHILOLACHES	What shall I do with him then, my dear?
+346b	DELPHIUM	Let him alone just as he is.
+347	PHILOLACHES	Come, you boy. Meanwhile, speedily pass the goblet round, beginning with Delphium.
+348	TRANIO	Supreme Jove, with all his might and resources, is seeking for me and Philolaches, my master’s son, to be undone.
+350	TRANIO	Our hopes are destroyed; nowhere is there any hold for courage; not even Salvation now could save us if she wished. Such an immense mountain of woe have I just now seen at the harbour: my master has arrived from abroad; Tranio is undone! (To the. AUDIENCE.) Is there any person who’d like to make gain of a little money,
+355	TRANIO	who could this day endure to take my place in being tortured? Where are those fellows hardened to a flogging, the wearers-out of iron chains, or those, who, for the consideration of three didrachms, would get beneath besieging towers, where some are in the way of having their bodies pierced with fifteen spears? I’ll give a talent to that man who shall be the first to run to the cross for me;
+360	TRANIO	but on condition that twice his feet, twice his arms are fastened there. When that shall have been done, then ask the money down of me. But am I not a wretched fellow, not at full speed to be running home?
+363	PHILOLACHES	Here come the provisions; see, here’s Tranio; he’s come back from the harbour.
+364	TRANIO	Philolaches!
+364b	PHILOLACHES	What’s the matter?
+364c	TRANIO	Both I and you—
+364d	PHILOLACHES	What about Both I and you?
+364e	TRANIO	Are undone!
+365	PHILOLACHES	Why so?
+365b	TRANIO	Your father’s here.
+365c	PHILOLACHES	What is it I hear of you?
+365d	TRANIO	We are finished up. Your father’s come, I say.
+366b	PHILOLACHES	Where is he, I do entreat you?
+366c	TRANIO	He’s coming.
+367	PHILOLACHES	Coming? Who says so? Who has seen him?
+367b	TRANIO	I saw him myself, I tell you.
+367c	PHILOLACHES	Woe unto me! what am I about?
+368b	TRANIO	Why the plague now do you ask me what you are about? Taking your place at table, of course.
+369	PHILOLACHES	Did you see him?
+369b	TRANIO	I my own self, I tell you.
+369c	PHILOLACHES	For certain?
+369d	TRANIO	For certain, I tell you.
+369e	PHILOLACHES	I’m undone,
+370	PHILOLACHES	if you are telling the truth.
+370b	TRANIO	What good could it be to me if I told a lie?
+371	PHILOLACHES	What shall I do now?
+371b	TRANIO	Order all these things to be removed from here. (Pointing.) Who’s that asleep there?
+372b	PHILOLACHES	Callidamates.
+372c	TRANIO	Arouse him, Delphium.
+373	DELPHIUM	Callidamates! Callidamates! awake!
+373b	CALLIDAMATES	I am awake; give me something to drink.
+374	DELPHIUM	Awake; the father of Philolaches has arrived from abroad.
+374b	CALLIDAMATES	I hope his father’s well.
+375	PHILOLACHES	He is well indeed; but I am utterly undone.
+375b	CALLIDAMATES	You, utterly undone? How can that be?
+376	PHILOLACHES	By heavens! do get up, I beg of you; my father has arrived.
+376b	CALLIDAMATES	Your father has come? Bid him go back again. What business had he to come back here so soon?
+378	PHILOLACHES	What am I to do? My father will, just now, be coming and unfortunately finding me amid drunken carousals, and the house full of revellers and women. It’s a shocking bad job,
+380	PHILOLACHES	to be digging a well at the last moment, just when thirst has gained possession of your throat; just as I, on the arrival of my father, wretch that I am, am now enquiring what I am to do.
+382	TRANIO	Why look, he has laid down his head and gone to sleep. Do arouse him.
+383	PHILOLACHES	Will you awake now? My father, I tell you, will be here this instant.
+383b	CALLIDAMATES	How say you? Your father? Give me my shoes, that I may take up arms. On my word, I’ll kill your father this instant.
+385	PHILOLACHES	You’re spoiling the whole business;
+385b	PHILOLACHES	do hold your tongue.
+385c	PHILOLACHES	(To DELPHIUM.) Prithee, do carry him off in your arms into the house.
+386	CALLIDAMATES	Upon my faith, I’ll be making an utensil of you just now, if you don’t find me one.
+387	PHILOLACHES	I’m undone!
+387b	TRANIO	Be of good courage; I’ll cleverly find a remedy for this alarm.
+388	PHILOLACHES	I’m utterly ruined!
+388b	TRANIO	Do hold your tongue; I’ll think of something by means of which to alleviate this for you. Are you satisfied, if on his arrival I shall so manage your father,
+390	TRANIO	not only that he shall not enter, but even that he shall run away to a distance from the house? Do you only be off from here in-doors, and remove these things from here with all haste.
+392	PHILOLACHES	Where am I to be?
+392b	TRANIO	Where you especially desire: with her (pointing to PHILEMATIUM); with this girl, too, you’ll be. (Pointing to DELPHEIUM.)
+393	DELPHIUM	How then? Are we to go away from here?
+393b	TRANIO	Not far from here, Delphium. For carouse away in the house not a bit the less on account of this.
+395	PHILOLACHES	Ah me! I’m in a sweat with fear as to how these fine words are to end!
+396	TRANIO	Can you not be tranquil in your mind, and do as I bid you?
+396b	PHILOLACHES	I can be.
+397	TRANIO	In the first place of all, Philematium, do you go in-doors; and you, Delphium.
+398	DELPHIUM	We’ll both be obedient to you.
+398b	TRANIO	May Jupiter grant it so! Now then, do you give attention as to what I’d have attended to.
+400	TRANIO	In the first place, then, before anything, cause the house to be shut up at once. Take care and don’t let any one whisper a word indoors.
+401b	PHILOLACHES	Care shall be taken.
+402	TRANIO	Just as though no living being were dwelling within the house.
+402b	PHILOLACHES	Very well.
+403	TRANIO	And let no one answer, when the old gentleman knocks at the door.
+404	PHILOLACHES	Anything else?
+404b	TRANIO	Order the master-key of the house
+405	TRANIO	to be brought me at once from within; this house I’ll lock here on the outside.
+406	PHILOLACHES	To your charge I commit myself, Tranio, and my hopes. (He goes into the house, and the things are removed from the stage.)
+407	TRANIO	It matters not a feather whether a patron or a dependant is the nearest at hand for that man who has got no courage in his breast.
+410	TRANIO	For to every man, whether very good or very bad, even at a moment’s notice, it is easy to act with craft; but this must be looked to, this is the duty of a prudent man, that what has been planned and done in craftiness, may all come about smoothly and without mishap;
+415	TRANIO	so that he may not have to put up with anything by reason of which he might be loth to live; just as I shall manage, that, from the confusion which we shall here create, all shall really go on smoothly and tranquilly, and not produce us any inconvenience in the results. (Enter a BOY, from the house.) But, why have you come out?
+419b	TRANIO	I’m undone!
+419c	TRANIO	(The BOY shows him the key.) O very well, you’ve obeyed my orders most opportunely.
+420b	A BOY	He bade me most earnestly to entreat you some way or other to scare away his father, that he may not enter the house.
+422b	TRANIO	Even more, tell him this, that I’ll cause that he shan’t venture even to look at the house, and to take to flight, covering up his head with the greatest alarm.
+425	TRANIO	Give me the key (taking it), and be off in-doors, and shut to the door, and I’ll lock it on this side. (The BOY goes into the house, and TRANIO locks the door.) Bid him now come forthwith. For the old gentleman here while still alive this day will I institute games in his presence, such as I fancy there will never be for him when he’s dead. (Moving away.) I’ll go away from the door to this spot; hence, I’ll look out afar
+430	TRANIO	in which direction to lay the burden on the old fellow on his arrival. (Exit to a little distance.)
+431	THEUROPIDES	Neptune, I do return extreme thanks to thee that thou hast just dismissed me from thee, though scarce alive. But if, from this time forward, thou shalt only know that I have stirred a foot upon the main, there is no reason why, that instant,
+435	THEUROPIDES	thou shouldst not do with me that which thou hast now wished to do. Away with you, away with you from me henceforth for ever after to-day; what I was to entrust to thee, all of it have I now entrusted. (overhearing him.)
+438	TRANIO	By my troth, Neptune, you’ve been much to blame, to have lost this opportunity so fair.
+440	THEUROPIDES	After three years, I’ve arrived home from Aegypt. I shall come a welcome guest to my household, I suppose.
+442	TRANIO	Upon my faith, he might have come a much more welcome one, who had brought the tidings you were dead.
+444	THEUROPIDES	But what means this? Is the door shut in the daytime?
+445	THEUROPIDES	I’ll knock. (Knocks at the door.) Hallo, there! is any one going to open this door for me?
+446	TRANIO	What person is it that has come so near to our house?
+447	THEUROPIDES	Surely this is my servant Tranio.
+447b	TRANIO	O Theuropides, my master, welcome; I’m glad that you’ve arrived in safety. Haveyou been well all along?
+449b	THEUROPIDES	All along, as you see.
+449c	TRANIO	That’s very good.
+450	THEUROPIDES	What about yourselves? Are you all mad?
+450b	TRANIO	Why so?
+450c	THEUROPIDES	For this reason; because you are walking about outside; not a born person is keeping watch in the house, either to open or to give an answer. With kicking with my feet I’ve almost broken in the pannels?
+454_455	TRANIO	How now? Have you been touching this house?
+454_455b	THEUROPIDES	Why shouldn’t I touch it? Why, with kicking it, I tell you, I’ve almost broken down the door.
+457	TRANIO	What, you touched it?
+457b	THEUROPIDES	I touched it, I tell you, and knocked at it.
+457c	TRANIO	Out upon you!
+457d	THEUROPIDES	Why so?
+458	TRANIO	By heavens! ’twas ill done.
+458b	THEUROPIDES	What is the matter?
+458c	TRANIO	It cannot be expressed, how shocking and dreadful a mischief you’ve been guilty of.
+460	THEUROPIDES	How so?
+460b	TRANIO	Take to flight, I beseech you, and get away from the house. Fly in this direction, fly closer to me. (He runs to wards TRANIO.) What, did you touch the door?
+462	THEUROPIDES	How could I knock, if I didn’t touch it?
+463	TRANIO	By all that’s holy, you’ve been the death—
+463b	THEUROPIDES	Of what person?
+463c	TRANIO	Of all your family.
+464	THEUROPIDES	May the Gods and Goddesses confound you with that omen.
+465	TRANIO	I’m afraid that you can’t make satisfaction for yourself and them.
+466	THEUROPIDES	For what reason, or what new affair is this that you thus suddenly bring me news of?
+467	TRANIO	And (whispering) hark you, prithee, do bid those people to move away from here.
+468	THEUROPIDES	Move away from here.
+468b	TRANIO	Don’t you touch the house. Touch you the ground as well. (Exeunt the ATTENDANTS.)
+469b	THEUROPIDES	I’ faith, prithee, do speak out now.
+470	TRANIO	Because it is now seven months that not a person has set foot within this house, and since we once for all left it.
+472	THEUROPIDES	Tell me, why so?
+472b	TRANIO	Just look around, whether there’s any person to overhear our discourse.
+473b	THEUROPIDES	All’s quite safe.
+474	TRANIO	Look around once more.
+474b	THEUROPIDES	There’s nobody; now then, speak out.
+475	TRANIO	The house has been guilty of a capital offence.
+475b	THEUROPIDES	I don’t understand you.
+476	TRANIO	A crime, I tell you, has been committed there, a long while ago, one of olden time and ancient date.
+477	THEUROPIDES	Of ancient date?
+477b	TRANIO	’Tis but recently, in fact, that we’ve discovered this deed.
+478	THEUROPIDES	What is this crime, or who committed it? Tell me.
+479	TRANIO	A host slew his guest, seized with his hand;
+480	TRANIO	he, I fancy, who sold you the house.
+481	THEUROPIDES	Slew him?
+481b	TRANIO	And robbed this guest of his gold, and buried this guest there in the house, on the spot.
+483	THEUROPIDES	For what reason do you suspect that this took place?
+484	TRANIO	I’ll tell you; listen. One day, when your son had dined away from home, after he returned home from dining;
+486	TRANIO	we all went to bed, and fell asleep. By accident, I had forgotten to put out my lamp; and he, all of a sudden, called out aloud—
+489	THEUROPIDES	What person? My son?
+489b	TRANIO	Hist! hold your peace: just listen.
+490	TRANIO	He said that a dead man came to him in his sleep—
+491	THEUROPIDES	In his dreams, then, you mean?
+491b	TRANIO	Just so. But only listen. He said that he had met with his death by these means—
+493	THEUROPIDES	What, in his sleep?
+493b	TRANIO	It would have been surprising if he had told him awake, who had been murdered sixty years ago.
+495	TRANIO	On some occasions you are absurdly simple.
+496b	TRANIO	But look, what he said: I am the guest of Diapontius, from beyond the seas; here do I dwell; this has been assigned me as my abode; for Orcus would not receive me in Acheron,
+500	TRANIO	because prematurely I lost my life. Through confiding was I deceived: my entertainer slew me here, and that villain secretly laid me in the ground without funereal rites, in this house, on the spot, for the sake of gold. Now do you depart from here; this house is accursed, this dwelling is defiled.
+505	TRANIO	The wonders that here take place, hardly in a year could I recount them.
+506	TRANIO	Hush, hush!
+507	THEUROPIDES	Troth now, what has happened, prithee?
+507b	TRANIO	The door made a noise.
+508	TRANIO	Was it he that was knocking?
+508b	THEUROPIDES	I have not one drop of blood! Dead men are come to fetch me to Acheron, while alive!
+510	TRANIO	I’m undone! those people there will mar my plot. (A noise is heard from within.) How much I dread, lest he should catch me in the fact.
+512	THEUROPIDES	What are you talking about to yourself? (Goes near the door.)
+512b	TRANIO	Do get away from the door. By heavens, fly, I do beseech you.
+513b	THEUROPIDES	Fly where? Fly yourself, as well.
+514	TRANIO	I am not afraid: I am at peace with the dead.
+515	A VOICE	Hallo! Tranio.
+515b	TRANIO	You won’t be calling me, if you are wise. (Aloud, as if speaking to the APPARITION.) ’Tis not I that’s guilty; I did not knock at the door.
+518c	THEUROPIDES	Pray, what is it that’s wrong? What matter is agitating you, Tranio? To whom are you saying these things?
+519b	TRANIO	Prithee, was it you that called me?
+520	TRANIO	So may the Gods bless me, I fancied it was this dead man expostulating because you had knocked at the door. But are you still standing there, and not doing what I advise you?
+523	THEUROPIDES	What am I to do?
+523b	TRANIO	Take care not to look back. Fly; cover up your head!
+524	THEUROPIDES	Why don’t you fly?
+524b	TRANIO	I am at peace with the dead.
+525	THEUROPIDES	I recollect. Why then were you so dreadfully alarmed just now?
+526	TRANIO	Have no care for me, I tell you; I’ll see to myself. You, as you have begun to do, fly as quick as ever you can; Hercules, too, you will invoke.
+528b	THEUROPIDES	Hercules, I do invoke thee! (Runs off.)
+529	TRANIO	And I, as well, old fellow, that; this day he’ll send some heavy mishap upon you.
+530	TRANIO	O ye immortal Gods, I do implore your aid. Plague on it! what a mess I have got into to-day.
+532	A BANKER	I never knew any year worse for money upon interest, than this year has turned out to me. From morning even until night, I spend my time in the Forum;
+535	A BANKER	I cannot lend out a coin of silver to any one. (Enter TRANIO.)
+536	TRANIO	Now, faith, I am clearly undone in an everlasting way! The Banker’s here who found the money with which his mistress was bought. The matter’s all out, unless I meet him a bit beforehand,
+540	TRANIO	so that the old man may not at present come to know of this. I’ll go meet him. But (seeing THEUROPIDES) I wonder why he has so soon betaken himself homeward again. I’m afraid that he has heard something about this affair. I’ll meet him, and accost him. But how dreadfully frightened I am! Nothing is more wretched than the mind of a man with a guilty conscience,
+545	TRANIO	such as possesses myself. But however this matter turns out, I’ll proceed to perplex it still further: so does this affair require.
+547	TRANIO	Whence come you?
+547b	THEUROPIDES	I met that person from whom I bought this house.
+548	TRANIO	Did you tell him anything about that which I was telling you?
+549	THEUROPIDES	I’ faith, I certainly told him everything.
+549b	TRANIO	Woe to unfortunate me!
+550	TRANIO	I’m afraid that my schemes are everlastingly undone!
+551	THEUROPIDES	What is it you are saying to yourself?
+551b	TRANIO	Why nothing. But tell me, prithee, did you really tell him?
+552b	THEUROPIDES	I told him everything in its order, I tell you.
+553	TRANIO	Does he, then, confess about the guest?
+553b	THEUROPIDES	Why no; he utterly denies it.
+554	TRANIO	Does he deny it?
+554b	THEUROPIDES	Do you ask me again?
+555b	THEUROPIDES	I should tell you if he had confessed it. What now are you of opinion ought to be done?
+556b	TRANIO	What is my opinion? By my troth, I beg of you, appoint an arbitrator together with him; but take you care that you appoint one who will believe me; you’ll overcome him as easily as a fox eats a pear.
+560	A BANKER	But see, here’s Tranio, the servant of Philolaches, people who pay me neither interest nor principal on my money.
+562	THEUROPIDES	Whither are you betaking yourself?
+562b	TRANIO	I’m going no whither. (Aside.) For sure, I am a wretch, a rascal, one born with all the Gods my foes! He’ll now be accosting me in the old man’s presence. Assuredly, I am a wretched man;
+565	TRANIO	in such a fashion both this way and that do they find business for me. But I’ll make haste and accost him. (Moves towards the BANKER.)
+566b	A BANKER	He’s coming towards me. I’m all right I’ve some hopes of my money;
+567b	A BANKER	he’s smiling.
+568	TRANIO	The fellow’s deceived. (To the BANKER.) I heartily bid you hail, my friend Saturides.
+569	A BANKER	And hail to you. What about the money?
+569b	TRANIO	Be off with you, will you, you brute.
+570	TRANIO	Directly you come, you commence the attack against me.
+571	A BANKER	This fellow’s empty-handed.
+571b	TRANIO	This fellow’s surely a conjurer.
+572	A BANKER	But why don’t you put an end to this trifling?
+572b	TRANIO	Tell me, then, what it is you want.
+573	A BANKER	Where is Philolaches?
+573b	TRANIO	You never could have met me more opportunely than you have met me.
+575	A BANKER	How’s that?
+575b	TRANIO	Step this way.
+575c	A BANKER	Why isn’t the money repaid me?
+576	TRANIO	I know that you have a good voice; don’t bawl out so loud.
+577	A BANKER	I’ faith, I certainly shall bawl out.
+577b	TRANIO	O do humour me now.
+578	A BANKER	What do you want me to humour you in?
+578b	TRANIO	Prithee, be off hence home.
+579	A BANKER	Be off?
+579b	TRANIO	Return here about mid-day.
+580	A BANKER	Will the interest be paid then?
+580b	TRANIO	It will be paid. Be off.
+581	A BANKER	Why should I run to and fro here, or use or waste my pains? What if I remain here until mid-day in preference?
+583	TRANIO	Why no; be off home. On my word, I’m telling the truth. Only do be off.
+585	A BANKER	Then do you pay me my interest. Why do you trifle with me this way?
+586	TRANIO	Bravo! faith. Really now, do be off; do attend to me.
+587	A BANKER	I’ faith, I’ll call him now by name.
+587b	TRANIO	Bravo! stoutly done! Really you are quite rich now when you bawl out.
+588b	A BANKER	I’m asking for my own. In this way you’ve been disappointing me for these many days past.
+590	A BANKER	If I’m troublesome, give me back the money; I’ll go away then. That expression puts an end to all replies.
+592	TRANIO	Then, take the principal.
+592b	A BANKER	Why no, the interest; I want that first.
+593	TRANIO	What? Have you, you fellow most foul of all fellows, come here to burst yourself? Do what lies in your power.
+595	TRANIO	He’s not going to pay you; he doesn’t owe it.
+595b	A BANKER	Not owe it?
+595c	TRANIO	Not a tittle, indeed, can you get from here. Would you prefer for him to go abroad, and leave the city in exile, driven hence for your sake? Why then, in preference let him pay the principal.
+598b	A BANKER	But I don’t ask for it.
+599_600	THEUROPIDES	Hark you! you whip-knave, come back to me.
+601	TRANIO	I’ll be there just now. (To the BANKER.) Don’t you be troublesome: no one’s going to pay you; do what you please. You are the only person, I suppose, that lends money upon interest.
+603	A BANKER	Give me my interest! pay me my interest! you pay my interest! Are you going to give me my interest this instant?
+605	A BANKER	Give me my interest!
+605b	TRANIO	Interest here, interest there! The old rogue knows how to talk about nothing but interest. I do not think that ever I saw any beast more vile than you.
+609	A BANKER	Upon my faith, you don’t alarm me now with those expressions.
+609a	A BANKER	This is of a hot nature; although it is at a distance off, it scorches badly.
+601a	TRANIO	Don’t you be troublesome; no one’s going to pay you; do what you please. You are the only person, I suppose, that lends money upon interest.
+610	THEUROPIDES	Pray, what interest is this that he is asking for?
+611	TRANIO	Look now; his father has arrived from abroad, not long since; he’ll pay you both interest and principal; don’t you then attempt any further to make us your enemies. See whether he puts you off.
+614b	A BANKER	Nay but, I’ll take it, if anything’s offered.
+615	THEUROPIDES	What do you say, then—?
+615b	TRANIO	What is it you mean?
+615c	THEUROPIDES	Who is this? What is he asking for? Why is he thus rudely speaking of my son Philolaches in this way, and giving you abuse to your face? What’s owing him?
+618b	TRANIO	I beg of you, do order the money to be thrown in the face of this dirty brute.
+620	THEUROPIDES	I, order it?
+620b	TRANIO	Order the fellow’s face to be pelted with money.
+621	A BANKER	I could very well put up with a pelting with money.
+622	THEUROPIDES	What money’s this?
+622b	TRANIO	Philolaches owes this person a little.
+623b	THEUROPIDES	How much?
+623c	TRANIO	About forty minae.
+624	A BANKER	Really, don’t think much of that;
+624b	A BANKER	it’s a trifle, in fact.
+625	TRANIO	Don’t you hear him? Troth now, prithee, doesn’t he seem just suited to be a Banker—a generation that’s most roguish?
+627	THEUROPIDES	I don’t care, just now, for that, who he is or whence he is;
+628	THEUROPIDES	this I want to be told me, this I very much wish to know—
+629	THEUROPIDES	I heard from him that there was interest owing on the money as well.
+630	TRANIO	Forty-four minae are due to him.
+633	TRANIO	Say that you’ll pay it, that he may be off.
+633b	THEUROPIDES	I, say that I’ll pay it?
+634	TRANIO	Do say so.
+634b	THEUROPIDES	What, I?
+634c	TRANIO	You yourself. Do only say so. Do be guided by me. Do promise. Come now, I say; I beg of you.
+635b	THEUROPIDES	Answer me; what has been done with this money?
+636b	TRANIO	It’s safe.
+636c	THEUROPIDES	Pay it yourselves then, if it’s safe,
+637b	TRANIO	Your son has bought a house.
+638b	THEUROPIDES	A house?
+638c	TRANIO	A house.
+638d	THEUROPIDES	Bravo! Philolaches is taking after his father! The fellow now turns to merchandize.
+640	THEUROPIDES	A house, say you?
+640b	TRANIO	A house, I tell you. But do you know of what sort?
+641	THEUROPIDES	How can I know?
+641b	TRANIO	Out with you!
+641c	THEUROPIDES	What’s the matter?
+641d	TRANIO	Don’t ask me that.
+642	THEUROPIDES	But why so?
+642b	TRANIO	Bright as a mirror, pure brilliancy itself.
+643	THEUROPIDES	Excellently done, upon my faith! Well, how much did he agree to give for it?
+644	TRANIO	As many great talents as you and I put together make;
+645	TRANIO	but these forty minae he paid by way of earnest. (Pointing to the BANKER.) From him he received what we paid the other man. Do you quite understand? For after this house was in such a state as I mentioned to you, he at once purchased another house for himself.
+649_651	THEUROPIDES	Excellently done, upon my faith!
+649_651b	A BANKER	Hark you. Mid-day is now close at hand.
+652	TRANIO	Prithee, do dismiss this puking fellow, that he mayn’t worry us to death.
+631	TRANIO	Forty-four minae are due to him, both principal and interest.
+631b	A BANKER	’Tis just that much; I ask for nothing more.
+632	TRANIO	Upon my faith, I really could have wished that you had asked more, if only by a single coin.
+653	THEUROPIDES	Young man, transact the business with me.
+653b	A BANKER	I’m to ask it of you, you mean?
+654	THEUROPIDES	Come for it to-morrow.
+654b	A BANKER	I’ll be off, then; I’m quite satisfied if I get it tomorrow.
+655	TRANIO	A plague may all the Gods and Goddesses send upon him! so utterly has he disarranged my plans. On my word, no class of men is there more disgusting, or less acquainted with fair dealing than the banking race.
+659	THEUROPIDES	In what neighbourhood did my son buy this house?
+660	TRANIO	Just see that, now! I’m undone!
+660b	THEUROPIDES	Are you going to tell me that which I ask you?
+661	TRANIO	I’ll tell you; but I’m thinking what was the name of the owner.
+662	THEUROPIDES	Well, call it to mind, then.
+662b	TRANIO	What am I to do now, except put the lie upon this neighbour of ours next door? I’ll say that his son has bought that house.
+665	TRANIO	I’ faith, I’ve heard say that a lie piping-hot is the best lie; this is piping-hot; although it is at a distance off, it scorches badly. Whatever the Gods dictate, that am I determined to say.
+667	THEUROPIDES	Well now? Have you recollected it by this?
+667b	TRANIO	May the Gods confound that fellow!—no this other fellow, rather.
+669_670	TRANIO	(To THEUROPIDES.) Your son has bought the house of this next-door neighbour of yours.
+669_670b	THEUROPIDES	In real truth?
+671	TRANIO	If, indeed, you are going to pay down the money, then in real truth; if you are not going to pay it, in real truth he has not bought it.
+673	THEUROPIDES	He hasn’t bought it in a very good situation.
+673b	TRANIO	Why yes, in a very good one.
+674	THEUROPIDES	I’ faith, I should like to look over this house; just knock at the door, and call some one to you from within, Tranio.
+676	TRANIO	Why just look now, again I don’t know what I’m to say. Once more, now, are the surges bearing me upon the self-same rock. What now? I’ faith, I can’t discover what I am now to do; I’m caught in the fact.
+679b	THEUROPIDES	Just call some one out of doors;
+680	THEUROPIDES	ask him to show us round.
+680b	TRANIO	Hallo there, you! (Turning round) But there are ladies here; we must first see whether they are willing or unwilling.
+682	THEUROPIDES	You say what’s good and proper; just make enquiry, and ask. I’ll wait here outside until you come out.
+684	TRANIO	May all the Gods and Goddesses utterly confound you, old gentleman!
+685	TRANIO	in such a fashion are you thwarting my artful plans in every way. Bravo! very good! Look, Simo himself, the owner of the house, is coming out of doors. I’ll step aside here, until I have convened the senate of council in my mind. Then, when I’ve discovered what I am to do, I’ll join him. (THEUROPIDES and TRANIO stand at a distance from SIMO’s house, in opposite directions, THEUROPIDES being out of sight.)
+690	SIMO	I’ve not enjoyed myself better at home this year than I have to-day, nor has at any time any meal pleased me better. My wife provided a very nice breakfast for me; now she bids me go take a nap. By no means! It instantly struck me that it didn’t so happen by chance.
+695	SIMO	She provided a better breakfast than is her wont; and then, the old lady wanted to draw me away to my chamber. Sleep is not good after breakfast—out upon it! I secretly stole away from the house, out of doors. My wife, I’m sure, is now quite bursting with rage at home.
+700	TRANIO	A sore mischance is provided for this old fellow by the evening; for he must both dine and go to bed in-doors in sorry fashion.
+702	SIMO	The more I reflect upon it in my mind: if any person has a dowried wife, sleep has no charms for him.
+705	SIMO	I detest going to take a nap. It’s a settled matter with me to be off to the Forum from here, rather than nap it at home. And, i’ faith (to the AUDIENCE), I don’t know how your wives are in their behaviour; this wife of mine, I know right well how badly she treats me,
+710	SIMO	and that she will prove more annoying to me hereafter than she has been.
+711	TRANIO	If your escape, old gentleman, turns out amiss, there’ll be no reason for you to be accusing any one of the Gods; by very good right, you may justly lay the blame upon yourself. It’s time now for me to accost this old fellow.
+715	TRANIO	’Tis down upon him. I’ve hit upon a plan whereby to cajole the old fellow, by means of which to drive grief away from me. I’ll accost him. (Accosting him.) May the Gods, Simo, send on you many blessings!
+718	SIMO	Save you, Tranio!
+718b	TRANIO	How fare you?
+718c	SIMO	Not amiss. What are you about?
+719b	TRANIO	Holding by the hand a very worthy man.
+719c	SIMO	You act in a friendly way,
+720	SIMO	in speaking well of me.
+720b	TRANIO	It certainly is your due.
+720c	SIMO	But, i’ faith, in you I don’t hold a good servant by the hand.
+721a	THEUROPIDES	Hark you! you whip-knave, come back to me.
+721ab	TRANIO	I’ll be there just now.
+722	SIMO	Well now, how soon—?
+722b	TRANIO	What is it?
+722c	SIMO	The usual goings-on.
+723b	TRANIO	Tell me then, these usual goings-on, what are they?
+723c	SIMO	The way that you yourselves proceed. But, Tranio, to say the truth, according as men are, it so befits you to humour them;
+725	SIMO	reflecting, at the same time, how short life is.
+726	TRANIO	What of all this? Dear me, at last, after some difficulty, I perceive that you are talking about these goings-on of ours.
+728	SIMO	I’ faith, you people are living a merry life, just as befits you:
+729_730	SIMO	on wine, good cheer, nice dainty fish, you enjoy life.
+731b	TRANIO	Why yes, so it was in time past, indeed; but now these things have come to an end all at once.
+733	SIMO	How so?
+733b	TRANIO	So utterly, Simo, are we all undone!
+734	SIMO	Won’t you hold your tongue? Everything has gone on prosperously with you hitherto.
+735b	TRANIO	I don’t deny that it has been as you say; undoubtedly, we have lived heartily, just as we pleased; but, Simo, in such a way has the breeze now forsaken our ship—
+737b	SIMO	What’s the matter? In what way?
+738b	TRANIO	In a most shocking way.
+738c	SIMO	What, wasn’t it hauled ashorein safety?
+739b	TRANIO	Ah me!
+739c	SIMO	What’s the matter?
+739d	TRANIO	Ah wretched me! I’m utterly undone!
+740	SIMO	How so?
+740b	TRANIO	Because a ship has come, to smash the hull of our ship.
+741	SIMO	I would wish as you would wish, Tranio, for your own sake. But what is the matter? Do inform me.
+741b	TRANIO	I will inform you. My master has arrived from abroad.
+742b	SIMO	In that case, the cord will be stretched for you; thence to the place where iron fetters clink; after that, straight to the cross.
+743b	TRANIO	Now, by your knees, I do implore you, don’t give information to my master.
+744_745b	SIMO	Don’t you fear; he shall know nothing from me.
+746	TRANIO	Blessings on you, my patron.
+746b	SIMO	I don’t care for clients of this description for myself.
+747	TRANIO	Now as to this about which our old gentleman has sent me.
+748	SIMO	First answer me this that I ask you. As yet, has your old gentleman discovered anything of these matters?
+750	TRANIO	Nothing whatever.
+750b	SIMO	Has he censured his son at all?
+751	TRANIO	He is as calm as the calm weather is wont to be. Now he has requested me most earnestly to beg this of you, that leave may be given him to see over this house of yours.
+754	SIMO	It’s not for sale.
+754b	TRANIO	I know that indeed; but the old gentleman
+755	TRANIO	wishes to build a woman’s apartment here in his own house, baths, too, and a piazza, and a porch.
+757	SIMO	What has he been dreaming of?
+757b	TRANIO	I’ll tell you. He wishes to give his son a wife as soon as he can; for that purpose he wants a new apartment for the women.
+760	TRANIO	But he says that some builder, I don’t know who, has been praising up to him this house of yours, as being remarkably well built; now he’s desirous to take a model from it, if you don’t make any objection—
+763	SIMO	Indeed, he is really choosing a plan for himself from a piece of poor workmanship.
+764	TRANIO	It was because he heard that here the summer heat was much modified; that this house was wont to be inhabited each day all day long.
+766	SIMO	Why really, upon my faith, on the contrary, while there’s shade in every direction, in spite of it, the sun is always here from morning till night: he stands, like a dun, continually at the door; and I have no shade anywhere, unless, perhaps, there may be some in the well.
+770	TRANIO	Well now, have you one from Sarsina, if you have no woman of Umbria?
+771	SIMO	Don’t be impertinent. It is just as I tell you.
+772	TRANIO	Still, he wishes to look over it.
+772b	SIMO	He may look over it, if he likes. If there is anything that takes his fancy, let him build after my plan.
+774b	TRANIO	Am I to go and call this person hither?
+774c	SIMO	Go and call him.
+775	TRANIO	They say that Alexander the Great and Agathocles achieved two very great exploits; what shall be the lot of myself, a third, who, unaided, am achieving deeds imperishable? This old fellow is carrying his pack-saddle, the other one, as well. I’ve hit upon a novel trade for myself, not a bad one;
+780	TRANIO	whereas muleteers have mules to carry pack-saddles; I’ve got men to carry the pack-saddles. They are able to carry heavy burdens; whatever you put upon them, they carry. Now, I don’t know whether I am to address him. I’ll accost him, however. (Calling aloud.) Hark you, Theuropides!
+784	THEUROPIDES	Well; who’s calling me?
+784b	TRANIO	A servant most attached to his master.
+786	TRANIO	Where you sent me, I got it all agreed to.
+787	THEUROPIDES	Prithee, why did you stay there so long?
+788	TRANIO	The old gentleman hadn’t leisure; I was waiting until then.
+789	THEUROPIDES	You keep up that old way of yours, of being tardy.
+790	TRANIO	Hark you! if you please reflect upon this proverb: to blow and swallow at the same moment isn’t easy to be done; I couldn’t be here and there at the same time.
+793	THEUROPIDES	What now?
+793b	TRANIO	Come and look, and inspect it at your own pleasure.
+794	THEUROPIDES	Very well, you go before me.
+794b	TRANIO	Am I delaying to do so?
+794c	THEUROPIDES	I’ll follow after you.
+795	TRANIO	Look, the old gentleman himself is awaiting you before the door, but he is concerned that he has sold this house.
+797	THEUROPIDES	Why so?
+797b	TRANIO	He begs me to persuade Philolaches to let him off.
+798b	THEUROPIDES	I don’t think he will. Each man reaps on his own farm. If it had been bought dear,
+800	THEUROPIDES	we shouldn’t have had permission to return it on his hands. Whatever profit there is, it’s proper to bring it home. It don’t, now-a-days, befit men to be showing compassion.
+803	TRANIO	I’ faith, you are losing time while you are talking. Follow me.
+803b	THEUROPIDES	Be it so.
+804	TRANIO	I’ll give you my services.
+804b	TRANIO	(Pointing.) There’s the old gentleman. (To SIMO.) Well now, I’ve brought you this person.
+805	SIMO	I’m glad that you’ve arrived safely from abroad, Theuropides.
+806	THEUROPIDES	May the Gods bless you.
+806b	SIMO	Your servant was telling me that you were desirous to look over this house.
+807	THEUROPIDES	Unless it’s inconvenient to you.
+807b	SIMO	Oh no; quite convenient. Do step in-doors and look over it.
+808	THEUROPIDES	But yet—the ladies—
+808b	SIMO	Take you care not to trouble yourself a straw about any lady. Walk in every direction, wherever you like, all over the house just as though it were your own.
+810	THEUROPIDES	Just as though—?
+810b	TRANIO	Oh, take care that you don’t throw it in his teeth now in his concern, that you have bought it. Don’t you see him, how sad a countenance the old gentleman has?
+812	THEUROPIDES	I see.
+812b	TRANIO	Then don’t seem to exult, and to be overmuch delighted; in fact, don’t make mention that you’ve bought it.
+813b	THEUROPIDES	I understand; and I think you’ve given good advice, and that it shows a humane disposition.
+815	THEUROPIDES	(Turning to SIMO.) What now?
+815b	SIMO	Won’t you go in? Look over it at your leisure, just as you like.
+816	THEUROPIDES	I consider that you are acting civilly and kindly.
+816_b	SIMO	Troth, I wish to do so. Should you like some one to show you over.
+816ab	THEUROPIDES	Away with any one to show me over. I don’t want him.
+816b	SIMO	Why? What’s the matter?
+816ba	THEUROPIDES	I’ll go wrong, rather than any one should show me over.
+817	TRANIO	Don’t you see, this vestibule before the house, and the piazza, of what a compass it is?
+818	THEUROPIDES	Troth, really handsome!
+818b	TRANIO	Well, look now, what pillars there are, with what strength they are built, and of what a thickness.
+820	THEUROPIDES	I don’t think that I ever saw handsomer pillars.
+820b	SIMO	I’ faith, they were some time since bought by me at such a price!
+821b	TRANIO	Don’t you hear—They were once? He seems hardly able to refrain from tears.
+822b	THEUROPIDES	At what price did you purchase them?
+823	SIMO	I gave three minae for the two, besides the carriage.
+824	THEUROPIDES	Why, upon my word, they are much more unsound than I thought them at first.
+825	TRANIO	Why so?
+825b	THEUROPIDES	Because, i’ faith, the woodworm has split them both from the bottom.
+826	TRANIO	I think they were cut at an improper season; that fault damages them; but even as it is, they are quite good enough, if they are covered with pitch. But it was no foreign pulse-eating artisan did this work. Don’t you see the joints in the door? (Pointing.)
+829b	THEUROPIDES	I see them.
+829c	TRANIO	Look, how close together they are sleeping.
+830	THEUROPIDES	Sleeping?
+830b	TRANIO	That is, how they wink, I intended to say. Are you satisfied?
+831b	THEUROPIDES	The more I look at each particular, the more it pleases me.
+832	TRANIO	Don’t you see the painting, where one crow is baffling two vultures?
+834	TRANIO	The crow stands there; it’s pecking at them both in turn.
+835	TRANIO	This way, look, prithee, towards me, that yon may be able to see the crow.
+836	TRANIO	(THEUROPIDES turns towards him.) Now do you see it?
+836b	THEUROPIDES	For my part, I really see no crow there.
+837	TRANIO	But do you look in that direction, towards yourselves, since you cannot discover the crow, if perchance you may be able to espy the vultures. (THEUROPIDES turns towards SIMO.) Now do you see them?
+833	THEUROPIDES	Upon my faith, I don’t see them.
+833b	TRANIO	But I can see two vultures.
+839	THEUROPIDES	To make an end of it with you, I don’t see any bird at all painted here.
+840	TRANIO	Well then, I give it up. I excuse you; it is through age you cannot see.
+841	THEUROPIDES	These things which I can see, really they do all please me mightily.
+842	SIMO	Now, at length, it’s worth your while to move further on.
+842b	THEUROPIDES	Troth, you give good advice.
+843	SIMO	Ho there, boy! take this person round this house and the apartments. But I myself would have shown you round, if I hadn’t had business at the Forum.
+845	THEUROPIDES	Away with any one to show me over. I don’t want to be shown over. Whatever it is, I’d rather go wrong than any one should show me over.
+847	SIMO	The house I’m speaking of.
+847b	THEUROPIDES	Then I’ll go in without any one to show me over.
+847c	SIMO	Go, by all means.
+848	THEUROPIDES	I’ll go in-doors, then.
+848b	TRANIO	Stop, please; let me see whether the dog—
+848c	THEUROPIDES	Very well then, look.
+849	TRANIO	There is one.
+849a	THEUROPIDES	Where is it?
+849_850	TRANIO	Be off and be hanged! ’st, won’t you be off to utter perdition with you? What, do you still linger? ’st, away with you from here!
+851b	SIMO	There’s no danger. You only move on. It’s as gentle as a woman in childbed. You may boldly step in-doors wherever you like. I’m going hence to the Forum.
+853b	THEUROPIDES	You’ve acted obligingly. Good speed to you. (Exit SIMO.) Tranio, come, make that dog move away from the door inside,
+855	THEUROPIDES	although it isn’t to be feared.
+855b	TRANIO	Nay but (pointing), you look at it, how gently it lies. Unless you’d like yourself to appear troublesome and cowardly—
+856b	THEUROPIDES	Very well, just as you like.
+857	TRANIO	Follow me this way then.
+857b	THEUROPIDES	For my part, I shall not move in any direction from your feet.
+858	PHANISCUS	Servants who, though they are free from fault, still stand in awe of punishment, those same are wont to be serviceable to their masters.
+860	PHANISCUS	But those who fear nothing, after they have merited punishment, hit upon foolish plans for themselves: they exercise themselves in running; they take to flight. But, if they are caught, they acquire from punishment a hoard, which by good means they cannot.
+864_865	PHANISCUS	They increase from a very little, and from that they lay by a treasure. The resolution that’s in my mind is to be determined to be on my guard against punishment, before my back comes to lose its state of soundness. As hitherto it has been, so does it become my hide still to be, without a bruise, and such that I should decline its being beaten.
+870	PHANISCUS	If I have any control over it, I shall keep it well covered up. When punishment is being showered down on others, don’t let it be showered down on me. But as servants wish their master to be, such is he wont to be. He is good to the good, bad to the bad. But now at our house at home there do live so many rogues,
+875	PHANISCUS	lavish of their property, bearers of stripes. When they are called to go fetch their master, I shan’t go; don’t be plaguing me; I know where you are hurrying off to, is the reply. Now, faith, you mule, you’re longing to go to pasturage out of doors. With better deserts, this advantage have I reaped from them, and, in consequence, I have come from home.
+881	PHANISCUS	I alone, out of so many servants, am going to fetch my master. When, to-morrow, my master comes to know this, in the morning he will chastise them with bull’s-hide spoils. In fine, I care less for their backs than for my own. Much rather shall they be bull’s-hide-scourged than I be rope-scourged.
+885	ANOTHER SERVANT of Callidamates	Hold you and stop this instant. Phaniscus! look round, I say!
+886a	PHANISCUS	Don’t be annoying to me.
+887	ANOTHER SERVANT of Callidamates	Do see how scornful the monkey is!
+889	PHANISCUS	I am so for myself; I choose to be. Why do you trouble yourself about it?
+887a	ANOTHER SERVANT of Callidamates	Are you going to stop this instant, you dirty parasite?
+888	PHANISCUS	How am I a parasite?
+888b	ANOTHER SERVANT of Callidamates	Why, I’ll tell you: you can be drawn anywhere by victuals.
+890	ANOTHER SERVANT of Callidamates	Do you give yourself airs, because your master’s so fond of you?
+890b	PHANISCUS	O dear, my eyes do ache.
+891b	ANOTHER SERVANT of Callidamates	Why so?
+891c	PHANISCUS	Because the smoke’s so troublesome.
+892	ANOTHER SERVANT of Callidamates	Hold your tongue, will you, you clever workman, who are in the habit of coining money out of lead.
+893	PHANISCUS	You cannot compel me to be abusive to you. My master knows me.
+894b	ANOTHER SERVANT of Callidamates	Why, really, his own pillow he ought to know, for resting on when drunk.
+896	PHANISCUS	If you were sober, you wouldn’t be abusive.
+896b	ANOTHER SERVANT of Callidamates	Am I to give heed to you, when you won’t to me.
+897	PHANISCUS	But, you rascal, you come along with me to fetch him.
+898	ANOTHER SERVANT of Callidamates	Troth now, Phaniscus, prithee, do leave off talking about these matters.
+898b	PHANISCUS	I’ll do so, and knock at the door. (Knocks at the door of the house of THEUROPIDES.) Hallo there! is there any person here to protect this door from a most serious injury? (Knocking again.) Is any one, is any one, I say, coming out here and going to open it?
+900	PHANISCUS	Why, really, no one comes out here. Just as befits such worthless fellows, so they are. But on that account, I’ve the more need to be cautious that no one may come out and use me ill.
+904	TRANIO	What’s your opinion of this bargain?
+904b	THEUROPIDES	I am quite delighted.
+905	TRANIO	Does it seem to you to have been bought too dear?
+905b	THEUROPIDES	I’ faith, I’m sure that I never anywhere saw a house thrown away, this one only excepted.
+906b	TRANIO	Does it please you, then?
+907	THEUROPIDES	Does it please me, do you ask me? Why yes, upon my faith, it really does please me very much.
+908	TRANIO	What a fine set of rooms for the women! What a porch!
+908b	THEUROPIDES	Exceedingly fine. For my part, I don’t think that there is any Porch larger than this in the public buildings.
+910	TRANIO	Why, I myself and Philolaches have taken the measure sure of all the porches in the public buildings.
+911b	THEUROPIDES	Well, what then?
+911c	TRANIO	This is far larger than all of them.
+912	THEUROPIDES	Immortal Gods—a splendid bargain! On my word, if he were now to offer six great talents of silver, ready money, for it, I would never take it.
+914b	TRANIO	Upon my faith, if you were inclined to take it, I would never let you.
+915	THEUROPIDES	My money has been well invested upon this purchase.
+916	TRANIO	Boldly confess that by my advice and prompting it was done, who urged him to take up the money of the Banker upon interest, which we paid this person by way of deposit.
+918b	THEUROPIDES	You’ve saved the whole ship. Eighty minae, you say, are owing for it?
+919b	TRANIO	Not a coin more.
+920	THEUROPIDES	He may have it to-day.
+920b	TRANIO	By all means so, that there may be no dispute arising; or else pay them over to me, I’ll then pay them over to him.
+922	THEUROPIDES	But still, don’t let there be any taking me in, if I do give them to you.
+923	TRANIO	Could I venture to deceive you in deed or word even in jest only?
+924	THEUROPIDES	Could I venture not to be on my guard against you, so as not to trust anything to you?
+925	TRANIO	Why, have I ever imposed upon you in anything, since I was your servant?
+926	THEUROPIDES	But I’ve taken good care of that; I owe thanks to myself and my own judgment for that. If I’m only on my guard against you solely, I’m quite wise enough.
+927b	TRANIO	I agree with you.
+928	THEUROPIDES	Now be off into the country; tell my son that I’ve arrived.
+928b	TRANIO	I’ll do as you wish.
+929_930	THEUROPIDES	Run with all speed; bid him come to the city at once together with you.
+929_930b	TRANIO	Very well. (Aside.) Now I’ll betake myself this way by the back-door to my boon-companions; I’ll tell them that things are quiet here, and how I have kept him away from here.
+933	PHANISCUS	Really, I don’t hear either the sound of revellers here, as once it was, nor yet the music-girl singing, nor any one else.
+935	THEUROPIDES	What’s the matter here? What are these people seeking at my house? What do they want? What are they peeping in for?
+936b	PHANISCUS	I shall proceed to knock at the door. (Knocks.) Hallo there, unlock the door! Hallo, Tranio! are you going to open it, I say?
+937b	THEUROPIDES	What story’s this, I wonder?
+938	PHANISCUS	Are you going to open it, I say? I’ve come to fetch my master Callidamates.
+939	THEUROPIDES	Harkye, you lads! what are you doing there? Why are you breaking down that door?
+946	PHANISCUS	Our master’s at a drinking-party here.
+946b	THEUROPIDES	Your master at a drinking-party here?
+946c	PHANISCUS	I say so.
+947	THEUROPIDES	You’re carrying the joke too far, my lad.
+947b	PHANISCUS	We’ve come to fetch him.
+948	THEUROPIDES	What person?
+948b	PHANISCUS	Our master. Prithee, how often must I tell you?
+949	THEUROPIDES	There’s no one living here my lad; for I do think that you are a decent lad.
+950	PHANISCUS	Doesn’t a young gentleman called Philolaches live in this house?
+952	ANOTHER SERVANT of Callidamates	This old fellow’s crack-brained, surely.
+952b	PHANISCUS	You are entirely mistaken, respected sir; for unless he moved from here to-day or yesterday, I know for certain that he’s living here.
+954b	THEUROPIDES	Why, no one has been living here for these six months past.
+954c	ANOTHER SERVANT of Callidamates	You are dreaming.
+955	THEUROPIDES	What, I?
+955b	ANOTHER SERVANT of Callidamates	You.
+955c	THEUROPIDES	Don’t you be impertinent. Let me speak to the lad. (Pointing to PHANISCUS.)
+956	PHANISCUS	No one lives there? O dear—
+956b	THEUROPIDES	It’s the fact.
+957	PHANISCUS	Really! why, yesterday and the day before, four, five, six days ago, all along, in fact, since his father went abroad from here, eating and drinking have never ceased for a single three days here.
+959	THEUROPIDES	What is it you say?
+959b	PHANISCUS	That eating and drinking have never stopped for a single three days here,
+960	PHANISCUS	bringing in wenches, living like Greeks, hiring harpists and music-girls.
+961b	THEUROPIDES	Who was it did this?
+961c	PHANISCUS	Philolaches.
+961d	THEUROPIDES	What Philolaches?
+962	PHANISCUS	He whose father I take to be Theuropides.
+962b	THEUROPIDES	O dear, O dear! I’m utterly undone, if he says the truth in this. I’ll continue to question him still Do you say that this Philolaches, whoever he is, has been in the habit of drinking here together
+965	THEUROPIDES	with your master?
+965b	PHANISCUS	Here, I tell you.
+965c	THEUROPIDES	My lad, contrary to your appearance, you are a fool. See now, please, that you’ve not perchance been dropping in somewhere for an afternoon’s whet, and have been drinking there a little more than was enough.
+967b	PHANISCUS	What do you mean?
+968	THEUROPIDES	Just what I say: don’t be going by mistake to other persons’ houses.
+969	PHANISCUS	I know where I ought to go, and the place to which I was to come.
+970	PHANISCUS	Philolaches lives here, whose father is Theuropides; and who, after his father went away to trade, made free a music-girl here.
+972b	THEUROPIDES	Philolaches, say you?
+972c	PHANISCUS	Just so; Philematium, I mean.
+973	THEUROPIDES	For how much?
+973b	ANOTHER SERVANT of Callidamates	For thirty talents.
+973d	PHANISCUS	No, by Apollo; you mean minae.
+974	THEUROPIDES	Do you say that a mistress was purchased for Philolaches for thirty minae?
+975	PHANISCUS	I do say so.
+975b	THEUROPIDES	And that he gave her her freedom?
+975c	PHANISCUS	I do say so.
+975d	THEUROPIDES	And that after his father had departed hence abroad, he has been carousing here continually with your master?
+977b	PHANISCUS	I do say so.
+977c	THEUROPIDES	Well, has he made purchase of the house next door here?
+978	PHANISCUS	I don’t say so.
+978b	THEUROPIDES	Has he given forty minae, too, to this person, to be as a deposit?
+979	PHANISCUS	Nor yet do I say so.
+979b	THEUROPIDES	Ah me! you’ve proved my ruin!
+979c	PHANISCUS	Aye, and he has proved the ruin of his father.
+980	THEUROPIDES	You prophesy the truth! I could wish it false!
+980b	PHANISCUS	A friend of his father, I suppose?
+981	THEUROPIDES	Ah me! Upon my faith, you do pronounce him to be a wretched father.
+981b	PHANISCUS	Why really, this is nothing at all—thirty minae, in comparison with the other expenses he has incurred in good living.
+983	PHANISCUS	He has ruined his father.
+983b	PHANISCUS	There’s one servant there a very great scoundrel, Tranio by name; he could even waste the revenue of a Hercules.
+985	PHANISCUS	On my word, I’m sadly distrest for his father; for when he comes to know that things have gone on thus, a hot coal will be scorching his breast, poor man.
+987	THEUROPIDES	If, indeed, this is the truth.
+987b	PHANISCUS	What am I to gain, that I should tell a lie?
+988	PHANISCUS	(Knocks again at the door.) Hallo, you! is any one coming to open this door?
+988b	ANOTHER SERVANT of Callidamates	Why do you knock in this way, when there’s no one in the house?
+989	PHANISCUS	I fancy that he’s gone elsewhere to carouse. Now then, let’s begone.
+991	THEUROPIDES	What, my lad, are you off then?
+991b	THEUROPIDES	Liberty’s the overcoat for your back.
+992	PHANISCUS	Nothing have I with which to cover my back, except to pay respect and service to my master.
+993	THEUROPIDES	By my troth, I am undone! What need is there of talking? According to the words I have heard, I surely haven’t lately voyaged hence to Aegypt,
+995	THEUROPIDES	but even to some desolate land and the most remote shores have I been borne about, so much am I at a loss to know where I now am. But I shall soon know; for see, here’s the person of whom my son bought the house. (Enter SIMO.)
+998	THEUROPIDES	What are you about?
+998b	SIMO	I’m coming home from the Forum.
+999	THEUROPIDES	Has anything new been going on at the Forum to-day?
+1000	SIMO	Why yes.
+1000b	THEUROPIDES	What is it, pray?
+1000c	SIMO	I saw a dead man being carried to burial.
+1000d	THEUROPIDES	Dear me!
+1001	THEUROPIDES	that is something new!
+1001b	SIMO	I saw one who was dead being carried out to burial
+1002	SIMO	They said that he had been alive but just before.
+1002b	THEUROPIDES	Woe to that head of yours for your nonsense!
+1003	SIMO	Why are you, thus idling about, enquiring after the news?
+1004	THEUROPIDES	Because I’ve just arrived from abroad.
+1004b	SIMO	I’m engaged out to dine: don’t suppose I shall invite you.
+1006	THEUROPIDES	I’ faith, I don’t want.
+1006b	SIMO	But, to-morrow, unless any person invites me first, I’ll even dine with you.
+1008	THEUROPIDES	I’ faith, and that, too, I don’t want. Unless you are engaged with something of greater importance, lend me your attention.
+1009b	SIMO	By all means.
+1010	THEUROPIDES	You have received, as far as I understand, forty minae of Philolaches.
+1011b	SIMO	Never a coin, so far as I know.
+1012	THEUROPIDES	What? Not from my servant Tranio?
+1012b	SIMO	Much less is that the case.
+1013	THEUROPIDES	Which he gave you by way of deposit?
+1013b	SIMO	What are you dreaming about?
+1014	THEUROPIDES	What, I? Why, really, ’tis yourself, who hope that, by dissembling in this manner,
+1015	THEUROPIDES	you’ll be able to make void this bargain.
+1016	SIMO	Why, what do you mean?
+1016b	THEUROPIDES	The business that, in my absence, my son transacted with you here.
+1017b	SIMO	How did your son,
+1018_1020	SIMO	in your absence, transact any business with me? What pray, or on what day?
+1021	THEUROPIDES	I owe you eighty minae of silver.
+1022	SIMO	Not to me, indeed, upon my faith; but still, if you do owe them, give them me. Faith must be kept. Don’t be attempting to deny it.
+1024	THEUROPIDES	Assuredly, I shall not deny that I owe them; and I shall pay them.
+1025	THEUROPIDES	Do you take care how you deny that you received the forty from him.
+1026bb	SIMO	Troth now, prithee, look this way at me, and answer me.
+1027	SIMO	He said that you were wishful to give a wife to your son; for that reason, he said that you intended building on your own premises.
+1029	THEUROPIDES	I, intended building here?
+1029b	SIMO	So he told me.
+1030	THEUROPIDES	Ah me! I’m ruined outright! I’ve hardly any voice left. Neighbours, I’m undone, ruined quite!
+1031b	SIMO	Has Tranio been causing any confusion?
+1032b	THEUROPIDES	Yes; he has thrown everything into confusion. He has made a fool of me to-day in a disgraceful manner.
+1034	SIMO	What is it you say?
+1034b	THEUROPIDES	This matter is just as I am telling you:
+1035	THEUROPIDES	he has this day made a fool of me in an outrageous manner. Now I beseech you that you’ll kindly aid me, and lend me your assistance.
+1037	SIMO	What would you have?
+1037b	THEUROPIDES	I beg of you, come this way together with me.
+1038	SIMO	Be it so.
+1038b	THEUROPIDES	Lend me the assistance of your slaves and some scourges.
+1039	SIMO	Take them by all means.
+1039b	THEUROPIDES	At the same time I’ll tell you about this,
+1040	THEUROPIDES	in what a fashion he has this day imposed upon me.
+1041	TRANIO	The man that shall prove timid in critical matters, will not be worth a nutshell. And, really, to say what that expression, worth a nutshell, means, I don’t know. But after my master sent me into the country to fetch his son hither,
+1044_1045	TRANIO	I went that way (pointing) slily through the lane to our garden. At the entrance to the garden that’s in the lane, I opened the door; and by that road I led out all the troop, both men and women. After, from being in a state of siege, I had led out my troops to a place of safety, I adopted the plan of convoking a senate of my comrades,
+1050	TRANIO	and when I had convoked it, they forthwith banished me from the senate. When I myself perceived that the matter must be decided by my own judgment, as soon as ever I could, I did the same as many others do, whose affairs are in a critical or a perplexed state; they proceed to render them more perplexed, so that nothing can be settled.
+1054_1055	TRANIO	But I know full well, that now by no means can this be concealed from the old man.
+1062	TRANIO	But how’s this, that our next neighbour’s door makes a noise? Why, surely this is my master: I’d like to have a taste of his talk.
+1064	THEUROPIDES	Do you stand there, in that spot within the threshold; so that, the very instant I call,
+1065	THEUROPIDES	you may sally forth at once. Quickly fasten the handcuffs upon him. I’ll wait before the house for this fellow that makes a fool of me, whose hide I’ll make a fool of in fine style, if I live.
+1068	TRANIO	The affair’s all out. Now it’s best for you, Tranio, to consider what you are to do.
+1069	THEUROPIDES	I must go to work to catch him cleverly and artfully when he comes here.
+1070	THEUROPIDES	I’ll not disclose to him my feelings all at once; I’ll throw out my line; I’ll conceal the fact that I know anything of these matters.
+1071b	TRANIO	O cunning mortal! not another person in Athens can be pronounced more clever than he. One can no more this day deceive him than he can a stone. I’ll accost the man; I’ll address him.
+1074b	THEUROPIDES	Now I do wish that he would come here.
+1075	TRANIO	I’ faith, if me indeed you want, here I am ready at hand for you. (Comes forward.)
+1076	THEUROPIDES	Bravo! Tranio, what’s being done?
+1076b	TRANIO	The country people are coming from the country Philolaches will be here in a moment.
+1077b	THEUROPIDES	I’ faith, he comes opportunely for me. This neighbour of ours I take to be a shameless and dishonest fellow.
+1079	TRANIO	Why so?
+1079b	THEUROPIDES	Inasmuch as he denies that he knows you.
+1079c	TRANIO	Denies it?
+1079d	THEUROPIDES	And declares that you never gave him a single coin of money
+1080b	TRANIO	Out with you, you are joking me, I do believe; he doesn’t deny it.
+1081	THEUROPIDES	How so?
+1081b	TRANIO	I am sure now that you are joking; for surely he doesn’t deny it.
+1082	THEUROPIDES	Nay but, upon my faith, he really does deny it; or that he has sold this house to Philolaches.
+1083b	TRANIO	Well now, pray, has he denied that the money was paid him?
+1084	THEUROPIDES	Nay more, he offered to take an oath to me, if I desired it,
+1085	THEUROPIDES	that he had neither sold this house, nor had any money him paid been.
+1087	THEUROPIDES	I told him the same that you told me.
+1087b	TRANIO	What did he say?
+1087c	THEUROPIDES	He offered to give up all his servants for examination.
+1088b	TRANIO	Nonsense! On my faith, he never will give them up.
+1089	THEUROPIDES	He really does offer them.
+1089b	TRANIO	Why then, do you summon him to trial.
+1089c	THEUROPIDES	Wait a bit;
+1090	THEUROPIDES	I’ll make trial as I fancy. I’m determined on it.
+1090b	TRANIO	Bring the fellow here to me.
+1093	THEUROPIDES	What then, if I go fetch some men?
+1093b	TRANIO	It ought to have been done already;
+1091	TRANIO	or else bid the young man to demand possession of the house.
+1091b	THEUROPIDES	Why no, I want to do this first—to put the servants under examination.
+1092b	TRANIO	I’ faith, I think it ought to be done.
+1094	TRANIO	Meantime, I’ll take possession of this altar.
+1094b	THEUROPIDES	Why so?
+1094c	TRANIO	You can understand nothing.
+1095	TRANIO	Why, that those may not be able to take refuge here whom he shall give up for examination, I’ll keep guard here for you; so that the examination may not come to nothing.
+1097	THEUROPIDES	Get up from the altar.
+1097b	TRANIO	By no means.
+1097c	THEUROPIDES	Prithee, don’t you take possession of the altar.
+1097d	TRANIO	Why so?
+1097e	THEUROPIDES	You shall hear; why, because I especially want this, for them to be taking refuge there. Do let them; so much the more easily shall I get him fined before the judge.
+1100	TRANIO	What you intend to do, do it. Why do you wish to sow further strife? You don’t know how ticklish a thing it is to go to law.
+1102	THEUROPIDES	Just get up, (beckoning) this way; it’s, then, to ask your advice upon something that I want you.
+1103	TRANIO	Still, as I am, I’ll give my advice from this spot: my wits are much sharper when I’m sittings. Besides, advice is given with higher sanction from holy places.
+1105	THEUROPIDES	Get up; don’t be trifling. Just look me in the face.
+1105b	TRANIO	I am looking.
+1105c	THEUROPIDES	Do you see me?
+1106	TRANIO	I do see—that if any third person were to step in here, he would die of hunger.
+1107	THEUROPIDES	Why so?
+1107b	TRANIO	Because he would get no profit; for, upon my faith, we are both artful ones.
+1108	THEUROPIDES	I’m undone!
+1108b	TRANIO	What’s the matter with you?
+1108c	THEUROPIDES	You have deceived me.
+1108d	TRANIO	How so, pray?
+11083	THEUROPIDES	You’ve wiped me clean.
+1109b	TRANIO	Consider, please, if it wasn’t well done; is your nose running still?
+1110	THEUROPIDES	Aye, all my brains besides have you been wiping out of my head as well. For all your villanies I have discovered from their very roots; and not from the roots, indeed, i’ faith, but even from beneath the very roots.
+1113	THEUROPIDES	Never this day, by my troth, will you have planned all this without being punished.
+1114	THEUROPIDES	I shall at once, you villain, order fire and faggots to be placed around you.
+1115	TRANIO	Don’t do it; for it’s my way to be sweeter boiled than roasted.
+1116	THEUROPIDES	Upon my faith, I’ll make an example of you.
+1116b	TRANIO	Because I please you, you select me for an example.
+1117	THEUROPIDES	Say now: what kind of a person did I leave my son, when I went away from here?
+1118	TRANIO	One with feet and hands, with fingers, ears, eyes, and lips.
+1119	THEUROPIDES	I asked you something else than that.
+1119b	TRANIO	For that reason I now answer you something else.
+1120	TRANIO	But look, I see Callidamates, the friend of your son, coming this way. Deal with me in his presence, if you want anything
+1122	CALLIDAMATES	When I had buried all drowsiness, and slept off the debauch, Philolaches told me that his father had arrived here from abroad; in what a way too his servant had imposed upon the man on his arrival;
+1125	CALLIDAMATES	he said that he was afraid to come into his presence. Now of our company I am deputed sole ambassador, to obtain peace from his father. And look, most opportunely here he is. (Accosting THEUROPIDES.) I wish you health, Theuropides, and am glad that you’ve got back safe from abroad. You must dine here with us to-day. Do so.
+1130	THEUROPIDES	Callidamates, may the Gods bless you. For your dinner I offer you my thanks.
+1131	CALLIDAMATES	Will you come then?
+1131b	TRANIO	Do promise him; I’ll go for you, if you don’t like.
+1132	THEUROPIDES	Whip-scoundrel, laughing at me still?
+1132b	TRANIO	What, because I say that I’ll go to dinner for you?
+1133	THEUROPIDES	But you shan’t go. I’ll have you carried to the cross, as you deserve.
+1134	TRANIO	Come, let this pass, and say that I shall go to the dinner.
+1134b	TRANIO	Why are you silent?
+1135	CALLIDAMATES	But why, you greatest of simpletons, have you taken refuge at the altar?
+1135b	TRANIO	He frightened me on his arrival. (To THEUROPIDES.) Say now, what I have done amiss. Look, now there’s an umpire for us both; come, discuss the matter.
+1138	THEUROPIDES	I say that you have corrupted my son.
+1138b	TRANIO	Only listen. I confess that he has done amiss; that he has given freedom to his mistress; that in your absence
+1140	TRANIO	he has borrowed money at interest; that, I admit, is squandered away. Has he done anything different to what sons of the noblest families do?
+1142	THEUROPIDES	Upon my faith, I must be on my guard with you; you are too clever a pleader.
+1143	CALLIDAMATES	Just let me be umpire in this matter. (TO TRANIO.) Get up; I’ll seat myself there.
+1144	THEUROPIDES	By all means: take the management of this dispute to yourself.
+1144b	TRANIO	Why, this is surely a trick.
+1145	TRANIO	Make me, then, not to be in a fright, and yourself to be in a fright in my stead.
+1146	THEUROPIDES	I consider now everything of trifling consequence, compared with the way in which he has fooled me.
+1147b	TRANIO	I’ faith, ’twas cleverly done, and I rejoice that it was done. Those who have white heads ought at that age to be wiser.
+1149	THEUROPIDES	What am I now to do
+1149b	THEUROPIDES	if my friend Demipho or Philonides—
+1150	TRANIO	Tell them in what way your servant made a fool of you. You would be affording most capital plots for Comedies.
+1152	CALLIDAMATES	Hold your tongue awhile; let me speak in my turn.—Listen.
+1152b	THEUROPIDES	By all means.
+1153	CALLIDAMATES	In the first place of all then, you know that I am the companion of your son;
+1154_1155	CALLIDAMATES	he has gone to my house, for he is ashamed to come into your presence, because he knows that you are aware what he has done. Now, I beseech you, do pardon his simplicity and youthfulness. He is your son; you know that this age is wont to play such pranks; whatever he has done, he has done in company with me. We have acted wrong:
+1160	CALLIDAMATES	the interest, principal, and all the sum at which the mistress was purchased, all of it we will find, and will contribute together, at our own cost, not yours.
+1162	THEUROPIDES	No mediator could have come to me more able to influence me than yourself. I am neither angry with him, nor do I blame him for anything: nay more, in my presence, wench on, drink, do what you please.
+1165	THEUROPIDES	If he’s ashamed of this, that he has been extravagant, I have sufficient satisfaction.
+1166	CALLIDAMATES	I’m quite ashamed myself
+1166b	TRANIO	He grants pardon thus far; now then, what is to become of me?
+1167	THEUROPIDES	Filth, tied up as you hang, you shall be beaten with stripes.
+1167b	TRANIO	Even though I am ashamed?
+1168	THEUROPIDES	Upon my faith, I’ll be the death of you, if I live!
+1168b	CALLIDAMATES	Make this pardon general; do, pray, forgive Tranio this offence, for my sake.
+1170	THEUROPIDES	I would more readily put up with your obtaining any other request of me than that I should forbear sending to perdition this fellow for his most villanous doings.
+1172	CALLIDAMATES	Pray, do pardon him.
+1172b	TRANIO	Do pardon me?
+1172a	THEUROPIDES	Look there, don’t you see how the villain sticks there?
+1173	CALLIDAMATES	Tranio, do be quiet, if you are in your senses.
+1173b	THEUROPIDES	Only do you be quiet in urging this matter. I’ll subdue him with stripes, so that he shall be quiet.
+1175	CALLIDAMATES	Really, there is no need.
+1175b	CALLIDAMATES	Come now, do allow yourself to be prevailed upon.
+1176	THEUROPIDES	I wish you would not request me.
+1176b	CALLIDAMATES	Troth now, I do entreat you.
+1176c	THEUROPIDES	I wish you would not request me, I tell you.
+1176d	CALLIDAMATES	It’s in vain you wish me not; only do grant this one pardon for his offence, pray, for my sake, I do entreat you.
+1178	TRANIO	Why make this difficulty? As if to-morrow I shouldn’t be very soon committing some other fault; then, both of them, both this one and that, you’ll be able to punish soundly.
+1180	CALLIDAMATES	Do let me prevail upon you.
+1180b	THEUROPIDES	Well then, have it so; begone, unpunished! (TRANIO jumps down from the altar.) There now, (pointing to CALLIDAMATES) return him thanks for it. (Coming forward.) Spectators, this Play is finished; grant us your applause.

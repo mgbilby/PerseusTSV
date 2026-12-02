@@ -1,0 +1,374 @@
+ref	speaker	text
+1	Eteocles	Men of Cadmus’s city, he who guards from the stern the concerns of the State and guides its helm with eyes untouched by sleep must speak to the point. For if we succeed, the responsibility is heaven’s;
+5	Eteocles	but if—may it not happen—disaster is our lot, Eteocles would be the one name shouted many times throughout the city in the citizens’ resounding uproars and laments. From these evils may Zeus the Defender, upholding his name, shield the city of the Cadmeans!
+10	Eteocles	But now you—both he who is still short of his youthful prime, and he who, though past his prime, still strengthens the abundant growth of his body, and every man still in his prime, as is fitting—you must aid the State and
+15	Eteocles	the altars of your homeland’s gods so that their honors may never be obliterated. You must aid, too, your children, and Mother Earth, your beloved nurse. For welcoming all the distress of your childhood, when you were young and crept upon her kind soil, she raised you to inhabit her and bear the shield,
+20	Eteocles	and to prove yourselves faithful in this time of need. And so, until today, God has been favorably inclined, for though we have long been under siege, the war has gone well for the most part through the gods’ will. But now, as the seer, the herdsman of birds, informs us,
+25	Eteocles	using his ears and his mind to understand with unerring skill the prophetic birds unaided by sacrificial fire—he, master of such prophecy, declares that the greatest Argive attack is being planned in night assembly and that they will make plans to capture our city.
+30	Eteocles	Hurry each of you to the battlements and the gates of our towered walls! Rush with all your armor! Fill the parapets and take your positions on the platforms of the towers. Stand your ground bravely where the gates open out,
+35	Eteocles	and do not be afraid of this crowd of foreigners. God will bring it to a good end. I myself have dispatched scouts and men to observe their army, and I am confident that their going is not in vain. Once I have heard their report, I will not be taken by any trickery.
+39	Scout	Eteocles, mighty prince of the Cadmeans,
+40	Scout	I have returned with a sure report of the army outside the walls; I myself am an eyewitness of their actions. Seven warriors, fierce regiment-commanders, slaughtered a bull over a black shield, and then touching the bull’s gore with their hands they swore an oath
+45	Scout	by Ares, by Enyo, and by Rout who delights in blood, that either they will level the city and sack the Cadmeans’ town by force, or will in death smear this soil with their blood. And on Adrastus’ chariot they were placing remembrances of themselves
+50	Scout	for their parents at home, and were shedding tears while so doing, but no piteous wailing escaped their lips. For their iron- hearted spirit heaved, blazing with courage, as of lions with war in their eyes. Your knowledge of these things was not delayed by fearfulness;
+55	Scout	for I left them casting lots to decide how each commander, his post assigned by chance, would lead his regiment against the gates. Therefore, choose the bravest men of the city and station them quickly at the outlets of the gates. For nearby already the Argive army in full armor
+60	Scout	is advancing in a flurry of dust, and glistening foam splatters the plain in drops from the horses’ pantings. So you, like the careful helmsman of a ship, secure the city before Ares’ blasts storm down upon it; for the wave of their army now crashes over the dry land.
+65	Scout	Seize the first opportune moment for doing this. For all else, I, on my part, will keep a reliable eye on the lookout, and you, by learning from my certain report what happens beyond the gates, shall remain unharmed. Exit.
+69	Eteocles	O Zeus and Earth, and gods that guard our city,
+70	Eteocles	and Curse, potent agent of my father’s vengeance, do not destroy my city, ripping it up from its foundations, captive of the enemy, a city that speaks in Greece’s tongue, and do not destroy our hearths and homes.
+75	Eteocles	May they never hold the free land and city of Cadmus beneath the yoke of slavery! Be our protection! I am certain that what I ask is in our common interest; for a State that prospers pays honors to its gods. Exit Eteocles, with citizens. The Chorus enters in fearful agitation.
+78	Chorus	In terror I wail loud cries of sorrow. Their army is let loose! Leaving camp,
+80	Chorus	—look!—the mounted throng floods swiftly ahead. The dust whirling in the air tells me this is so—its message is speechless, yet clear and true. And now the plains of my native land under the blows of hooves send a roar to my ears; the sound flies
+85	Chorus	and rumbles like a resistless torrent crashing down a mountainside. Ah, ah, you gods and goddesses, raise your war cry over our walls to drive away the onrushing evil! The army of the white shield,
+90	Chorus	ready for battle, rushes at full speed against the city. Who then will rescue us, which of the gods or goddesses will help? Or shall I fall in supplication at the feet
+95	Chorus	of our ancestral gods’ statues? Ah, blessed gods, firmly enthroned, the time has come to hold fast to your statues. Why do we delay, who are much to be lamented?
+100	Chorus	Do you hear the clash of shields, or does it escape you? When, if not now, shall we place sacred robes and wreaths on the statues to accompany our prayers? I see the clash—it is not the clatter of a single spear. What will you do? Will you betray
+105	Chorus	your own land, Ares, where you have dwelt since long ago? God of the golden helmet, look, look upon the city that you once cherished!
+109	Chorus	Oh come all you gods who guard our city and its land!
+110	Chorus	See this suppliant band of maidens praying to be saved from slavery. A torrent of men, their helmet plumes tossing, crashes around the city,
+115	Chorus	sped on by the blasts of Ares. No! Father Zeus, all-accomplishing, fend from us altogether capture at the hands of the enemy.
+120	Chorus	The Argives encircle the citadel of Cadmus. Terror of their weapons of war shakes us, as the bridles in the horse’s jaws rattle the sound of death. Seven bold captains, conspicuous among the army
+125	Chorus	in spear-wielding harnesses, at the seven gates take their stand each according to his lot.
+128	Chorus	Pallas, Zeus-born power delighting in battle, prove yourself the savior of the city!
+130	Chorus	And you, lord of steeds, ruler of the deep, Poseidon, with your fish-striking weapon grant us release from our fears, grant us release!
+135	Chorus	You too, Ares—pity us!—guard the city named for Cadmus and make evident your closeness to us!
+140	Chorus	And Cypris, you who are the first mother of our race, defend us who are sprung from your blood. We come to you, crying out in prayers for your divine ears.
+145	Chorus	And you, Apollo, lord of the Wolf, be a wolf to the enemy force and give them groan for groan! You too, maiden child of Leto, ready your bow!
+149	Chorus	Ah! Ah!
+150	Chorus	I hear the rattle of chariots encircling the town. O lady Hera! The hubs are creaking beneath the axles’ load. Beloved Artemis!
+155	Chorus	The air rages at the shaking of spears! What is happening to our city? What will the future bring? And where does God finally lead us?
+158	Chorus	Ah! Ah! A hail of stones strikes our battlements from afar. O beloved Apollo!
+160	Chorus	There is the clang of bronze-bound shields at the gates. O son of Zeus, in whom dwells the sacred power to decide in battle war’s outcome! And you, blessed queen Onca, on behalf of the city,
+165	Chorus	defend your seven- gated home!
+166	Chorus	All-powerful divinities, you gods and goddesses who wield the power to guard the towers of our land, do not betray our city that now toils under the spear
+170	Chorus	to an alien-tongued army. Hear us, hear, as is right, the prayers we maidens offer with outstretched hands.
+174	Chorus	Beloved spirits,
+175	Chorus	encompass the city to deliver it from ruin and show that you love it. Consider the people’s offerings, and as you consider, help us.
+180	Chorus	Remember, I beg, our city’s worship, rich in sacrifice..
+181	Eteocles	You intolerable things! I ask you, is this the best way to save the city? Does it hearten our army here besieged,
+185	Eteocles	when you fall before the images of the gods that guard the city and shout and shriek—behavior that moderate people despise? May I never share my home with the female race, neither in time of evil nor in pleasant prosperity! When things go well for her, her boldness is unbearable,
+190	Eteocles	but when she is afraid, she is an even greater evil for home and city. So now your cries as you rushed here and there in panicked flight have rattled the citizens into dispirited cowardice. The cause of the enemy outside our gates is excellently strengthened by your behavior, while we inside are ruined by our own people.
+195	Eteocles	This is the sort of trouble you will have if you dwell with women. Now if anyone fails to obey my authority—whether man or woman or something in between—a sentence of death will be decreed for him and by no means whatsoever will he escape destruction by stoning at the people’s hands.
+200	Eteocles	It is for the man to take care of business outside the house; let no woman make decrees in those matters. Keep inside and do no harm! Do you hear me or not? Am I speaking to the deaf?
+203	Chorus	Dear son of Oedipus, I grew afraid when I heard the clatter of the crashing chariots,
+205	Chorus	when the hubs screamed as they whirled around the wheel, and when I heard the sound of the steering gear, fire-forged bits, in the horses’ mouths.
+208	Eteocles	Well, then, has a helmsman ever found a way to safety by fleeing from stern to prow,
+210	Eteocles	when his ship is foundering in high seas?
+211	Chorus	But trusting in the gods I came in haste to their ancient statues, when the deadly blizzard of falling stones thundered against the gates. Just then I set out in fear to pray to the Blessed Ones
+215	Chorus	that they spread their protection over the city.
+216	Eteocles	Pray that the rampart withstand the enemy spear. Yes, the outcome is in the gods’ hands—but then, it is said that the gods of a captured city abandon it.
+219	Chorus	Never so long as I live may this divine assembly abandon us,
+220	Chorus	nor may I live to see the city overrun and the army seizing it with hostile fire!
+223	Eteocles	When you invoke the gods, do not be ill-advised. For Obedience is
+225	Eteocles	the mother of Success, wife of Salvation—as the saying goes.
+226	Chorus	So she is, but the power of god is supreme, and often in bad times it raises the helpless man out of harsh misery even when stormclouds are lowering over his eyes.
+230	Eteocles	It is the man’s duty to offer victims and sacrifices to the gods when they test their enemy; your duty is to be silent and to remain inside the house.
+233	Chorus	By the will of the gods we inhabit an unconquered city, and the rampart withstands the enemy throng.
+235	Chorus	What indignation makes you resent this?
+236	Eteocles	I do not begrudge your honor of the divine race; but lest you make the citizens cowardly, be calm and do not be overly fearful.
+239	Chorus	When I heard the strange and jumbled clashes,
+240	Chorus	I came in trembling fear to this citadel, our seat of worship.
+242	Eteocles	If, then, you hear that men are dying or wounded, do not seize on the news with loud wailing. For this is the food of Ares, human blood.
+245	Chorus	Oh, but I hear horses snorting!
+246	Eteocles	Hear them, then, but not too clearly.
+247	Chorus	The city groans from deep in the earth, as though we are surrounded.
+248	Eteocles	Surely it is enough that I am making plans for this?
+249	Chorus	I am terrified—the crashing at the gates is increasing.
+250	Eteocles	Won’t you be silent, and speak none of this throughout the city?
+251	Chorus	Divine company, do not betray our fortifications!
+252	Eteocles	Damn you! Will you not endure these events in silence?
+253	Chorus	Gods of our city! Do not let my fate be slavery!
+254	Eteocles	You would enslave both me and all the city.
+255	Chorus	Almighty Zeus, turn your missile against the enemy!
+256	Eteocles	O Zeus, what a breed you have made for us in women!
+257	Chorus	A breed steeped in misery, just like men whose city is captured.
+258	Eteocles	Why are your words ill-omened, when you still grasp the gods’ statues?
+259	Chorus	In my weakness fear controls my tongue.
+260	Eteocles	If only you would grant my plea for a small service.
+261	Chorus	Please state it as quickly as possible, and I will quickly know what to do.
+262	Eteocles	Be silent, wretched woman; do not terrify your own men.
+263	Chorus	I am silent. I will suffer what is destined together with the others.
+264	Eteocles	I welcome this sentiment of yours over what you said before.
+265	Eteocles	And in addition, keep your distance from the gods’ images and make a stronger prayer, that the gods fight on our side. And once you have heard my prayers, then sing the victory song, the sacred cry of joy and goodwill, our Greek ritual of shouting in tribute,
+270	Eteocles	that brings courage to our friends and dissolves fear of the enemy. And now Here Eteocles makes his vow. to the gods who guard our city’s land, both those who dwell in the plain and those who watch over its meeting-place, to Dirce’s springs and the waters of Ismenus, I vow that, if things go well and the city is saved,
+275	Eteocles	the citizens shall redden the gods’ altars with the blood of sheep and sacrifice bulls to the gods—this is my vow—and offer trophies, while I will crown their holy temples with the spoil of the enemy’s spear-pierced garments.
+280	Eteocles	Make this kind of prayer to the gods, without your previous lamentation, nor with wild and useless panting; for you will not escape your destiny any the more. As for me, I will go station six men, with me as the seventh, as champions to oppose the enemy in proud fashion
+285	Eteocles	at the seven exits in the wall, even before speedy messengers or swift-rushing reports arrive and inflame us with urgent need. Exit.
+288	Chorus	I heed him, but through terror my heart finds no repose.
+290	Chorus	Anxieties border upon my heart and kindle my fear of the army surrounding our walls, as a trembling dove fears for her children in the nest because of snakes that are dangerous bed-fellows.
+295	Chorus	For against our fortifications some are advancing with all their men, all in formation. Ah, what will become of me? Others are hurling jagged boulders
+300	Chorus	at the citizens on all sides. O Gods born of Zeus, by every means rescue our city and people, sprung from Cadmus!
+304	Chorus	What more fertile plain will you find in place of ours,
+305	Chorus	if you abandon to the enemy this deep-soiled land and the water of Dirce which is the most nourishing of the streams that earth-encircling Poseidon
+310	Chorus	and Tethys’ children pour forth? Therefore, divine guardians of the city, hurl murderous destruction on the men outside our walls
+315	Chorus	and panic that makes them throw away their weapons, and so win glory for these citizens. Defend the city and remain in possession of your home and throne
+320	Chorus	in answer to our shrill, wailing prayers!
+321	Chorus	It is a great cause for grief to hurl a primeval city to Hades in this way, quarry and slave of the spear, ravaged shamefully in the dusty ashes by an Argive man through divine will.
+325	Chorus	And grief, too, to let the women be led away captive—ah me!—young and old, dragged by the hair, like horses, with their cloaks torn off them.
+330	Chorus	A city, emptied, shouts out as the human booty perishes with mingled cries. A heavy fate, indeed, my fear anticipates.
+333	Chorus	It is a lamentable thing that modest girls should be plucked unripe, before the customary rites, and should make
+335	Chorus	a loathsome journey from their homes. What? I declare that the dead will do better than the captives; for when a city is subdued—ah, ah!—many and miserable are its sufferings.
+340	Chorus	Man drags off man, or kills, or sets fires; the whole city is defiled with smoke. Mad Ares storms, subduing the people and polluting reverence.
+345	Chorus	Tumults swell through the town, and against it a towering net is advancing. Man falls before man beneath the spear. Sobs and wails over gore-covered babes, just nursed at their mothers’ breasts,
+350	Chorus	resound. Rape and pillage of those fleeing through the city are the deeds of one’s own blood. Plunderer joins up with plunderer; the empty-handed calls to the empty-handed, wishing to have a partner,
+355	Chorus	each greedy for neither less nor equal share. Reason exists for imagining what will come after this.
+357	Chorus	The earth’s varied fruits, fallen to the ground, give pain, a bitter sight for the maid-servants.
+360	Chorus	In jumbled confusion the abundant gifts of earth are carried away by reckless looting waves. Young women, enslaved, suffer a new evil: a bed of misery, prize of the conquering enemy’s spear, as though of a prospering husband—
+365	Chorus	they can expect the coming of the nightly rite, which gives aid to tears and anguish!
+369	LEADER OF THE FIRST HALF-CHORUS	The scout, I believe,
+370	LEADER OF THE FIRST HALF-CHORUS	is bringing some fresh news of the army to us, my friends, since the joints of his legs are hastily speeding as they carry him on his mission.
+372	LEADER OF THE SECOND HALF-CHORUS	And, indeed, here is our lord himself, the son of Oedipus, at the right moment to hear the messenger’s report. Haste makes his stride uneven, too.
+375	Scout	It is with certain knowledge that I will give my account of the enemy’s actions, how each man according to lot has been posted at the gates. Tydeus is already storming opposite the Proetid gates; but the seer will not allow him to ford the Ismenus because the omens from the sacrifices are not favorable.
+380	Scout	Yet Tydeus, raging and eager for battle, shouts like a serpent hissing at high noon, and lashes skilled Oecles’ son, with the taunt that he cringes in cowardice before death and battle. With such cries he shakes three overshadowing plumes,
+385	Scout	his helmet’s mane, while from under his shield, bells forged of bronze therein ring out a fearsome clang. He has this haughty symbol on his shield: a well-crafted sky, ablaze with stars, and the brightness of the full moon shining in the center of the shield,
+390	Scout	the moon that is the most revered of the stars, the eye of night. Raving so in his arrogant armor, he shouts beside the river-bank, craving battle, like some charger that fiercely champs at the bit as he waits in eagerness for the trumpet’s war-cry.
+395	Scout	Whom will you send against him? Who will be capable of standing as our champion at the Proetid gate when its bars are loosened?
+397	Eteocles	I would not tremble before any mere ornaments on a man. Nor can signs and symbols wound and kill—crests and bell have no bite without the spear.
+400	Eteocles	And regarding this "night" which you describe on his shield, sparkling with heaven’s stars—perhaps the folly of it might yield to one some prophetic understanding. For should night fall on this man’s eyes as he dies, then to its bearer this arrogant symbol
+405	Eteocles	would prove rightly and justly named; and it is against himself that he will have prophesied this outrageous violence. Now as for me, against Tydeus I will station the trusty son of Astacus as defender of this gate, since he is full noble and
+410	Eteocles	reveres the throne of Honor and detests proud speech. He is slow to act disgracefully, and he has no cowardly nature. His race springs from the men sown of the dragon’s teeth, from one of those whom Ares spared, and so Melanippus is truly born of our land. Ares will decide the outcome with a throw of the dice;
+415	Eteocles	but Justice, his kin by blood, indeed sends this man forth to keep the enemy spear from the mother that gave him birth. Exit Melanippus.
+417	Chorus	May the gods grant success to our champion, since he rises up in a just cause, to battle for his city! But I shudder
+420	Chorus	to watch the bloody deaths of men cut down for the sake of their own people.
+422	Scout	Yes, may the gods so grant success to this man. Capaneus is stationed at the Electran gates, another giant of a man, greater than the one described before.
+425	Scout	But his boast is too proud for a mere human, and he makes terrifying threats against our battlements—which, I hope, chance will not fulfil! For he says he will utterly destroy the city with god’s will or without it, and that not even conflict with Zeus, though it should fall before him in the plain, will stand in his way.
+430	Scout	The god’s lightning and thunderbolts he compares to midday heat. For his shield’s symbol he has a man without armor bearing fire, and the torch, his weapon, blazes in his hands; and in golden letters he says I will burn the city.
+435	Scout	Against such a man make your dispatch—who will meet him in combat, who will stand firm without trembling before his boasts?
+437	Eteocles	Here too gain follows with interest from gain. The tongue proves in the end to be an unerring accuser of men’s wicked thoughts.
+440	Eteocles	Capaneus makes his threats, ready to act, irreverent toward the gods, and giving his tongue full exercise in wicked glee, he, though a mere mortal, sends a loud and swollen boast to Zeus in heaven. But I trust that the fire-bearing thunderbolt will justly come to him,
+445	Eteocles	and when it comes it will not be anything like the sun’s mid-day heat. And against him, even though he is a big talker, a man of fiery spirit, mighty Polyphontes, is stationed, a dependable sentinel
+450	Eteocles	with the good will of guardian Artemis and the other gods. Now tell me about another one allotted to other gates! Exit Polyphontes.
+452	Chorus	Death to him who exults so arrogantly over the city! May the thunderbolt stop him before he leaps into my home
+455	Chorus	and plunders me from my maiden chambers with his outrageous spear!
+457	Scout	Now I will tell you about the man who next drew station at the gates. The third lot leaped out of the upturned bronze helmet for Eteoclus,
+460	Scout	to hurl his band against the Neistan gates. He whirls his horses as they snort through their bridles, eager to fall against the gate. Their muzzles whistle in a barbarian way, filled with the breath of their haughty nostrils.
+465	Scout	His shield is decorated in great style: an armored man climbs a ladder’s rungs to mount an enemy tower that he wants to destroy. This one, too, shouts in syllables of written letters that even Ares could not hurl him from the battlements.
+470	Scout	Send a dependable opponent against this man, too, to keep the yoke of slavery from our city.
+472	Eteocles	I would send this man here, and with good fortune. Exit Megareus. Indeed, he has already been sent, his only boast in his hands, Megareus, Creon’s seed, of the race of the sown- men.
+475	Eteocles	He will not withdraw from the gate in fear of the thunder of the horses’ furious snorting; but either he will die and pay the earth the full price of his nurture, or will capture two men and the city on the shield, and then adorn his father’s house with the spoils.
+480	Eteocles	Tell me about another’s boasts and do not begrudge me the full tale!
+481	Chorus	O champion of my home, I pray that this man will have good fortune, and that there will be bad fortune for his enemies. As they boast too much against the city in their frenzied mind,
+485	Chorus	so, too, may Zeus the Requiter look on them in anger!
+486	Scout	Another, the fourth, has the gate near Onca Athena and takes his stand with a shout, Hippomedon, tremendous in form and figure. I shuddered in fear as he spun a huge disk—the circle of his shield, I mean—
+490	Scout	I cannot deny it. The symbol-maker who put the design on his shield was no lowly craftsman: the symbol is Typhon, spitting out of his fire-breathing mouth a dark, thick smoke, the darting sister of fire.
+495	Scout	And the rim of the hollow-bellied shield is fastened all around with snaky braids. The warrior himself has raised the war-cry and, inspired by Ares he raves for battle like a maenad, with a look to inspire fear. We must put up a good defense against the assault of such a man,
+500	Scout	for already Rout is boasting of victory at the gate.
+501	Eteocles	First Onca Pallas, who dwells near the city, close by the gate, and who loathes outrageousness in a man, will fend him off like a dangerous snake away from nestlings. Moreover, Hyperbius, Oenops’ trusty son,
+505	Eteocles	is chosen to match him, man to man, as he is eager to search out his fate in the crisis that chance has wrought—neither in form, nor spirit nor in the wielding of his arms does he bear reproach. Hermes has appropriately pitted them against each other. For the man is hostile to the man he faces in battle,
+510	Eteocles	and the gods on their shields also meet as enemies. The one has fire-breathing Typhon, while father Zeus stands upright on Hyperbius’ shield, his lightening bolt aflame in his hand. And no one yet has seen Zeus conquered.
+515	Eteocles	Such then is the favor of the divine powers: we are with the victors, they with the vanquished, if Zeus in fact proves stronger in battle than Typhon. And it is likely that the mortal adversaries will fare as do their gods; and so, in accordance with the symbol,
+520	Eteocles	Zeus will be a savior for Hyperbius since he resides on his shield. Exit Hyperbius.
+521	Chorus	I am sure that Zeus’ antagonist, since he has on his shield the unloved form of an earth-born deity, an image hated by both mortals and the long-lived gods,
+525	Chorus	will drop his head in death before the gate.
+526	Scout	Let it be so! Next I describe the fifth man who is stationed at the fifth, the Northern gate opposite the tomb of Amphion, Zeus’s son. He swears by his spear which, in his confidence, he holds more to be revered than a god
+530	Scout	and more precious than his eyes, that he will sack the city of the Cadmeans in spite of Zeus. He says this, the beautiful child of a mountain-bred mother—a warrior, half man, half boy, and his beard’s first growth is just now advancing on his cheeks,
+535	Scout	his youth in first bloom, thick, upspringing hair. But now he makes his advance with a savage heart and a terrifying look, not at all like the maidens he’s named for.Nor does he take his stand at the gate unboasting, but wields our city’s shame on his bronze-forged
+540	Scout	shield, his body’s circular defence, on which the Sphinx who eats men raw is cleverly fastened with bolts, her body embossed and gleaming. She carries under her a single Cadmean, so that against this man chiefly our missiles will be hurled.
+545	Scout	He does not seem to have come to do any petty trading in the battle, nor to shame the making of his long journey—he is Parthenopaeus of Arcadia. Such is the man, and aiming to make full payment for the fine support given him in Argos, his adopted land, he now threatens our fortifications—may God not fulfil his threats!
+550	Eteocles	If only they would get from the gods what they wish for, because of those unholy boasts of theirs, then surely they would perish in utter ruin and misery. There is a man for this one, too, whom you name an Arcadian, a man who does not boast, but who knows the thing to do—
+555	Eteocles	Actor, brother of him I named before. He will not allow words that lack deeds to overrun his gate and increase fear, nor will he let in a man who carries on his hostile shield the image of the ravenous, detested beast.
+560	Eteocles	That beast outside his shield will blame the man who carries her into the gate, when she has taken a heavy beating beneath the city’s walls. If the gods are willing, what I speak may prove true! Exit Actor.
+563	Chorus	His words penetrate to my heart, my hair stands on end
+565	Chorus	as I hear the loud threats of these loud-boasting, impious men. May the gods destroy them here in our land!
+568	Scout	The sixth man I will name is of the highest moderation and a seer brave in combat, mighty Amphiaraus.
+570	Scout	Stationed at the Homoloid gate, he repeatedly rebukes mighty Tydeus with evil names Murderer, maker of unrest in the city, principal teacher of evils to the Argives, summoner of vengeance’s Curse, servant of Slaughter, counselor to Adrastus in these evil plans. And next, with eyes looking upward, he addressed your own brother, mighty Polynices who shares your blood, and called him by name, dwelling twice upon its latter part. These were his words:
+580	Scout	Will such a deed as this be pleasing to the gods, fine to hear of and to relate to those in the future—that you sacked the city of your ancestors and your native gods and launched a foreign army against them? What justice is it to drain dry the font of your existence?
+585	Scout	And how shall your fatherland, captured by the spear for the sake of your ambition, be won over to your cause? As for me, I will enrich this earth, a seer interred beneath enemy soil. Let us fight! I anticipate no dishonorable death.
+590	Scout	So the seer spoke as untroubled he held his all-bronze shield. No symbol was fixed to his shield’s circle. For he does not wish to appear the bravest, but to be the bravest, as he harvests the fruit of his mind’s deep furrow, where his careful resolutions grow.
+595	Scout	I advise you to send wise and brave opponents against him. He who reveres the gods is to be feared.
+597	Eteocles	Ah, the pity of fate’s omen when it makes a just man associate with the irreverent! In all things, nothing is more evil
+600	Eteocles	than evil partnership. Its fruit should not be gathered in: the field of recklessness yields a harvest of death. For it may be that a pious man, embarked shipboard with sailors hot for some crime, perishes along with the sort of men hated by the gods;
+605	Eteocles	or, a man, though upright himself, when among fellow-citizens who hate all strangers and neglect the gods, may fall undeserving into the same trap as they, and be subdued, struck by the scourge of God that strikes all alike. Just so the seer, Oecles’ son,
+610	Eteocles	although a moderate, just, noble, reverent man and a great prophet, mixes with impious, rash-talking men against his own judgment, men stretching out in a procession that is long to retrace, and, if it is Zeus’s will, he will be be dragged down in ruin along with them.
+615	Eteocles	So then, I expect that he will not even charge the gates: not because he lacks courage or is weak-willed, but because he knows that he must meet his end in battle, if the prophecies of Loxias are to come to fruition—the god usually either holds silent or speaks to the point.
+620	Eteocles	Just the same, I will station a man against him, mighty Lasthenes, a gate-keeper who hates foreigners. He has the wisdom of an old man, but his body is at its prime: his eyes are quick, and he does not let his hand delay for his spear to seize what is left exposed by the shield.
+625	Eteocles	Still it is God’s gift when mortals succeed. Exit Lasthenes.
+626	Chorus	Gods, hear our just prayers and fulfil them, that the city may have good fortune! Turn aside the evils suffered in war onto those who invade our land! May Zeus strike them
+630	Chorus	with his thunderbolt outside the walls and slay them!
+631	Scout	Last I will tell of the seventh champion, him at the seventh gate, your own brother, and of what fate he prays for and calls down on the city. His prayer is that after he mounts the battlements and is proclaimed king in the land,
+635	Scout	and shouts the paian in triumph over its capture, he may then meet you in combat, and once he kills you, that he may perish at your side, or, if you survive, make you pay with banishment in the same way as you dishonored him with exile. Mighty Polynices shouts such threats and
+640	Scout	invokes his native gods, the gods of his fatherland, to watch over his prayers in every way. He holds a shield, a perfect circle, newly-made, with a double symbol cleverly fastened on it:
+645	Scout	a woman modestly walking in the fore leads a man in arms made, it appears, of hammered gold. She claims to be Justice, as the lettering indicates, I will bring this man back and he will have his city and move freely in his father’s halls. Such are the inventions fixed to their shields.
+650	Scout	Quickly determine yourself whom you think it best to send. Know that you will find no fault with me in the substance of my report, but you yourself determine on what course to pilot the city. Exit.
+653	Eteocles	O my family sired by Oedipus, steeped in tears,
+655	Eteocles	driven to madness by the gods and by the gods detested! Ah, now indeed our father’s curses are brought to fulfillment. But neither weeping nor wailing is proper for me now, lest a grief even harder to bear is brought to life. As for him whose name is so very fitting, Polynices, we shall know soon enough what the symbol on his shield will accomplish,
+660	Eteocles	whether the babbling letters shaped in gold on his shield, together with his mind’s wanderings, will bring him back. If Justice, Zeus’s maiden daughter, were attending his actions and his thoughts, this might be so. But as it is, neither when he escaped the darkness of his mother’s womb,
+665	Eteocles	nor in childhood, nor at any point in his early manhood, nor when the beard first thickened on his cheek, did Justice acknowledge him and consider him worthy. And even now I do not think that she is standing by his side to aid the destruction of his fatherland.
+670	Eteocles	Indeed, Justice would truly be false to her name, if she should ally herself with a man so utterly audacious in his plans. Trusting in this fact I will go and stand against him—I myself in person. Who else has a more just claim? Commander against commander, brother against brother,
+675	Eteocles	enemy against enemy, I will take my stand. Quick, bring my greaves to protect against spears and stones!
+677	Chorus	No, son of Oedipus, most dear of our men, do not be like in temperament to him who is called by such an evil name. It is enough that Cadmeans
+680	Chorus	are advancing to close combat with Argives. That bloodshed can be expiated. But when men of the same blood kill each other as you desire, the pollution from this act never grows old.
+683	Eteocles	If indeed a man should suffer evil, let it be without dishonor, since that is the only benefit for the dead.
+685	Eteocles	But you cannot speak of any glory for happenings that are at once evil and held in dishonor.
+686	Chorus	For what are you so eager, child? Do not let mad lust for battle fill your soul and carry you away. Reject this evil passion while it is still young.
+689	Eteocles	Since God hastens the deed so urgently,
+690	Eteocles	let the whole race of Laius, hated by Phoebus, be swept on the wind to Cocytus’ destined flood!
+692	Chorus	A savage desire eats away at you, drives you to murder, blood-sacrifice proscribed by divine law, whose only fruit is bitterness.
+695	Eteocles	True, my own beloved father’s hateful, ruinous curse hovers before my dry, unweeping eyes, and informs me of benefit preceding subsequent death.
+698	Chorus	No, do not let yourself be driven to it. You will not be called a coward if you retain life nobly. Will not the avenging Erinys in her dark aegis
+700	Chorus	leave your house, when the gods receive sacrifice from your hands?
+702	Eteocles	The gods, it seems, have already banished us from their care, yet they admire the grace we offer them when we perish. So then, why should we cringe and shy away from deadly fate?
+705	Chorus	It is only at this moment that death stands close by you, for the divine spirit may change its purpose even after a long time and come on a gentler wind. But now it still seethes.
+709	Eteocles	Yes, the curses of Oedipus have made it seethe in fury.
+710	Eteocles	Too true were the phantoms in my sleeping visions, predicting the division of our father’s wealth!
+712	Chorus	Obey us women, although you do not like to.
+713	Eteocles	Recommend something that can be accomplished; your request need not be lengthy.
+714	Chorus	Do not yourself take the road to the seventh gate!
+715	Eteocles	Let me assure you, you will not blunt my sharpened purpose with words.
+716	Chorus	And yet any victory, even a cowardly one, is nonetheless held in honor by God.
+717	Eteocles	A soldier must not embrace that maxim.
+718	Chorus	But are you willing to harvest the blood of your own brother?
+719	Eteocles	When it is the gods who give you evils, you cannot flee them. Exit.
+720	Chorus	I shudder in terror at the goddess who lays ruin to homes, a goddess unlike other divinities, who is an unerring omen of evil to come. I shudder that the Erinys invoked by the father’s prayer will fulfil the over-wrathful
+725	Chorus	curses that Oedipus spoke in madness. This strife that will destroy his sons drives the Erinys to fulfillment.
+727	Chorus	A stranger distributes their inheritance, a Chalybian immigrant from Scythia, a bitter divider of wealth,
+730	Chorus	savage-hearted iron that apportions land for them to dwell in, as much as they can occupy in death when they have lost their share in these wide plains.
+734	Chorus	But when both have died, each killing
+735	Chorus	the other in mutual slaughter, and the earth’s dust has swallowed the black streams of their blood, who could offer sacrifice that might make purification? Who could cleanse them of their pollution?
+740	Chorus	O, the new troubles of this house mixed with its evils of before!
+742	Chorus	Indeed I speak of the ancient transgression, now swift in its retribution. It remains even into the third generation,
+745	Chorus	ever since Laius—in defiance of Apollo who, at his Pythian oracle at the earth’s center, said three times that the king would save his city if he died without offspring—
+750	Chorus	Ever since he, overcome by the thoughtlessness of his longing, fathered his own death, the parricide Oedipus, who sowed his mother’s sacred field, where he was nurtured,
+755	Chorus	and endured a bloody crop. Madness united the frenzied bridal pair.
+758	Chorus	Now it is as if a sea of evils pushes its swell onward. As one wave sinks, the sea raises up another,
+760	Chorus	triple-crested, which crashes around the city’s stern. In between a narrow defense stretches—no wider than a wall. I fear that the city will be overthrown along with its kings.
+766	Chorus	For the compensation is heavy when curses uttered long ago are fulfilled, and once the deadly curse has come into existence, it does not pass away. When the fortune of seafaring merchants has grown too great,
+770	Chorus	it must be thrown overboard.
+772	Chorus	For whom have the gods and divinities that share their altar and the thronging assembly of men ever admired
+775	Chorus	so much as they honored Oedipus then, when he removed that deadly, man-seizing plague from our land?
+778	Chorus	But when, his sanity regained, he grew miserable in his wretched
+780	Chorus	marriage, then carried away by his grief and with maddened heart he accomplished a double evil. With the hand that killed his father he struck out his eyes, which were dearer to him than his children.
+785	Chorus	Next he launched brutal, wrathful words against the sons he had bred—ah! curses from a bitter tongue—that wielding iron in their hands they would one day divide his property.
+790	Chorus	So now I tremble in fear that the swift-running Erinys will bring this to fulfillment.
+792	Messenger	Take heart, you daughters who were nurtured by your mother. Our city has escaped the yoke of slavery; the boasts of the powerful men have fallen to the ground.
+795	Messenger	The city enjoys fair weather and has taken on no water even though it has been buffeted by many waves. The walls hold, and we have fortified the gates with champions fully capable in single-handed combat. For the most part all is well, at six of the gates.
+800	Messenger	But lord Apollo, the reverend leader of the seventh, took for himself the seventh gate, accomplishing upon the children of Oedipus the ancient follies of Laius.
+803	Chorus	What novel happening will further affect the city?
+804	Messenger	The city is saved, but the kings born of the same seed—
+805	Chorus	Who? What did you say? I am out of my mind with fear of your report.
+806	Messenger	Control yourself now and listen. The sons of Oedipus—
+807	Chorus	Ah, miserable me, I am prophet of these evils.
+808	Messenger	In truth, beyond all question, struck down in the dust—
+809	Chorus	Are they lying out there? This is hard to bear, but say it just the same.
+810	Messenger	The men are dead, murdered by their very own hands.
+811	Chorus	Then with hands so fraternal did they each kill the other together?
+812	Messenger	Yes, so all too equal was their destiny to them both. All alone, in truth, it consumes the ill-fated family. We have cause in this for joy and tears—
+815	Messenger	the one because the city fares well, the other because the leaders, the two generals, have divided the whole of their property with hammered Scythian steel. They will possess only that land they take in burial, swept away as they were in accordance with their father’s curses.
+820	Messenger	The city is saved, but through their mutual murder the earth has drunk the blood of the two kings born of the same seed. Exit.
+822	Chorus	O great Zeus and the divine powers that guard our city, you who indeed protect these walls of Cadmus,
+825	Chorus	should I rejoice and shout in triumph for the unharmed safety of the city, or should I lament our leaders in war,
+830	Chorus	now wretched, ill-fated and childless? Indeed, in exact accordance with their name and as men of much strife, they have perished through their impious intent.
+833	Chorus	O black curse on the family, Oedipus’ curse, now brought to fulfillment! A chill of horror falls about my heart.
+835	Chorus	In frenzy like a maenad I make my song for the grave as I hear of their corpses dripping with blood, how they died through the workings of cruel fate. This song of the spear, sung to the flute, is indeed born of an ill omen.
+840	Chorus	The curseful utterance of their father has done its work and not fallen short. Laius’ plans, made in disobedience, have kept their force. I am anxious for our city; divine decrees do not lose their edge. The funeral procession with the bodies of the brothers comes into view.
+845	Chorus	O bringers of immense grief, you have done in this a deed beyond belief, yet lamentable troubles have indeed come.
+848	Chorus	The events are self-evident; the messenger’s report is plain to see. Twofold is our distress—double disaster
+850	Chorus	of kindred murder, this double suffering has come to fulfillment. What shall I say? What else indeed than that sorrow born of sorrows surround this house’s hearth? But sail upon the wind of lamentation, my friends,
+855	Chorus	and about your head row with your hands’ rapid stroke in conveyance of the dead, that stroke which always causes the sacred slack-sailed, black-clothed ship to pass over Acheron to the unseen land where Apollo does not walk,
+860	Chorus	the sunless land that receives all men. But here come Antigone and Ismene to do their bitter duty, the dirge over their brothers both. With all sincerity, I think, will they
+865	Chorus	pour forth their fitting grief from their lovely, deep-bosomed breasts. But it is right for us, before their singing, to cry out the awful hymn of the Erinys and thereafter
+870	Chorus	sing the hated victory song of Hades. Ah, sisters most unfortunate in your kin of all women who clasp their girdle about their robes, I weep, I groan, and there is no feigning in the shrill cries that come straight from my heart.
+875	Chorus	Ah, pity you senseless men, whom friends could not persuade and evils could not wear down! To your misery you have captured your father’s house with the spear.
+879	Chorus	To their misery, indeed,
+880	Chorus	they found a miserable death in the outrage done their house.
+881	Chorus	Ah, you brothers who were poised to cast over the walls of your home and looked—to your sorrow—for sole rule, now you have been
+885	Chorus	reconciled by the iron sword. The great Erinys of your father Oedipus has fulfilled it all truly.
+888	Chorus	Pierced through your left sides, pierced indeed—
+890	Chorus	through those sides that were born from one womb! Ah, strange ones! Ah, the curses that demand death for death!
+895	Chorus	Right through, as you say, were they struck, with blows to house and body by an unspeakable wrath and by the doom, called down by their father’s curse, which they shared without discord.
+900	Chorus	Groaning spreads throughout the city, too: the walls groan; the land that loves its sons groans. But for those who come after them there remains their property, on which account the strife
+905	Chorus	of those terrible-fated men came to fulfillment in death. In their haste to anger they apportioned their property so that each has an equal share. To those who loved them their reconciler is not blameless,
+910	Chorus	nor is Ares agreeable.
+911	Chorus	Under strokes of iron they are come to this, and under strokes of iron there await them—what, one might perhaps ask—shares in their father’s tomb.
+915	Chorus	Our shrill, heart-rending wail goes with them—product of lamentation and pain felt of its own accord—a wail from a distressed mind, joyless, pouring forth tears from a heart
+920	Chorus	that wastes away as I weep for these two princes.
+922	Chorus	Over these poor men it can be said that they did much to harm our citizens and also the ranks of all the foreigners
+925	Chorus	who died in abundance in the fighting. Ill-fated beyond all women who are called by the name of mother is she who bore them. After she made her own child her own husband,
+930	Chorus	she gave birth to these sons, who have thus ended their lives with kindred hands giving death for death.
+933	Chorus	Of the same seed, in truth, they were utterly destroyed in unloving divisions,
+935	Chorus	in maddened discord, in the ending of their strife. Their hatred has ceased. Their life has been mingled in the blood-soaked earth. Now truly their blood is one.
+940	Chorus	Ruthless is that which resolved their strife, the stranger from across the sea, sharpened iron rushed from the fire. Ruthless, too, was Ares, the cruel divider of their property, who made their father’s curses come true.
+945	Chorus	They hold in misery their allotted portion of god-given sorrows. Beneath their corpses there will be boundless wealth of earth. Ah, you have wreathed
+950	Chorus	your race with many troubles! In the final outcome the Curses have raised their piercing cry, now that the family is turned to flight in all directions. A trophy to Ruin now stands at the gate
+955	Chorus	where they struck each other and where, having conquered them both, the divine power stayed its hand.
+957	Antigone	You were struck as you struck.
+957b	Ismene	You died as you killed.
+958	Antigone	By the spear you killed—
+959	Ismene	By the spear you died—
+960	Antigone	Your deed made you wretched.
+961	Ismene	You suffering made you wretched.
+962	Antigone	Let the lament come.
+963	Ismene	Let the tears come.
+964	Antigone	You are laid out for mourning—
+965	Ismene	Though you did the killing.
+966	Antigone	Ah me!
+966b	Ismene	Ah me!
+967	Antigone	My heart is mad with wailing.
+968	Ismene	My heart groans within me.
+969	Antigone	Ah, the grief, brother all-lamentable.
+970	Ismene	And you also, brother all-wretched.
+971	Antigone	You perished at the hands of your nearest and dearest.
+972	Ismene	And you killed your nearest and dearest.
+973	Antigone	Twofold to tell of—
+974	Ismene	Twofold to look upon—
+975	Antigone	Are these sorrows so close to those.
+976	Ismene	Fraternal sorrows stand close by fraternal sorrows.
+977	Chorus	O Fate, giver of grievous troubles, and awful shade of Oedipus, black Erinys, you are indeed a mighty force.
+980	Antigone	Ah, me
+980b	Ismene	Ah, me
+981	Antigone	Sorrows hard to behold—
+982	Ismene	He showed me when he returned from exile.
+983	Antigone	But he made no return after he had killed.
+984	Ismene	He was saved, but lost his life.
+985	Antigone	He lost it, all too truly.
+986	Ismene	And took this one’s life away.
+987	Antigone	Wretched family!
+988	Ismene	Wretched suffering!
+989	Antigone	Kindred sorrows full of groans!
+990	Ismene	Sorrows steeped in tripled griefs.
+991	Chorus	O Fate, giver of grievous troubles, and awful shade of Oedipus, black Erinys, you are indeed a mighty force.
+994	Antigone	Now you know of the Erinys by experience—
+995	Ismene	And you are made aware no later—
+996	Antigone	When you came back to our city,
+997	Ismene	Yes, to face him with your spear.
+998	Antigone	A tale of destruction!
+999	Ismene	Destruction to look upon!
+1000	Antigone	Oh, the grief—
+1001	Ismene	Oh, the evils—
+1002	Antigone	For home and land.
+1003	Ismene	Above all for me,
+1004	Antigone	And more also for me.
+1005	Ismene	Ah I pity your grievous suffering, my king.
+1006	Antigone	Pity for you both, most lamentable of all men.
+1007	Ismene	You were possessed by delusion.
+1008	Antigone	Where shall we lay them in the earth?
+1009	Ismene	Ah, where their honor is greatest.
+1010	Antigone	To lie beside their father, a cause for him of sorrow.
+1011	Herald	It is my duty to announce the will and decrees of the council on behalf of the people of this our Cadmean city. It is decreed, first, that Eteocles here, on account of his goodwill towards the city, is to be buried in a kindly grave in its soil;
+1015	Herald	for hating the enemy he chose death in the city and driven by piety towards his ancestral shrines, he died without reproach where it is an honor for the young to die. This is how I was commanded to speak regarding him. But as for his brother, it is decreed that this corpse of Polyneices
+1020	Herald	is to be cast out of the city unburied to be torn by dogs, since he would have been the destroyer of the land of the Cadmeans, if one of the gods had not used his brother’s spear to prevent him. Even in death he will retain the stain of his guilt against his fathers’ gods, whom he dishonored
+1025	Herald	when he launched a foreign army against the city to take it. For this reason it is decreed that he will receive his reward by being buried without honor beneath the winged birds; and that no labor of the hands shall attend him by building up a burial mound nor shall anyone offer him reverence in shrill-sung laments.
+1030	Herald	He is to be refused the honor of being carried in funeral procession by his loved ones. Such is the decree of the Cadmean authorities.
+1032	Antigone	I at least will say something to the rulers of the Cadmeans: even if no one else is willing to share in burying him, I will bury him alone and risk the peril
+1035	Antigone	of burying my own brother. Nor am I ashamed to act in defiant opposition to the rulers of the city. A thing to be held in awe is the common womb from which we were born, of a wretched mother and unfortunate father. Therefore, my soul, willingly share his evils, even though they are unwilling,
+1040	Antigone	and live in kindred spirit with the dead. No hollow-bellied wolves will tear his flesh—let no one decree that! Even though I am a woman, I will myself find the means to give him burial and a grave,
+1045	Antigone	carrying the earth in the fold of my linen robe. With my own hands I will cover him over—let no one decree it otherwise. Take heart, I will have the means to do it.
+1048	Herald	I forbid you to act thus in violation of the city.
+1049	Antigone	I forbid you to make useless proclamations to me.
+1050	Herald	And yet a citizenry that has escaped evil can be harsh.
+1051	Antigone	Let it be harsh! This man will not be unburied.
+1052	Herald	What! Will you honor with burial a man whom the city detests?
+1053	Antigone	For a long time now the gods have ceased to hold him in honor.
+1054	Herald	No, he was honored until he put this land in jeopardy.
+1055	Antigone	He suffered evil and gave evil in return.
+1056	Herald	But this act was against all the citizens, not only one man.
+1057	Antigone	Discord is the last of the gods to close an argument. I will bury him. Put an end to your big talk.
+1058	Herald	Well then, follow your own rash plan, but I forbid it. Exit.
+1059	Chorus	Ah, misery!
+1060	Chorus	O Erinyes, far-famed destroyers of families, goddesses of death who have thus laid ruin to the family of Oedipus, digging it up from the roots! What will happen to me? What should I do? What plan shall I devise? How can I have the heart neither to weep for you
+1065	Chorus	nor escort you to your tomb? But I am afraid and turn away in terror of the citizens. You, at least, Eteocles, will have many mourners, while he, wretched man, departs without lamentation
+1070	Chorus	and has a dirge sung only by one sister. Now who could comply with that?
+1072	First Half-Chorus	Let the city take action or not take action against those who lament for Polynices. We, at all events, will go and
+1075	First Half-Chorus	bury him with her, following the funeral procession. For this grief is shared by all our race, and the city approves as just different things at different times.
+1078	Second Half-Chorus	We will go with this other corpse, as the city and justice, too, approves.
+1080	Second Half-Chorus	For after the blessed gods and powerful Zeus, he it was who saved the city of the Cadmeans from being capsized and flooded by a wave of foreign men—he beyond all others. Exeunt omnes.

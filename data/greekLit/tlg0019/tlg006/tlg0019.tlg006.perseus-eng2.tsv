@@ -1,0 +1,995 @@
+ref	speaker	text
+1	Euelpides	Do you think I should walk straight for yon tree?
+2	Pisthetaerus	Cursed beast, what are you croaking to me? . . . to retrace my steps?
+3	Euelpides	Why, you wretch, we are wandering at random, we are exerting ourselves only to return to the same spot; we're wasting our time.
+5	Pisthetaerus	To think that I should trust to this crow, which has made me cover more than a thousand furlongs!
+7	Euelpides	And that I, in obedience to this jay, should have worn my toes down to the nails!
+9	Pisthetaerus	If only I knew where we were . . .
+10	Euelpides	Could you find your country again from here?
+11	Pisthetaerus	No, I feel quite sure I could not, any more than could Execestides find his.
+12	Euelpides	Alas!
+12b	Pisthetaerus	Aye, aye, my friend, it's surely the road of alases we are following.
+13	Euelpides	That Philocrates, the bird-seller, played us a scurvy trick,
+15	Euelpides	when he pretended these two guides could help us to find Tereus, the Epops, who is a bird, without being born of one. He has indeed sold us this jay, a true son of Tharrhelides, for an obolus, and this crow for three, but what can they do? Why, nothing whatever but bite and scratch!
+20	Euelpides	What's the matter with you then, that you keep opening your beak? Do you want us to fling ourselves headlong down these rocks? There is no road that way.
+22b	Pisthetaerus	Not even the vestige of a trail in any direction
+23	Euelpides	And what does the crow say about the road to follow?
+24	Pisthetaerus	By Zeus, it no longer croaks the same thing it did.
+25	Euelpides	And which way does it tell us to go now?
+25b	Pisthetaerus	It says that, by dint of gnawing, it will devour my fingers.
+27	Euelpides	What misfortune is ours! we strain every nerve to get to the crows, do everything we can to that end, and we cannot find our way!
+30	Euelpides	Yes, spectators, our madness is quite different from that of Sacas. He is not a citizen, and would fain be one at any cost; we, on the contrary, born of an honorable tribe and family and living in the midst of our fellow-citizens,
+35	Euelpides	we have fled from our country as hard as ever we could go. It's not that we hate it; we recognize it to be great and rich, likewise that everyone has the right to ruin himself paying taxes; but the crickets only chirrup among the fig-trees for a month or two,
+40	Euelpides	whereas the Athenians spend their whole lives in chanting forth judgments from their law-courts. That is why we started off with a basket, a stew-pot and some myrtle boughs and have come to seek a quiet country
+45	Euelpides	in which to settle. We are going to Tereus, the Epops, to learn from him, whether, in his aerial flights, he has noticed some town of this kind.
+49	Pisthetaerus	Here! look!
+49b	Euelpides	What's the matter?
+49c	Pisthetaerus	Why, the crow has been directing me
+50	Pisthetaerus	to something up there for some time now.
+50b	Euelpides	And the jay is also opening it beak and craning its neck to show me I know not what. Clearly, there are some birds about here. We shall soon know, if we kick up a noise to start them.
+54	Pisthetaerus	Do you know what to do? Knock your leg against this rock.
+55	Euelpides	And you your head to double the noise.
+56	Pisthetaerus	Well then use a stone instead; take one and hammer with it.
+56b	Euelpides	Good idea! He does so. Ho there, within! Slave! slave!
+57b	Pisthetaerus	What's that, friend! You say, slave, to summon Epops? It would be much better to shout, Epops, Epops!
+59	Euelpides	Well then, Epops! Must I knock again? Epops!
+60b	Trochilus	Rushing out of a thicket. Who's there? Who calls my master?
+61	Pisthetaerus	Apollo the Deliverer! what an enormous beak!
+62	Trochilus	Good god! they are bird-catchers.
+63	Euelpides	But is it so terrible? Wouldn't it be better to explain things?
+64	Trochilus	You're done for.
+64b	Euelpides	But we are not men.
+64c	Trochilus	What are you, then?
+65	Euelpides	I am the Fearling, an African bird.
+66	Trochilus	You talk nonsense.
+66b	Euelpides	Well, then, just ask it of my feet.
+67	Trochilus	And this other one, what bird is it? To Pisthetaerus. Speak up!
+68	Pisthetaerus	I? I am a Crapple, from the land of the pheasants.
+69	Euelpides	But you yourself, in the name of the gods! what animal are you?
+70	Trochilus	Why, I am a slave-bird.
+70b	Euelpides	Why, have you been conquered by a cock?
+71b	Trochilus	No, but when my master was turned into a hoopoe, he begged me to become a bird also, to follow and to serve him.
+74	Euelpides	Does a bird need a servant, then?
+75	Trochilus	That's no doubt because he was once a man. At times he wants to eat a dish of sardines from Phalerum; I seize my dish and fly to fetch him some. Again he wants some pea-soup; I seize a ladle and a pot and run to get it.
+79b	Euelpides	This is, then,
+80	Euelpides	truly a running-bird. Come, Trochilus, do us the kindness to call your master.
+81b	Trochilus	Why, he has just fallen asleep after a feed of myrtle-berries and a few grubs.
+83	Euelpides	Never mind; wake him up.
+83b	Trochilus	I am certain he will be angry. However, I will wake him to please you.
+85	Pisthetaerus	You cursed brute! why, I am almost dead with terror!
+86	Euelpides	Oh! my god! it was sheer fear that made me lose my jay.
+87b	Pisthetaerus	Ah! you big coward! were you so frightened that you let go your jay?
+88b	Euelpides	And did you not lose your crow, when you fell sprawling on the ground? Tell me that.
+90	Pisthetaerus	Not at all.
+90b	Euelpides	Where is it, then?
+90c	Pisthetaerus	It flew away.
+91	Euelpides	And you did not let it go? Oh! you brave fellow!
+92	Epops	Open the thicket, that I may go out!
+93	Euelpides	By Heracles! what a creature! what plumage! What means this triple crest?
+95	Epops	Who wants me?
+95b	Euelpides	The twelve great gods have used you ill, it seems.
+96b	Epops	Are you twitting me about my feathers? I have been a man, strangers.
+98b	Euelpides	It's not you we are jeering at.
+98c	Epops	At what, then?
+99	Euelpides	Why, it's your beak that looks so ridiculous to us.
+100	Epops	This is how Sophocles outrages me in his tragedies. Know, I once was Tereus.
+102	Euelpides	You were Tereus, and what are you now? a bird or a peacock?
+103	Epops	I am a bird.
+103b	Euelpides	Then where are your feathers? I don't see any.
+104	Epops	They have fallen off.
+104b	Euelpides	Through illness?
+105	Epops	No. All birds moult their feathers, you know, every winter, and others grow in their place. But tell me, who are you?
+107b	Euelpides	We? We are mortals.
+108	Epops	From what country?
+108b	Euelpides	From the land of the beautiful galleys.
+109	Epops	Are you dicasts?
+109b	Euelpides	No, if anything,
+110	Euelpides	we are anti-dicasts.
+110b	Epops	Is that kind of seed sown among you?
+111b	Euelpides	You have to look hard to find even a little in our fields.
+112	Epops	What brings you here?
+113	Euelpides	We wish to pay you a visit.
+114	Epops	What for?
+114b	Euelpides	Because you formerly were a man, like we are,
+115	Euelpides	formerly you had debts, as we have, formerly you did not want to pay them, like ourselves; furthermore, being turned into a bird, you have when flying seen all lands and seas. Thus you have all human knowledge as well as that of birds.
+120	Euelpides	And hence we have come to you to beg you to direct us to some cosy town, in which one can repose as if on thick coverlets.
+123	Epops	And are you looking for a greater city than Athens?
+124	Euelpides	No, not a greater, but one more pleasant to live in.
+125	Epops	Then you are looking for an aristocratic country.
+125b	Euelpides	I? Not at all! I hold the son of Scellias in horror.
+127	Epops	But, after all, what sort of city would please you best?
+128	Euelpides	A place where the following would be the most important business transacted. —Some friend would come knocking at the door quite early in the morning
+130	Euelpides	saying, By Olympian Zeus, be at my house early, as soon as you have bathed, and bring your children too. I am giving a nuptial feast, so don't fail, or else don't cross my threshold when I am in distress.
+135	Epops	Ah! that's what may be called being fond of hardships! To Pisthetaerus. And what say you?
+136b	Pisthetaerus	My tastes are similar.
+136c	Epops	And they are?
+137	Pisthetaerus	I want a town where the father of a handsome lad will stop in the street and say to me reproachfully as if I had failed him, Ah! Is this well done, Stilbonides?
+140	Pisthetaerus	You met my son coming from the bath after the gymnasium and you neither spoke to him, nor kissed him, nor took him with you, nor ever once felt his balls. Would anyone call you an old friend of mine?
+143	Epops	Ah! wag, I see you are fond of suffering. But there is a city of delights such as you want.
+145	Epops	It's on the Red Sea.
+145b	Euelpides	Oh, no. Not a sea-port, where some fine morning the Salaminian galley can appear, bringing a process-server along. Have you no Greek town you can propose to us?
+149	Epops	Why not choose Lepreum in Elis for your settlement?
+150b	Euelpides	By Zeus! I could not look at Lepreum without disgust, because of Melanthius.
+152	Epops	Then, again, there is the Opuntian Locris, where you could live.
+153b	Euelpides	I would not be Opuntian for a talent.
+155	Euelpides	But come, what is it like to live with the birds? You should know pretty well.
+156b	Epops	Why, it's not a disagreeable life. In the first place, one has no purse.
+158	Euelpides	That does away with a lot of roguery.
+159	Epops	For food the gardens yield us white sesame,
+160	Epops	myrtle-berries, poppies and mint.
+161	Euelpides	Why, 'tis the life of the newly-wed indeed.
+161b	Pisthetaerus	Ha! I am beginning to see a great plan, which will transfer the supreme power to the birds, if you will but take my advice.
+164	Epops	Take your advice? In what way?
+164b	Pisthetaerus	In what way? Well, firstly,
+165	Pisthetaerus	do not fly in all directions with open beak; it is not dignified. Among us, when we see a thoughtless man, we ask, What sort of bird is this? and Teleas answers, It's a man who has no brain, a bird that has lost his head, a creature
+170	Pisthetaerus	you cannot catch, for it never remains in any one place.
+171	Epops	By Zeus himself! your jest hits the mark. What then is to be done?
+172b	Pisthetaerus	Found a city.
+173	Epops	We birds? But what sort of city should we build?
+174	Pisthetaerus	Oh, really, really! you talk like such a fool!
+175	Pisthetaerus	Look down.
+175b	Epops	I am looking.
+175c	Pisthetaerus	Now look up.
+176	Epops	I am looking.
+176b	Pisthetaerus	Turn your head round.
+176c	Epops	Ah! it will be pleasant for me if I end in twisting my neck off!
+178	Pisthetaerus	What have you seen?
+178b	Epops	The clouds and the sky.
+179	Pisthetaerus	Very well! is not this the pole of the birds then?
+180	Epops	How their pole?
+180b	Pisthetaerus	Or, if you like it, their place. And since it turns and passes through the whole universe, it is called ‘pole.’ If you build and fortify it, you will turn your pole into a city.
+185	Pisthetaerus	In this way you will reign over mankind as you do over the grasshoppers and you will cause the gods to die of rabid hunger.
+187	Epops	How so?
+187b	Pisthetaerus	The air is between earth and heaven. When we want to go to Delphi, we ask the Boeotians for leave of passage;
+190	Pisthetaerus	in the same way, when men sacrifice to the gods, unless the latter pay you tribute, you exercise the right of every nation towards strangers and don't allow the smoke of the sacrifices to pass through your city and territory.
+194	Epops	By earth! by snares! by network! by cages!
+195	Epops	I never heard of anything more cleverly conceived; and, if the other birds approve, I am going to build the city along with you.
+198	Pisthetaerus	Who will explain the matter to them?
+198b	Epops	You must yourself. Before I came they were quite ignorant,
+200	Epops	but since I have lived with them I have taught them to speak.
+201	Pisthetaerus	But how can they be gathered together?
+201b	Epops	Easily. I will hasten down to the thicket to waken my dear Procne
+205	Epops	and as soon as they hear our voices, they will come to us hot wing.
+206	Pisthetaerus	My dear bird, lose no time, please! Fly at once into the thicket and awaken Procne.
+209	Epops	Chase off drowsy sleep, dear companion.
+210	Epops	Let the sacred hymn gush from thy divine throat in melodious strains; roll forth in soft cadence your refreshing melodies to bewail the fate of Itys, which has been the cause of so many tears to us both.
+215	Epops	Your pure notes rise through the thick leaves of the yew-tree right up to the throne of Zeus, where Phoebus listens to you, Phoebus with his golden hair. And his ivory lyre responds to your plaintive accents;
+220	Epops	he gathers the choir of the gods and from their immortal lips pours forth a sacred chant of blessed voices.
+223	Pisthetaerus	Oh! by Zeus! what a throat that little bird possesses. He has filled the whole thicket with honey-sweet melody!
+225	Euelpides	Hush!
+225b	Pisthetaerus	What's the matter?
+225c	Euelpides	Be still!
+225d	Pisthetaerus	What for?
+226	Euelpides	Epops is going to sing again.
+227	Epops	Epopopoi popoi popopopoi popoi, here, here, quick, quick, quick, my comrades in the air;
+230	Epops	all you who pillage the fertile lands of the husbandmen, the numberless tribes who gather and devour the barley seeds, the swift flying race that sings so sweetly. And you whose gentle twitter
+235	Epops	resounds through the fields with the little cry of tiotiotiotiotiotiotiotio; and you who hop about the branches of the ivy in the gardens;
+240	Epops	the mountain birds, who feed on the wild olive-berries or the arbutus, hurry to come at my call, trioto, trioto, totobrix; you also, who snap up the sharp-stinging
+245	Epops	gnats in the marshy vales, and you who dwell in the fine plain of Marathon, all damp with dew, and you, the francolin with speckled wings;
+250	Epops	you too, the halcyons, who flit over the swelling waves of the sea, come hither to hear the tidings; let all the tribes of long-necked birds assemble here;
+255	Epops	know that a clever old man has come to us, bringing an entirely new idea and proposing great reforms. Let all come to the debate here, here, here, here.
+260	Epops	Torotorotorotorotix, kikkabau, kikkabau, torotorotorolililix.
+263	Pisthetaerus	Can you see any bird?
+263b	Euelpides	By Phoebus, no! and yet I am straining my eyesight to scan the sky.
+265	Pisthetaerus	It was hardly worth Epops' while to go and bury himself in the thicket like a hatching plover.
+267	A Bird	Torotix, torotix.
+268	Pisthetaerus	Wait, friend, there's a bird.
+269	Euelpides	By Zeus, it is a bird, but what kind? Isn't it a peacock?
+270	Pisthetaerus	Epops will tell us. What is this bird?
+271	Epops	It's not one of those you are used to seeing; it's a bird from the marshes.
+272b	Euelpides	Oh! oh! but he is very handsome with his wings as crimson as flame.
+273	Epops	Undoubtedly; indeed he is called flamingo.
+274	Euelpides	Hi! I say! You!
+274b	Pisthetaerus	What are you shouting for?
+274c	Euelpides	Why, here's another bird.
+275	Pisthetaerus	Aye, indeed; this one's a foreign bird too. To Epops. What is this bird from beyond the mountains with a look as solemn as it is stupid?
+277	Epops	He is called the Mede.
+277b	Euelpides	The Mede! But, by Heracles, how, if a Mede, has he flown here without a camel?
+279	Pisthetaerus	Here's another bird with a crest.
+280	Euelpides	Ah! that's curious. I say, Epops, you are not the only one of your kind then?
+281b	Epops	This bird is the son of Philocles, who is the son of Epops; so that, you see, I am his grandfather; just as one might say, Hipponicus, the son of Callias, who is the son of Hipponicus.
+284	Euelpides	Then this bird is Callias! Why, what a lot of his feathers he has lost!
+285	Epops	That's because he is honest; so the informers set upon him and the women too pluck out his feathers.
+287	Euelpides	By Poseidon, do you see that many-coloured bird? What is his name?
+288b	Epops	This one? That's the glutton.
+289	Euelpides	Is there another glutton besides Cleonymus?
+290	Euelpides	But why, if he is Cleonymus, has he not thrown away his crest?
+291	Euelpides	But what is the meaning of all these crests? Have these birds come to contend for the double stadium prize?
+292b	Epops	They are like the Carians, who cling to the crests of their mountains for greater safety.
+294	Pisthetaerus	Oh, Poseidon! look what awful swarms of birds are gathering here!
+295b	Euelpides	By Phoebus! what a cloud! The entrance to the stage is no longer visible so closely do they fly together.
+297	Pisthetaerus	Here is the partridge.
+297a	Euelpides	Why, there is the francolin.
+298	Pisthetaerus	There is the poachard.
+298a	Euelpides	Here is the kingfisher.
+299	Euelpides	To Epops. What's that bird behind the kingfisher?
+299b	Epops	That's the barber.
+300	Euelpides	What? a bird a barber?
+300b	Pisthetaerus	Why, Sporgilus is one.
+301	Epops	Here comes the owl.
+301b	Euelpides	And who is it brings an owl to Athens?
+302	Epops	Here is the magpie, the turtle-dove, the swallow, the horned-owl, the buzzard, the pigeon, the falcon, the ring-dove, the cuckoo, the red-foot, the red-cap, the purple-cap, the kestrel, the diver, the ousel, the osprey, the woodpecker . . .
+305	Pisthetaerus	Oh! what a lot of birds! Oh! what a lot of blackbirds! How they scold, how they come rushing up! What a noise! what a noise! Can they be bearing us ill-will? Oh! there! there! they are opening their beaks and staring at us.
+308b	Euelpides	Why, so they are.
+310	Leader of the Chorus	Popopopopopo. Where is he who called me? Where am I to find him?
+312	Epops	I have been waiting for you a long while! I never fail in my word to my friends.
+313	Leader of the Chorus	Tititititititi. What good news
+315	Leader of the Chorus	have you for me?
+316	Epops	Something that concerns our common safety, and that is just as pleasant as it is to the point. Two men, who are subtle reasoners, have come here to seek me.
+318	Leader of the Chorus	Where? How? What are you saying?
+320	Epops	I say, two old men have come from the abode of humans to propose a vast and splendid scheme to us.
+322	Leader of the Chorus	Oh! it's a horrible, unheard-of crime! What are you saying?
+323b	Epops	Never let my words scare you.
+323c	Leader of the Chorus	What have you done to me?
+324	Epops	I have welcomed two men, who wish to live with us.
+325	Leader of the Chorus	And you have dared to do that!
+325b	Epops	Yes, and I am delighted at having done so.
+326	Leader of the Chorus	And are they already with us?
+326b	Epops	Just as much as I am.
+327	Chorus	Ah! ah! we are betrayed; 'tis sacrilege! Our friend,
+330	Chorus	he who picked up corn-seeds in the same plains as ourselves, has violated our ancient laws; he has broken the oaths that bind all birds; he has laid a snare for me, he has handed us over to the attacks of that impious race which, throughout all time,
+335	Chorus	has never ceased to war against us.
+336	Leader of the Chorus	As for this traitorous bird, we will decide his case later, but the two old men shall be punished forthwith; we are going to tear them to pieces.
+338b	Pisthetaerus	It's all over with us.
+339	Euelpides	You are the sole cause of all our trouble.
+340	Euelpides	Why did you bring me from down yonder?
+340b	Pisthetaerus	To have you with me.
+341	Euelpides	Say rather to have me melt into tears.
+341b	Pisthetaerus	Go on! you are talking nonsense. How will you weep with your eyes pecked out?
+343	Chorus	Io! io! forward to the attack, throw yourselves upon the foe,
+345	Chorus	spill his blood; take to your wings and surround them on all sides. Woe to them! let us get to work with our beaks, let us devour them.
+350	Chorus	Nothing can save them from our wrath, neither the mountain forests, nor the clouds that float in the sky, nor the foaming deep.
+352	Leader of the Chorus	Come, peck, tear to ribbons. Where is the chief of the cohort? Let him engage the right wing.
+354	Euelpides	This is the fatal moment. Where shall I fly to, unfortunate wretch that I am?
+354b	Pisthetaerus	Wait! Stay here!
+355	Euelpides	That they may tear me to pieces?
+355b	Pisthetaerus	And how do you think to escape them?
+356b	Euelpides	I don't know at all.
+356c	Pisthetaerus	Come, I will tell you. We must stop and fight them. Let us arm ourselves with these stew-pots.
+358	Euelpides	Why with the stew-pots?
+358b	Pisthetaerus	The owl will not attack us then.
+359	Euelpides	But do you see all those hooked claws?
+359b	Pisthetaerus	Take the spit
+360	Pisthetaerus	and pierce the foe on your side.
+360b	Euelpides	And how about my eyes?
+361	Pisthetaerus	Protect them with this dish or this vinegar-pot.
+362	Euelpides	Oh! what cleverness! what inventive genius! You are a great general, even greater than Nicias, where stratagem is concerned.
+364	Leader of the Chorus	Forward, forward, charge with your beaks! Come, no delay.
+365	Leader of the Chorus	Tear, pluck, strike, flay them, and first of all smash the stew-pot.
+366	Epops	Oh, most cruel of all animals, why tear these two men to pieces, why kill them? What have they done to you? They belong to the same tribe, to the same family as my wife.
+369	Leader of the Chorus	Are wolves to be spared? Are they not our most mortal foes?
+370	Leader of the Chorus	So let us punish them.
+371	Epops	If they are your foes by nature, they are your friends in heart, and they come here to give you useful advice.
+373	Leader of the Chorus	Advice or a useful word from their lips, from them, the enemies of my forebears?
+375	Epops	The wise can often profit by the lessons of a foe, for caution is the mother of safety. It is just such a thing as one will not learn from a friend and which an enemy compels you to know. To begin with, it's the foe and not the friend that taught cities to build high walls, to equip long vessels of war;
+380	Epops	and it's this knowledge that protects our children, our slaves and our wealth.
+381	Leader of the Chorus	Well then, I agree, let us first hear them, for that is best; one can even learn something in an enemy's school.
+383	Pisthetaerus	Their wrath seems to cool. Draw back a little.
+384	Epops	It's only justice, and you will thank me later.
+385	Leader of the Chorus	Never have we opposed your advice up to now.
+386	Pisthetaerus	They are in a more peaceful mood; put down your stew-pot and your two dishes; spit in hand, doing duty for a spear, let us mount guard inside the camp
+390	Pisthetaerus	close to the pot and watch in our arsenal closely; for we must not fly.
+393	Euelpides	You are right. But where shall we be buried, if we die?
+395	Pisthetaerus	In the Ceramicus; for, to get a public funeral, we shall tell the Strategi that we fell at Orneae, fighting the country's foes.
+400	Leader of the Chorus	Return to your ranks and lay down your courage beside your wrath as the hoplites do. Then let us ask these men who they are, whence they come,
+405	Leader of the Chorus	and with what intent. Here, Epops, answer me.
+407	Epops	Are you calling me? What do you want of me?
+408	Leader of the Chorus	Who are they? From what country?
+409	Epops	Strangers, who have come from Greece, the land of the wise.
+410	Leader of the Chorus	And what fate has led them hither to the land of the birds?
+412b	Epops	Their love for you and their wish to share your kind of life; to dwell and
+415	Epops	remain with you always.
+416	Leader of the Chorus	Indeed, and what are their plans?
+417	Epops	They are wonderful, incredible, unheard of.
+418	Leader of the Chorus	Why, do they think to see some advantage that determines them to settle here? Are they hoping with our help
+420	Leader of the Chorus	to triumph over their foes or to be useful to their friends?
+422	Epops	They speak of benefits so great it is impossible either to describe or conceive them; all shall be yours,
+425	Epops	all that we see here, there, above and below us; this they vouch for.
+427	Leader of the Chorus	Are they mad?
+428	Epops	They are the sanest people in the world.
+429	Leader of the Chorus	Clever men?
+430	Epops	The slyest of foxes, cleverness its very self, men of the world, cunning, the cream of knowing folk.
+432	Leader of the Chorus	Tell them to speak and speak quickly; why, as I listen to you, I am beside myself with delight.
+435	Epops	Here, you there, take all these weapons and hang them up inside close to the fire, near the figure of the god who presides there and under his protection; To Pisthetaerus. as for you, address the birds, tell them why I have gathered them together.
+439b	Pisthetaerus	Not I, by Apollo,
+440	Pisthetaerus	unless they agree with me as the little ape of an armorer agreed with his wife, not to bite me, nor pull me by the balls, nor shove things into my . . .
+442b	Euelpides	Do you mean this?
+443b	Pisthetaerus	No, I mean my eyes.
+444	Leader of the Chorus	Agreed.
+444b	Pisthetaerus	Swear it.
+445	Leader of the Chorus	I swear it and, if I keep my promise, let judges and spectators give me the victory unanimously.
+446b	Pisthetaerus	It is a bargain.
+447	Leader of the Chorus	And if I break my word, may I succeed by one vote only.
+448	Epops	Hearken, ye people! Hoplites, pick up your weapons and return to your firesides;
+450	Epops	do not fail to read the decrees of dismissal we have posted.
+451	Chorus	Man is a truly cunning creature, but nevertheless explain. Perhaps you are going to show me some good way
+455	Chorus	to extend my power, some way that I have not had the wit to find out and which you have discovered. Speak! 'tis to your own interest as well as to mine, for if you secure me some advantage, I will surely share it with you.
+460	Leader of the Chorus	But what object can have induced you to come among us? Speak boldly, for I shall not break the truce, —until you have told us all.
+462	Pisthetaerus	I am bursting with desire to speak; I have already mixed the dough of my address and nothing prevents me from kneading it.... Slave! bring the chaplet and water, which you must pour over my hands. Be quick!
+464b	Euelpides	Is it a question of feasting? What does it all mean?
+465	Pisthetaerus	By Zeus, no! but I am hunting for fine, tasty words to break down the hardness of their hearts. To the Chorus. I grieve so much for you, who at one time were kings...
+467b	Leader of the Chorus	We kings? Over whom?
+467c	Pisthetaerus	... of all that exists, firstly of me and of this man, even of Zeus himself. Your race is older than Saturn, the Titans and the Earth.
+470b	Leader of the Chorus	What, older than the Earth!
+470c	Pisthetaerus	By Phoebus, yes.
+470d	Leader of the Chorus	By Zeus, but I never knew that before!
+471	Pisthetaerus	That's because you are ignorant and heedless, and have never read your Aesop. He is the one who tells us that the lark was born before all other creatures, indeed before the Earth; his father died of sickness, but the Earth did not exist then; he remained unburied for five days, when the bird in its dilemma decided,
+475	Pisthetaerus	for want of a better place, to entomb its father in its own head.
+476	Euelpides	So that the lark's father is buried at Cephalae.
+477	Pisthetaerus	Hence, if they existed before the Earth, before the gods, the kingship belongs to them by right of priority.
+479	Euelpides	Undoubtedly, but sharpen your beak well;
+480	Euelpides	Zeus won't be in a hurry to hand over his scepter to the woodpecker.
+481	Pisthetaerus	It was not the gods, but the birds, who were formerly the masters and kings over men; of this I have a thousand proofs. First of all, I will point you to the cock, who governed the Persians before all other monarchs, before Darius and Megabazus.
+485	Pisthetaerus	It's in memory of his reign that he is called the Persian bird.
+486	Euelpides	For this reason also, even to-day, he alone of all the birds wears his tiara straight on his head, like the Great King.
+488	Pisthetaerus	He was so strong, so great, so feared, that even now, on account of his ancient power,
+490	Pisthetaerus	everyone jumps out of bed as soon as ever he crows at daybreak. Blacksmiths, potters, tanners, shoemakers, bathmen, corn-dealers, lyre-makers and armorers, all put on their shoes and go to work before it is daylight.
+492b	Euelpides	I can tell you something about that. It was the cock's fault that I lost a splendid tunic of Phrygian wool. I was at a feast in town, given to celebrate the birth of a child; I had drunk pretty freely
+495	Euelpides	and had just fallen asleep, when a cock, I suppose in a greater hurry than the rest, began to crow. I thought it was dawn and set out for Halimus. I had hardly got beyond the walls, when a footpad struck me in the back with his bludgeon; down I went and wanted to shout, but he had already made off with my mantle.
+499	Pisthetaerus	Formerly also the kite was ruler and king over the Greeks.
+500	Leader of the Chorus	The Greeks?
+500b	Pisthetaerus	And when he was king, he was the one who first taught them to fall on their knees before the kites.
+501b	Euelpides	By Zeus! that's what I did myself one day on seeing a kite; but at the moment I was on my knees, and leaning backwards with mouth agape, I bolted an obolus and was forced to carry my meal-sack home empty.
+504	Pisthetaerus	The cuckoo was king of Egypt and of the whole of Phoenicia.
+505	Pisthetaerus	When he called out cuckoo, all the Phoenicians hurried to the fields to reap their wheat and their barley.
+507	Euelpides	Hence no doubt the proverb, Cuckoo! cuckoo! go to the fields, ye circumcised.
+508	Pisthetaerus	So powerful were the birds that the kings of Grecian cities, Agamemnon, Menelaus, for instance,
+510	Pisthetaerus	carried a bird on the tip of their scepters, who had his share of all presents.
+511	Euelpides	That I didn't know and was much astonished when I saw Priam come upon the stage in the tragedies with a bird, which kept watching Lysicrates to see if he got any present.
+514	Pisthetaerus	But the strongest proof of all is that Zeus, who now reigns,
+515	Pisthetaerus	is represented as standing with an eagle on his head as a symbol of his royalty; his daughter has an owl, and Phoebus, as his servant, has a hawk.
+517	Euelpides	By Demeter, the point is well taken. But what are all these birds doing in heaven?
+518	Pisthetaerus	When anyone sacrifices and, according to the rite, offers the entrails to the gods, these birds take their share before Zeus.
+520	Pisthetaerus	Formerly men always swore by the birds and never by the gods. And even now Lampon swears by the goose whenever he wishes to deceive someone. Thus it is clear that you were once great and sacred,
+523	Pisthetaerus	but now you are looked upon as slaves, as fools, as Maneses; stones
+525	Pisthetaerus	are thrown at you as at raving madmen, even in holy places. A crowd of bird-catchers sets snares, traps, limed twigs and nets of all sorts for you; you are caught, you are sold in heaps
+530	Pisthetaerus	and the buyers finger you over to be certain you are fat. Again, if they would but serve you up simply roasted; but they rasp cheese into a mixture of oil, vinegar and laserwort,
+535	Pisthetaerus	to which another sweet and greasy sauce is added, and the whole is poured scalding hot over your back, for all the world as if you were diseased meat.
+539	Chorus	Man, your words have
+540	Chorus	made my heart bleed; I have groaned over the treachery of our fathers, who knew not how to transmit to us the high rank they held from their forefathers. But 'tis a benevolent Genius, a happy Fate, that sends you to us;
+545	Chorus	you shall be our deliverer and I place the destiny of my little ones and my own in your hands with every confidence.
+548	Leader of the Chorus	But hasten to tell me what must be done; we should not be worthy to live, if we did not seek to regain our royalty by every possible means.
+550	Pisthetaerus	First I advise that the birds gather together in one city and that they build a wall of great bricks, like that at Babylon, round the plains of the air and the whole region of space that divides earth from heaven.
+553	Epops	Oh, Cebriones! oh, Porphyrion! what a terribly strong place!
+554	Pisthetaerus	Then, when this has been well done and completed, you demand back the empire from Zeus;
+555	Pisthetaerus	if he will not agree, if he refuses and does not at once confess himself beaten, you declare a sacred war against him and forbid the gods henceforward to pass through your country with their tools up, as hitherto, for the purpose of laying their Alcmenas, their Alopes, or their Semeles! if they try to pass through,
+560	Pisthetaerus	you put rings on their tools so that they can't make love any longer. You send another messenger to mankind, who will proclaim to them that the birds are kings, that for the future they must first of all sacrifice to them, and only afterwards to the gods; that it is fitting to appoint to each deity the bird that has most in common with it.
+565	Pisthetaerus	For instance, are they sacrificing to Aphrodite, let them at the same time offer barley to the coot; are they immolating a sheep to Poseidon, let them consecrate wheat in honor of the duck; if a steer is being offered to Heracles, let honey-cakes be dedicated to the gull; if a goat is being slain for King Zeus, there is a King-Bird, the wren, to whom the sacrifice of a male gnat is due before Zeus himself even.
+570	Euelpides	This notion of an immolated gnat delights me! And now let the great Zeus thunder!
+571	Leader of the Chorus	But how will mankind recognize us as gods and not as jays? Us, who have wings and fly?
+572b	Pisthetaerus	You talk rubbish! Hermes is a god and has wings and flies, and so do many other gods. First of all, Victory flies with golden wings, Eros is undoubtedly winged too,
+575	Pisthetaerus	and Iris is compared by Homer to a timorous dove.
+576	Euelpides	But will not Zeus thunder and send his winged bolts against us?
+577	Pisthetaerus	If men in their blindness do not recognize us as gods and so continue to worship the dwellers in Olympus? Then a cloud of sparrows greedy for corn must descend upon their fields and eat up all their seeds;
+580	Pisthetaerus	we shall see then if Demeter will mete them out any wheat.
+581	Euelpides	By Zeus, she'll take good care she does not, and you will see her inventing a thousand excuses.
+582	Pisthetaerus	The crows too will prove your divinity to them by pecking out the eyes of their flocks and of their draught-oxen; and then let Apollo cure them, since he is a physician and is paid for the purpose.
+585	Euelpides	Oh! don't do that! Wait first until I have sold my two young bullocks.
+586	Pisthetaerus	If on the other hand they recognize that you are God, the principle of life, that you are Earth, Kronos, Poseidon, they shall be loaded with benefits.
+587b	Epops	Name me one of these then.
+588	Pisthetaerus	Firstly, the locusts shall not eat up their vine-blossoms; a legion of owls and kestrels will devour them.
+590	Pisthetaerus	Moreover, the gnats and the gallbugs shall no longer ravage the figs; a flock of thrushes shall swallow the whole host down to the very last.
+592	Epops	And how shall we give wealth to mankind? This is their strongest passion.
+593	Pisthetaerus	When they consult the omens, you will point them to the richest mines, you will reveal the paying ventures to the diviner,
+595	Pisthetaerus	and not another shipwreck will happen or sailor perish.
+595b	Epops	No more shall perish? How is that?
+596	Pisthetaerus	When the auguries are examined before starting on a voyage, some bird will not fail to say, Don't start! there will be a storm, or else, Go! you will make a most profitable venture.
+598	Euelpides	I shall buy a trading-vessel and go to sea. I will not stay with you.
+599	Pisthetaerus	You will discover treasures to them, which were buried in former times,
+600	Pisthetaerus	for you know them. Do not all men say, None knows where my treasure lies, unless perchance it be some bird.
+602	Euelpides	I shall sell my boat and buy a spade to unearth the vessels.
+603	Leader of the Chorus	And how are we to give them health, which belongs to the gods?
+604	Pisthetaerus	If they are happy, is not that the chief thing towards health?
+605	Pisthetaerus	The miserable man is never well.
+606	Leader of the Chorus	Old Age also dwells in Olympus. How will they get at it? Must they die in early youth?
+607b	Pisthetaerus	Why, the birds, by Zeus,
+608	Pisthetaerus	will add three hundred years to their life.
+608b	Leader of the Chorus	From whom will they take them?
+608c	Pisthetaerus	From whom? Why, from themselves. Don't you know the cawing crow lives five times as long as a man?
+610	Euelpides	Ah! ah! these are far better kings for us than Zeus!
+611	Pisthetaerus	Far better, are they not? And firstly, we shall not have to build them temples of hewn stone, closed with gates of gold;
+615	Pisthetaerus	they will dwell amongst the bushes and in the thickets of green oak; the most venerated of birds will have no other temple than the foliage of the olive tree; we shall not go to Delphi or to Ammon
+620	Pisthetaerus	to sacrifice; but standing erect in the midst of arbutus and wild olives and holding forth our hands filled with wheat and barley, we shall pray them to admit us to a share of the blessings they enjoy
+625	Pisthetaerus	and shall at once obtain them for a few grains of wheat.
+627	Leader of the Chorus	Old man, whom I detested, you are now to me the dearest of all; never shall I, if I can help it, fail to follow your advice.
+629	Chorus	Inspirited by your words,
+630	Chorus	I threaten my rivals the gods, and I swear that if you march in alliance with me against the gods and are faithful to our just, loyal and sacred bond, we shall soon have shattered their scepter.
+637	Leader of the Chorus	We shall charge ourselves with the performance of everything that requires force; that which demands thought and deliberation shall be yours to supply.
+639	Epops	By Zeus! it's no longer
+640	Epops	the time to delay and loiter like Nicias; let us act as promptly as possible.... In the first place, come, enter my nest built of brushwood and blades of straw, and tell me your names.
+643b	Pisthetaerus	That is soon done; my name is Pisthetaerus, and his,
+645	Pisthetaerus	Euelpides, of the deme Crioa.
+645b	Epops	Good! and good luck to you.
+646b	Pisthetaerus	We accept the omen.
+646c	Epops	Come in here.
+647	Pisthetaerus	Very well, you are the one who must lead us and introduce us.
+647b	Epops	Come then.
+648	Pisthetaerus	Oh! my god! do come back here. Hi! tell us how
+650	Pisthetaerus	we are to follow you. You can fly, but we cannot.
+651	Epops	Well, well.
+651b	Pisthetaerus	Remember Aesop's fables. It is told there that the fox fared very badly, because he had made an alliance with the eagle.
+654	Epops	Be at ease. You shall eat a certain root
+655	Epops	and wings will grow on your shoulders.
+656	Pisthetaerus	Then let us enter. Xanthias and Manodorus, pick up our baggage.
+658	Leader of the Chorus	Hi! Epops! do you hear me?
+658b	Epops	What's the matter?
+658c	Leader of the Chorus	Take them off to dine well and call your mate, the melodious Procne, whose songs are worthy of the Muses;
+660	Leader of the Chorus	she will delight our leisure moments.
+661	Pisthetaerus	Oh! I conjure you, accede to their wish; for this delightful bird will leave her rushes at the sound of your voice;
+663	Pisthetaerus	for the sake of the gods, let her come here, so that we may contemplate the nightingale.
+665	Epops	Let it be as you desire. Come forth, Procne, show yourself to these strangers.
+667	Pisthetaerus	Oh! great Zeus! what a beautiful little bird! what a dainty form! what brilliant plumage!
+668b	Pisthetaerus	Do you know how dearly I should like to get between her thighs?
+670	Euelpides	She is dazzling all over with gold, like a young girl.
+671	Euelpides	Oh! how I should like to kiss her!
+672	Pisthetaerus	Why, wretched man, she has two little sharp points on her beak!
+673	Euelpides	I would treat her like an egg, the shell of which we remove before eating it; I would take off her mask and then kiss her pretty face.
+675	Epops	Let us go in.
+675b	Pisthetaerus	Lead the way, and may success attend us. Epops goes into the thicket, followed by Pisthetaerus and Euelpides.
+676	Chorus	Lovable golden bird, whom I cherish above all others, you, whom I associate with all my songs, nightingale,
+680	Chorus	you have come, you have come, to show yourself to me and to charm me with your notes. Come, you, who play spring melodies upon the harmonious flute, lead off our anapests.
+685	Leader of the Chorus	Weak mortals, chained to the earth, creatures of clay as frail as the foliage of the woods, you unfortunate race, whose life is but darkness, as unreal as a shadow, the illusion of a dream, hearken to us, who are immortal beings, ethereal, ever young and occupied with eternal thoughts, for we shall teach you about all celestial matters;
+690	Leader of the Chorus	you shall know thoroughly what is the nature of the birds, what the origin of the gods, of the rivers, of Erebus, and Chaos; thanks to us, even Prodicus will envy you your knowledge.
+693	Leader of the Chorus	At the beginning there was only Chaos, Night, dark Erebus, and deep Tartarus. Earth, the air and heaven had no existence.
+695	Leader of the Chorus	Firstly, blackwinged Night laid a germless egg in the bosom of the infinite deeps of Erebus, and from this, after the revolution of long ages, sprang the graceful Eros with his glittering golden wings, swift as the whirlwinds of the tempest. He mated in deep Tartarus with dark Chaos, winged like himself, and thus hatched forth our race, which was the first to see the light.
+700	Leader of the Chorus	That of the Immortals did not exist until Eros had brought together all the ingredients of the world, and from their marriage Heaven, Ocean, Earth and the imperishable race of blessed gods sprang into being. Thus our origin is very much older than that of the dwellers in Olympus. We are the offspring of Eros; there are a thousand proofs to show it. We have wings and we lend assistance to lovers.
+705	Leader of the Chorus	How many handsome youths, who had sworn to remain insensible, have opened their thighs because of our power and have yielded themselves to their lovers when almost at the end of their youth, being led away by the gift of a quail, a waterfowl, a goose, or a cock.
+708	Chorus	And what important services do not the birds render to mortals! First of all, they mark the seasons for them, springtime, winter, and autumn.
+710	Chorus	Does the screaming crane migrate to Libya, —it warns the husbandman to sow, the pilot to take his ease beside his tiller hung up in his dwelling, and Orestes to weave a tunic, so that the rigorous cold may not drive him any more to strip other folk. When the kite reappears, he tells of the return of spring and of the period when the fleece of the sheep must be clipped. Is the swallow in sight?
+715	Chorus	All hasten to sell their warm tunic and to buy some light clothing. We are your Ammon, Delphi, Dodona, your Phoebus Apollo. Before undertaking anything, whether a business transaction, a marriage, or the purchase of food, you consult the birds by reading the omens, and you give this name of omen to all signs that tell of the future.
+720	Chorus	With you a word is an omen, you call a sneeze an omen, a meeting an omen, an unknown sound an omen, a slave or an ass an omen. Is it not clear that we are a prophetic Apollo to you?
+723	Chorus	If you recognize us as gods, we shall be your divining Muses, through us you will know the winds and the seasons, summer,
+725	Chorus	winter, and the temperate months. We shall not withdraw ourselves to the highest clouds like Zeus, but shall be among you and shall give to you
+730	Chorus	and to your children and the children of your children, health and wealth, long life, peace, youth, laughter, songs and feasts; in short, you will all be so well off,
+735	Chorus	that you will be weary and cloyed with enjoyment.
+737	First Semi-Chorus	Oh, rustic Muse of such varied note, tiotiotiotiotiotinx, I sing with you
+740	First Semi-Chorus	in the groves and on the mountain tops, tiotiotiotinx. I poured forth sacred strains from my golden throat
+745	First Semi-Chorus	in honor of the god Pan, tiotiotiotinx, from the top of the thickly leaved ash, and my voice mingles with the mighty choirs who extol Cybele on the mountain tops, totototototototototinx. 'Tis to our concerts that Phrynichus comes to pillage like a bee the ambrosia of his songs,
+750	First Semi-Chorus	the sweetness of which so charms the ear, tiotiotiotinx.
+752	Leader of First Semi-Chorus	If there is one of you spectators who wishes to spend the rest of his life quietly among the birds, let him come to us.
+755	Leader of First Semi-Chorus	All that is disgraceful and forbidden by law on earth is on the contrary honorable among us, the birds. For instance, among you it's a crime to beat your father, but with us it's an estimable deed; it's considered fine to run straight at your father and hit him, saying, Come, lift your spur if you want to fight.
+760	Leader of First Semi-Chorus	The runaway slave, whom you brand, is only a spotted francolin with us. Are you Phrygian like Spintharus? Among us you would be the Phrygian bird, the goldfinch, of the race of Philemon. Are you a slave and a Carian like Execestides?
+765	Leader of First Semi-Chorus	Among us you can create yourself forefathers; you can always find relations. Does the son of Pisias want to betray the gates of the city to the foe? Let him become a partridge, the fitting offspring of his father; among us there is no shame in escaping as cleverly as a partridge.
+769	Second Semi-Chorus	So the swans on the banks of the Hebrus,
+770	Second Semi-Chorus	tiotiotiotiotiotinx, mingle their voices to serenade Apollo, tiotiotiotinx, flapping their wings the while,
+775	Second Semi-Chorus	tiotiotiotinx; their notes reach beyond the clouds of heaven; they startle the various tribes of the beasts; a windless sky calms the waves, totototototototototinx;
+780	Second Semi-Chorus	all Olympus resounds, and astonishment seizes its rulers; the Olympian graces and Muses cry aloud the strain, tiotiotiotinx.
+785	Leader of Second Semi-Chorus	There is nothing more useful nor more pleasant than to have wings. To begin with, just let us suppose a spectator to be dying with hunger and to be weary of the choruses of the tragic poets; if he were winged, he would fly off, go home to dine and come back with his stomach filled.
+790	Leader of Second Semi-Chorus	Some Patroclides, needing to take a crap, would not have to spill it out on his cloak, but could fly off, satisfy his requirements, let a few farts and, having recovered his breath, return. If one of you, it matters not who, had adulterous relations and saw the husband of his mistress in the seats of the senators,
+795	Leader of Second Semi-Chorus	he might stretch his wings, fly to her, and, having laid her, resume his place. Is it not the most priceless gift of all, to be winged? Look at Diitrephes! His wings were only wicker-work ones, and yet he got himself chosen Phylarch and then Hipparch; from being nobody,
+800	Leader of Second Semi-Chorus	he has risen to be famous; he's now the finest gilded cock of his tribe.
+801	Pisthetaerus	Halloa! What's this? By Zeus! I never saw anything so funny in all my life.
+803	Euelpides	What makes you laugh?
+803b	Pisthetaerus	Your little wings. D'you know what you look like?
+805	Pisthetaerus	Like a goose painted by some dauber.
+806	Euelpides	And you look like a close-shaven blackbird.
+807	Pisthetaerus	We ourselves asked for this transformation, and, as Aeschylus has it, These are no borrowed feathers, but truly our own.
+809	Epops	Come now, what must be done?
+809b	Pisthetaerus	First give our city
+810	Pisthetaerus	a great and famous name, then sacrifice to the gods.
+811b	Euelpides	I think so too.
+812	Leader of the Chorus	Let's see. What shall our city be called?
+813	Pisthetaerus	Will you have a high-sounding Laconian name? Shall we call it Sparta?
+814b	Euelpides	What!
+815	Euelpides	call my town Sparta? Why, I would not use esparto for my bed, even though I had nothing but bands of rushes.
+817	Pisthetaerus	Well then, what name can you suggest?
+817b	Euelpides	Some name borrowed from the clouds, from these lofty regions in which we dwell —in short, some well-known name.
+819b	Pisthetaerus	Do you like Nephelococcygia?
+820	Leader of the Chorus	Oh! capital!
+820a	Leader of the Chorus	truly that's a brilliant thought!
+821	Euelpides	Is it in Nephelococcygia that all the wealth of Theogenes and most of Aeschines' is?
+823	Pisthetaerus	No, it's rather the plain of Phlegra, where the gods
+825	Pisthetaerus	withered the pride of the sons of the Earth with their shafts.
+826	Leader of the Chorus	Oh! what a splendid city! But what god shall be its patron? for whom shall we weave the peplus?
+828	Euelpides	Why not choose Athena Polias?
+829	Pisthetaerus	Oh! what a well-ordered town it would be
+830	Pisthetaerus	to have a female deity armed from head to foot, while Clisthenes was spinning!
+832	Leader of the Chorus	Who then shall guard the Pelargicon?
+832a	Pisthetaerus	A bird
+832aa	Leader of the Chorus	One of us? What kind of bird?
+833	Pisthetaerus	A bird of Persian strain, who is everywhere proclaimed to be the bravest of all,
+835	Pisthetaerus	a true chick of Ares.
+835b	Euelpides	Oh! noble chick!
+837	Pisthetaerus	Because he is a god well suited to live on the rocks. Come! into the air with you to help the workers who are building the wall; carry up rubble, strip yourself to mix the mortar,
+840	Pisthetaerus	take up the hod, tumble down the ladder, if you like, post sentinels, keep the fire smouldering beneath the ashes, go round the walls, bell in hand, and go to sleep up there yourself; then despatch two heralds, one to the gods above, the other to mankind on earth
+845	Pisthetaerus	and come back here.
+845b	Euelpides	As for yourself, remain here, and may the plague take you for a troublesome fellow! He departs.
+846b	Pisthetaerus	Go, friend, go where I send you, for without you my orders cannot be obeyed. For myself, I want to sacrifice to the new god, and I am going to summon the priest who must preside at the ceremony.
+850	Pisthetaerus	Slaves! slaves! bring forward the basket and the lustral water.
+851	Chorus	I do as you do, and I wish as you wish, and I implore you to address powerful and solemn prayers to the gods, and in addition
+855	Chorus	to immolate a sheep as a token of our gratitude. Let us sing the Pythian chant in honor of the god, and let Chaeris accompany our voices.
+859	Pisthetaerus	Enough! but, by Heracles! what is this?
+860	Pisthetaerus	Great gods! I have seen many prodigious things, but I never saw a muzzled raven. The Priest arrives. Priest! it's high time! Sacrifice to the new gods.
+864	Priest	I begin, but where is the man with the basket? Pray to the Hestia of the birds, to the kite, who presides over the hearth, and to all the god and goddess-birds who dwell in Olympus . . .
+866	Pisthetaerus	Oh! Hawk, the sacred guardian of Sunium, oh, god of the storks!
+867	Priest	. . . to the swan of Delos, to Leto the mother of the quails, and to Artemis, the goldfinch . . .
+868	Pisthetaerus	It's no longer Artemis Colaenis, but Artemis the goldfinch.
+876	Priest	. . . to Bacchus, the finch and Cybele, the ostrich and mother of the gods and mankind. . .
+877	Pisthetaerus	Oh! sovereign ostrich Cybele, mother of Cleocritus!
+878	Priest	. . . to grant health and safety to the Nephelococcygians as well as to the dwellers in Chios . . .
+880	Pisthetaerus	The dwellers in Chios! Ah! I am delighted they should be thus mentioned on all occasions.
+881	Priest	. . . to the heroes, the birds, to the sons of heroes, to the porphyrion, the pelican, the spoon-bill, the redbreast, the grouse, the peacock, the horned-owl, the teal, the bittern, the heron, the stormy petrel, the fig-pecker, the titmouse . . .
+889	Pisthetaerus	Stop! stop! you drive me crazy with your endless list. Why, wretch,
+890	Pisthetaerus	to what sacred feast are you inviting the vultures and the sea-eagles? Don't you see that a single kite could easily carry off the lot at once? Begone, you and your fillets and all; I shall know how to complete the sacrifice by myself.
+895	Chorus	It is imperative that I sing another sacred chant for the rite of the lustral water, and that I invoke
+900	Chorus	the immortals, or at least one of them, provided always that you have some suitable food to offer him; from what I see here, in the shape of gifts, there is naught whatever but horn and hair.
+903	Pisthetaerus	Let us address our sacrifices and our prayers to the winged gods.
+904	Poet	Oh, Muse! celebrate happy Nephelococcygia in your hymns.
+906	Pisthetaerus	What have we here? Where did you come from, tell me? Who are you?
+907	Poet	I am he whose language is sweeter than honey, the zealous slave of the Muses,
+910	Poet	as Homer has it.
+911	Pisthetaerus	You a slave! and yet you wear your hair long?
+912	Poet	No, but the fact is all we poets are the assiduous slaves of the Muses, according to Homer.
+915	Pisthetaerus	In truth your little cloak is quite holy too through zeal! But, poet, what ill wind drove you here?
+917	Poet	I have composed verses in honor of your Nephelococcygia, a host of splendid dithyrambs and parthenia worthy of Simonides himself.
+920	Pisthetaerus	And when did you compose them? How long since?
+921	Poet	Oh! 'tis long, aye, very long, that I have sung in honor of this city.
+922	Pisthetaerus	But I am only celebrating its foundation with this sacrifice; I have only just named it, as is done with little babies.
+924	Poet	Just as the chargers fly with the speed of the wind, so does the voice of the Muses take its flight. Oh! thou noble founder of the town of Aetna thou, whose name recalls the holy sacrifices,
+930	Poet	make us such gift as thy generous heart shall suggest. He puts out his hand.
+931	Pisthetaerus	He will drive us silly if we do not get rid of him by some present. To the Priest's acolyte. Here! you, who have a fur as well as your tunic, take it off and give it to this clever poet. Come,
+935	Pisthetaerus	take this fur; you look to me to be shivering with cold.
+936	Poet	My Muse will gladly accept this gift; but engrave these verses of Pindar's on your mind.
+940	Pisthetaerus	Oh! what a pest! It's impossible then to get rid of him!
+941	Poet	Straton wanders among the Scythian nomads, but has no linen garment. He is sad at only wearing an animal's pelt and no tunic.
+945	Poet	Do you get what I mean?
+946	Pisthetaerus	I understand that you want me to offer you a tunic. Hi! you To the acolyte. take off yours; we must help the poet. . . . Come, you, take it and get out.
+948b	Poet	I am going, and these are the verses that I address to this city:
+950	Poet	Phoebus of the golden throne, celebrate this shivery, freezing city; I have travelled through fruitful and snow-covered plains. Tralala! Tralala! He departs.
+952	Pisthetaerus	What are you chanting us
+955	Pisthetaerus	about frosts? Thanks to the tunic, you no longer fear them. Ah! by Zeus! I could not have believed this cursed fellow could so soon have learnt the way to our city. To a slave. Come, take the lustral water and circle the altar. Let all keep silence!
+959b	Oracle-Monger	Let not the goat be sacrificed.
+960	Pisthetaerus	Who are you?
+960b	Oracle-Monger	Who am I? An oracle-monger.
+960c	Pisthetaerus	Get out!
+961	Oracle-Monger	Wretched man, insult not sacred things. For there is an oracle of Bacis, which exactly applies to Nephelococcygia.
+963b	Pisthetaerus	Why did you not reveal it to me before
+965	Pisthetaerus	I founded my city?
+965b	Oracle-Monger	The divine spirit was against it.
+966	Pisthetaerus	Well, I suppose there's nothing to do but hear the terms of the oracle.
+967	Oracle-Monger	But when the wolves and the white crows shall dwell together between Corinth and Sicyon ...
+969	Pisthetaerus	But how do the Corinthians concern me?
+970	Oracle-Monger	It is the regions of the air that Bacis indicates in this manner. They must first sacrifice a white-fleeced goat to Pandora, and give the prophet who first reveals my words a good cloak and new sandals.
+974	Pisthetaerus	Does it say sandals there?
+974b	Oracle-Monger	Look at the book.
+975	Oracle-Monger	And besides this a goblet of wine and a good share of the entrails of the victim.
+976	Pisthetaerus	Of the entrails —does it say that?
+976b	Oracle-Monger	Look at the book. If you do as I command, divine youth, you shall be an eagle among the clouds; if not, you shall be neither turtle-dove, nor eagle, nor woodpecker.
+980	Pisthetaerus	Does it say all that?
+980b	Oracle-Monger	Look at the book.
+981	Pisthetaerus	This oracle in no sort of way resembles the one Apollo dictated to me: If an impostor comes without invitation to annoy you during the sacrifice and to demand a share of the victim,
+985	Pisthetaerus	apply a stout stick to his ribs.
+986	Oracle-Monger	You are drivelling.
+986b	Pisthetaerus	Look at the book. And don't spare him, were he an eagle from out of the clouds, were it Lampon himself or the great Diopithes.
+989	Oracle-Monger	Does it say that?
+989b	Pisthetaerus	Look at the book
+990	Pisthetaerus	and go and hang yourself.
+990b	Oracle-Monger	Oh! unfortunate wretch that I am. He departs.
+991	Pisthetaerus	Away with you, and take your prophecies elsewhere.
+992	Meton	I have come to you . . .
+992b	Pisthetaerus	Yet another pest! What have you come to do? What's your plan? What's the purpose of your journey? Why these splendid buskins?
+995	Meton	I want to survey the plains of the air for you and to parcel them into lots.
+996b	Pisthetaerus	In the name of the gods, who are you?
+997b	Meton	Who am I? Meton, known throughout Greece and at Colonus.
+998b	Pisthetaerus	What are these things?
+999b	Meton	Tools for measuring the air.
+1000	Meton	In truth, the spaces in the air have precisely the form of a furnace. With this bent ruler I draw a line from top to bottom; from one of its points I describe a circle with the compass. Do you understand?
+1004	Pisthetaerus	Not in the least.
+1004b	Meton	With the straight ruler I set to work to inscribe
+1005	Meton	a square within this circle; in its center will be the market-place, into which all the straight streets will lead, converging to this center like a star, which, although only orbicular, sends forth its rays in a straight line from all sides.
+1009b	Pisthetaerus	A regular Thales!
+1010	Pisthetaerus	Meton . . .
+1010b	Meton	What d'you want with me?
+1010c	Pisthetaerus	I want to give you a proof of my friendship. Use your legs.
+1012	Meton	Why, what have I to fear?
+1012b	Pisthetaerus	It's the same here as in Sparta. Strangers are driven away, and blows rain down as thick as hail.
+1014b	Meton	Is there sedition in your city?
+1015	Pisthetaerus	No, certainly not.
+1015b	Meton	What's wrong then?
+1015c	Pisthetaerus	We are agreed to sweep all quacks and impostors far from our borders.
+1017	Meton	Then I'll be going.
+1017b	Pisthetaerus	I'm afraid it's too late. The thunder growls already.
+1019	Meton	Oh, woe! oh, woe!
+1019b	Pisthetaerus	I warned you.
+1020	Pisthetaerus	Now, be off, and do your surveying somewhere else.
+1021	Inspector	Where are the Proxeni?
+1021b	Pisthetaerus	Who is this Sardanapalus?
+1022	Inspector	I have been appointed by lot to come to Nephelococcygia as inspector.
+1023b	Pisthetaerus	An inspector! and who sends you here, you rascal?
+1024b	Inspector	A decree of Teleas.
+1025b	Pisthetaerus	Will you just pocket your salary, do nothing, and get out?
+1026b	Inspector	Indeed I will; I am urgently needed to be at Athens to attend the Assembly; for I am charged with the interests of Pharnaces.
+1029	Pisthetaerus	Take it then, and get on your way. This is your salary. He beats him.
+1030	Inspector	What does this mean?
+1030b	Pisthetaerus	This is the assembly where you have to defend Pharnaces.
+1031	Inspector	You shall testify that they dare to strike me, the inspector.
+1032	Pisthetaerus	Are you not going to get out with your urns? It's not to be believed; they send us inspectors before we have so much as paid sacrifice to the gods.
+1035	Dealer in Decrees	If the Nephelococcygian does wrong to the Athenian ...
+1036	Pisthetaerus	What trouble now? What book is that?
+1037	Dealer in Decrees	I am a dealer in decrees, and I have come here to sell you the new laws.
+1038b	Pisthetaerus	Which?
+1040	Dealer in Decrees	The Nephelococcygians shall adopt the same weights, measures and decrees as the Olophyxians.
+1042	Pisthetaerus	And you shall soon be imitating the Ototyxians.
+1043	Dealer in Decrees	Ow! what are you doing?
+1044	Pisthetaerus	Now will you get out of here with your decrees? For I am going to let you see some severe ones.
+1046	Inspector	I summon Pisthetaerus for outrage for the month of Munychion.
+1047	Pisthetaerus	Ha! my friend! are you still here?
+1050	Dealer in Decrees	Should anyone drive away the magistrates and not receive them, according to the decree duly posted ...
+1052	Pisthetaerus	What! rascal! you are back too?
+1052a	Inspector	Woe to you! I'll have you condemned to a fine of ten thousand drachmae.
+1053	Pisthetaerus	And I'll smash your urns.
+1054	Inspector	Do you recall that evening when you crapped on the column where the decrees are posted?
+1055	Pisthetaerus	Here! here! let him be seized. The Inspector runs off. Why, don't you want to stay any longer? But let us get indoors as quick as possible; we will sacrifice the goat inside.
+1058	First Semi-Chorus	Henceforth it is to me that mortals must address
+1060	First Semi-Chorus	their sacrifices and their prayers. Nothing escapes my sight nor my might. My glance embraces the universe, I preserve the fruit in the flower by destroying the thousand kinds of voracious insects the soil produces, which attack the trees
+1065	First Semi-Chorus	and feed on the germ when it has scarcely formed in the calyx; I destroy those who ravage the balmy terrace gardens like a deadly plague;
+1070	First Semi-Chorus	all these gnawing crawling creatures perish beneath the lash of my wing.
+1072	Leader of First Semi-Chorus	I hear it proclaimed: A talent for him who shall kill Diagoras of Melos,
+1075	Leader of First Semi-Chorus	and a talent for him who destroys one of the dead tyrants. We likewise wish to make our proclamation: A talent to him among you who shall kill Philocrates, the Struthian; four, if he brings him to us alive. For this Philocrates skewers the finches together and sells them at the rate of an obolus for seven.
+1080	Leader of First Semi-Chorus	He tortures the thrushes by blowing them out, so that they may look bigger, sticks their own feathers into the nostrils of blackbirds, and collects pigeons, which he shuts up and forces them, fastened in a net, to decoy others. That is what we wish to proclaim. And if anyone is keeping birds
+1085	Leader of First Semi-Chorus	shut up in his yard, let him hasten to let them loose; those who disobey shall be seized by the birds and we shall put them in chains, so that in their turn they may decoy other men.
+1088	Second Semi-Chorus	Happy indeed is the race of winged birds who
+1090	Second Semi-Chorus	need no cloak in winter! Neither do I fear the relentless rays of the fiery dog-days;
+1095	Second Semi-Chorus	when the divine grasshopper, intoxicated with the sunlight, as noon is burning the ground, is breaking out into shrill melody; my home is beneath the foliage in the flowery meadows. I winter in deep caverns, where I frolic with the mountain nymphs, while in spring I despoil
+1100	Second Semi-Chorus	the gardens of the Graces and gather the white, virgin berry on the myrtle bushes.
+1102	Leader of Second Semi-Chorus	I want now to speak to the judges about the prize they are going to award; if they are favourable to us, we will load them with benefits far greater than those Paris received.
+1105	Leader of Second Semi-Chorus	Firstly, the owls of Laurium, which every judge desires above all things, shall never be wanting to you; you shall see them homing with you, building their nests in your money-bags and laying coins. Besides, you shall be housed like the gods,
+1110	Leader of Second Semi-Chorus	for we shall erect gables over your dwellings; if you hold some public post and want to do a little pilfering, we will give you the sharp claws of a hawk. Are you dining in town, we will provide you with stomachs as capacious as a bird's crop. But, if your award is against us, don't fail to have metal covers fashioned for yourselves,
+1115	Leader of Second Semi-Chorus	like those they place over statues; else, look out! for the day you wear a white tunic all the birds will soil it with their droppings.
+1118	Pisthetaerus	Birds! the sacrifice is propitious. But I see
+1120	Pisthetaerus	no messenger coming from the wall to tell us what is happening. Ah! here comes one running himself out of breath as though he were in the Olympic stadium.
+1122	Messenger	Where, where, where is he? Where, where, where is he? Where, where, where is he? Where is Pisthetaerus, our leader?
+1123b	Pisthetaerus	Here am I.
+1124	Messenger	The wall is finished.
+1124b	Pisthetaerus	That's good news.
+1125	Messenger	It's a most beautiful, a most magnificent work of art. The wall is so broad that Proxenides, the Braggartian, and Theogenes could pass each other in their chariots, even if they were drawn by steeds as big as the Trojan horse.
+1129b	Pisthetaerus	That's fine!
+1130	Messenger	Its length is one hundred stadia; I measured it myself.
+1131b	Pisthetaerus	A decent length, by Poseidon! And who built such a wall?
+1133	Messenger	Birds —birds only; they had neither Egyptian brickmaker, nor stonemason, nor carpenter;
+1135	Messenger	the birds did it all themselves; I could hardly believe my eyes. Thirty thousand cranes came from Libya with a supply of stones, intended for the foundations. The water-rails chiselled them with their beaks. Ten thousand storks were busy making bricks;
+1140	Messenger	plovers and other water fowl carried water into the air.
+1142	Pisthetaerus	And who carried the mortar?
+1142b	Messenger	Herons, in hods.
+1143b	Pisthetaerus	But how could they put the mortar into the hods?
+1144	Messenger	Oh! it was a truly clever invention;
+1145	Messenger	the geese used their feet like spades; they buried them in the pile of mortar and then emptied them into the hods.
+1147	Pisthetaerus	Ah! to what use cannot feet be put?
+1148	Messenger	You should have seen how eagerly the ducks carried bricks. To complete the tale,
+1150	Messenger	the swallows came flying to the work, their beaks full of mortar and their trowels on their backs, just the way little children are carried.
+1152	Pisthetaerus	Who would want paid servants after this? But tell me, who did the woodwork?
+1154b	Messenger	Birds again,
+1155	Messenger	and clever carpenters too, the pelicans, for they squared up the gates with their beaks in such a fashion that one would have thought they were using axes; the noise was just like a dockyard. Now the whole wall is tight everywhere, securely bolted and well guarded;
+1160	Messenger	it is patrolled, bell in hand; the sentinels stand everywhere and beacons burn on the towers. But I must run off to clean myself; the rest is your business.
+1164	Leader of the Chorus	Well! what do you say to it? Are you not astonished
+1165	Leader of the Chorus	at the wall being completed so quickly?
+1166	Pisthetaerus	By the gods, yes, and with good reason. It's really not to be believed. But here comes another messenger from the wall to bring us some further news! What a fighting look he has!
+1170	Second Messenger	Alas! alas! alas! alas! alas! alas!
+1171	Pisthetaerus	What's the matter?
+1171b	Second Messenger	A horrible outrage has occurred; a god sent by Zeus has passed through our gates and has penetrated the realms of the air without the knowledge of the jays, who are on guard in the daytime.
+1175	Pisthetaerus	It's a terrible and criminal deed. What god was it?
+1176b	Second Messenger	We don't know that. All we know is, that he has got wings.
+1177b	Pisthetaerus	Why were not patrolmen sent against him at once?
+1178b	Second Messenger	We have despatched thirty thousand hawks of the legion of Mounted Archers.
+1180	Second Messenger	All the hook-clawed birds are moving against him, the kestrel, the buzzard, the vulture, the great-horned owl; they cleave the air so that it resounds with the flapping of their wings; they are looking everywhere for the god, who cannot be far away; indeed, if I mistake not,
+1185	Second Messenger	he is coming from yonder side.
+1185b	Pisthetaerus	To arms, all, with slings and bows! This way, all our soldiers; shoot and strike! Some one give me a sling!
+1189	Chorus	War, a terrible war is breaking out
+1190	Chorus	between us and the gods! Come, let each one guard Air, the son of Erebus, in which the clouds float.
+1195	Chorus	Take care no immortal enters it without your knowledge.
+1196	Leader of the Chorus	Scan all sides with your glance. Hark! methinks I can hear the rustle of the swift wings of a god from heaven.
+1199	Pisthetaerus	Hi! you woman! where, where, where are you flying to? Halt, don't stir!
+1200	Pisthetaerus	keep motionless! not a beat of your wing! She pauses in her flight. Who are you and from what country? You must say whence you come.
+1202	Iris	I come from the abode of the Olympian gods.
+1203	Pisthetaerus	What's your name, ship or head-dress?
+1204	Iris	I am swift Iris.
+1204b	Pisthetaerus	Paralus or Salaminia?
+1205	Iris	What do you mean?
+1205b	Pisthetaerus	Let a buzzard rush at her and seize her.
+1206b	Iris	Seize me? But what do all these insults mean?
+1207b	Pisthetaerus	Woe to you!
+1208	Iris	I do not understand it.
+1208b	Pisthetaerus	By which gate did you pass through the wall, wretched woman?
+1210	Iris	By which gate? Why, great gods, I don't know.
+1211	Pisthetaerus	You hear how she holds us in derision. Did you present yourself to the officers in command of the jays? You don't answer. Have you a permit, bearing the seal of the storks?
+1213b	Iris	Am I dreaming?
+1214	Pisthetaerus	Did you get one?
+1214b	Iris	Are you mad?
+1214c	Pisthetaerus	No
+1215	Pisthetaerus	head-bird gave you a safe-conduct?
+1216	Iris	A safe-conduct to me. You poor fool!
+1217	Pisthetaerus	Ah! and so you slipped into this city on the sly and into these realms of air-land that don't belong to you.
+1219	Iris	And what other roads can the gods travel?
+1220	Pisthetaerus	By Zeus! I know nothing about that, not I. But they won't pass this way. And you still dare to complain? Why, if you were treated according to your deserts, no Iris would ever have more justly suffered death.
+1224	Iris	I am immortal.
+1224b	Pisthetaerus	You would have died nevertheless. —
+1225	Pisthetaerus	Oh! that would be truly intolerable! What! should the universe obey us and the gods alone continue their insolence and not understand that they must submit to the law of the strongest in their due turn? But tell me, where are you flying to?
+1230	Iris	I? The messenger of Zeus to mankind, I am going to tell them to sacrifice sheep and oxen on the altars and to fill their streets with the rich smoke of burning fat.
+1233b	Pisthetaerus	Of which gods are you speaking?
+1234	Iris	Of which? Why, of ourselves, the gods of heaven.
+1235	Pisthetaerus	You, gods?
+1235b	Iris	Are there others then?
+1236	Pisthetaerus	Men now adore the birds as gods, and it's to them, by Zeus, that they must offer sacrifices, and not to Zeus at all!
+1238	Iris	Oh! fool! fool! Rouse not
+1240	Iris	the wrath of the gods, for it is terrible indeed. Armed with the brand of Zeus, Justice would annihilate your race; the lightning would strike you as it did Licymnius and consume both your body and the porticos of your palace.
+1243	Pisthetaerus	Here! that's enough tall talk. Just you listen and keep quiet! Do you take me for a Lydian or a Phrygian
+1245	Pisthetaerus	and think to frighten me with your big words? Know, that if Zeus worries me again, I shall go at the head of my eagles, who are armed with lightning, and reduce his dwelling and that of Amphion to cinders. I shall send more than six hundred porphyrions
+1250	Pisthetaerus	clothed in leopards' skins up to heaven against him; and formerly a single Porphyrion gave him enough to do. As for you, his messenger, if you annoy me, I shall begin by getting between your thighs,
+1255	Pisthetaerus	and even though you are Iris, you will be surprised at the erection the old man can produce; it's three times as good as the ram on a ship's prow!
+1257	Iris	May you perish, you wretch, you and your infamous words!
+1258	Pisthetaerus	Won't you get out of here quickly? Come, stretch your wings or look out for squalls!
+1259	Iris	If my father does not punish you for your insults ...
+1260	Pisthetaerus	Ha! ... but just you be off elsewhere to roast younger folk than us with your lightning.
+1263	Chorus	We forbid the gods, the sons of Zeus, to pass through our city
+1265	Chorus	and the mortals to send them the smoke of their sacrifices by this road.
+1269	Pisthetaerus	It's odd that the messenger
+1270	Pisthetaerus	we sent to the mortals has never returned.
+1271	Herald	Oh! blessed Pisthetaerus, very wise, very illustrious, very gracious, thrice happy, very ... Come, prompt me, somebody, do
+1273b	Pisthetaerus	Get to your story!
+1274	Herald	All peoples are filled with admiration for your wisdom, and they award you this golden crown.
+1276	Pisthetaerus	I accept it. But tell me, why do the people admire me?
+1277	Herald	Oh you, who have founded so illustrious a city in the air, you know not in what esteem men hold you and how many there are who burn with desire to dwell in it.
+1280	Herald	Before your city was built, all men had a mania for Sparta; long hair and fasting were held in honor, men went dirty like Socrates and carried staves. Now all is changed.
+1285	Herald	Firstly, as soon as it's dawn, they all spring out of bed together to go and seek their food, the same as you do; then they fly off towards the notices and finally devour the decrees.
+1290	Herald	The bird-madness is so clear that many actually bear the names of birds. There is a halting victualler, who styles himself the partridge; Menippus calls himself the swallow; Opuntius the one-eyed crow;
+1295	Herald	Philocles the lark; Theogenes the fox-goose; Lycurgus the ibis; Chaerephon the bat; Syracosius the magpie; Midias the quail; indeed he looks like a quail that has been hit hard on the head.
+1300	Herald	Out of love for the birds they repeat all the songs which concern the swallow, the teal, the goose or the pigeon; in each verse you see wings, or at all events a few feathers. This is what is happening down there.
+1305	Herald	Finally, there are more than ten thousand folk who are coming here from earth to ask you for feathers and hooked claws; so, mind you supply yourself with wings for the immigrants.
+1308	Pisthetaerus	Ah! by Zeus, there's no time for idling. To some slaves. Go as quick as possible and fill every hamper,
+1310	Pisthetaerus	every basket you can find with wings. Manes will bring them to me outside the walls, where I will welcome those who present themselves.
+1313	Chorus	This town will soon be inhabited by a crowd of men.
+1315	Chorus	Fortune favours us alone
+1316	Chorus	and thus they have fallen in love with our city.
+1317	Pisthetaerus	Come, hurry up and bring them along.
+1318	Chorus	Will not man find here everything that can please him —
+1320	Chorus	wisdom, love, the divine Graces, the sweet face of gentle peace?
+1323	Pisthetaerus	Oh! you lazy servant! won't you hurry yourself?
+1325	Chorus	Let a basket of wings be brought speedily.
+1327	Chorus	Come, beat him as I do, and put some life into him;
+1328	Chorus	he is as lazy as an ass.
+1329	Pisthetaerus	Aye, Manes is a great craven.
+1330	Chorus	Begin by putting this heap of wings in order; divide them in three parts according to the birds from whom they came; the singing, the prophetic and the aquatic birds; then you must take care to distribute them to the men according to their character.
+1335	Pisthetaerus	Oh! by the kestrels! I can keep my hands off you no longer; you are too slow and lazy altogether.
+1337	Parricide	Oh! might I but become an eagle, who soars in the skies! Oh! might I fly above the azure waves of the barren sea!
+1340	Pisthetaerus	Ha! it would seem the news was true; I hear someone coming who talks of wings.
+1342	Parricide	Nothing is more charming than to fly; I am bird-mad and fly towards you, for I want
+1345	Parricide	to live with you and to obey your laws.
+1346	Pisthetaerus	Which laws? The birds have many laws.
+1347	Parricide	All of them; but the one that pleases me most is that among the birds it is considered a fine thing to peck and strangle one's father.
+1349	Pisthetaerus	Yes, by Zeus! according to us,
+1350	Pisthetaerus	he who dares to strike his father, while still a chick, is a brave fellow.
+1351	Parricide	And therefore I want to dwell here, for I want to strangle my father and inherit his wealth.
+1353	Pisthetaerus	But we have also an ancient law written in the code of the storks, which runs thus,
+1355	Pisthetaerus	When the stork father has reared his young and has taught them to fly, the young must in their turn support the father.
+1358	Parricide	It's hardly worth while coming all this distance to be compelled to keep my father!
+1360	Pisthetaerus	No, no, young friend, since you have come to us with such willingness, I am going to give you these black wings, as though you were an orphan bird; furthermore, some good advice, that I received myself in infancy. Don't strike your father, but take
+1365	Pisthetaerus	these wings in one hand and these spurs in the other; imagine you have a cock's crest on your head and go and mount guard and fight; live on your pay and respect your father's life. You're a gallant fellow! Very well, then! Fly to Thrace and fight.
+1370	Parricide	By Bacchus! You're right; I will follow your counsel.
+1371b	Pisthetaerus	It's acting wisely, by Zeus..
+1373	Cinesias	On my light pinions I soar off to Olympus; in its capricious flight my Muse flutters along the thousand paths of poetry in turn ...
+1375	Pisthetaerus	This is a fellow will need a whole shipload of wings.
+1376	Cinesias	... and being fearless and vigorous, it is seeking fresh outlet.
+1377	Pisthetaerus	Welcome, Cinesias, you lime-wood man! Why have you come here twisting your game leg in circles?
+1380	Cinesias	I want to become a bird, a tuneful nightingale.
+1381	Pisthetaerus	Enough of that sort of ditty. Tell me what you want.
+1382	Cinesias	Give me wings and I will fly into the topmost airs to gather fresh songs in the clouds,
+1385	Cinesias	in the midst of the vapors and the fleecy snow.
+1386	Pisthetaerus	Gather songs in the clouds?
+1387	Cinesias	'Tis on them the whole of our latter-day art depends. The most brilliant dithyrambs are those that flap their wings in empty space and are clothed in mist and dense obscurity.
+1390	Cinesias	To appreciate this, just listen.
+1391	Pisthetaerus	Oh! no, no, no!
+1391b	Cinesias	By Hermes! but indeed you shall.
+1392	Cinesias	I shall travel through thine ethereal empire
+1393	Cinesias	like a winged bird, who cleaveth space with his long neck ...
+1395a	Pisthetaerus	Stop! Way enough!
+1396	Cinesias	... as I soar over the seas, carried by the breath of the winds ...
+1398	Pisthetaerus	By Zeus! I'll cut your breath short. He picks up a pair of wings and begins trying to stop Cinesias' mouth with them.
+1399	Cinesias	... now rushing along the tracks of Notus, now nearing Boreas
+1400	Cinesias	across the infinite wastes of the ether.
+1401	Cinesias	Ah! old man, that's a pretty and clever idea truly!
+1402	Pisthetaerus	What! are you not delighted to be cleaving the air?
+1403	Cinesias	To treat a dithyrambic poet, for whom the tribes dispute with each other, in this style!
+1405	Pisthetaerus	Will you stay with us and form a chorus of winged birds as slender as Leotrophides for the Cecropid tribe?
+1407b	Cinesias	You are making game of me, that's clear; but know that I shall never leave you in peace if I do not have wings wherewith to traverse the air.
+1410	Informer	What are these birds with downy feathers, who look so pitiable to me? Tell me, oh swallow with the long dappled wings.
+1412	Pisthetaerus	Oh! it's a regular invasion that threatens us. Here comes another one, humming along.
+1415	Informer	Swallow with the long dappled wings, once more I summon you.
+1416	Pisthetaerus	It's his cloak I believe he's addressing; it stands in great need of the swallows' return.
+1418	Informer	Where is he who gives out wings to all comers?
+1419	Pisthetaerus	Here I am, but you must tell me for what purpose you want them.
+1420	Informer	Ask no questions. I want wings, and wings I must have.
+1421	Pisthetaerus	Do you want to fly straight to Pellene?
+1422	Informer	I? Why, I am an accuser of the islands, an informer ...
+1423b	Pisthetaerus	A fine trade, truly!
+1424	Informer	... a hatcher of lawsuits. Hence I have great need of wings
+1425	Informer	to prowl round the cities and drag them before justice.
+1426	Pisthetaerus	Would you do this better if you had wings?
+1427	Informer	No, but I should no longer fear the pirates; I should return with the cranes, loaded with a supply of lawsuits by way of ballast.
+1430	Pisthetaerus	So it seems, despite all your youthful vigor, you make it your trade to denounce strangers?
+1432	Informer	Well, and why not? I don't know how to dig.
+1433	Pisthetaerus	But, by Zeus! there are
+1435	Pisthetaerus	honest ways of gaining a living at your age without all this infamous trickery.
+1436	Informer	My friend, I am asking you for wings, not for words.
+1437	Pisthetaerus	It's just my words that gives you wings.
+1437b	Informer	And how can you give a man wings with your words?
+1438b	Pisthetaerus	They all start this way.
+1439b	Informer	How?
+1439c	Pisthetaerus	Have you not often heard
+1440	Pisthetaerus	the father say to young men in the barbers' shops, It's astonishing how Diitrephes' advice has made my son fly to horse-riding. —Mine, says another, has
+1445	Pisthetaerus	flown towards tragic poetry on the wings of his imagination.
+1446	Informer	So that words give wings?
+1446b	Pisthetaerus	Undoubtedly; words give wings to the mind and make a man soar to heaven. Thus I hope that my wise words will give you wings
+1450	Pisthetaerus	to fly to some less degrading trade.
+1450b	Informer	But I do not want to.
+1451	Pisthetaerus	What do you reckon on doing then?
+1451b	Informer	I won't belie my breeding; from generation to generation we have lived by informing. Quick, therefore, give me quickly some light, swift hawk or kestrel wings,
+1455	Informer	so that I may summon the islanders, sustain the accusation here, and haste back there again on flying pinions.
+1456b	Pisthetaerus	I see. In this way the stranger will be condemned even before he appears.
+1458b	Informer	That's just it.
+1459	Pisthetaerus	And while he is on his way here by sea, you will be flying to the islands
+1460	Pisthetaerus	to despoil him of his property.
+1460b	Informer	You've hit it, precisely; I must whirl hither and thither like a perfect humming-top.
+1461b	Pisthetaerus	I catch the idea. Wait, I've got some fine Corcyraean wings. How do you like them?
+1464	Informer	Oh! woe is me! Why, it's a whip!
+1464b	Pisthetaerus	No, no; these are the wings,
+1465	Pisthetaerus	I tell you, that make the top spin.
+1466	Informer	Oh! oh! oh!
+1468b	Pisthetaerus	Take your flight, clear off, you miserable cur, or you will soon see what comes of quibbling and lying. The Informer flees. To his slaves. Come, let us gather up our wings and withdraw.
+1470	Chorus	In my ethereal flights I have seen many things new and strange and wondrous beyond belief.
+1475	Chorus	There is a tree called Cleonymus belonging to an unknown species; it has no heart, is good for nothing and is as tall as it is cowardly. In springtime it shoots forth calumnies instead of buds and
+1480	Chorus	in autumn it strews the ground with bucklers in place of leaves.
+1482	Chorus	Far away in the regions of darkness, where no ray of light ever enters, there is a country,
+1485	Chorus	where men sit at the table of the heroes and dwell with them always —except in the evening.
+1490	Chorus	Should any mortal meet the hero Orestes at night, he would soon be stripped and covered with blows from head to foot.
+1494	Prometheus	Ah! by the gods! if only Zeus does not see me!
+1495	Prometheus	Where is Pisthetaerus?
+1495b	Pisthetaerus	Ha! what is this? A masked man!
+1496b	Prometheus	Can you see any god behind me?
+1497b	Pisthetaerus	No, none. But who are you, pray?
+1498b	Prometheus	What's the time, please?
+1499	Pisthetaerus	The time? Why, it's past noon.
+1500	Pisthetaerus	Who are you?
+1500b	Prometheus	Is it the fall of day? Is it no later than that?
+1501	Pisthetaerus	This is getting dull!
+1501b	Prometheus	What is Zeus doing? Is he dispersing the clouds or gathering them?
+1503	Pisthetaerus	Watch out for yourself!
+1503b	Prometheus	Come, I will raise my mask.
+1504	Pisthetaerus	Ah! my dear Prometheus!
+1504b	Prometheus	Sh! Sh! speak lower!
+1505	Pisthetaerus	Why, what's the matter, Prometheus?
+1505b	Prometheus	Sh! sh! Don't call me by my name; you will be my ruin, if Zeus should see me here. But, if you want me to tell you how things are going in heaven, take this umbrella and shield me, so that the gods don't see me.
+1510	Pisthetaerus	I can recognize Prometheus in this cunning trick. Come, quick then, and fear nothing; speak on.
+1513	Prometheus	Then listen.
+1513b	Pisthetaerus	I am listening, proceed!
+1514	Prometheus	Zeus is done for.
+1514b	Pisthetaerus	Ah! and since when, pray?
+1515	Prometheus	Since you founded this city in the air. There is not a man who now sacrifices to the gods; the smoke of the victims no longer reaches us. Not the smallest offering comes! We fast as though it were the festival of Demeter.
+1520	Prometheus	The barbarian gods, who are dying of hunger, are bawling like Illyrians and threaten to make an armed descent upon Zeus, if he does not open markets where joints of the victims are sold.
+1525	Pisthetaerus	What! there are other gods besides you, barbarian gods who dwell above Olympus?
+1526b	Prometheus	If there were no barbarian gods, who would be the patron of Execestides?
+1528	Pisthetaerus	And what is the name of these gods?
+1529b	Prometheus	Their name? Why, the Triballi.
+1529c	Pisthetaerus	Ah, indeed!
+1530	Pisthetaerus	'tis from that no doubt that we derive the word ‘tribulation.'
+1531	Prometheus	Most likely. But one thing I can tell you for certain, namely, that Zeus and the celestial Triballi are going to send deputies here to sue for peace. Now don't you treat with them, unless
+1535	Prometheus	Zeus restores the scepter to the birds and gives you Basileia in marriage.
+1537	Pisthetaerus	Who is this Basileia?
+1537b	Prometheus	A very fine young damsel, who makes the lightning for Zeus; all things come from her,
+1540	Prometheus	wisdom, good laws, virtue, the fleet, calumnies, the public paymaster and the triobolus.
+1542	Pisthetaerus	Ah! then she is a sort of general manageress to the god.
+1542b	Prometheus	Yes, precisely. If he gives you her for your wife, yours will be the almighty power. That is what I have come to tell you;
+1545	Prometheus	for you know my constant and habitual goodwill towards men.
+1546	Pisthetaerus	Oh, yes! it's thanks to you that we roast our meat.
+1547	Prometheus	I hate the gods, as you know.
+1548	Pisthetaerus	Aye, by Zeus, you have always detested them.
+1549	Prometheus	Towards them I am a veritable Timon; but I must return in all haste,
+1550	Prometheus	so give me the umbrella; if Zeus should see me from up there, he would think I was escorting one of the Canephori.
+1552	Pisthetaerus	Wait, take this stool as well. Prometheus leaves. Pisthetaerus goes into the thicket.
+1553	Chorus	Near by the land of the Sciapodes there is a marsh, from the borders whereof the unwashed
+1555	Chorus	Socrates evokes the souls of men. Pisander came one day to see his soul, which he had left there when still alive. He offered
+1560	Chorus	a little victim, a camel, slit his throat and, following the example of Odysseus, stepped one pace backwards. Then that bat of a Chaerephon came up from hell to drink the camel's blood.
+1565	Poseidon	This is the city of Nephelococcygia, to which we come as ambassadors. To Triballus. Hi! what are you up to? you are throwing your cloak over the left shoulder. Come, fling it quick over the right! And why, pray, does it draggle in this fashion? Have you ulcers to hide like Lespodias?
+1570	Poseidon	Oh! democracy! whither, oh! whither are you leading us? Is it possible that the gods have chosen such an envoy?
+1572	Poseidon	You are undisturbed?
+1572b	Poseidon	Ugh! you cursed savage! you are by far the most barbarous of all the gods. —
+1574	Poseidon	Tell me, Heracles, what are we going to do?
+1574b	Heracles	I have already told you
+1575	Heracles	that I want to strangle the fellow who dared to wall us out.
+1577	Poseidon	But, my friend, we are envoys of peace.
+1578b	Heracles	All the more reason why I wish to strangle him.
+1579	Pisthetaerus	Hand me the cheese-grater; bring me the silphium for sauce;
+1580	Pisthetaerus	pass me the cheese and watch the coals.
+1581	Heracles	Mortal! we who greet you are three gods.
+1582b	Pisthetaerus	Wait a bit till I have prepared my silphium pickle.
+1583	Heracles	What are these meats?
+1583b	Pisthetaerus	These are birds that have been punished with death
+1585	Pisthetaerus	for attacking the people's friends.
+1585b	Heracles	And you are going to season them before answering us?
+1586b	Pisthetaerus	Ah! Heracles! welcome, welcome! What's the matter?
+1587b	Poseidon	The gods have sent us here as ambassadors to treat for peace.
+1589	Pisthetaerus	There's no more oil in the flask.
+1590	Heracles	And yet the birds must be thoroughly basted with it.
+1591	Poseidon	We have no interest to serve in fighting you; as for you, be friends and we promise that you shall always have rain-water in your pools and the warmest of warm weather.
+1595	Poseidon	So far as these points go we are plenipotentiaries.
+1596	Pisthetaerus	We have never been the aggressors, and even now we are as well disposed for peace as yourselves, provided you agree to one equitable condition, namely,
+1600	Pisthetaerus	that Zeus yield his scepter to the birds. If only this is agreed to, I invite the ambassadors to dinner.
+1603	Heracles	That's good enough for me. I vote for peace.
+1604	Poseidon	You wretch! you are nothing but a fool and a glutton.
+1605	Poseidon	Do you want to dethrone your own father?
+1606	Pisthetaerus	What an error. Why, the gods will be much more powerful if the birds govern the earth. At present the mortals are hidden beneath the clouds, escape your observation, and commit perjury in your name;
+1610	Pisthetaerus	but if you had the birds for your allies, and a man, after having sworn by the crow and Zeus, should fail to keep his oath, the crow would dive down upon him unawares and pluck out his eye.
+1614	Poseidon	Well thought of, by Poseidon!
+1615	Heracles	My notion too.
+1615b	Pisthetaerus	And you, what's your opinion?
+1615c	Triballus	Nabasatreu.
+1616	Pisthetaerus	D'you see? he also approves. But listen, here is another thing in which we can serve you. If a man vows to offer a sacrifice to some god, and then procrastinates,
+1620	Pisthetaerus	pretending that the gods can wait, and thus does not keep his word, we shall punish his stinginess.
+1621b	Poseidon	Ah! and how?
+1622	Pisthetaerus	While he is counting his money or is in the bath, a kite will relieve him, before he knows it, either in coin or in clothes,
+1625	Pisthetaerus	of the value of a couple of sheep, and carry it to the god.
+1626	Heracles	I vote for restoring them the scepter.
+1627b	Poseidon	Ask Triballus.
+1628	Heracles	Hi! Triballus, do you want a thrashing?
+1628b	Triballus	Sure, bashum head withum stick.
+1629b	Heracles	He says, Right willingly.
+1630	Poseidon	If that be the opinion of both of you, why, I consent too.
+1631	Heracles	Very well! we accord you the scepter.
+1632	Pisthetaerus	Ah! I was nearly forgetting another condition. I will leave Here to Zeus, but only if the young Basileia
+1635	Pisthetaerus	is given me in marriage.
+1635b	Poseidon	Then you don't want peace. Let us withdraw.
+1636b	Pisthetaerus	It matters mighty little to me. Cook, look to the gravy.
+1638	Heracles	What an odd fellow this Poseidon is! Where are you off to? Are we going to war about a woman?
+1640	Poseidon	What else is there to do?
+1640b	Heracles	What else? Why, conclude peace.
+1641	Poseidon	Oh! you blockhead! do you always want to be fooled? Why, you are seeking your own downfall. If Zeus were to die, after having yielded them the sovereignty, you would be ruined, for you are the heir of
+1645	Poseidon	all the wealth he will leave behind.
+1646	Pisthetaerus	Oh! by the gods! how he is cajoling you. Step aside, that I may have a word with you. Your uncle is getting the better of you, my poor friend.
+1650	Pisthetaerus	The law will not allow you an obolus of the paternal property, for you are a bastard and not a legitimate child.
+1651	Heracles	I a bastard! What's that you tell me?
+1651b	Pisthetaerus	Why, certainly; are you not born of a stranger woman? Besides, is not Athena recognized as Zeus' sole heiress? And no daughter would be that, if she had a legitimate brother.
+1655	Heracles	But what if my father wished to give me his property on his death-bed, even though I be a bastard?
+1656b	Pisthetaerus	The law forbids it, and this same Poseidon would be the first to lay claim to his wealth, in virtue of being his legitimate brother. Listen;
+1660	Pisthetaerus	thus runs Solon's law: A bastard shall not inherit, if there are
+1665	Pisthetaerus	legitimate children; and if there are no legitimate children, the property shall pass to the nearest kin.
+1667	Heracles	And I get nothing whatever of the paternal property?
+1668b	Pisthetaerus	Absolutely nothing. But tell me, has your father had you entered on the registers of his phratry?
+1670	Heracles	No, and I have long been surprised at the omission.
+1671	Pisthetaerus	Why do you shake your fist at heaven? Do you want to fight? Why, be on my side, I will make you a king and will feed you on bird's milk and honey.
+1674	Heracles	Your further condition seems fair to me.
+1675	Heracles	I cede you the young damsel.
+1676b	Poseidon	But I, I vote against this opinion.
+1677	Pisthetaerus	Then it all depends on the Triballus. To the Triballus. What do you say?
+1678	Triballus	Givum bird pretty gel bigum queen.
+1679b	Heracles	He says give her.
+1680	Poseidon	Why no, he does not say anything of the sort, or else, like the swallows he does not know how to walk.
+1682	Pisthetaerus	Exactly so. Does he not say she must be given to the swallows?
+1683	Poseidon	All right, you two arrange the matter; make peace, since you wish it so; I'll hold my tongue.
+1685	Heracles	We are of a mind to grant you all that you ask. But come up there with us to receive Basileia and the celestial bounty.
+1688	Pisthetaerus	Here are birds already dressed, and very suitable for a nuptial feast.
+1689b	Heracles	You go and, if you like, I will stay here to roast them.
+1691	Pisthetaerus	You to roast them? you are too much the glutton; come along with us.
+1692b	Heracles	Ah! how well I would have treated myself!
+1693	Pisthetaerus	Let some one bring me a beautiful and magnificent tunic for the wedding.
+1694	Chorus	At Phanae, near the
+1695	Chorus	Clepsydra, there dwells a people who have neither faith nor law, the Englottogastors, who reap, sow, pluck the vines and the figs with their tongues;
+1700	Chorus	they belong to a barbaric race, and among them the Philippi and the Gorgiases are to be found; 'tis these Englottogastorian Philippi who introduced the custom all over Attica
+1705	Chorus	of cutting out the tongue separately at sacrifices.
+1706	Messenger	Oh, you, whose unbounded happiness I cannot express in words, thrice happy race of airy birds, receive your king in your fortunate dwellings. More brilliant than the brightest
+1710	Messenger	star that illumes the earth, he is approaching his glittering golden palace; the sun itself does not shine with more dazzling glory. He is entering with his bride at his side, whose beauty no human tongue can express; in his hand he brandishes the lightning, the winged shaft of Zeus;
+1715	Messenger	perfumes of unspeakable sweetness pervade the ethereal realms. 'Tis a glorious spectacle to see the clouds of incense wafting in light whirlwinds before the breath of the zephyr! But here he is himself. Divine Muse! let thy sacred lips begin with songs of happy omen.
+1720	Chorus	Fall back! to the right! to the left! advance! Fly around this happy mortal, whom Fortune loads with her blessings. Oh! oh! what grace! what beauty!
+1725	Chorus	Oh, marriage so auspicious for our city!
+1726	Chorus	All honor to this man! 'tis through him that the birds are called to such glorious destinies. Let your nuptial hymns, your nuptial songs, greet
+1730	Chorus	him and his Basileia!
+1731	Chorus	'Twas that the Fates formerly united Olympian Hera to the King who governs the gods from the summit of his inaccessible throne
+1735	Chorus	in the midst of such festivities. Oh! Hymen! oh! Hymenaeus!
+1737	Chorus	Rosy Eros with the golden wings held the reins and guided the chariot; 'twas he, who presided over
+1740	Chorus	the union of Zeus and the fortunate Hera. Oh! Hymen! oh! Hymenaeus!
+1743	Pisthetaerus	I am delighted with your songs, I applaud your verses. Now celebrate
+1745	Pisthetaerus	the thunder that shakes the earth, the flaming lightning of Zeus and the terrible flashing thunderbolt.
+1748	Chorus	Oh, thou golden flash of the lightning! oh, ye divine shafts of flame, that Zeus has hitherto shot forth!
+1750	Chorus	Oh, ye rolling thunders, that bring down the rain! 'Tis by the order of our king that ye shall now stagger the earth! Oh, Hymen! 'tis through thee that he commands the universe and that he makes Basileia, whom he has robbed from Zeus, take her seat at his side. Oh! Hymen! oh! Hymenaeus!
+1755	Pisthetaerus	Let all the winged tribes of our fellow-citizens follow the bridal couple to the palace of Zeus and to the nuptial couch! Stretch forth your
+1760	Pisthetaerus	hands, my dear wife! Take hold of me by my wings and let us dance; I am going to lift you up and carry you through the air.
+1763	Chorus	Alalalai ie Paian! Tenella kallinikos!
+1765	Chorus	Loftiest art thou of gods!

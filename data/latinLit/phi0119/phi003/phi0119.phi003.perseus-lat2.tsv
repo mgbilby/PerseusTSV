@@ -1,0 +1,1015 @@
+ref	speaker	text
+1	Lar familiaris	Ne quis miretur qui sim, paucis eloquar.
+2	Lar familiaris	ego Lar sum familiaris ex hac familia
+3	Lar familiaris	unde exeuntem me aspexistis. hanc domum
+4	Lar familiaris	iam multos annos est cum possideo et colo
+5	Lar familiaris	patri avoque iam huius qui nunc hic habet.
+6	Lar familiaris	sed mí avos huius obsecrans concredidit
+7	Lar familiaris	thensaurum aúri clam omnis: in medio foco
+8	Lar familiaris	defodit, venerans mé ut id servarem sibi.
+9	Lar familiaris	is quoniam moritur (ita avido ingenio fuit),
+10	Lar familiaris	numquam indicare id filio voluit suo,
+11	Lar familiaris	inopemque optavit potius eum relinquere,
+12	Lar familiaris	quam eum thensaurum commonstraret filio;
+13	Lar familiaris	agri reliquit ei non magnum modum,
+14	Lar familiaris	quo cum labore magno et misere viveret.
+15	Lar familiaris	ubi is óbiit mortem qui mihi id aurum credidit,
+16	Lar familiaris	coepi observare, ecqui maiorem filius
+17	Lar familiaris	mihi honorem haberet quam eius habuisset pater.
+18	Lar familiaris	atque ille vero minus minusque impendio
+19	Lar familiaris	curare mínusque me impertire honoribus.
+20	Lar familiaris	item a me contra factum est, nam item obiit diem.
+21	Lar familiaris	is ex se húnc reliquit qui hic nunc habitat filium
+22	Lar familiaris	pariter moratum ut pater avosque huius fuit.
+23	Lar familiaris	huic filia una est. ea mihi cottidie
+24	Lar familiaris	aut ture aut vino aut aliqui semper supplicat,
+25	Lar familiaris	dat mihi coronas. eius honoris gratia
+26	Lar familiaris	feci, thensaurum ut hic reperiret Euclio,
+27	Lar familiaris	quo illam facilius nuptum, si vellet, daret.
+28	Lar familiaris	nam eam compressit de summo adulescens loco.
+29	Lar familiaris	is scit adulescens quae sit quam compresserit,
+30	Lar familiaris	illa illum nescit, neque compressam autem pater.
+31	Lar familiaris	eam ego hódie faciam ut hic senex de proxumo
+32	Lar familiaris	sibi uxórem poscat. id ea faciam gratia,
+33	Lar familiaris	quo ille eam facilius ducat qui compresserat.
+34	Lar familiaris	et hic qui poscet eam sibi uxorem senex,
+35	Lar familiaris	is adulescentis illius est avonculus,
+36	Lar familiaris	qui illam stupravit noctu, Cereris vigiliis.
+37	Lar familiaris	sed hic senex iam clamat intus ut solet.
+38	Lar familiaris	anum foras extrudit, ne sit conscia.
+39	Lar familiaris	credo aurum inspicere volt, ne subreptum siet.
+40	Evclio	Exi, ínquam. age exi. exeúndum herclé tibi hinc est foras,
+41	Evclio	circumspectatrix cum oculis emissiciis.
+42	Staphyla	Nam cur me miseram verberas?
+42b	Evclio	Vt misera sis
+43	Evclio	atque ut te dignam mala malam aetatem exigas.
+44	Staphyla	Nam qua me nunc causa extrusisti ex aedibus?
+45	Evclio	Tibi egó rationem reddam, stimulorum seges?
+46	Evclio	illuc regredere ab ostio. illuc sis vide,
+47	Evclio	ut incédit. at scin quo modo tibi res se habet?
+48	Evclio	si hercle hodie fustem cepero aut stimulum in manum,
+49	Evclio	testudineum istum tibi ego grandibo gradum.
+50	Staphyla	Vtinam me divi adaxint ad suspendium
+51	Staphyla	potius quidem quam hoc pacto apud te serviam.
+52	Evclio	At ut scelesta sola secum murmurat.
+53	Evclio	oculos hercle égo istos, improba, ecfodiam tibi,
+54	Evclio	ne me observare possis quid rerum geram.
+55	Evclio	abscede etiam nunc—etiam nunc—etiam—ohe,
+56	Evclio	istic astato. si hercle tu ex istoc loco
+57	Evclio	digitum transvorsum aut unguem latum excesseris
+58	Evclio	aut si respexis, donicum ego te iussero,
+59	Evclio	continuo hercle ego te dedam discipulam cruci.
+60	Evclio	scelestiorem me hac anu certo scio
+61	Evclio	vidisse numquam, nimisque ego hanc metuo male,
+62	Evclio	ne mi ex insidiis verba imprudenti duit
+63	Evclio	neu persentiscat aurum ubi est absconditum,
+64	Evclio	quae in occipitio quoque habet oculos pessima.
+65	Evclio	nunc ibo ut visam sitne ita aurum ut condidi,
+66	Evclio	quod me sollicitat plurimis miserum modis.—
+67	Staphyla	Noenum mecastor quid ego ero dicam meo
+68	Staphyla	malae rei evenisse quamve insaniam,
+69	Staphyla	queo comminisci; íta me miseram ad hunc modum
+70	Staphyla	decies die uno saepe extrudit aedibus.
+71	Staphyla	nescio pol quae illunc hominem intemperiae tenent:
+72	Staphyla	pervigilat noctes totas, tum autem interdius
+73	Staphyla	quasi claudus sutor domi sedet totos dies.
+74	Staphyla	neque iam quo pacto celem erilis filiae
+75	Staphyla	probrum, propinqua partitudo cui appetit,
+76	Staphyla	queo comminisci; neque quicquam meliust mihi,
+77	Staphyla	ut opinor, quam ex me ut unam faciam litteram
+78	Staphyla	longam, meum laqueo collum quando obstrinxero.
+79	Evclio	Nunc defaecato demum animo egredior domo,
+80	Evclio	postquam perspexi salva esse intus omnia.
+81	Evclio	redi núnciam intro atque intus serva.
+81b	Staphyla	Quippini?
+82	Staphyla	ego intus servem? an ne quis aedes auferat?
+83	Staphyla	nam hic apud nos nihil est aliud quaesti furibus,
+84	Staphyla	ita inaniis sunt oppletae atque araneis.
+85	Evclio	Mirum quin tua me causa faciat Iuppiter
+86	Evclio	Philippum regem aut Dareum, trivenefica.
+87	Evclio	araneas mihi ego illas servari volo.
+88	Evclio	pauper sum; fateor, patior; quod di dant fero.
+89	Evclio	abi intro, occlude ianuam. iam ego hic ero.
+90	Evclio	cave quémquam alienum in aedis intro miseris.
+91	Evclio	quod quispiam ignem quaerat, extingui volo,
+92	Evclio	ne causae quid sit quod te quisquam quaeritet.
+93	Evclio	nam si ignis vivet, tu extinguere extempulo.
+94	Evclio	tum aquam aufugisse dicito, si quis petet.
+95	Evclio	cultrum, securim, pistillum, mortarium,
+96	Evclio	quae utenda vasa semper vicini rogant,
+97	Evclio	fures venisse atque abstulisse dicito.
+98	Evclio	profecto in aedis meas me absente neminem
+99	Evclio	volo intro mitti. atque etiam hoc praedico tibi,
+100	Evclio	si Bona Fortuna veniat, ne intro miseris.
+101	Staphyla	Pol ea ipsa credo ne intro mittatur cavet,
+102	Staphyla	nam ad aedis nostras numquam adit, quamquam prope est.
+103	Evclio	Tace atque abi intro.
+103b	Staphyla	Taceo atque abeo.—
+103c	Evclio	Occlude sis
+104	Evclio	fores ambobus pessulis. iam ego hic ero.
+105	Evclio	discrucior animi, quía ab domo abeundum est mihi.
+106	Evclio	nimis hercle invitus abeo. sed quid agam scio.
+107	Evclio	nam noster nostrae qui est magister curiae
+108	Evclio	dividere argenti dixit nummos in viros;
+109	Evclio	id si relinquo ac non peto, omnes ilico
+110	Evclio	me suspicentur, credo, habere aurum domi.
+111	Evclio	nam non est veri simile, hominem pauperem
+112	Evclio	pauxillum parvi facere quin nummum petat.
+113	Evclio	nam nunc cum celo sedulo omnis, ne sciant,
+114	Evclio	omnes videntur scire et me benignius
+115	Evclio	omnes salutant quam salutabant prius;
+116	Evclio	adeunt, consistunt, copulantur dexteras,
+117	Evclio	rogitant me ut valeam, quid agam, quid rerum geram.
+118	Evclio	nunc quo profectus sum ibo; postidea domum
+119	Evclio	me rursum quantum potero tantum recipiam.
+120	Evnomia	Velím te arbitrári med haéc verba, fráter,
+121	Evnomia	meai fidei tuaique rei
+122	Evnomia	causa facere, ut aequom est germanam sororem.
+123	Evnomia	quamquam haud falsa sum nos odiosas haberi;
+124	Evnomia	nam multum loquaces merito omnes habemur,
+125	Evnomia	nec mutam profecto repertam ullam esse
+126	Evnomia	aut hodie dicunt mulierem aut ullo in saeclo.
+127	Evnomia	verum hoc, frater, unum tamen cogitato,
+128	Evnomia	tibi proximam me mihique esse item te;
+129	Evnomia	ita aequom est quod in rem esse utrique arbitremur
+130	Evnomia	et mihi te et tibi me consulere et monere;
+131	Evnomia	neque óccultum id habéri neque pér metúm mussári,
+132	Evnomia	quin participem pariter ego te et tu me ut facias.
+133	Evnomia	eo núnc ego secreto ted huc foras seduxi,
+134	Evnomia	ut tuam rém ego tecum hic loquerer familiarem.
+135	Megadorvs	Da mi, optuma femina, manum.
+136	Evnomia	Vbi ea est? quis ea est nam optuma?
+137	Megadorvs	Tu.
+137b	Evnomia	Túne ais?
+137c	Megadorvs	Si négas, nego.
+138	Evnomia	Decet te équidem vera próloqui;
+139	Evnomia	nam optúma nullá potest eligi:
+140	Evnomia	alia ália peior, fráter, est.
+140b	Megadorvs	Idem ego árbitror,
+141	Megadorvs	néc tibi advorsari certum est de istac ré umquam, soror.
+142	Evnomia	Dá mihí óperam amabó.
+142b	Megadorvs	Tuast, útere atque
+143	Megadorvs	ímpera, si quíd vis.
+144	Evnomia	Íd quod in rém tuam óptumum esse árbitror,
+145	Evnomia	téd id monitum advénto.
+146	Megadorvs	Soror, móre tuo facis.
+146b	Evnomia	Fáctum volo.
+147	Megadorvs	Quid ést id, sorór?
+147b	Evnomia	Quod tibí sempitérnum
+148	Evnomia	salútare sit: liberís procreándis
+149	Evnomia	(ita dí faxint) volo te úxorem
+150	Evnomia	domum dúcere.
+150b	Megadorvs	Ei occidí.
+150c	Evnomia	Quid ita?
+151	Megadorvs	Quia míhi misero cerebrum éxcutiunt
+152	Megadorvs	tua dícta, soror: lapidés loqueris.
+153	Evnomia	Heia, hoc face quod te iubet soror.
+153b	Megadorvs	Si lubeat, faciam.
+154	Evnomia	In rem hoc tuam est.
+154b	Megadorvs	Vt quidem emoriar prius quam ducam.
+155	Megadorvs	sed hís legibús si quam dáre vis dúcam:
+156	Megadorvs	quae crás veniat, peréndie forás feratur;
+157	Megadorvs	his legibús dare vís? cedo: nuptiás adorna.
+158	Evnomia	Cum máxima possúm tibi, fratér, dare dote;
+159	Evnomia	sed ést grandiór natu: média est múlieris aetas.
+160	Evnomia	eam sí iubes, fratér, tibi me póscere, poscam.
+161	Megadorvs	Núm non vis me intérrogare te?
+161b	Evnomia	Ímmo, si quid vís, roga.
+162	Megadorvs	Post mediam aetatem qui media ducit uxorem domum,
+163	Megadorvs	si eam senex anum praegnatem fortuito fecerit,
+164	Megadorvs	quid dubitas, quin sit paratum nomen puero Postumus?
+165	Megadorvs	nunc ego istúm, soror, laborem demam et deminuam tibi.
+166	Megadorvs	ego virtute deum et maiorum nostrum dives sum satis.
+167	Megadorvs	istas magnas factiones, animos, dotes dapsiles,
+168	Megadorvs	clámores, impéria, eburata véhicla, pallas, púrpuram,
+169	Megadorvs	nil moror quae in servitutem sumptibus redigunt viros.
+170	Evnomia	Dic mihi, quaeso, quis ea est, quam vis ducere uxorem?
+170b	Megadorvs	Eloquar.
+171	Megadorvs	nostin hunc senem Euclionem ex proximo pauperculum?
+172	Evnomia	Novi, hominem haud malum mecastor.
+172b	Megadorvs	Eius cupio filiam
+173	Megadorvs	virginem mihi desponderi. verba ne facias, soror.
+174	Megadorvs	scio quid dictura es: hanc esse pauperem. haec pauper placet.
+175	Evnomia	Di bene vortant.
+175b	Megadorvs	Idem ego spero.
+175c	Evnomia	Quid me? num quid vis?
+175d	Megadorvs	Vale.
+176	Evnomia	Et tu, frater.—
+176b	Megadorvs	Ego conveniam Eúclionem, si domi est.
+177	Megadorvs	sed eccum video. nescio unde sese homo recipit domum.
+178	Evclio	Praesagibat mi animus frustra me ire, quom exibam domo;
+179	Evclio	itaque abibam invitus; nam neque quisquam curialium
+180	Evclio	venit neque magister quem dividere argentum oportuit.
+181	Evclio	nunc domum properare propero, nam egomet sum hic, animus domi est.
+182	Megadorvs	Salvos atque fortunatus, Euclio, semper sies.
+183	Evclio	Di te ament, Megadore.
+183b	Megadorvs	Quid tu? recten atque ut vis vales?
+184	Evclio	Non temerarium est, ubi dives blande appellat pauperem.
+185	Evclio	iam illic homo aurum scit me habere, eo me salutat blandius.
+186	Megadorvs	Ain tu te valere?
+186b	Evclio	Pol ego haud perbene a pecunia.
+187	Megadorvs	Pol si est animus aequos tibi, sat hábes qui bene vitam colas.
+188	Evclio	Anus hercle huic indicium fecit de auro, perspicue palam est,
+189	Evclio	cui ego iam linguam praecidam atque oculos effodiam domi.
+190	Megadorvs	Quid tu solus tecum loquere?
+190b	Evclio	Meam pauperiem conqueror.
+191	Evclio	virginem habeo grandem, dote cassam atque inlocabilem,
+192	Evclio	neque eam queo locare cuiquam.
+192b	Megadorvs	Tace, bonum habe animum, Euclio.
+193	Megadorvs	dabitur, adiuvabere a me. dic, si quid opust, impera.
+194	Evclio	Nunc petit, cum pollicetur; inhiat aurum ut devoret.
+195	Evclio	altera manu fert lapidem, panem ostentat altera.
+196	Evclio	nemini credo qui large blandust dives pauperi:
+197	Evclio	ubi manum inicit benigne, ibi onerat aliqua zamia.
+198	Evclio	ego istos novi polypos, qui ubi quidquid tetigerunt tenent.
+199	Megadorvs	Da mi operam parumper. paucis, Euclio, est quod te volo
+200	Megadorvs	de communi re appellare mea et tua.
+200b	Evclio	Ei misero mihi,
+201	Evclio	aurum mi intus harpagatum est. nunc hic eam rem volt, scio,
+202	Evclio	mecum adire ad pactionem. verum intervisam domum.
+203	Megadorvs	Quo abis?
+203b	Evclio	Iam ad te revortar: nunc est quod visam domum.—
+204	Megadorvs	Credo edepol, ubi mentionem ego fecero de filia,
+205	Megadorvs	mi ut despondeat, sese a me derideri rebitur;
+206	Megadorvs	neque illo quisquam est alter hodie ex paupertate parcior.
+207	Evclio	Di me servant, salva res est. salvom est si quid non perit.
+208	Evclio	nimis malé timui. prius quam íntro redii, exanimatus fui.
+209	Evclio	redeo ad te, Megadore, si quid me vis.
+209b	Megadorvs	Habeo gratiam.
+210	Megadorvs	quaeso, quod te percontabor, ne id te pigeat proloqui.
+211	Evclio	Dum quidem né quid perconteris quod non lubeat proloqui.
+212	Megadorvs	Dic mihi, quali me arbitrare genere prognatum?
+212b	Evclio	Bono.
+213	Megadorvs	Quid fide?
+213b	Evclio	Bona.
+213c	Megadorvs	Quid factis?
+213d	Evclio	Neque malis neque improbis.
+214	Megadorvs	Aetatem meam scís?
+214b	Evclio	Scio esse grandem, item ut pecuniam.
+215	Megadorvs	Certe edepol equidem te civem sine mala omni malitia
+216	Megadorvs	semper sum arbitratus et nunc arbitror.
+216b	Evclio	Aurum huic olet.
+217	Evclio	quid nunc me vis?
+217b	Megadorvs	Quoniam tu me et ego te qualis sis scio,
+218	Megadorvs	quae res recte vortat mihique tibique tuaeque filiae,
+219	Megadorvs	filiam tuám mi uxorem posco. promitte hoc fore.
+220	Evclio	Heia, Megadore, haud decorum facinus tuis factis facis,
+221	Evclio	ut inopem atque innoxium abs te atque abs tuis me inrideas.
+222	Evclio	nam de te neque re neque verbis merui ut faceres quod facis.
+223	Megadorvs	Neque edepol ego te derisum venio neque derideo,
+224	Megadorvs	neque dignum arbitror.
+224b	Evclio	Cur igitur poscis meam gnatam tibi?
+225	Megadorvs	Vt propter me tibi sit melius mihique propter te et tuos.
+226	Evclio	Venit hoc mihi, Megadóre, in mentem, ted esse hominem divitem,
+227	Evclio	factiosum, me autem esse hominem pauperum pauperrimum;
+228	Evclio	nunc si filiam locassim meam tibi, in mentem venit
+229	Evclio	te bovem esse et me esse asellum: ubi tecum coniunctus siem,
+230	Evclio	ubi onus nequeam ferre pariter, iaceam ego asinus in luto,
+231	Evclio	tu me bos magis haud respicias, gnatus quasi numquam siem.
+232	Evclio	et te utar iniquiore ét meus me ordo inrideat,
+233	Evclio	neutrubi habeam stabile stabulum, si quid divorti fuat:
+234	Evclio	asini me mordicibus scindant, boves incursent cornibus.
+235	Evclio	hoc magnum est periclum, ab asinis ad boves transcendere.
+236	Megadorvs	Quam ad probos propinquitate proxime te adiunxeris,
+237	Megadorvs	tam optumum est. tu condicionem hanc accipe, ausculta mihi,
+238	Megadorvs	atque eam desponde mi.
+238b	Evclio	At nihil est dotis quod dem.
+238c	Megadorvs	Ne duas.
+239	Megadorvs	dum modó morata recte veniat, dotata est satis.
+240	Evclio	Eo dico, ne me thensauros repperisse censeas.
+241	Megadorvs	Novi, ne doceas. desponde.
+241b	Evclio	Fiat. sed pro Iuppiter,
+242	Evclio	num égo disperii?
+242b	Megadorvs	Quíd tibi est?
+242c	Evclio	Quid crepuit quasi ferrum modo?—
+243	Megadorvs	Hic apud me hortúm confodere iussi. sed ubi hic est homo?
+244_245	Megadorvs	abiit neque me certiorem fecit. fastidit mei,
+246	Megadorvs	quia videt me suam amicitiam velle: more hominum facit;
+247	Megadorvs	nam si opulentus it petitum pauperioris gratiam,
+248	Megadorvs	pauper metuit congrediri, per metum male rem gerit.
+249	Megadorvs	idem, quando occasio illaec periit, post sero cupit.
+250	Evclio	Si hercle ego te non elinguandam dedero usque ab radicibus,
+251	Evclio	impero auctorque ego sum, ut tu me cuivis castrandum loces.
+252	Megadorvs	Video hercle ego te me arbitrari, Eúclio, hominem idoneum,
+253	Megadorvs	quem senecta aetate ludos facias, haud merito meo.
+254	Evclio	Neque edepol, Megadore, facio, neque, si cupiam, copia est.
+255	Megadorvs	Quid nunc? etiam mihi despondes filiam?
+255b	Evclio	Illis legibus,
+256	Evclio	cum illa dote quam tibi dixi.
+256b	Megadorvs	Sponden ergo?
+256c	Evclio	Spondeo.
+257	Megadorvs	Di bene vertant.
+257b	Evclio	Ita di faxint. illud facito ut memineris,
+258	Evclio	convenisse ut ne quid dotis mea ad te afferret filia.
+259	Megadorvs	Memini.
+259b	Evclio	At scio quo vos soleatis pacto perplexarier:
+260	Evclio	pactum non pactum est, non pactum pactum est, quod vobis lubet.
+261	Megadorvs	Nulla controversia mihi tecum erit. sed nuptias
+262	Megadorvs	num quae causa est quin faciamus hodie?
+262b	Evclio	Immo edepol optuma.
+263	Megadorvs	Ibo igitur, parabo. numquid me vis?
+263b	Evclio	Istuc. ei et vale.
+264	Megadorvs	Heus, Pythodice, sequere propere me ad macellum strenue.—
+265	Evclio	Illic hinc abiit. di immortales, obsecro, aurum quid valet.
+266	Evclio	credo ego illúm iam inaudivisse mi esse thensaurum domi.
+267	Evclio	id inhiat, ea affinitatem hanc obstinavit gratia.
+268	Evclio	ubi tu es, quae deblateravisti iam vicinis omnibus,
+269	Evclio	meae me filiae daturum dotem? heus, Staphyla, te voco.
+270	Evclio	ecquid audis? vascula intus pure propera atque elue:
+271	Evclio	filiam despondi ego: hodie huic nuptum Megadoro dabo.
+272	Staphyla	Di bene vortant. verum ecastor non potest, subitum est nimis.
+273	Evclio	Tace atque abi. curata fac sint cum a foro redeam domum;
+274	Evclio	atque aedis occlude; iám ego hic adero.—
+274b	Staphyla	Quid ego nunc agam?
+275	Staphyla	nunc nobis prope adest exitium, mi atque erili filiae,
+276	Staphyla	nunc probrum atque partitudo prope adest ut fiat palam;
+277	Staphyla	quod celatum atque occultatum est usque adhuc, nunc non potest.
+278	Staphyla	ibo intro, ut erus quae imperavit facta, cum veniat, sient.
+279	Staphyla	nam ecastor malum maerore metuo ne mixtum bibam.—
+280	Pythodicvs	Postquam óbsonavit erus et conduxit coquos
+281	Pythodicvs	tibicinasque hasce apud forum, edixit mihi
+282	Pythodicvs	ut dispertirem obsonium hic bifariam.
+283	Anthrax	Me quidem hercle, dicam tibi palam, non divides;
+284	Anthrax	si quo tu totum me ire vis, operam dabo.
+285	Congrio	Bellum et pudicum vero prostibulum popli.
+286	Congrio	post si quis vellet, te haud non velles dividi.
+287	Pythodicvs	Atque ego istuc, Anthrax, alio vorsum dixeram,
+288	Pythodicvs	non istuc quo tu insimulas. sed erus nuptias
+289	Pythodicvs	meus hodie faciet.
+289b	Anthrax	Cuius ducit filiam?
+290	Pythodicvs	Vicini huius Euclionis senis e proximo.
+291	Pythodicvs	ei adeo obsoni hinc iussit dimidium dari,
+292	Pythodicvs	cocum alterum itidemque alteram tibicinam.
+293	Anthrax	Nempe huc dimidium dicis, dimidium domum?
+294	Pythodicvs	Nempe sícut dicis.
+294b	Anthrax	Quíd? hic non poterat de suo
+295	Anthrax	senex óbsonari filiai nuptiis?
+296	Pythodicvs	Vah.
+296b	Anthrax	Quid negotist?
+296c	Pythodicvs	Quid negoti sit rogas?
+297	Pythodicvs	pumex non aeque est aridus atque hic est senex.
+298	Anthrax	Ain tandem?
+298b	Pythodicvs	Ita esse ut dixi. tute existuma:
+299	Pythodicvs	suam rem periisse seque eradicarier.
+300	Pythodicvs	quin divom atque hominum clamat continuo fidem,
+301	Pythodicvs	de suo tigillo fumus si qua exit foras.
+302	Pythodicvs	quin cum it dormitum, follem obstringit ob gulam.
+303	Anthrax	Cur?
+303b	Pythodicvs	Ne quid animae forte amittat dormiens.
+304	Anthrax	Etiamne obturat inferiorem gutturem,
+305	Anthrax	ne quid animai forte amittat dormiens?
+306	Pythodicvs	Haec mihi te ut tibi med aequom est, credo, credere.
+307	Anthrax	Immo equidem credo.
+307b	Pythodicvs	At scin etiam quo modo?
+308	Pythodicvs	aquam hercle plorat, cum lavat, profundere.
+309	Anthrax	Censen talentum magnum exorari pote
+310	Anthrax	ab istóc sene ut det, qui fiamus liberi?
+311	Pythodicvs	Famem hercle utendam si roges, numquam dabit.
+312	Pythodicvs	quin ipsi pridem tonsor unguis dempserat:
+313	Pythodicvs	collegit, omnia abstulit praesegmina.
+314	Anthrax	Edepol mortalem parce parcum praedicas.
+315	Pythodicvs	Censen vero esse parcum et misere vivere?
+316	Pythodicvs	pulmentum pridem éi eripuit miluos:
+317	Pythodicvs	homo ad praetorem plorabundus devenit;
+318	Pythodicvs	infit ibi postulare plorans, eiulans,
+319	Pythodicvs	ut sibi liceret miluom vadarier.
+320	Pythodicvs	sescenta sunt quae memorem, si sit otium.
+321	Pythodicvs	sed uter vestrorum est celerior? memora mihi.
+322	Anthrax	Ego, et multo melior.
+322b	Pythodicvs	Cocum ego, non furem rogo.
+323	Anthrax	Cocum ergo dico.
+323b	Pythodicvs	Quid tu ais?
+323c	Congrio	Sic sum ut vides.
+324	Anthrax	Cocus ille nundinalest, in nonum diem
+325	Anthrax	solet ire coctum.
+325b	Congrio	Tun, trium litterarum homo,
+326	Congrio	me vituperas? fur.
+326b	Anthrax	Etiam fur, trifurcifer.
+327	Pythodicvs	Tace nunciam tu, atque agnum hinc uter est pinguior
+328	Pythodicvs	cape atque abi intro ad nos.
+328b	Anthrax	Licet.—
+328c	Pythodicvs	Tu, Congrio,
+328a	Pythodicvs	quem illic reliquit agnum, eum sume atque abi
+329	Pythodicvs	intro illuc, et vos illum sequimini.
+330	Pythodicvs	vos ceteri ite huc ad nos.
+330b	Congrio	Hercle iniuria
+331	Congrio	dispertivisti: pinguiorem agnum isti habent.
+332	Pythodicvs	At nunc tibi dabitur pinguior tibicina.
+333	Pythodicvs	i sane cum illo, Phrugia. tu autem, Eleusium,
+334	Pythodicvs	huc intro abi ad nos.
+334b	Congrio	O Pythodice subdole,
+335	Congrio	hucine detrusti me ad senem parcissimum?
+336	Congrio	ubi si quid poscam, usque ad ravim poscam prius
+337	Congrio	quam quicquam detur.
+337b	Pythodicvs	Stultus et sine gratia es.
+338	Pythodicvs	† tibi recte facere, quando quod facias perit.
+339	Congrio	Qui vero?
+339b	Pythodicvs	Rogitas? iam principio in aedibus
+340	Pythodicvs	turba istic nulla tibi erit: siquid uti voles,
+341	Pythodicvs	domo abs te adferto, ne operam perdas poscere.
+342	Pythodicvs	hic autem apud nos magna turba ac familia est,
+343	Pythodicvs	supellex, aurum, vestis, vasa argentea:
+344	Pythodicvs	ibi si perierit quippiam (quod te scio
+345	Pythodicvs	facile abstinere posse, si nihil obviam est),
+346	Pythodicvs	dicant: coqui abstulerunt, comprehendite,
+347	Pythodicvs	vincite, verberate, in puteum condite.
+348	Pythodicvs	horum tibi istic nihil eveniet: quippe qui
+349	Pythodicvs	ubi quid subripias nihil est. sequere hac me.
+349b	Congrio	Sequor.
+350	Pythodicvs	Heus, Staphyla, prodi atque ostium aperi.
+350b	Staphyla	Qui vocat?
+351	Pythodicvs	Pythodicus.
+351b	Staphyla	Quid vis?
+351c	Pythodicvs	Hos ut accipias coquos
+352	Pythodicvs	tibicinamque obsoniumque in nuptias.
+353	Pythodicvs	Megadorus iussit Euclioni haec mittere.
+354	Staphyla	Cererin, Pythodice, has sunt facturi nuptias?
+355	Pythodicvs	Qui?
+355b	Staphyla	Quia temeti nihil allatum intellego.
+356	Pythodicvs	At iam afferetur, si a foro ipsus redierit.
+357	Staphyla	Ligna hic apud nos nulla sunt.
+357b	Congrio	Sunt asseres?
+358	Staphyla	Sunt pol.
+358b	Congrio	Sunt igitur ligna, ne quaeras foris.
+359	Staphyla	Quid, impurate? quamquam Volcano studes,
+360	Staphyla	cenaene causa aut tuae mercedis gratia
+361	Staphyla	nos nostras aedis postulas comburere?
+362	Congrio	Haud postulo.
+362b	Pythodicvs	Duc istos intro.
+362c	Staphyla	Sequimini.—
+363	Pythodicvs	Curate. ego intervisam quid faciant coqui;
+364	Pythodicvs	quos pol ut ego hodie servem, cura maxuma est.
+365	Pythodicvs	nisi unum hoc faciam, ut in puteo cenam coquant:
+366	Pythodicvs	inde cóctam sursum subducemus corbulis.
+367	Pythodicvs	si aútem deorsum comedent, si quid coxerint,
+368	Pythodicvs	superi incenati sunt et cenati inferi.
+369	Pythodicvs	sed verba hic facio, quasi negoti nil siet,
+370	Pythodicvs	rapacidarum ubi tantum sit in aedibus.
+371	Evclio	Volui animum tandem confirmare hodie meum,
+372	Evclio	ut bene me haberem filiai nuptiis.
+373	Evclio	venio ad macellum, rogito pisces: indicant
+374	Evclio	caros; agninam caram, caram bubulam,
+375	Evclio	vitulinam, cetum, porcinam: cara omnia.
+376	Evclio	atque eo fuerunt cariora, aes non erat.
+377	Evclio	abeo íratus illinc, quoniam nihil est qui emam.
+378	Evclio	ita illís impuris omnibus adii manum.
+379	Evclio	deinde egomet mecum cogitare intervias
+380	Evclio	occepi: festo die si quid prodegeris,
+381	Evclio	profesto egere liceat, nisi peperceris.
+382	Evclio	postquam hanc rationem ventri cordique edidi,
+383	Evclio	accessit animus ad meam sententiam,
+384	Evclio	quam minimo sumptu filiam ut nuptum darem.
+385	Evclio	nunc tusculum emi hoc et coronas floreas:
+386	Evclio	haec imponentur in foco nostro Lari,
+387	Evclio	ut fortunatas faciat gnatae nuptias.
+388	Evclio	sed quid ego apertas aedis nostras conspicor?
+389	Evclio	et strepitust intus. numnam ego compilor miser?
+390	Congrio	Aulam maiorem, si pote, ex vicinia
+391	Congrio	pete: haec est parva, capere non quit.
+391b	Evclio	Ei mihi,
+392	Evclio	perii hercle. aúrum rapitur, aula quaeritur.
+393	Evclio	nímirum occidor, nisi ego intro huc propere propero currere.
+394	Evclio	Apollo, quaeso, subveni mi atque adiuva,
+395	Evclio	confige ságittis fures thensaurarios,
+396	Evclio	si cui in re tali iam subvenisti antidhac.
+397	Evclio	sed cesso prius quam prorsus perii currere?
+398	Anthrax	Dromo, desquama piscis. tu, Machaerio,
+399	Anthrax	congrum, murenam exdorsua quantum potest.
+400	Anthrax	ego hinc artoptam ex proximo utendam peto
+401	Anthrax	a Congrione. tu istum gallum, si sapis,
+402	Anthrax	glabriorem reddes mihi quam volsus ludiust.
+403	Anthrax	sed quid hoc clamoris oritur hinc ex proximo?
+404	Anthrax	coqui hercle, credo, faciunt officium suom.
+405	Anthrax	fugiam intro, ne quid turbae hic itidem fuat.
+406	Congrio	†Óptati vires populares, íncolae, accolae, ádvenae omnes,
+407	Congrio	date viam qua fugere liceat, facite totae plateae pateant.
+408	Congrio	neque ego umquam nisi hodie ad Bacchas veni in Bacchanal coquinatum,
+409	Congrio	ita me miserum et meos discipulos fustibus male contuderunt.
+410	Congrio	totús doleo atque oppidó perii, ita me íste habuit senex gýmnasium;
+411	Congrio	áttat, perii hercle ego miser,
+411a	Congrio	áperit bacchanal, adest,
+412	Congrio	séquitur. scio quam rem geram: hoc
+412a	Congrio	ipsús magistér me dócuit.
+413	Congrio	neque lígna ego usquam gentium praebéri vidi púlchrius,
+414	Congrio	itaque ómnis exegit foras, me atque hos, onustos fustibus.
+415	Evclio	Redi. quó fugis nunc? téne, tene.
+415b	Congrio	Quid, stólide, clamas?
+416	Evclio	Quia ad trís viros iam ego déferam nomén tuom.
+416b	Congrio	Quam ob rem?
+417	Evclio	Quia cultrum habes.
+417b	Congrio	Cocum decet.
+417c	Evclio	Quid comminatus escomminatu's
+418	Evclio	mihi?
+418b	Congrio	Istud male factum arbitror, quia nón latus fódi.
+419	Evclio	Homo nullust te scelestior qui vivat hodie,
+420	Evclio	neque quoi égo de industria ámplius male plús libens fáxim.
+421	Congrio	Pol etsí taceas, palam id quidem est: res ipsa testist;
+422	Congrio	ita fustibus sum mollior magis quam úllus cinaédus.
+423	Congrio	sed quid tibi nos tactiost, mendice homo?
+423b	Evclio	Quae res?
+424	Evclio	etiam rogitas? an quia minus quam aéquom erat feci?
+425	Congrio	Sine, at hércle cum magnó malo tuo, si hóc caput séntit.
+426	Evclio	Pol ego haud scio quid post fuat: tuom núnc caput séntit.
+427	Evclio	sed in aedibus quid tibi meis nam erat negoti
+428	Evclio	me absente, nisi ego iusseram? volo scíre.
+428b	Congrio	Tace érgo.
+429	Congrio	quia venimus coctum ad nuptias.
+429b	Evclio	Quid tu, malum, cúras,
+430	Evclio	utrum crudum an coctum ego edim, nisi tu mi es tutor?
+431	Congrio	Volo scire, sínas an non sinas nos coquere hic cenam?
+432	Evclio	Volo scire ego item, meae domi mean sálva futura?
+433	Congrio	Vtinam mea mihi modo auferam, quae ádtuli, salva:
+434	Congrio	me haud paenitet, tua ne expetam.
+434b	Evclio	Scio, né doce, novi.
+435	Congrio	Quid est quá prohibes nunc gratia nos coquere hic cenam?
+436	Congrio	quid fecimus, quid diximus tibi secus quam velles?
+437	Evclio	Etiam rogitas, sceleste homo, qui angulós in omnis
+438	Evclio	mearum aedium et conclavium mihi pervium facitis?
+439	Evclio	ibi ubí tibi erat negotium, ad focum si adesses,
+440	Evclio	non fissile auferres caput: merito id tibi factum est.
+441	Evclio	adeo ut tu meam sententiam iam noscere possis:
+442	Evclio	si ad ianuam huc accesseris, nisi iussero, propius,
+443	Evclio	ego te faciam miserrimus mortalis uti sis.
+444	Evclio	scis iam meam sententiam.—
+444b	Congrio	Quo abis? redi rursum.
+445	Congrio	ita me bene amet Laverna, uti te iam, nisi reddi
+446	Congrio	mihí vasá iubes, pípulo hic differam ante aédis.
+447	Congrio	quíd ego nunc agám? ne ego edepol véni huc auspició malo.
+448	Congrio	nummo sum conductus: plus iam medico mercedest opus.
+449	Evclio	Hoc quidem hercle, quoquo íbo, mecum erit, mecum feram,
+450	Evclio	neque isti id in tantis periclis umquam committam ut siet.
+451	Evclio	ite sane nunciam omnes, et coqui et tibicinae,
+452	Evclio	etiam íntro duce, si vis, vel gregem venalium,
+453	Evclio	coquite, facite, festinate nunciam quantum libet.
+454	Congrio	Temperi, postquam implevisti fusti fissorum caput.
+455	Evclio	Intro abite, opera huc conducta est vostra, non oratio.
+456	Congrio	Heus, senex, pro vapulando hercle égo abs te mercedem petam.
+457	Congrio	coctum ego, non vapulatum, dudum conductus fui.
+458	Evclio	Lege agito mecum. molestus ne sis. i et cenam coque,
+459	Evclio	aut abi in malum cruciatum ab aedibus.
+459b	Congrio	Abi tu modo.—
+460	Evclio	Illic hinc abiit. di immortales, facinus audax incipit
+461	Evclio	qui cum opulento pauper homine coepit rem habere aut negotium.†
+462	Evclio	veluti Megadorus temptat me ómnibus miserum modis,
+463	Evclio	qui simulavit mei honoris mittere huc causa coquos:
+464	Evclio	is ea causa misit, hoc qui surriperent misero mihi.
+465	Evclio	condigne etiam meus med intus gallus gallinacius,
+466	Evclio	qui érat anu peculiaris, perdidit paenissume.
+467	Evclio	ubi erat haec defossa, occepit ibi scalpurrire ungulis
+468	Evclio	cirum circa. quid opust verbis? ita mihi pectus peracuit:
+469	Evclio	capio fustem, obtrunco gallum, furem manufestarium.
+470	Evclio	credo edepol ego illi mercedem gallo pollicitos coquos,
+471	Evclio	si id palam fecisset. exemi ex manu † manubrium.
+472	Evclio	quid opust verbis? facta est pugna in gallo gallinacio.
+473	Evclio	sed Megadorus meus affinis eccum incedit a foro.
+474	Evclio	iam hunc non ausim praeterire, quin consistam et conloquar.
+475	Megadorvs	Narravi amicis multis consilium meum
+476	Megadorvs	de condicione hac. Euclionis filiam
+477	Megadorvs	laudant. sapienter factum et consilio bono.
+478	Megadorvs	nam meo quidem animo sí idem faciant ceteri
+479	Megadorvs	opulentiores, pauperiorum filias
+480	Megadorvs	ut indotatas ducant uxores domum,
+481	Megadorvs	et multo fiat civitas concordior,
+482	Megadorvs	et invídia nos minore utamur quam utimur,
+483	Megadorvs	et illaé malam rem metuant quam metuont magis,
+484	Megadorvs	et nos minore sumptu simus quam sumus.
+485	Megadorvs	in maximam illuc populi partem est optimum;
+486	Megadorvs	in pauciores avidos altercatio est,
+487	Megadorvs	quorum animis avidis atque insatietatibus
+488	Megadorvs	neque lex neque sutor capere est qui possit modum.
+489	Megadorvs	namque hoc qui dicat “quo illae nubent divites
+490	Megadorvs	dotatae, si istud ius pauperibus ponitur?”
+491	Megadorvs	quo lubeant, nubant, dum dos ne fiat comes.
+492	Megadorvs	hoc sí ita fiat, mores meliores sibi
+493	Megadorvs	parent, pro dote quos ferant, quam nunc ferunt,
+494	Megadorvs	ego faxim muli, pretio qui superant equos,
+495	Megadorvs	sint viliores Gallicis cantheriis.
+496	Evclio	Ita me di amabunt ut ego hunc ausculto lubens.
+497	Evclio	nimis lépide fecit verba ad parsimoniam.
+498	Megadorvs	Nulla igitur dicat “equidem dotem ad te adtuli
+499	Megadorvs	maiorem multo quam tibi erat pecunia;
+500	Megadorvs	enim míhi quidem aequomst purpuram atque aurum dari,
+501	Megadorvs	ancillas, mulos, muliones, pedisequos,
+502	Megadorvs	salutigerulos pueros, vehicla qui vehar.”
+503	Evclio	Vt matronarum hic facta pernovit probe.
+504	Evclio	moribus praefectum mulierum hunc factum velim.
+505	Megadorvs	Nunc quoquo venias plus plaustrorum in aedibus
+506	Megadorvs	videas quam ruri, quando ad villam veneris.
+507	Megadorvs	sed hoc étiam pulchrum est praequam ubi sumptus petunt.
+508	Megadorvs	stat fullo, phyrgio, aurifex, lanarius;
+509	Megadorvs	caupones patagiarii, indusiarii,
+510	Megadorvs	flammarii, violarii, carinarii;
+511	Megadorvs	stant manulearii, stant † murobatharii,
+512	Megadorvs	propolae linteones, calceolarii;
+513	Megadorvs	sedentárii sutores diabathrarii,
+514	Megadorvs	solearii astant, astant molocinarii;
+515	Megadorvs	petunt fullones, sarcinatores petunt;
+516	Megadorvs	strophiarii astant, astant semul sonarii.
+517	Megadorvs	iam hosce absolutos censeas: cedunt, petunt
+518	Megadorvs	treceni, cum stant thylacistae in atriis
+519	Megadorvs	textores limbularii, arcularii.
+520	Megadorvs	ducuntur, datur aes. iam absolutos censeas,
+521	Megadorvs	cum incedunt infectores corcotarii,
+522	Megadorvs	aut aliqua mala crux semper est, quae aliquid petat.
+523	Evclio	Compellarem ego illum, ni metuam ne desinat
+524	Evclio	memorare mores mulierum: nunc sic sinam.
+525	Megadorvs	Vbi nugivendis res soluta est omnibus,
+526	Megadorvs	ibi ad postremum cedit miles, aes petit.
+527	Megadorvs	itur, putatur ratio cum argentario;
+528	Megadorvs	miles inpransus astat, aes censet dari.
+529	Megadorvs	ubi disputata est ratio cum argentario,
+530	Megadorvs	etiam ipsus ultro debet argentario:
+531	Megadorvs	spes prorogatur militi in alium diem.
+532	Megadorvs	haec sunt atque aliae multae in magnis dotibus
+533	Megadorvs	incommoditates sumptusque intolerabiles.
+534	Megadorvs	nam quae indotata est, ea in potestate est viri;
+535	Megadorvs	dotatae mactant et malo et damno viros.
+536	Megadorvs	sed eccum adfinem ante aedes. quid agis, Euclio?
+537	Evclio	Nimium lubenter edi sermonem tuom.
+538	Megadorvs	An audivisti?
+538b	Evclio	Vsque a principio omnia.
+539	Megadorvs	Tamen meó quidem animo aliquánto facias rectius,
+540	Megadorvs	si nitidior sis filiai nuptiis.
+541	Evclio	Pro re nitorem et gloriam pro copia
+542	Evclio	qui habent, meminerunt sese unde oriundi sient.
+543	Evclio	neque pol, Megadore, mihi neque quoiquam pauperi
+544	Evclio	opinione melius res structa est domi.
+545	Megadorvs	Immo est quod satis est, et di faciant ut siet
+546	Megadorvs	plus plusque et istuc sospitent quod nunc habes.
+547	Evclio	Illud mihi verbum non placet quod nunc habes.
+548	Evclio	tam hoc scit me habere quam egomet. anus fecit palam.
+549	Megadorvs	Quid tu te solus e senatu sevocas?
+550	Evclio	Pol ego ut te accusem merito meditabar.
+550b	Megadorvs	Quid est?
+551	Evclio	Quid sit me rogitas? qui mihi omnis angulos
+552	Evclio	furum implevisti in aedibus misero mihi,
+553	Evclio	qui mi intro misti in aedis quingentos coquos,
+554	Evclio	cum senis manibus, genere Geryonaceo;
+555	Evclio	quos si Argus servet, qui oculeus totus fuit,
+556	Evclio	quem quondam Ioni Iuno custodem addidit,
+557	Evclio	is numquam servet. praeterea tibicinam,
+558	Evclio	quae mi interbibere sola, si vino scatat,
+559	Evclio	Corinthiensem fontem Pirenam potest.
+560	Evclio	tum obsonium autem—
+560b	Megadorvs	Pol vel legioni sat est.
+561	Megadorvs	etiam agnum misi.
+561b	Evclio	Quo quidem agno sat scio
+562	Evclio	magis curionem nusquam esse ullam beluam.
+563	Megadorvs	Volo ego ex te scire qui sit agnus curio.
+564	Evclio	Quia ossa ac pellis totust, ita cura macet.
+565	Evclio	quin exta inspicere in sole ei vivo licet:
+566	Evclio	ita is pellucet quasi lanterna Punica.
+567	Megadorvs	Caedundum conduxi égo illum.
+567b	Evclio	Tum tu idem optumumst
+568	Evclio	loces éfferendum; nam iam, credo, mortuost.
+569	Megadorvs	Potare ego hodie, Euclio, tecum volo.
+570	Evclio	Non potem égo quidem hercle.
+570b	Megadorvs	At ego iussero
+571	Megadorvs	cadum unum vini veteris a me adferrier.
+572	Evclio	Nolo hercle, nam mihi bibere decretum est aquam.
+573	Megadorvs	Ego te hodie reddam madidum, si vivo, probe,
+574	Megadorvs	tibi cui decretum est bibere aquam.
+574b	Evclio	Scio quam rem agat:
+575	Evclio	ut me deponat vino, eam adfectat viam,
+576	Evclio	post hoc quod habeo ut commutet coloniam.
+577	Evclio	ego id cavebo, nam alicubi abstrudam foris.
+578	Evclio	ego faxo et operam et vinum perdiderit simul.
+579	Megadorvs	Ego, nisi quid me vis, eo lavatum, ut sacruficem.—
+580	Evclio	Edepol, ne tu, aula, multos inimicos habes
+581	Evclio	atque istuc aurum quod tibi concreditum est.
+582	Evclio	nunc hoc mihi factu est optumum, ut ted auferam,
+583	Evclio	aula, in Fidei fanum: ibi abstrudam probe.
+584	Evclio	Fides, novisti me et ego te: cave sis tibi,
+585	Evclio	ne in me mutassis nomen, si hoc concreduo.
+586	Evclio	ibo ad te fretus tua, Fides, fiducia.—
+587	Strobilvs	Hóc est servi facinus frugi, facere quod ego persequor,
+588	Strobilvs	ne morae molestiaeque imperium erile habeat sibi.
+589	Strobilvs	nam qui ero ex sententia servire servos postulat,
+590	Strobilvs	in erum matura, in se sera condecet capessere.
+591	Strobilvs	sin dormitet, ita dormitet, servom sese ut cogitet.
+592	Strobilvs	nám qui amanti ero sérvitutem servit, quasi ego servio,
+593	Strobilvs	si érum videt superare amorem, hoc servi esse officium reor,
+594	Strobilvs	retinere ad salutem, non enim quo incumbat eo impellere.
+595	Strobilvs	quasi pueri qui nare discunt scirpea induitur ratis,
+596	Strobilvs	qui laborent minus, facilius ut nent et moveant manus,
+597	Strobilvs	eodem modo servom ratem esse amanti ero aequom censeo,
+598	Strobilvs	ut eum toleret, ne pessum abeat tamquam
+599	Strobilvs	† erile imperium ediscat, ut quod frons velit oculi sciant;
+600	Strobilvs	quod iubeat citis quadrigis citius properet persequi.
+601	Strobilvs	qui éa curabit, abstinebit censione bubula,
+602	Strobilvs	nec sua opera rediget umquam ín splendorem compedes.
+603	Strobilvs	nunc erus meus amat fíliam huius Euclionis pauperis;
+604	Strobilvs	eam ero nunc renuntiatum est nuptum huic Megadoro dari.
+605	Strobilvs	is speculatum huc misit me, ut quae fierent fieret particeps.
+606	Strobilvs	nunc sine omní suspicione in ara hic adsidam sacra;
+607	Strobilvs	hinc ego et huc et illuc potero quid agant arbitrarier.
+608	Evclio	Tu modo cave quoiquam indicassis aurum meum esse istic, Fides:
+609	Evclio	non metuo ne quisquam inveniat, ita probe in latebris situmst.
+610	Evclio	edepol ne illic pulchram praedam agát, si quis illam invenerit
+611	Evclio	aulam onustam auri; verum id te quaeso ut prohibessis, Fides.
+612	Evclio	nunc lavabo, ut rem divinam faciam, ne affinem morer
+613	Evclio	quin ubi accersát meam extemplo filiam ducat domum.
+614	Evclio	vide, Fides, etiam atque etiam nunc, salvam ut aulam abs te auferam:
+615	Evclio	tuae fide concredidi aurum, in tuo luco et fano est situm.—
+616	Strobilvs	Di immortales, quod ego hunc hominem facinus audivi loqui:
+617	Strobilvs	se aulam onustam auri abstrusisse hic intus in fano Fide.
+618	Strobilvs	cave tu illi fidelis, quaeso, potius fueris, quam mihi.
+619	Strobilvs	atque hic pater est, ut ego opinor, huius, erus quám amat, virginis.
+620	Strobilvs	ibo hinc intro, perscrutabor fanum, si inveniam uspiam
+621	Strobilvs	aurum, dúm hic est occupatus. sed si repperero, o Fides,
+622	Strobilvs	mulsi congialem plenam faciam tibi fideliam.
+623	Strobilvs	id adeo tibi faciam; verum ego mihi bibam, ubi id fecero.—
+624	Evclio	Non temere est quod corvos cantat mihi nunc ab laeva manu;
+625	Evclio	semul radebat pedibus terram et voce croccibat sua:
+626	Evclio	continuo meum cor coepit artem facere ludicram
+627	Evclio	atque in pectus emicare. sed ego cesso currere?
+628	Evclio	I foras, lumbrice, qui sub terra erepsisti modo,
+629	Evclio	qui modo nusquam comparebas, nunc, cum compares, peris.
+630	Evclio	ego pol te, praestrigiator, miseris iam accipiam modis.
+631	Strobilvs	Quae te mala crux agitat? quid tibi mecum est commerci, senex?
+632	Strobilvs	quid me adflictas? quid me raptas? qua me causa verberas?
+633	Evclio	Verberabilissime, etiam rogitas, non fur, sed trifur?
+634	Strobilvs	Quid tibi súrrupui?
+634b	Evclio	Redde huc sis.
+634c	Strobilvs	Quid tibi vis reddam?
+634d	Evclio	Rogas?
+635	Strobilvs	Nil equidem tibi abstuli.
+635b	Evclio	At illud quod tibi abstuleras cedo.
+636	Evclio	ecquid agis?
+636b	Strobilvs	Quid agám?
+636c	Evclio	Auferre non potes.
+636d	Strobilvs	Quid vis tibi?
+637	Evclio	Pone.
+637b	Strobilvs	Id quidem pol te datare credo consuetum, senex.
+638	Evclio	Pone hoc sis, aufer cavillam, non ego nunc nugas ago.
+639	Strobilvs	Quid ego ponam? quin tu eloquere quidquid est suo nomine.
+640	Strobilvs	non hercle equidem quicquam sumpsi nec tetigi.
+640b	Evclio	Ostende huc manus.
+641	Strobilvs	Em tibi, ostendi, eccas.
+641b	Evclio	Video. age ostende etiam tertiam.
+642	Strobilvs	Laruae hunc atque intemperiae insaniaeque agitant senem.
+643	Strobilvs	facisne iniuriam mihi?
+643b	Evclio	Fateor, quia non pendes, maximam.
+644	Evclio	atque id quoque iam fiet, nisi fatere.
+644b	Strobilvs	Quid fatear tibi?
+645	Evclio	Quid abstulisti hinc?
+645b	Strobilvs	Di me perdant. si ego tui quicquam abstuli
+646	Strobilvs	nive adeo abstulisse vellem.
+646b	Evclio	Agedum, excutedum pallium.
+647	Strobilvs	Tuo arbitratu.
+647b	Evclio	Ne inter tunicas habeas.
+647c	Strobilvs	Tempta qua lubet.
+648	Evclio	Vah, scelestus quam benigne: ut ne abstulisse intellegam.
+649	Evclio	novi sycophantias. age rusum óstende huc manum
+650	Evclio	dexteram.
+650b	Strobilvs	Em.
+650c	Evclio	Nunc laevam ostende.
+650d	Strobilvs	Quin equidem ambas profero.
+651	Evclio	Iam scrutari mitto. redde huc.
+651b	Strobilvs	Quid reddam?
+651c	Evclio	A, nugas agis,
+652	Evclio	certe habes.
+652b	Strobilvs	Habeo ego? quid habeo?
+652c	Evclio	Non dico, audire expetis.
+653	Evclio	id meum, quidquid habes, redde.
+653b	Strobilvs	Insanis: perscrutatus es
+654	Strobilvs	tuo arbitratu, neque tui me quicquam invenisti penes.
+655	Evclio	Máne, mane. quís illic est? quis hic íntus alter érat tecum simul?
+656	Evclio	perii hercle: ille nunc íntus turbat, hunc si amitto hic abierit.
+657	Evclio	postremo hunc iam perscrutavi, hic nihil habet. abi quo lubet.
+658	Strobilvs	Iuppiter te dique perdant.
+658b	Evclio	Haud male egit gratias.
+659	Evclio	ibo intro atque illi socienno tuo iam interstringam gulam.
+660	Evclio	fugin hinc ab oculis? abin an non?
+660b	Strobilvs	Abeo.
+660c	Evclio	Cave sis † te videam.—
+661	Strobilvs	Emortuom ego me mavelim leto malo
+662	Strobilvs	quam non ego illi dém hodie insidias seni.
+663	Strobilvs	nam híc iam non audebit aurum abstrudere:
+664	Strobilvs	credo ecferet iam secum et mutabit locum.
+665	Strobilvs	attat, foris crépuit. senex eccum aurum ecfert foras.
+666	Strobilvs	tantisper huc ego ad iánuam concessero.
+667	Evclio	Fide censebam maxumam multo fidem
+668	Evclio	esse, ea sublevit os mihi paenissume:
+669	Evclio	ni subvenisset corvos, periissem miser.
+670	Evclio	nimis hercle ego illum corvom ad me veniat velim,
+671	Evclio	qui indicium fecit, ut ego ílli aliquid boni
+672	Evclio	dicam; nam quod edit tam duim quam perduim.
+673	Evclio	nunc hoc ubi abstrúdam cogito solum locum.
+674	Evclio	Silvani lucus extra murum est avius,
+675	Evclio	crebro salicto oppletus. ibi sumam locum.
+676	Evclio	certumst, Silvano potius credam quam Fide.—
+677	Strobilvs	Euge, euge, di me salvom et servatum volunt.
+678	Strobilvs	iam ego illúc praecurram atque inscendam aliquam in arborem
+679	Strobilvs	indeque óbservabo, aúrum ubi abstrudat senex.
+680	Strobilvs	quamquam hic manere mé erus sese iusserat;
+681	Strobilvs	certum est, malam rem potius quaeram cum lucro.—
+682	Lyconides	Dixi tibi, mater, iuxta rem mecum tenes,
+683	Lyconides	super Euclionis filia. nunc te obsecro
+684	Lyconides	resecroque, mater, quod dudum obsecraveram:
+685	Lyconides	fac mentionem cum avonculo, mater mea.
+686	Evnomia	Scis tute facta velle me quae tu velis,
+687	Evnomia	et istúc confido a fratre me impetrassere;
+688	Evnomia	et causa iusta est, siquidem ita est ut praedicas,
+689	Evnomia	te eam cómpressisse vinulentum virginem.
+690	Lyconides	Egone ut te advorsum mentiar, mater mea?
+691	Phaedrivm	Perii, mea nutrix. obsecro te, uterum dolet.
+692	Phaedrivm	Iuno Lucina, tuam fidem!
+692b	Lyconides	Em, mater mea,
+693	Lyconides	tibi rem potiorem verbo: clamat, parturit.
+694	Evnomia	Ei hac intro mecum, gnate mi, ad fratrem meum,
+695	Evnomia	ut istúc quod me oras impetratum ab eo auferam.—
+696	Lyconides	I, iam sequor te, mater. sed servom meum
+697	Lyconides	Strobilum miror ubi sit, quem ego me iusseram
+698	Lyconides	hic opperiri. nunc ego mecum cogito:
+699	Lyconides	si mihi dat operam, me illi irasci iniurium est.
+700	Lyconides	ibo intro, ubí de capite meo sunt comitia.—
+701	Strobilvs	Picis divitiis, qui aureos montes colunt,
+702	Strobilvs	ego solus supero. nam istos reges ceteros
+703	Strobilvs	memorare nolo, hominum mendicabula:
+704	Strobilvs	ego sum ille rex Philippus. o lepidum diem.
+705	Strobilvs	nam ut dudum hinc abii, multo illo adveni prior
+706	Strobilvs	multoque prius me conlocavi in arborem
+707	Strobilvs	indéque spectabam aúrum ubi abstrúdebat senex.
+708	Strobilvs	ubi ille ábiit, ego me deorsum duco de arbore,
+709	Strobilvs	exfodio aulam auri plenam. inde ex eo loco
+710	Strobilvs	video recipere se senem; ille me non videt,
+711	Strobilvs	nam ego declinavi paululum me extra viam.
+712	Strobilvs	attat, eccum ipsum. íbo ut hoc condam domum.—
+713	Evclio	Perii ínterii occidi. quó curram? quo nón curram? tene, téne. quem? quis?
+714	Evclio	nesció, nil video, caécus eo atque equidém quo eam aut ubi sim aút qui sim
+715	Evclio	nequeó cum animo certum ínvestigare. óbsecro vos ego, mi aúxilio,
+716	Evclio	oro óbtestor, sitís et hominem demónstretis, quis eam ábstulerit.
+717	Evclio	quid est? quíd ridetis? nóvi omnes, scio fúres esse hic cómplures,
+718	Evclio	qui véstitu et creta óccultant sese átque sedent quasi sínt frugi.
+719	Evclio	quid aís tu? tibi credére certum est, nam essé bonum ex voltu cógnosco.
+720	Evclio	hem, némo habet horum? occídisti. dic ígitur, quis habet? néscis?
+721	Evclio	heu mé miserum, miseré perii, male pérditus, pessime ornatus eo:
+722	Evclio	tantúm gemiti et mali maéstitiaeque hic diés mi optulít, famem et paúperiem.
+723	Evclio	perditíssimus ego sum omnium ín terra; nam quid mi ópust vita, qui tántum auri
+724	Evclio	perdidí, quod concustódivisedúlo? egomet me défraudavi
+725	Evclio	animúmque meum geniúmque meum;nunc eó alii laetíficantur
+726	Evclio	meo málo et damno. pati néqueo.
+727	Lyconides	Quínam homo hic ante aédis nostras éiulans conquéritur maerens?
+728	Lyconides	átque hic quidem Euclio ést, ut opinor. óppido ego interií: palamst res,
+729	Lyconides	scit peperisse iam, ut ego opinor, filiam suam. nunc mi incertumst
+730	Lyconides	abeam an maneam, an adeam an fugiam. quid agam édepol nescio.
+731	Evclio	Quís homo hic loquitur?
+731b	Lyconides	Égo sum miser.
+731c	Evclio	Immo égo sum, et misere pérditus,
+732	Evclio	cui tanta mala maestitudoque optigit.
+732b	Lyconides	Animo bono es.
+733	Evclio	Quo, obsecro, pacto esse possum?
+733b	Lyconides	Quia istuc facinus, quod tuom
+734	Lyconides	sollicitat animum, id ego feci et fateor.
+734b	Evclio	Quid ego ex te audio?
+735	Lyconides	Id quod verumst.
+735b	Evclio	Quid ego de te commerui, adulescens, mali,
+736	Evclio	quam ob rem ita faceres meque meosque perditum ires liberos?
+737	Lyconides	Deus impulsor mihi fuit, is me ád illam inlexit.
+737b	Evclio	Quo modo?
+738	Lyconides	Fateor peccavisse ét me culpam commeritum scio;
+739	Lyconides	id adeo te oratum advenio ut animo aequo ignoscas mihi.
+740	Evclio	Cur id ausu'sausus es facere, ut id quod non tuom esset tangeres?
+741	Lyconides	Quid vis fieri? factum est illud: fieri infectum non potest.
+742	Lyconides	deos credo voluisse; nam ni vellent, non fieret, scio.
+743	Evclio	At ego deos credo voluisse ut ápud me te in nervo enicem.
+744	Lyconides	Ne ístuc dixis.
+744b	Evclio	Quid tibi ergo meam me invito tactiost?
+745	Lyconides	Quia vini vitio atque amoris feci.
+745b	Evclio	Homo audacissime,
+746	Evclio	cum istacin te oratione huc ad me adire ausum, impudens!
+747	Evclio	nam si istuc ius est ut tu istuc excusare possies,
+748	Evclio	luci claro deripiamus aurum matronis palam,
+749	Evclio	post id si prehensi simus, excusemus ebrios
+750	Evclio	nos fecisse amoris causa. nimis vilest vinum atque amor,
+751	Evclio	si ebrio atque amanti impune facere quod lubeat licet.
+752	Lyconides	Quin tibi ultro supplicatum venio ob stultitiam meam.
+753	Evclio	Non mi homines placent qui quando male fecerunt purigant.
+754	Evclio	tu illam scibas non tuam esse: non attactam oportuit.
+755	Lyconides	Ergo quia sum tangere ausus, haud causificor quin eam
+756	Lyconides	ego habeam potissimum.
+756b	Evclio	Tun habeas me invito meam?
+757	Lyconides	Haud te invito postulo; sed meam esse oportere arbitror.
+758	Lyconides	quin tu iam invenies, inquam, meam illam esse oportere, Euclio.
+759	Evclio	Iam quidem hercle te ad praetorem rapiam et tibi scribam dicam,
+760	Evclio	nisi refers.
+760b	Lyconides	Quid tibi ego referam?
+760c	Evclio	Quod surripuisti meum.
+761	Lyconides	Surripui ego tuom? unde? aut quid id est?
+761b	Evclio	Ita te amabit Iuppiter,
+762	Evclio	ut tu nescis.
+762b	Lyconides	Nisi quidem tu mihi quid quaeras dixeris.
+763	Evclio	Aulam auri, inquam, te reposco, quam tu confessu'sconfessus es mihi
+764	Evclio	te abstulisse.
+764b	Lyconides	Neque edepol ego dixi neque feci.
+764c	Evclio	Negas?
+765	Lyconides	Pernego immo. nam neque ego aurum neque istaec aula quae siet
+766	Lyconides	scio nec novi.
+766b	Evclio	Illam, ex Silvani luco quam abstuleras, cedo.
+767	Evclio	i, refer. dimidiam tecum potius partem dividam.
+768	Evclio	tam etsi fur mihi es, molestus non ero. i vero, refer.
+769	Lyconides	Sanus tu non es qui furem me voces. ego te, Euclio,
+770	Lyconides	dé alia re rescivisse censui, quod ad me attinet;
+771	Lyconides	† magna est res quam ego tecum otiose, si otium est, cupio loqui.
+772	Evclio	Dic bona fide: tu id aurum non surripuisti?
+772b	Lyconides	Bona.
+773	Evclio	Neque eum scis qui abstulerit?
+773b	Lyconides	Istuc quoque bona.
+773c	Evclio	Atque id si scies
+774	Evclio	qui abstulerit, mihi indicabis?
+774b	Lyconides	Faciam.
+774c	Evclio	Neque partem tibi
+775	Evclio	ab eo qui habet indipisces neque furem excipies?
+775b	Lyconides	Ita.
+776	Evclio	Quid si fallis?
+776b	Lyconides	Tum me faciat quod volt magnus Iuppiter.
+777	Evclio	Sat habeo. age nunc loquere quid vis.
+777b	Lyconides	Si me novisti minus,
+778	Lyconides	génere quo sim gnátus: hic mihi ést Megadorus avonculus,
+779	Lyconides	meus pater fuit Antímachus, ego vocor Lyconides,
+780	Lyconides	mater est Eunomia.
+780b	Evclio	Novi genus. nunc quid vis? id volo
+781	Evclio	noscere.
+781b	Lyconides	Filiam ex te tú habes.
+781c	Evclio	Immo éccillam domi.
+782	Lyconides	Eam tu despondisti, opinor, meo avonculo.
+782b	Evclio	Omnem rem tenes.
+783	Lyconides	Is me nunc renuntiare repudium iussit tibi.
+784	Evclio	Repudium rebus paratis, exornatis nuptiis?
+785	Evclio	ut illum di immortales omnes deaeque quantum est perduint,
+786	Evclio	quem propter hodie auri tantum perdidi infelix, miser.
+787	Lyconides	Bono animo es, bene dice. nunc quae res tibi et gnatae tuae
+788	Lyconides	bene feliciterque vortat—ita di faxint, inquito.
+789	Evclio	Ita di faciant.
+789b	Lyconides	Et mihi ita di faciant. audi nunciam.
+790	Lyconides	qui homo culpam admisit in se, nullust tam parvi preti,
+791	Lyconides	quom pudeat, quin purget sese. nunc te obtestor, Euclio,
+792	Lyconides	ut si quid ego erga te imprudens peccavi aut gnatam tuam,
+793	Lyconides	ut mi ignoscas eamque uxorem mihi des, ut leges iubent.
+794	Lyconides	ego me iniuriam fecisse filiae fateor tuae,
+795	Lyconides	Cereris vigiliis, per vinum atque impulsu adulescentiae.
+796	Evclio	Ei mihi, quód ego facinus ex te aúdio?
+796b	Lyconides	Cur eiulas,
+797	Lyconides	quém ego avom feci iam ut esses filiai nuptiis?
+798	Lyconides	nam tua gnata peperit, decumo mense post: numerum cape;
+799	Lyconides	ea re repudium remisit avonculus causa mea.
+800	Lyconides	i intro, exquaere, sitne ita ut ego praedico.
+800b	Evclio	Perii oppido,
+801	Evclio	ita mihi ad malum malae res plurimae se adglutinant.
+802	Evclio	ibo intro, ut quid huius verum sit sciam.—
+802b	Lyconides	Iam te sequor.
+803	Lyconides	haec própemodum iam esse ín vado salútis res vidétur.
+804	Lyconides	nunc servom esse ubi dicam meum Strobilum non reperio;
+805	Lyconides	nisi etiam hic opperiar tamen paulisper; postea intro
+806	Lyconides	hunc subsequar. nunc interim spatium ei dabo exquirendi
+807	Lyconides	meum factum ex gnatae pedisequa nutrice anu: ea rem novit.
+808	Strobilvs	Di ímmortales, quíbus et quantis mé donatis gaúdiis.
+809	Strobilvs	quadrilibrem aulam aúro onustam hábeo. quis me est ditior?
+810	Strobilvs	quis me Athenis nunc magis quisquam est homo cui di sint propitii?
+811	Lyconides	Certo enim ego vocem hic loquentis modo mi audire visus sum.
+811b	Strobilvs	Hem,
+812	Strobilvs	érumne ego aspició meum?
+812b	Lyconides	Videón ego hunc servóm meum?
+813	Strobilvs	Ipsus est.
+813b	Lyconides	Haud alius est.
+813c	Strobilvs	Congrediar.
+813d	Lyconides	Contollam gradum.
+814_815	Lyconides	credo ego illum, út iussi, eámpse anum adiisse, huius nutrícem virginis.
+816	Strobilvs	Quin ego illi me invenisse dico hanc praedam atque eloquar,
+817	Strobilvs	igitur orabo ut manu me emittat. ibo atque eloquar.
+818	Strobilvs	repperi—
+818b	Lyconides	Quid repperisti?
+818c	Strobilvs	Non quod pueri clamitant
+819	Strobilvs	in faba se repperisse.
+819b	Lyconides	Iamne autem, ut soles? deludis.
+820	Strobilvs	Ere, mane, eloquar iam, ausculta.
+820b	Lyconides	Age ergo loquere.
+820c	Strobilvs	Repperi hodie,
+821	Strobilvs	ere, divitias nimias.
+821b	Lyconides	Vbinam?
+821c	Strobilvs	Quadrilibrem, inquam, aulam auri plenam.
+822	Lyconides	Quod ego facinus audio ex te? Euclioni hic seni subripuit.
+823	Lyconides	ubi id est aurum?
+823b	Strobilvs	In arca apud me. nunc volo me emitti manu.
+824	Lyconides	Égone te emittám manu,
+825	Lyconides	scélerum cumulatissume?
+826	Strobilvs	Abi, ere, scio quam rem geras.
+827	Strobilvs	lépide hercle animum tuom temptavi. iám ut eriperes apparabas:
+828	Strobilvs	quid faceres, si repperissem?
+828b	Lyconides	Non potes probasse nugas.
+829	Lyconides	i, redde aurum.
+829b	Strobilvs	Reddam ego aurum?
+829c	Lyconides	Redde, inquam, út huic reddatur.
+829d	Strobilvs	Vnde?
+830	Lyconides	Quod modo fassu'sfassus es esse in arca.
+830b	Strobilvs	Soleo hercle ego garrire nugas.
+831b	Strobilvs	Itá loquor.
+831c	Lyconides	At scin quo modo?
+832b	Strobilvs	Vel hercle énica,
+833	Strobilvs	numquam hinc feres a me
+834_frg1	Strobilvs	pro illís corcotis, stróphiis, sumptu uxório
+834_frg2	Strobilvs	ut admemordit hominem
+834_frg3	(Evclio)	ego ecfodiebam ín die denos scrobes.
+834_frg4	(Evclio)	nec noctu nec diu quietus umquam servabam eam: nunc dormiam.
+834_frg5	(Evclio)	qui mi holera cruda ponunt, hallec adduint.

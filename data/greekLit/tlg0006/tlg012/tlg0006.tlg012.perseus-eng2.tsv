@@ -1,0 +1,569 @@
+ref	speaker	text
+1	Peasant	O ancient plain of land, the streams of Inachus, from which king Agamemnon once mounted war on a thousand ships and sailed to the land of Troy. After he had slain Priam, the ruler of Ilium,
+5	Peasant	and captured the famous city of Dardanus, he came here to Argos and set up on the high temples many spoils of the barbarians. And in Troy he was successful; but at home he died by the guile of his wife Clytemnestra
+10	Peasant	and the hand of Aegisthus, son of Thyestes. And he left behind the ancient scepter of Tantalus, and is dead; but Aegisthus rules the land, possessing Agamemnon’s wife, the daughter of Tyndareus. Now as for those whom he left in his house when he sailed to Troy,
+15	Peasant	his son Orestes and his young daughter Electra: when Orestes was about to die at the hand of Aegisthus, his father’s old servant stole him away and gave him to Strophius to bring up in the land of the Phocians. Electra stayed in her father’s house,
+20	Peasant	and when she came to the blooming season of youth, the foremost suitors of the land of Hellas asked for her in marriage. But Aegisthus feared she might bear to some chieftain a son who would avenge Agamemnon, and so he kept her at home and did not betroth her to any bridegroom.
+25	Peasant	When even this filled him with great fear, that she might secretly bear children to some noble lord, Aegisthus planned to kill her, but her mother, although cruel at heart, rescued her from his hand. For she had a pretext for having slain her husband,
+30	Peasant	but she feared that she would be despised for the murder of her children. So then, for these reasons, Aegisthus devised such a scheme: he promised gold to anyone who should kill Agamemnon’s son, who had left the country as an exile, while Electra he gave
+35	Peasant	in marriage to me. My ancestors were Mycenaeans; in that respect at least I am not to blame. My family was noble in race but poor in money—which is the ruin of good birth. He gave her to a powerless man so that his fear might lose its power.
+40	Peasant	For if some man of high position got her, he would have roused the sleeping blood of Agamemnon and judgment would have come at some time to Aegisthus. But I have never (Cypris knows this too) dishonored her in bed; she is still a virgin indeed.
+45	Peasant	I am ashamed to have the daughter of a wealthy man and violate her, when I was not born of equal rank. And I groan for the wretched Orestes, called my kinsman, if he shall ever return to Argos and see the unfortunate marriage of his sister.
+50	Peasant	And whoever says I am a fool if I do not touch a young girl when I have her in my house, let him know that he measures soundness of mind by worthless standards of judgment, and he himself is a fool.
+54	Electra	O black night, nurse of the golden stars,
+55	Electra	in which I go to the river’s streams, bearing this pitcher resting on my head—not because I have come to such a point of necessity, but so that I may show to the gods Aegisthus’ insolence—and send forth laments into the wide sky, to my father.
+60	Electra	For the deadly daughter of Tyndareus, my mother, has cast me out of the house to please her husband; since she has borne other children in her union with Aegisthus, she considers Orestes and me secondary in the home.
+64	Peasant	Why, unhappy one, do you do this work, laboring for my sake,
+65	Peasant	though you were well brought up before, and do not stop, even when I tell you this?
+67	Electra	I hold you equal to the gods in kindness, for in my distress you have not insulted me. It is a great allotment for mortals
+70	Electra	to find a healer for ill fortune, such as I have in you. And so, even though unbidden, I ought to share your labors, relieving you of work as far as I have strength, so that you may bear it more easily. You have enough to do outside; I must keep the house
+75	Electra	in order. It is pleasant for the worker coming in from outside to find things within right.
+77	Peasant	Go, then, if you wish; and in fact the springs are not far from my house. When it is day, I will drive the oxen to my lands and sow the fields.
+80	Peasant	For no idler, though he has the gods’ names always on his lips, can gather a livelihood without hard work. Exeunt Peasant and Electra. Enter Orestes and Pylades.
+82	Orestes	Pylades, I hold you first among men as a kind and trusted friend to me. You alone of my friends have honored me, Orestes,
+85	Orestes	being as I am in dreadful suffering from Aegisthus, who killed my father, he and my most deadly mother. I have come from the mystic shrine of the god to Argive land, and no one knows it, to repay my father’s murderers with murder.
+90	Orestes	During this past night, going to my father’s tomb, I wept and cut off a lock of my hair as an offering and sacrificed over the altar the blood of a slaughtered sheep, unnoticed by the tyrants who rule this land. And now I do not set foot within the walls,
+95	Orestes	but I have come to the borders of this land combining two desires: I may escape to another country if anyone on the watch should recognize me; and, looking for my sister (for they say that she lives here, joined in marriage, and is no longer a virgin),
+100	Orestes	I may meet with her and, having her as an accomplice for murder, I may learn clearly what is happening within the walls. And now, since dawn is lifting up her bright eye, let us step aside from this path. For either some plowman or serving maid
+105	Orestes	will come in our sight, from whom we may ask if my sister lives in this place. But now that I see this maidservant, bearing a weight of water on her shorn head, let us sit down, and inquire
+110	Orestes	of this slave girl, if we may receive some word about the matter, Pylades, for which we have come to this land. They retire a little.
+112	Electra	Hasten your step, it is time; go onward, onward, weeping! Ah me!
+115	Electra	I am Agamemnon’s child, and Clytemnestra, hated daughter of Tyndareus, bore me; the citizens call me unhappy Electra.
+120	Electra	Alas for my cruel pain and hateful life! O father, Agamemnon, you lie in Hades, by the butchery of your wife and Aegisthus.
+125	Electra	Come, waken the same lament, take up the enjoyment of long weeping.
+127	Electra	Hasten your step, it is time; go onward, onward, weeping. Ah me!
+130	Electra	In what city and what household do you wander about, my wretched brother, leaving your pitiable sister in our ancestral home, to great pain?
+135	Electra	Come to me, the unhappy one, as a deliverer from this pain, oh Zeus, Zeus, and as a defender for my father against his most hateful bloodshed; bring the wanderer to shore in Argos.
+140	Electra	Take this pitcher from my head and put it down, so that I may cry aloud the night-time laments for my father. A wail, a song of death, of death, for you, father, under the earth, I speak the laments
+145	Electra	in which I am always engaged, day by day, tearing my skin with my nails, and striking my cropped head with my hand, for your death.
+150	Electra	Oh, oh, tear my face; as a clear-sounding swan beside the river’s streams calls to its dearest father, dying in the crafty snares of the
+155	Electra	net, so I lament you, my unhappy father,
+157	Electra	washed by the very last bath, in the most piteous bed of death. Oh, me,
+160	Electra	your bitter cleaving by the axe, father, the bitter plans of the way from Troy! Your wife welcomed you with no victor’s garlands or crowns, but with a two-edged sword,
+165	Electra	making you the mournful victim of Aigisthus, she got a treacherous bed-fellow.
+167	Chorus	O Electra, daughter of Agamemnon, I have come to your rustic courtyard. A milk-drinker from Mycenae has come, he has come,
+170	Chorus	a mountain walker; he reports that the Argives are proclaiming a sacrifice for the third day from now, and that all maidens are to go to Hera’s temple.
+175	Electra	My unhappy heart beats fast, friends, but not at adornment or gold; nor will I set up choruses with the maidens of Argos
+180	Electra	and beat my foot in the mazes of the dance. By tears I pass the night; tears are my unhappy care day by day. See if my filthy hair,
+185	Electra	and the rags of my dress, will be fit for a princess, a daughter of Agamemnon, or for Troy, once taken, which remembers my father.
+190	Chorus	Mighty is the goddess; come then, and borrow from me thick-woven clothes to wear, and gold—as a favor to me—accessories to adornment. Do you think to rule over your enemies by tears, if you do not revere the gods?
+195	Chorus	Honoring the gods not by lamentation but by prayers, you will have good fortune, child.
+198	Electra	No god attends to the voice of the ill-fated one,
+200	Electra	or to the slaying of my father long ago. Alas for the dead, and for the living vagabond, who dwells in another land somewhere,
+205	Electra	miserably wandering to a slave’s hearth, yet born of that renowned father. I myself live in a poor man’s house, wasting my life away, an exile from my father’s house,
+210	Electra	on the mountain crags. But my mother, with a new husband, makes her home in a bed stained by blood.
+213	Chorus Leader	Helen, your mother’s sister, is the cause of many evils to the Hellenes and to your house.
+215	Electra	Ah! Women, I have broken off my lament; strangers, who had their lair at the altar, are rising from ambush towards the household. Let us escape the villains by flight, you along the path and I to the house.
+220	Orestes	Stay, poor girl; do not fear my hand.
+221	Electra	O Phoebus Apollo! I beseech you to spare my life.
+222	Orestes	May I kill others more hated than you!
+223	Electra	Go away! Do not touch one whom you must not touch.
+224	Orestes	There is no one I have a better right to touch.
+225	Electra	Then why are you in ambush, with drawn sword, near my house?
+226	Orestes	Wait and hear, and you will soon say the same.
+227	Electra	I am still; in any case, I am yours, since you are the stronger.
+228	Orestes	I have come to bring you word from your brother.
+229	Electra	Oh best of friends! Is he alive or dead?
+230	Orestes	Alive; for I want to tell you the good news first.
+231	Electra	May you be happy, as a reward for your most welcome tidings.
+232	Orestes	I give that blessing for us two to have in common.
+233	Electra	Where does the unhappy one live, in his unhappy exile?
+234	Orestes	He goes miserably about, not following the customs of any one city.
+235	Electra	Surely he does not want for a living, day by day?
+236	Orestes	He has that, but an exile is a helpless man at best.
+237	Electra	What is this message you have come bringing from him?
+238	Orestes	If you are alive, and if so, how you are.
+239	Electra	Well then, you see first of all how withered my body is.
+240	Orestes	Yes, so wasted with sorrow that I sigh for it.
+241	Electra	And my head and hair, close shaven as if by a Scythian’s razor.
+242	Orestes	Your brother and your dead father perhaps gnaw at your heart.
+243	Electra	Alas! For what is dearer to me than they?
+244	Orestes	Ah! What are you to your brother, do you think?
+245	Electra	He is far away, not here to be my friend.
+246	Orestes	Why are you living here, far from the city?
+247	Electra	I am married, stranger; a deadly match.
+248	Orestes	I pity your brother. Is your husband a Mycenaean?
+249	Electra	Not one to whom my father ever hoped to give me.
+250	Orestes	Tell me so that I may hear and inform your brother.
+251	Electra	I live in his house, at a distance from the city.
+252	Orestes	A ditch-digger or a herdsman is worthy of the house.
+253	Electra	He is a man poor but noble, and respectful to me.
+254	Orestes	What is this respect that your husband has?
+255	Electra	He has never dared to touch me in bed.
+256	Orestes	Does he hold some form of religious chastity, or does he think you unworthy?
+257	Electra	He did not think himself worthy to insult my family.
+258	Orestes	And how was he not delighted to make such a marriage?
+259	Electra	He thinks the person who gave me did not have that right, stranger.
+260	Orestes	I understand; he fears that he may someday be punished by Orestes.
+261	Electra	He does fear that, but he is also a virtuous man.
+262	Orestes	Ah! You have described a noble man, and he must be treated well.
+263	Electra	Yes, if ever the one now absent comes home.
+264	Orestes	But did your mother, who gave you birth, endure this?
+265	Electra	Women love their husbands, stranger, not their children.
+266	Orestes	Why did Aegisthus insult you in this way?
+267	Electra	He planned for me to bear powerless children, when he gave me to such a man.
+268	Orestes	So that you might not bear sons to punish him, of course?
+269	Electra	That was his plan; may he make amends to me for it!
+270	Orestes	Does your mother’s husband know that you are a virgin?
+271	Electra	He does not know; we steal that from him by our silence.
+272	Orestes	Are these women who hear our talk friends of yours ?
+273	Electra	They will keep both your words and mine well hidden.
+274	Orestes	What then could Orestes do in this matter if he comes to Argos?
+275	Electra	Do you ask this? You have said a shameful word; isn’t it the critical time now?
+276	Orestes	But if he does come, how might he kill his father’s murderers?
+277	Electra	By daring such things as his enemies dared against my father.
+278	Orestes	And would you dare, with him, to kill your mother?
+279	Electra	Yes, with that same axe by which my father died.
+280	Orestes	Am I to tell him this, and that your purpose is steadfast?
+281	Electra	Once I had shed my mother’s blood, I might die!
+282	Orestes	Ah! Would that Orestes were near by, to hear that!
+283	Electra	But, stranger, I would not know him if I saw him.
+284	Orestes	No wonder, for you were both young when you were parted.
+285	Electra	There is only one of my friends who would recognize him.
+286	Orestes	The man who is said to have stolen him away from murder?
+287	Electra	Yes, the old man, my father’s old servant.
+288	Orestes	Did the dead man, your father, find burial?
+289	Electra	He found what he could, cast out of the house.
+290	Orestes	Alas, the things you have said! For perception of suffering, even another’s, gnaws at mortals. Speak, so that when I know, I may tell your brother the story, unpleasant, but necessary to hear. Pity is not present at all in clownishness,
+295	Orestes	but in wise men. And indeed it is not without mischief for the wise to have overly profound thoughts.
+297	Chorus Leader	And I have the same desire in my heart as this man. Being far from the town, I do not know the city’s scandals, and now I want to learn them.
+300	Electra	I will speak, if I must—and one must speak to a friend—about my own and my father’s heavy misfortunes. Since you are setting the tale in motion, I entreat you, stranger, tell Orestes of our sorrows, mine and his. First of all, in what clothes I live like a beast in a stall,
+305	Electra	with what filth I am weighted down, under what roof I dwell, having lived in a royal home; I myself working hard on my clothes at the loom, or else I shall go barely clad and do without; always carrying water from the springs myself,
+310	Electra	with no share in the festival rites, no part in the dance. I turn away from married women, as a virgin; and I turn away from Castor, who sought me in marriage before he joined the gods, for I was his relative. But my mother, in the spoils of Troy,
+315	Electra	is seated on her throne, and at her chair stand slaves from Asia, my father’s plunder, fastening their Trojan robes with golden brooches. And still my father’s blood has rotted black on the wall, while the one who killed him
+320	Electra	mounts the same chariot and goes forth; and is proud to hold in his blood-stained hands the scepter with which my father used to command the Hellenes. Agamemnon’s grave, dishonoured, has not yet ever received any libations, or branch of myrtle,
+325	Electra	but his altar is barren of ornament. That famous one, my mother’s husband, leaps on the grave, they say, when soaked in drink, and pelts my father’s marble monument with stones, and dares to say this to us:
+330	Electra	Where is your son Orestes? Is he here to defend the tomb for you nobly? Orestes is insulted in this way while absent. But, stranger, I beg you, report these things. There are many calling him to come—I am their interpreter—these hands, this tongue, my broken heart,
+335	Electra	my shorn head, and his own father. For it is shameful, if his father exterminated the Trojans but Orestes is unable to kill a man, one against one, being young and born from a more noble father.
+339	Chorus Leader	And look, I see him, I mean your husband,
+340	Chorus Leader	on his way home, his day’s work done.
+341	Peasant	Oh! who are these strangers I see at my door? Why have they come here to my rustic gate? Do they want something from me? For it is shameful for a woman to be standing with young men.
+345	Electra	Dearest, do not be suspicious of me; you shall hear the truth; for these strangers have come to me as messengers of news from Orestes. But, strangers, pardon him for what he said.
+349	Peasant	What do they say? The man is alive and sees the light of day?
+350	Electra	He is, at least in their report, and I believe them.
+351	Peasant	Surely then he remembers something of your father’s wrongs and your own?
+352	Electra	These are things to hope for; a man in exile is powerless.
+353	Peasant	What message from Orestes have they come to declare?
+354	Electra	He sent them as spies of my wrongs.
+355	Peasant	Then they see a part of it, and perhaps you are telling them the rest.
+356	Electra	They know; they have all these things in abundance.
+357	Peasant	Then shouldn’t you have opened the doors to them long before? Go into the house; for in return for your good tidings, you shall find as much hospitality as my house holds in store.
+360	Peasant	Servants, take their baggage within the house. Do not contradict me, since you are friends coming from a friend; for, even if I am poor, I will not display manners that are ill-bred.
+364	Orestes	By the gods! Is this the man who makes a fraud of your marriage,
+365	Orestes	because he does not want to shame Orestes?
+366	Electra	This is the one who is called my husband, unhappy as I am.
+367	Orestes	Ah! There is no exact way to test a man’s worth; for human nature has confusion in it. For instance, I have seen before now the son of a noble father
+370	Orestes	worth nothing, and good children from evil parents; famine in a rich man’s spirit, and a mighty soul in a poor man’s body. How then does one rightly distinguish and judge these things? By wealth? A sorry test to use.
+375	Orestes	Or by those who have nothing? But poverty has a disease, it teaches a man to be wicked in his need. But shall I turn to warfare? Who, facing the enemy’s spear, could be a witness as to who is brave? It is best to leave these matters alone, at random.
+380	Orestes	For this man, neither important in Argos, nor puffed up by the good reputation of his family, but one of the many, has been found to be the best. Do not be foolish, you who wander about full of empty notions, but judge those noble among men by their company
+385	Orestes	and by their habits. For such men rule well both states and homes; while those bodies that are empty of mind are only ornaments in the market-place. For the strong arm does not await the battle any better than the weak;
+390	Orestes	this depends on natural courage. But, since Agamemnon’s son, both present and not present, for whose sake we have come, is worthy of it, let us accept a lodging in this house. Calling to his servants. We must go within this house, slaves. May a man poor
+395	Orestes	but eager be a better host for me than a rich man! And so I am content with the reception into this man’s house, though I would have wanted your brother, in good fortune, to lead me to his fortunate home. Perhaps he may come; the oracles of Loxias are
+400	Orestes	sure, but human prophecy I dismiss. Exeunt Orestes and Pylades.
+401	Chorus Leader	Now more than before, Electra, I feel the warmth of joy at my heart; for perhaps good fortune, advancing with difficulty, might come to a good resting-place.
+404	Electra	O reckless man, why, knowing the poverty of your house,
+405	Electra	did you welcome these strangers, greater than you?
+406	Peasant	What? If they are really as noble as they seem, won’t they be equally content among great and small?
+408	Electra	Since you, one of the small, have now made this error, go to my father’s dear old servant,
+410	Electra	who tends his flocks, an outcast from the city, by the river Tanaus which cuts a boundary between Argive land and the land of Sparta; bid him come, since these men have arrived at my house, and provide something for the guests’ meal.
+415	Electra	He will be glad, and will offer prayers to the gods, when he hears that the child, whom he once saved, is alive. I cannot get anything from my mother or from my father’s house; for we would bring bitter news, if she, the hard-hearted, were to learn that Orestes is still alive.
+420	Peasant	I will take this message to the old man, if you wish; but go inside the house at once and make things ready there. Surely a woman, if she wants to, can find many additions to a meal. Really there is still enough in the house
+425	Peasant	to cram them with food for one day at least. It is in such cases, whenever I fail in my intentions, that I see how wealth has great power, to give to strangers, and to expend in curing the body when it falls sick; but money for our daily food
+430	Peasant	comes to little; for every man when full, rich or poor, gets an equal amount. Exeunt Electra and Peasant.
+432	Chorus	O famous ships, you that once with countless oars went to Troy, conducting dances with the Nereids,
+435	Chorus	where the music-loving dolphin leapt and rolled at your dark-blue prows, bringing Achilles, the son of Thetis, light in the leap of his foot,
+440	Chorus	with Agamemnon to the banks of Trojan Simois.
+442	Chorus	The Nereids, leaving Euboea’s headlands, brought from Hephaestus’ anvil his shield-work of golden armor,
+445	Chorus	up to Pelion and the glens at the foot of holy Ossa, the Nymphs’ watch-tower . . . where his father, the horseman, was training the son of Thetis as a light for Hellas,
+450	Chorus	sea-born, swift-footed for the sons of Atreus.
+452	Chorus	I heard, from someone who had arrived at the harbor of Nauplia from Ilium, that
+455	Chorus	on the circle of your famous shield, O son of Thetis, were wrought these signs, a terror to the Phrygians: on the surrounding base of the shield’s rim, Perseus the throat-cutter, over
+460	Chorus	the sea with winged sandals, was holding the Gorgon’s body, with Hermes, Zeus’ messenger, the rustic son of Maia.
+464	Chorus	In the center of the shield the sun’s bright circle
+465	Chorus	was shining on winged horses, and the heavenly chorus of stars, Pleiades, Hyades, bringing defeat to the eyes of Hector;
+470	Chorus	and upon his gold-forged helmet were sphinxes, bearing in their talons prey from singing. On his breast-plate a lioness, breathing flame, was eager in flight, with her claws,
+475	Chorus	seeing the colt of Pirene.
+476	Chorus	On the bloody hilt four-footed horses were prancing, while over their backs black dust rose up. But your adultery killed the lord of such mighty warriors,
+480	Chorus	evil-minded daughter of Tyndareus! For this the gods of heaven will one day send you to death;
+485	Chorus	truly the day will come when I shall see, under your red throat, blood gushing forth at the sword.
+487	Old man	Where, where is my young queen and mistress, Agamemnon’s child, whom I once brought up? How steep is the approach to her house,
+490	Old man	for a wrinkled old man to ascend with this foot! Still, for these friends, I must drag along my back bent double and sinking knees. Oh, daughter—for I see you now before the house—I have come, bringing you from my own sheep
+495	Old man	this newborn nursling of the flock, having drawn it away from its mother, and garlands, and cheeses I have taken from the press, and this old treasure of Dionysus, furnished with fragrance, small, but sweet to pour a cup of it into a weaker drink.
+500	Old man	Let some one carry these gifts into the house for the guests. I have moistened my eyes with tears, and wish to wipe them off on this shred of my robe.
+503	Electra	Why are your eyes wet, old man? Have my troubles stirred your memory, after an interval of time?
+505	Electra	Or are you groaning over the sad exile of Orestes, and over my father, whom you once held in your arms and brought up, in vain for you and for your friends?
+508	Old man	In vain; but still I could not endure this: for I came to his grave, an addition to my journey,
+510	Old man	and falling on it I wept for its desolation; then I opened the wine-skin which I am bringing to the guests, and poured a libation, and set myrtle-sprigs round the tomb. On the alter itself I saw a black-fleeced ram as an offering, and there was blood, not long poured out,
+515	Old man	and severed locks of yellow hair. And I wondered, child, who ever dared come to the the tomb; for it was no Argive at least. But perhaps your brother has somehow come secretly and on his return has done honor to his father’s wretched grave.
+520	Old man	Go look to see if the color of the cut lock is the same as yours, putting it to your own hair; it is usual for those who have the same paternal blood to have a close bodily resemblance in most points.
+524	Electra	Old man, your words are unworthy of a wise man,
+525	Electra	if you think my own brave brother would come to this land secretly for fear of Aegisthus. Then, how will a lock of hair correspond, the one made to grow in the wrestling schools of a well-bred man, the other, a woman’s lock, by combing? No, it is impossible.
+530	Electra	But you could find in many people hair very similar, although they are not of the same blood, old man.
+532	Old man	Then stand in the footprint and see if the tread of the boot will measure with your own foot, child.
+534	Electra	How could there be an imprint of feet on a stony plot of ground?
+535	Electra	And if there is, the foot of brother and sister would not be the same in size, for the male conquers.
+538	Old man	There is not, even if your brother, coming to this land . . . by which you might know your loom’s weaving,
+540	Old man	in which I once stole him away from death?
+541	Electra	Don’t you know that I was still young when Orestes was driven out of the land? And even if I had woven him a robe, how could he, a child then, have the same one now, unless his clothes grew together with his body?
+545	Electra	But either a stranger, taking pity on his grave. . .
+547	Old man	Where are the guests? I want to see them and question them about your brother.
+549	Electra	There they are, coming quickly out of the house.
+550	Old man	They are well-born, but that may ring false; for many of the well-born are base. However; I give the guests welcome.
+553	Orestes	Welcome, old man! To which of your friends, Electra, does this ancient remnant of a man belong?
+555	Electra	This is the one who brought up my father, stranger.
+556	Orestes	What are you saying? Is this the one who stole away your brother?
+557	Electra	This is the one who saved him, if indeed he is still alive.
+558	Orestes	Oh! Why does he look at me, as if he were examining the clear mark impressed on a silver coin? Is he comparing me to someone?
+560	Electra	Perhaps he is glad to see in you a companion of Orestes.
+561	Orestes	A beloved man, yes. But why is he circling all around me?
+562	Electra	I too am amazed, looking at this, stranger.
+563	Old man	O mistress, daughter Electra, pray to the gods.
+564	Electra	For what thing, present or absent?
+565	Old man	To have a beloved treasure, which the god is revealing.
+566	Electra	See: I call on the gods. Or whatever do you mean, old man?
+567	Old man	Look now at this man, my child, your dearest one.
+568	Electra	I have been looking for a long time, to see whether you have lost your mind.
+569	Old man	Lost my mind, because I see your brother?
+570	Electra	What do you mean, old man, by this word, unhoped for?
+571	Old man	That I see Orestes here, Agamemnon’s son.
+572	Electra	What mark do you see, by which I shall be persuaded?
+573	Old man	A scar along his brow, where he fell and drew blood one day in his father’s home when chasing a fawn with you.
+575	Electra	What are you saying? I see the sign of the fall.
+576	Old man	Then do you hesitate to embrace your dearest one?
+577	Electra	Not any longer, old man; for my heart is persuaded by your tokens. O you who have appeared at last, I hold you, beyond all hope.
+579b	Orestes	And you are held by me at last.
+580	Electra	I never expected it.
+580b	Orestes	Nor did I hope.
+581	Electra	Are you that one?
+581b	Orestes	Yes, your one ally. If I draw back the cast of the net I am aiming for—but I have confidence; or else we must no longer believe in gods, if wrong is to be victorious over right.
+585	Chorus	You have come, you have come, oh, long-delayed day, you have lighted up, you have made visible a beacon to the city, who in long ago exile went forth from his father’s house, unhappily wandering.
+590	Chorus	A god, now, a god brings our victory, my dear. Lift up your hands, lift up your words, send prayers to the gods for your brother with fortune, with fortune,
+595	Chorus	to enter the city.
+596	Orestes	Well; I have the loving pleasures of your greeting and later I will give them back in turn. You, old man, for you have come at the right time, tell me, what should I do to avenge myself on my father’s murderer
+600	Orestes	and on my mother,the partner in his unholy marriage? Do I still have any well-disposed friends in Argos? Or am I wholly bankrupt, just as my fortunes are? With whom shall I ally myself? By night or day? What course shall I take against my enemies?
+605	Old man	Child, you have no friend in your misfortune. For this thing is a godsend indeed, to share in common, both good and bad. But you—for you have been destroyed from the foundations, in the eyes of your friends, and you have left them no hope—hear it from me and know:
+610	Old man	all that you have is in your own arm and fortune, to win your father’s home and your city.
+612	Orestes	What must I do then to accomplish this?
+613	Old man	Kill Thyestes’ son and your mother.
+614	Orestes	I have come for that victor’s crown; but how shall I grasp it?
+615	Old man	Not by going within the walls, even if you wanted to.
+616	Orestes	Is he well furnished with garrisons and body-guards?
+617	Old man	You have understood; for, clearly, he is afraid of you, and does not sleep.
+618	Orestes	Well; it is for you to plan the next step, old man.
+619	Old man	Hear me then; for something has just come to me.
+620	Orestes	May you reveal something good, and may I understand it.
+621	Old man	I saw Aegisthus, when I was on my way here.
+622	Orestes	I approve what you have said. Where was he?
+623	Old man	Near these fields, at his stables.
+624	Orestes	What was he doing? I see some hope, out of difficulties.
+625	Old man	He was preparing a feast for the Nymphs, I thought.
+626	Orestes	In return for the bringing up of children or for a coming birth?
+627	Old man	I only know this: he was preparing to sacrifice an ox.
+628	Orestes	With how many men? Or alone with his slaves?
+629	Old man	No Argive was there, but a band of his own servants.
+630	Orestes	Surely there isn’t anyone who will know me if he sees me, old man?
+631	Old man	There are slaves, who have never even seen you.
+632	Orestes	Would they be well disposed to me, if I should prevail?
+633	Old man	Yes, for that is the way of slaves, luckily for you.
+634	Orestes	However might I approach him then?
+635	Old man	By going where he will see you as he sacrifices.
+636	Orestes	He has fields by the road, it seems?
+637	Old man	Yes, and when he sees you there, he will invite you to the feast.
+638	Orestes	I shall be a bitter companion in the feast, if the god wishes it.
+639	Old man	After that, you yourself invent something, as it falls out.
+640	Orestes	Well said. But my mother, where is she?
+641	Old man	At Argos; but she will join her husband for the feast.
+642	Orestes	Why didn’t my mother set out with her husband?
+643	Old man	From fear of the citizens’ reproach she stayed behind.
+644	Orestes	I understand; she knows that the city suspects her.
+645	Old man	Something like that; for an unholy woman is an object of hatred.
+646	Orestes	How then shall I kill her and him at once?
+647	Electra	I shall prepare my mother’s slaughter!
+648	Orestes	And as for the other matter, fortune will ordain well.
+649	Electra	Let this man here help us with both.
+650	Old man	I will; but how will you find a way to kill your mother?
+651	Electra	Go to Clytemnestra, old man, and say this: report that I have given birth to a male child.
+653	Old man	That you have given birth some time ago, or quite recently?
+654	Electra	Ten days ago, in which a woman who has given birth stays pure.
+655	Old man	And how does this grant us the slaughter of your mother?
+656	Electra	She will come, when she hears of my childbirth pangs.
+657	Old man	How is that? Do you think she cares for you, child?
+658	Electra	Yes; and she will weep, surely, over my child’s low rank.
+659	Old man	Perhaps; bring your story back again to the turning-point.
+660	Electra	Well then, if she comes, it is clear that she will die.
+661	Old man	Yes, she will come right up to the door of your house.
+662	Electra	Won’t it then be a little thing for her to turn aside to Hades?
+663	Old man	May I die, once I have seen this!
+664	Electra	First of all, old man, guide my brother—
+665	Old man	To the place where Aegisthus is now sacrificing to the gods?
+666	Electra	Then, going to meet my mother, give her my message.
+667	Old man	So that the very words will seem to have been said by you.
+668	Electra	Your work begins at once; you have drawn the first lot in the slaughter.
+669	Orestes	I would go, if some one would show me the way.
+670	Old man	Yes, I can escort you myself, not against my will.
+671	Orestes	O Zeus, god of my fathers, be also the vanquisher of my enemies—
+672	Electra	And have pity on us; for we have suffered pitiably—
+673	Old man	Yes, indeed, have pity on your own descendants.
+674	Electra	And Hera, you who rule Mycenae’s altars—
+675	Orestes	Give us victory, if we are asking for what is right.
+676	Old man	Yes, indeed, give them the right of vengeance for their father.
+677	Orestes	You too, father, living below the earth through an unholy deed—
+678	Electra	And Lady Earth, to whom I give my hands—
+679	Old man	Defend, defend these, your dearest children.
+680	Orestes	Now come and bring with you all the dead as allies.
+681	Electra	Those who destroyed the Trojans in war with you—
+682	Old man	And all who hate the unholy and polluted.
+683	Electra	Do you hear me, you who suffered dreadful things from my mother?
+684	Old man	Your father hears everything, I know; but it is time to be on our way.
+685	Electra	And I tell you therefore that Aegisthus is to die; if you fall dead in the struggle, I am also dead, do not count me as alive; for I will strike my heart with a two-edged sword. I will go indoors and make things ready there.
+690	Electra	So that if a good report comes from you, the whole house will cry aloud in triumph; but, if you die, it will be the opposite of that. These are my words to you.
+693	Orestes	I know it all.
+693b	Electra	Therefore you must be a man. Exeunt Orestes, Pylades, and Old Man. And you, women, please take care to give
+695	Electra	a shout in signal of this contest. I will keep a sword ready, holding it in my hand, for I will not ever, if defeated, submit to my enemies the right to insult my body. Exit Electra.
+699	Chorus	The story remains in old legends
+700	Chorus	that Pan, the keeper of wild beasts, breathing sweet-voiced music on his well-joined pipes, once brought from its tender mother on Argive hills
+705	Chorus	a lamb with beautiful golden fleece. A herald stood on the stone platform and cried aloud, To assembly, Mycenaeans, go to assembly
+710	Chorus	to see the omens given to our blessed rulers. . . . and they honored the house of Atreus.
+713	Chorus	The altars of beaten gold were set out; and through the town the
+715	Chorus	altar fires of the Argives blazed; the flute, handmaid of the Muse’s song, sounded its note sweetly, and lovely songs of the golden lamb swelled forth, saying that Thyestes had the luck; for he
+720	Chorus	persuaded Atreus’ own wife to secret love, and carried off to his house the portent; coming before the assembly he declared that he had in his
+725	Chorus	house the horned sheep with fleece of gold.
+726	Chorus	Then, it was then that Zeus changed the radiant paths of the stars, and the light of the sun, and the
+730	Chorus	bright face of dawn; and the sun drove across the western back of the sky with hot flame from heaven’s fires, while the rain-clouds went northward and Ammon’s
+735	Chorus	lands grew parched and faint, not knowing moisture, robbed of heaven’s fairest showers of rain.
+737	Chorus	It is said, but I have small belief in it, that the sun turned round his glowing
+740	Chorus	throne of gold, changing it to the misfortune of mankind, for the punishment of mortals. But tales that frighten men are profitable for service to the gods; of whom you had no thought, when you
+745	Chorus	killed your husband, you who are the relative of famous brothers.
+747	Chorus Leader	Oh, oh! My friends, did you hear a noise—or did an empty notion come to me?—like the underground rumbling from Zeus? Look, the breeze rises, bringing with it a sign.
+750	Chorus Leader	Mistress, Electra, leave the house!
+751	Electra	My friends, what is it? How do we stand in the contest?
+752	Leader	I only know this; I hear a wailing that means bloodshed.
+753	Electra	I heard it also, far off, but still heard.
+754	Leader	Yes, the sound is coming a long way, but it is clear.
+755	Electra	The groan was of an Argive; was it from my friends?
+756	Leader	I don’t know; for the whole tune of the shout is confused.
+757	Electra	You are calling out to me my death; why do I delay?
+758	Leader	Hold back, to learn your fortune clearly.
+759	Electra	No, no; we are vanquished; where are the messengers?
+760	Leader	They will come; it is no trivial matter to kill a king.
+761	Messenger	O victorious maidens of Mycenae, I report to all his friends that Orestes has conquered, and Aegisthus, the murderer of Agamemnon, lies on the ground; but we must offer prayers to the gods.
+765	Electra	Who are you? How trustworthy is your announcement?
+766	Messenger	Don’t you know your brother’s servant when you look at me?
+767	Electra	O best of friends! I could not recognize your face out of fear; but now I know you well. What are you saying? Is my father’s hated murderer dead?
+770	Messenger	He is dead; I am telling you twice what you certainly want to hear.
+771	Electra	O gods, and all-seeing justice, at last you have come. In what way and by what form of death did he kill Thyestes’ son? I would like to learn.
+774	Messenger	After we had left this house,
+775	Messenger	we stepped onto the broad highway and went to the place where the famous King of Mycenae was. He turned out to be walking in a well-watered garden, plucking a wreath of tender myrtle-sprays for his head; when he saw us, he called out, Welcome, strangers! Who are you
+780	Messenger	and from where do you come? from what country? Orestes said, We are Thessalians, going to the Alpheus river to sacrifice to Olympian Zeus. When Aegisthus heard that, he said, You must be my guests for the feast
+785	Messenger	with us now, for I happen to be sacrificing an ox to the Nymphs; and if you get out of bed at dawn, it will make no difference to you. But let us go within—while he was addressing us, he took us by the hand and led us off the road—you must not refuse.
+790	Messenger	And when we were in the house, he gave the command: Let someone bring water immediately for my guests, so that they may stand around the altar near the basin. But Orestes said: Just now we purified ourselves in clean water from the river’s streams.
+795	Messenger	So if strangers must join in the sacrifice with citizens, Aegisthus, we are ready and will not refuse, lord. So they ended their public conversation. The slaves who formed the master’s bodyguard laid aside their spears, and all applied their hands to the work.
+800	Messenger	Some brought the bowl to catch the blood, others took up baskets, while others kindled fire and set cauldrons around the hearth, and the whole roof rang. Then your mother’s bed-fellow took barley for sprinkling, and cast it upon the altar with these words,
+805	Messenger	Nymphs of the rocks, may I and my wife, the daughter of Tyndareus, often sacrifice at home, in good fortune as now, and may my enemies suffer—meaning you and Orestes. But my master prayed for the opposite, not speaking the words aloud,
+810	Messenger	that he might win his father’s house. Aegisthus took from a basket a long straight knife, and cutting off some of the calf’s hair laid it with his right hand on the sacred fire, and then cut the calf’s throat when the servants had lifted it upon their shoulders, and said this to your brother:
+815	Messenger	They boast that this is among the honorable accomplishments for the Thessalians: to cut up a bull rightly and to tame horses; take the knife, stranger, and show us if the report about the Thessalians is true.
+819	Messenger	Orestes seized in his hands the well-hammered Dorian knife and
+820	Messenger	threw from his shoulders his graceful buckled robe; he chose Pylades as an assistant in the work and drove back the servants; and taking the calf by the hoof, he laid bare its white flesh, with arm outstretched, and flayed the hide quicker than a runner
+825	Messenger	finishes the two laps of the horses’ race-course; and then he laid the flanks open. Aegisthus took the entrails in his hands and inspected them. Now the liver had no lobe, while the portal vein and near-by gall-bladder revealed threatening approaches to the one who was observing it.
+830	Messenger	Aegisthus was angry, but my master asked, Why are you disheartened? Stranger, I fear some treachery from abroad. Agamemnon’s son is the man I hate most, and an enemy to my house. But Orestes said, Do you really fear treachery from an exile,
+835	Messenger	when you rule the city? Instead of the Dorian knife, let someone bring me a Thessalian axe and let me split the breast-bone, so that we may hold the sacrificial feast. He took the axe and cut. Now Aegisthus took up the entrails, and was inspecting and sorting them out. As he was bending down,
+840	Messenger	your brother rose on tiptoe and struck him on the spine; his back-bone broke apart; with his whole body he struggled up and down, and cried out, dying hard in his blood. As soon as the servants saw it, they rushed to arms,
+845	Messenger	many to fight against two; yet Pylades and Orestes in their bravery stood to face them, brandishing their weapons. Then he said: I do not come hostile to this city or to my own servants; I, the unhappy Orestes, have avenged myself on the murderer of my father;
+850	Messenger	but do not kill me, old servants of my father! They, when they heard his words, held back their spears, and he was recognized by an old man, who had been long in the household. Immediately they crowned your brother with a wreath, and shouted with joy.
+855	Messenger	And he comes bringing a head to show you, not that of the Gorgon, but of the one you hate, Aegisthus; his death today has paid in blood a bitter debt of blood.
+859	Chorus	Set your step to the dance, my dear,
+860	Chorus	like a fawn leaping high up to heaven with joy. Your brother is victorious and has accomplished the wearing of a crown . . . beside the streams of Alpheus. Come sing
+865	Chorus	a glorious victory ode, to my dance.
+866	Electra	O light, O blaze of the sun, drawn by its team! O earth and night, all that I saw before; now I am free to open my eyes, for Aegisthus, my father’s murderer, has fallen.
+870	Electra	Come, let me bring out whatever adornment for hair that I have and my house contains, friends, and I shall wreath the head of my conquering brother.
+873	Chorus	It is for you to bring adornment now for his head;
+875	Chorus	our dance, dear to the Muses, will go on. Now, those who were once our dear kings will rule our land justly, having destroyed the unjust. So let the shout, harmonious with joy, go up.
+880	Electra	O glorious victor, Orestes, son of a father victorious in battle under Troy, receive this band for the locks of your hair. You have come home, running a contest of the stadium that was not useless, but rather killing
+885	Electra	Aegisthus, the murderer of your father and mine. And you, his companion, Pylades, taught by a most pious father, receive a garland from my hand; for you also bear an equal part of the contest, with Orestes. May you always seem to me fortunate!
+890	Orestes	First believe that the gods, Electra, are the leaders of our fortune, and then praise me as the servant of them and of fate. I come, having killed Aegisthus not in word but in deed; to add this proof to your knowledge,
+895	Orestes	I am bringing you his corpse, which, if you wish, you may expose as prey for wild animals or impale and press it down on a stake as spoil for birds, the children of the air; for now he is your slave, once called your master.
+900	Electra	I am ashamed, but equally I wish to speak.
+901	Orestes	What is it? Speak, as you are free from fear.
+902	Electra	I am ashamed to insult the dead, for fear someone might hurl malice at me.
+903	Orestes	There is no one who would blame you.
+904	Electra	Our citizens are hard to please, and love scandal.
+905	Orestes	Speak, if you need to say anything, sister; for we engaged in hostilities with him on terms without truce.
+907	Electra	Well then! Which of your evil acts shall I tell of first, as a beginning? What sort of end shall I make? What part of my speech shall I assign to the middle place? And yet I never ceased, throughout the early mornings,
+910	Electra	repeating what I wished to say to your face, if ever I were free from my old terrors. And now I am; so I will pay you back with those reproaches I wanted to make when you were alive. You destroyed me, and orphaned me
+915	Electra	and this man here of a dear father, though you were wronged in no way by us; and you made a shameful marriage with my mother, and killed her husband, who led the armies of Hellas, though you never went to Troy. You were so foolish that you really expected, in marrying my mother, that she would not be unfaithful to you,
+920	Electra	though you were wronging my father’s bed. Know that whoever ruins another’s wife, in secret love, and then is forced to take her himself, is pitiable, if he thinks that the chastity which did not govern her before will do so with him.
+925	Electra	You lived most miserably, although you thought it otherwise; you knew well that you had made an unholy marriage, and my mother knew that she had in you an impious husband. Both being wicked, she took up your fortune, you her evil.
+930	Electra	Among all the Argives you would hear this: That woman’s husband, not that man’s wife. Although this is a shameful thing, for the wife to rule the house and not the husband; and I hate those children who are called in the city not the sons of the man, their father,
+935	Electra	but of their mother. For instance, when a man makes a remarkable marriage, one above his rank, there is no talk of the husband but only of the wife. This deceived you the most, in your ignorance: you professed to be some one, strong in your wealth,
+940	Electra	but that is nothing, except to associate with briefly. It is nature that is secure, not wealth; for, always standing by, it takes away troubles; but prosperity, when it lives wickedly and with fools, flies out of the house, flowering for a short time.
+945	Electra	As to your women, I am silent—for it is not good for a maiden to speak of this—but I will tell riddles that can be understood. You were insolent because you had a king’s house and were endowed with good looks. May I never have a husband with a girl’s face, but one with a man’s ways.
+950	Electra	For the children of the latter cling to a life of arms, while the fair ones are only an ornament in the dance. Spurning the corpse with her foot Begone, knowing nothing of how you were discovered and paid the penalty in time. So let no evildoer suppose, even if he runs the first step well,
+955	Electra	that he will get the better of Justice, until he comes to the end of the finish-line and makes the last turn in life.
+957	Chorus Leader	He did terrible things, and repaid them to you and Orestes; for Justice has great strength.
+959	Electra	Well then; you must carry the body of this man inside
+960	Electra	and hide it, slaves, so that when my mother comes, she may not see his corpse before her slaughter.
+962	Orestes	Wait! Let us go into another matter.
+963	Electra	What? Those are not rescuers from Mycenae whom I see?
+964	Orestes	No, but the mother who bore me.
+965	Electra	Then finely she walks to the middle of the net. —And here she comes, splendid in her chariot and dress.
+967	Orestes	What are we going to do? Shall we kill our mother?
+968	Electra	Surely pity did not seize you, when you saw your mother?
+969	Orestes	Ah! How can I kill her when she bore me and brought me up?
+970	Electra	As she killed your father and mine.
+971	Orestes	O Phoebus, you prophesied a great folly—
+972	Electra	Where Apollo is a fool, who are the wise?
+973	Orestes	You who declared I was to kill my mother, whom it is clearly wrong to kill.
+974	Electra	How can you be hurt by avenging your father?
+975	Orestes	I shall stand trial as a matricide, though I was pure before.
+976	Electra	And by not defending your father, you will be impious.
+977	Orestes	I, my mother—? To whom will I pay the penalty for her murder?
+978	Electra	And to whom, if you give up our father’s vengeance?
+979	Orestes	Was it a fiend who spoke in the likeness of the god?
+980	Electra	Seated on the holy tripod? I do not think so.
+981	Orestes	I cannot believe that this oracle was well prophesied.
+982	Electra	Do not become a coward and fall into unmanliness!
+983	Orestes	Am I to devise the same crafty scheme for her?
+984	Electra	The same death that you gave to her husband, Aegisthus.
+985	Orestes	I will go in; it is a dreadful task I am beginning and I will do dreadful things. If the gods approve, let it be; to me the contest is bitter and also sweet.
+988	Chorus	Hail, Queen of the land of Argos, child of Tyndareus,
+990	Chorus	and sister of those two noble sons of Zeus who dwell in the fiery heavens among the stars, whose honored office it is to save mortals in the high waves. Welcome, I give you worship equal to the blessed gods
+995	Chorus	for your wealth and great prosperity. Now is the time to pay our court to your fortunes. Welcome, o queen.
+998	Clytemnestra	Come out of the wagon, Trojan maids, and take my hand, that I may step down from the chariot.
+1000	Clytemnestra	The homes of the gods are adorned with Phrygian spoils, but I have obtained these women, choice objects from the land of Troy, in return for the daughter whom I lost, a slight reward but an ornament to my house.
+1004	Electra	And, mother—for I live as a slave
+1005	Electra	in this miserable house, cast out from my father’s home—may I not take that blessed hand of yours?
+1007	Clytemnestra	These slaves are here; take no trouble on my account.
+1008	Electra	What? You sent me away from home, a captive; I was taken when my home was taken, like these,
+1010	Electra	all of us orphaned of a father.
+1011	Clytemnestra	Well, your father laid such plots against those whom least of all he should have, his own family. I will tell you; although when a woman gets an evil reputation, her tongue is bitter.
+1015	Clytemnestra	In my opinion, not rightly; but it is correct for those who learn about the matter to hate, if it deserves hatred; if not, why hate at all? Now Tyndareus gave me to your father not so that I or any children I might bear should die.
+1020	Clytemnestra	But that man went from the house, taking my child, with the persuasion of a marriage with Achilles, to Aulis which held the fleet; and there he stretched Iphigenia over the pyre, and cut her white cheek. And if, as a cure for the capture of the city,
+1025	Clytemnestra	or as a benefit to his house, or to save his other children, he had killed one on behalf of many, I would have pardoned him. But, because Helen was lustful and the one who had her as a wife did not know how to punish the betrayer—for these reasons he destroyed my child.
+1030	Clytemnestra	Well, although I was wronged, I would not have been angry at this, nor would I have killed my husband. But he came back to me with a girl, raving and possessed, and put her in his bed, and had two brides at once in the same house.
+1035	Clytemnestra	A woman is a foolish thing, I don’t deny it; but, this granted, whenever a husband goes astray and rejects his own bed, the woman is likely to imitate her husband and find another love. And then in us the blame shines clearly,
+1040	Clytemnestra	while the men, who caused this, are not badly spoken of. Now if Menelaus had been secretly snatched from his home, should I have killed Orestes to save Menelaus, my sister’s husband? How would your father have endured this? And so isn’t it right for him to die
+1045	Clytemnestra	when he had killed what was mine, since I would have suffered at his hands? I killed him, I turned where indeed it was possible to go—to his enemies. For which one of your father’s friends would have joined me in his murder? Speak, if you want to say anything, and make your retort with frankness,
+1050	Clytemnestra	in what way your father died unfairly.
+1051	Chorus Leader	Justly spoken, but this justice is shameful. For a woman should yield to her husband in all things, if she has sense; anyone who does not agree does not come within the scope of what I say.
+1055	Electra	Remember, mother, those last words of yours, giving me frankness towards you.
+1057	Clytemnestra	I say it again, and I do not deny it, child.
+1058	Electra	Then will you treat me badly, when you hear it?
+1059	Clytemnestra	No, no, I will give some pleasure to your heart.
+1060	Electra	I will speak, and this is the beginning of my preface: oh, mother, I wish that you had a better heart. For though your beauty, and Helen’s, is worthy to bring you praise, yet you two were born true sisters, both frivolous, not worthy of Castor.
+1065	Electra	She was carried off, willingly ruined; and you have destroyed the bravest man in Greece, putting forward the excuse that you killed a husband for the sake of a child; for they don’t know you so well as I do. You who, before your daughter’s death was decided,
+1070	Electra	as soon as your husband had started from home, were adorning the golden locks of your hair at the mirror. A wife who decks herself out for beauty, when her husband is gone from home—strike her off the list as worthless.
+1075	Electra	There is no need for her to show her pretty face out of doors, unless she is seeking some mischief. Of all the women in Hellas you were the only one I know to be joyful when Troy was fortunate, and with a clouded face when it was weaker, since you did not want Agamemnon to return from Troy.
+1080	Electra	And yet it was in your power to be chaste, and rightly; you had a husband, no worse than Aegisthus, whom Hellas chose to be its commander; and when your sister Helen had done her work, it was possible for you to achieve great fame,
+1085	Electra	for the bad gives a standard of comparison to the good and provides a spectacle. But if, as you say, my father killed your daughter, what is the wrong I and and my brother have done you? How was it that after you had killed your husband, you did not assign to us our father’s home,
+1090	Electra	but you brought the goods belonging to another to bed, buying your marriage with wages? And how is it that your husband is not exiled in the place of your son, nor has he died in my place, although he has killed me, alive, twice as much as my sister? If murder, giving judgment, requites murder, your
+1095	Electra	son Orestes and I must kill you to avenge our father. For if that was just, then so is this. Whoever marries a wicked woman, looking to wealth or noble birth, is a fool; for humble wives, if chaste, are better in the home than great ones.
+1100	Chorus Leader	Chance is in the marriages of women; among mankind, I see some fall out well, others not.
+1102	Clytemnestra	Child, it was always your nature to love your father. This is what happens: some children are for their fathers, others in turn love their mothers more than a father.
+1105	Clytemnestra	I will forgive you; for I do not rejoice so very much at what I have done, child.
+1109	Clytemnestra	You, a woman who has just given birth—why is your body so unwashed and meanly clad? Alas for my schemes!
+1110	Clytemnestra	I drove on in anger against my husband more than I should have.
+1111	Electra	You sigh too late, when you have no remedy. My father is dead; but why do you not recall that exile, your own wandering son?
+1114	Clytemnestra	l am afraid; I am looking to my interests, not his.
+1115	Clytemnestra	For he is angry, they say, over the murder of his father.
+1116	Electra	And why do you cause your husband to be cruel to me?
+1117	Clytemnestra	Such are his ways. You have a stubborn nature also.
+1118	Electra	Yes, for I am in distress. Yet I will cease from my anger.
+1119	Clytemnestra	And then he will no longer be harsh to you.
+1120	Electra	He is proud; for he lives in my home.
+1121	Clytemnestra	You see? Again you are rekindling new quarrels.
+1122	Electra	I am silent; I fear him—as I fear him.
+1123	Clytemnestra	Stop this talk! But why did you summon me, child?
+1124	Electra	You have heard, I suppose, that I have given birth;
+1125	Electra	in thanks for this, please sacrifice—for I do not know how—on the tenth day, as is the custom for the child. For I have no experience, being childless before.
+1128	Clytemnestra	This is work for another, the one who delivered you.
+1129	Electra	I was all alone in my labor and at the baby’s birth.
+1130	Clytemnestra	Is this household situated with no friends as neighbors?
+1131	Electra	No one is willing to have the poor as friends.
+1132	Clytemnestra	But I will go to make the tenth-day sacrifice to the gods for the child; and when I have done you this favor, I will go to the field where my husband is sacrificing to the
+1135	Clytemnestra	Nymphs. Take this team away, my attendants, and bring it to the stalls; and when you think that I have finished this sacrifice to the gods, be ready; for I must also please my husband.
+1139	Electra	Go into a poor house; but please take care
+1140	Electra	that my smoke-grimed walls do not smear your robes with soot. For you will make the sacrifice to the gods that you ought to make. Going in to the house. The basket is ready, and the knife sharpened, the same that killed the bull by whose side you will lie, struck down. Even in Hades’ house you will be the bride of the one
+1145	Electra	whom you slept with in life. This is the favor I will give you, and you will give me retribution for my father. Exit Electra.
+1147	Chorus	Requital for evils; the breezes of the house shift and blow. At another time my leader, my own, fell murdered in the bath,
+1150	Chorus	and the roof and stone walls of the house cried aloud, while he said: O cruelty! My wife, why are you murdering me on my return to my dear country in the tenth year? . . .
+1155	Chorus	Retribution for straying love has flowed back and brings to judgment the one who killed her wretched husband, when he came at last to his home and to the towering Cyclopean walls; with her own hand she killed him with the sharp-edged weapon,
+1160	Chorus	holding the axe in her hands. Unhappy husband! whatever the curse that possessed that wretched woman. Like a lioness of the hills that ranges through the meadowland woods, she accomplished these things.
+1165	Clytemnestra	O children, by the gods, do not kill your mother.
+1166	Chorus	Do you hear her cries within the house?
+1167	Clytemnestra	O God! Ah me!
+1168	Chorus	I also wail for you, overpowered by your children. Truly the god deals out justice, whenever it befalls.
+1170	Chorus	You have suffered cruelly, unhappy one, yet you did unholy things to your husband.
+1172	Chorus Leader	But here they come from the house, defiled in the newly shed blood of their mother, a triumphal rout, evidence of the pitiable sacrifice.
+1175	Chorus Leader	There is no house more pitiable than the race of Tantalus, nor has there ever been.
+1177	Orestes	O Earth, and Zeus who sees all mortal acts, look at these loathsome bloody deeds, these two bodies
+1180	Orestes	lying on the earth at the blow from my hand, atonement for my suffering . . .
+1182	Electra	Too many tears, my brother, and I am the cause. Unhappy, that I came to fiery rage against this woman, who was my mother!
+1185	Chorus	Alas for your fate; you gave birth to unbearable pain, and you suffered it, miserably and beyond, from your children. Yet you have rightly paid for their father’s murder.
+1190	Orestes	Ah, Phoebus! you proclaimed in song unclear justice, but you have brought about clear woes, and granted me a bloody destiny far from the land of Hellas. To what other city can I go?
+1195	Orestes	What host, what pious man will look at me, who killed my mother?
+1198	Electra	Ah me! Where can I go, to what dance, to what marriage? What husband will receive me
+1200	Electra	into the bridal bed?
+1201	Chorus	Again, again your thought changes with the breeze; for now you think piously, though you did not before, and you did dreadful things,
+1205	Chorus	my dear, to your unwilling brother.
+1206	Orestes	Did you see how the unhappy one threw off her robe and showed her bosom in the slaughter, alas, hurling to the ground the limbs that gave me birth? And her hair, I—
+1210	Chorus	I know it well; you passed through agony, hearing the mournful wail of the mother that bore you.
+1214	Orestes	She uttered this cry, putting her hand to my chin:
+1215	Orestes	My child, I entreat you! And she clung to my cheeks, so that the sword fell from my hand.
+1218	Chorus	The unhappy one! How did you endure to see the blood
+1220	Chorus	of your mother, breathing her last before your eyes?
+1221	Orestes	I threw my cloak over my eyes, and began the sacrifice by plunging the sword into my mother’s throat.
+1224	Electra	And I urged you on and
+1225	Electra	put my hand to the sword together with you.
+1226	Chorus	You have done the most dreadful of deeds.
+1227	Orestes	Take and hide the limbs of our mother beneath a robe, and close the wounds. Turning to the corpse Ah! You gave birth to your own murderers.
+1230	Electra	There, I am putting this cloak over the one loved and not loved.
+1232	Chorus	An end of great troubles for the house.
+1233	Chorus Leader	Divine forms are seen above the house. But see the ones who are appearing over the top of the house—spirits or gods from heaven?
+1235	Chorus Leader	For this path does not belong to men. Why ever do they come into the clear sight of mortals?
+1238	Dioskouroi	Son of Agamemnon, listen; the twin sons of Zeus, your mother’s brothers,
+1240	Dioskouroi	Castor and his brother Polydeuces, are calling you. Having just now calmed the swell of the sea, terrible for ships, we have come to Argos when we saw the slaying of our sister, your mother. Now she has her just reward, but you have not acted justly,
+1245	Dioskouroi	and Phoebus, Phoebus—but I am silent, for he is my lord; although he is wise, he gave you oracles that were not. But it is necessary to accept these things. As to what remains, you must do what Fate and Zeus have accomplished for you. Give Electra to Pylades as his wife to take to his home;
+1250	Dioskouroi	but you leave Argos; for it is not for you, who killed your mother, to set foot in this city. And the dread goddesses of death, the one who glare like hounds, will drive you up and down, a maddened wanderer. Go to Athens and embrace the holy image of Pallas;
+1255	Dioskouroi	for she will prevent them, flickering with dreadful serpents, from touching you, as she stretches over your head her Gorgon-faced shield. There is a hill of Ares, where the gods first sat over their votes to decide on bloodshed,
+1260	Dioskouroi	when savage Ares killed Halirrothius, son of the ocean’s ruler, in anger for the unholy violation of his daughter, so that the tribunal is most sacred and secure in the eyes of the gods.
+1264	Dioskouroi	You also must run your risk here, for murder.
+1265	Dioskouroi	An equal number of votes cast will save you from dying by the verdict; for Loxias will take the blame upon himself, since it was his oracle that advised your mother’s murder. And this law will be set for posterity, that the accused will always win his case if he has equal votes.
+1270	Dioskouroi	Then the dread goddesses, stricken with grief at this, will sink into a cleft of the earth beside this hill, a holy, revered prophetic shrine for mortals. You must found an Arcadian city beside the streams of Alpheus near the sacred enclosure to Lycaean Apollo;
+1275	Dioskouroi	and the city will be called after your name. I say this to you. As for this corpse of Aegisthus, the citizens of Argos will cover it in the earth in burial. But as for your mother, Menelaus, who has arrived at Nauplia only now after capturing Troy,
+1280	Dioskouroi	will bury her, with Helen helping him; for she has come from Proteus’ house, leaving Egypt, and she never went to Troy; Zeus, to stir up strife and bloodshed among mortals, sent a phantom of Helen to Ilium. Now let Pylades, having one who is both a virgin and a married woman,
+1285	Dioskouroi	go home from the Achaean land, and let him conduct the one called your brother-in-law to the land of Phocis, and give him a weight of riches. But you set out along the narrow Isthmus, and go to Cecropia’s blessed hill.
+1290	Dioskouroi	For once you have completed your appointed lot of murder, you will be happy, freed from these troubles.
+1292	Chorus	Sons of Zeus, is it right for us to draw near to speak with you?
+1294	Dioskouroi	It is right, for those not polluted by this murder.
+1295	Electra	May I too share your conversation, sons of Tyndareus?
+1296	Dioskouroi	You too; to Phoebus I will attribute this bloody deed.
+1298	Chorus	How was it that you, being gods and the brothers of this murdered woman,
+1300	Chorus	did not keep the death-goddesses away from her house?
+1301	Dioskouroi	Necessity’s fate led to what must be, and unwise speech from the mouth of Phoebus.
+1303	Electra	But what Apollo, what sort of oracles, ordained for me to be my mother’s murderer?
+1305	Dioskouroi	The deeds were shared, the fates were shared; one ancestral curse has ground down both.
+1308	Orestes	Ah, my sister, seeing you after a long time, at once I am robbed of your affection,
+1310	Orestes	and I must abandon you, abandoned by you.
+1311	Dioskouroi	She has a husband and a home; she does not suffer pitiably, except that she leaves the city of the Argives.
+1314	Electra	And what other unhappiness is greater
+1315	Electra	than to leave the boundary of one’s native land?
+1316	Orestes	But I shall leave my father’s house, and at a stranger’s tribunal undergo trial for my mother’s murder.
+1319	Dioskouroi	Have courage; you will go
+1320	Dioskouroi	to the holy town of Pallas; only hold out.
+1321	Electra	Clasp me to your breast, my dearest brother; for the curse of our mother’s blood is separating us from our father’s home.
+1325	Orestes	Throw your arms in close embrace about me. Lament as if I were dead, over my grave.
+1327	Dioskouroi	Alas! You have said things terrible even for gods to hear. For in me and in the Olympians there is
+1330	Dioskouroi	pity for much-suffering mortals.
+1331	Orestes	I shall no longer see you!
+1332	Electra	Nor will I draw near your sight!
+1333	Orestes	These are my last words to you.
+1334	Electra	Farewell, my city!
+1335	Electra	And a long farewell to you, my fellow-countrywomen!
+1336	Orestes	Are you going already, most faithful one?
+1337	Electra	I am going, my young eye wet with tears.
+1340	Orestes	Go, Pylades, and be happy; marry Electra.
+1342	Dioskouroi	Marriage will be for them to think of. But go towards Athens, seeking to escape these hounds of hell, for they are pursuing you fearfully,
+1345	Dioskouroi	the dark-skinned ones, with snakes for hands, holding a reward of dreadful pains. But we two must go in haste over the Sicilian sea to rescue the seagoing ships. As we go through the plains of the air,
+1350	Dioskouroi	we do not come to the aid of those who are polluted; but we save and release from severe hardships those who love piety and justice in their ways of life. And so, let no one wish to act unjustly,
+1355	Dioskouroi	or set sail with perjurers; as a god, I give this address to mortals.
+1357	Chorus	Farewell! Any mortal who is able to fare well, and is not worn down by any misfortune, achieves happiness.

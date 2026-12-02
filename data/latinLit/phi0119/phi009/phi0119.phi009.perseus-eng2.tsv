@@ -1,0 +1,685 @@
+ref	speaker	text
+cast		Dramatis Personae PERIPHIANES, an aged Athenian of rank. STRATIPPOCLES, his son by a former wife. APAECIDES, an aged Athenian, friend of Periphanes. EPIDICUS, servant of Periphanes. CHAERIBULUS, a young Athenian, friend of Stratippocies. THESPRIO, armour-bearer to Stratippocles. A CAPTAIN of . A BANKER. PHILIPPA, a woman of , the mother of Telestis. ACROPOLISTIS, a music-girl, mistress of Stratippocles. TELESTIS, daughter of Periphanes and Philippa. A MUSIC-GIRL.
+scene		(Scene—Athens: before the houses of PERIPHANES, APAECIDES, and CHAERIBULUS.)
+subject		THE SUBJECT. The plot of this Play is of an involved nature. Periphanes, an aged Athenian, has a son, born in wedlock, named Stratippocles. By Philippa, a woman of Epidaurus, whom he has formerly seduced, he has had a daughter, named Telestis who has been residing with her mother at Thebes. A war arising between the Athenians and Thebans, Stratippocles, on setting out for the army, commissions Epidicus, his father’s servant, to purchase for him Acropolistis, a music-girl, of whom lie is enamoured. Epidicns, on this, persuades Periphanes that this girl is really his daughter by Philippa, whom he has not seen for many years, and that she has been taken captive at Thebes, and brought to Athens. On this the old man gives Epidicus the requisite sum, and she is brought home and introduced to him as his daughter Telestis. In the meantime, Stratippocles meets with another damsel who has been taken captive, and agrees with a Banker to borrow forty mince, for the purpose of purchasing her. He returns to Athens, and resolves not to meet his father until he has paid the money to the Banker and gained possession of the damsel, and Epidicus is threatened by him with a severe punishment, if he does not manage to raise the sum required. On this he accosts his aged master, and tells him that he must find a wife for his son, who is about to purchase a singing-girl of the name of Acropolistis. The old man is persuaded to give a sum of money to Epidicus for the purpose of buying Acropolistis, that she may be kept out of the way of his son. On receiving the money, Epidicus hands it over to Stratippocles, to be paid to the Banker. The old gentleman having that morning ordered a singing-girl to be hired to perform at a sacrifice at his house, she is brought to him as Acropolistis, having been instructed how to play her part. A Captain, who admires Acropolistis, having heard that Periphanes has purchased her, applies to him, and offers to give him a profit of ten minae if he will transfer her to him. Periphanes, thereupon, brings to him the music-girl who is assuming that character (while the real Acropolistis is taken for his daughter), on which the Captain discovers the deception, and Periphanes finds out that the girl is already free, and has been only brought to his house to perform at the sacrifice. At this conjuncture Philippa arrives, having heard that her daughter has been brought to Athens. Periphanes meets her, and assures her that her daughter is safe at his house. On this, Philippa is introduced to Acropolistis, and declares that she is not her daughter, and that Periphanes has been imposed upon. On being questioned,Acropolistis confesses that she has only called Periphanes her father because lie has called her his daughter. Epidicus, on being discovered to be guilty of this second fraud upon his master, is greatly alarmed; but just then he perceives the Banker, who has come for the money, leading the Theban captive. He immediately recognizes her as Telestis, the real daughter of Periphanes and Philippa, Stratippocles, somewhat to his sorrow, is informed that the captive is his half-sister, and therefore, most probably, consoles himself with Acropolistis. For making this discovery, Epidicus is not only pardoned by Periphanes, but receives his freedom.
+argument		THE ACROSTIC ARGUMENT. An old gentleman, thinking her his daughter, purchases (Emit) a music-girl, by the advice (Persuasu) of his servant, who, a second time (Iterum), substitutes for him, in place of his son’s mistress, another one hired; he gives (Dat) to his master’s son the money; with it the young man, not knowing it (Imprudens), purchases his sister. Soon afterwards, by the aid of a woman whom he has seduced, and of a Captain, the old man understands (Cognoscit) that he has been imposed upon, as (Ut) the one is in search of his mistress, the other of her daughter. But (Sed) on finding his daughter, he gives his servant his liberty.
+1	EPIDICUS	Harkye! young man.
+1b	THESPRIO	Who pulls me by the cloak, when thus in haste?
+2	EPIDICUS	An intimate.
+2b	THESPRIO	I confess it; for with your annoyance you are too intimate.
+3	EPIDICUS	But do look back, Thesprio!
+3b	THESPRIO	What? Is it Epidicus that I see?
+5	EPIDICUS	Why surely you’ve the use of your eyes.
+6	THESPRIO	Greetings to you.
+6b	EPIDICUS	May the Gods grant what you desire. I’m glad that you’ve got here safe.
+7b	THESPRIO	What besides?
+7c	EPIDICUS	According to the usage, a dinner shall be given you.
+8b	THESPRIO	I agree.
+8c	EPIDICUS	What to do?
+8d	THESPRIO	That I’ll accept it, if you offer it.
+9	EPIDICUS	How are you? Fare you as you could wish?
+9a	THESPRIO	The proof’s before you.
+10	EPIDICUS	Marvellous! You seem quite plump and hearty.
+10b	THESPRIO	Thanks to this.
+11	EPIDICUS	Which, indeed, you ought to have parted with long ago.
+12	THESPRIO	I’m less of a pilferer now than formerly.
+12b	EPIDICUS	How so?
+12c	THESPRIO	I rob above-board.
+13	EPIDICUS	May the immortal Gods confound you, with what huge strides you do walk! for when I caught sight of you at the harbour, I began to run at a rapid pace;
+15	EPIDICUS	I was hardly able to overtake you just now.
+15b	THESPRIO	You are a town wit.
+15c	EPIDICUS	I know that you, on the other hand, are a military gentleman.
+16b	THESPRIO	Speak out as boldly as you please.
+17	EPIDICUS	How say you? Have you been well all along?
+17b	THESPRIO	In a varied way.
+17c	EPIDICUS	Those who are well in a varied way, a race of men of the goat kind or of the panther kind, don’t please me.
+19	THESPRIO	What do you wish me to tell you but that which is fact?
+19b	EPIDICUS	To answer to these things fairly;
+20	EPIDICUS	how’s our master’s son? Is he well?
+20b	THESPRIO	Stout as a boxer and an athlete.
+21	EPIDICUS	You’ve brought me joyous tidings on your arrival. But where is he?
+22b	THESPRIO	I came here together with him.
+22c	EPIDICUS	Where is he then? Unless, perchance, you’ve brought him in your wallet, or, perhaps, in your knapsack.
+23b	THESPRIO	May the Gods confound you!
+23c	EPIDICUS	I want to make enquiries of you. Lend me your attention; attention shall be lent you in return.
+25	THESPRIO	You say what’s law.
+25b	EPIDICUS	It becomes me to do so.
+25c	THESPRIO	But why now are you acting the Praetor over us?
+26	EPIDICUS	What other person in Athens will you say is more deserving of it than I?
+26a	THESPRIO	But still, Epidicus, one thing is wanting for your Praetorship.
+27b	EPIDICUS	What, pray?
+27c	THESPRIO	You shall know; two lictors two osier bundles of twigs—
+28b	EPIDICUS	Woe unto you! But how say you—?
+29b	THESPRIO	What is it you ask?
+29c	EPIDICUS	Where are the arms of Stratippocles?
+30	THESPRIO	I’ faith, they’ve gone over to the enemy.
+30b	EPIDICUS	What, his arms?
+30c	THESPRIO	Aye, and quickly too.
+30a	EPIDICUS	Do you say that seriously?
+31a	THESPRIO	Seriously I say it; the enemy have got them.
+32	EPIDICUS	By my troth, a disgraceful affair.
+32b	THESPRIO	Still, before now, other persons have done the same. This affair will turn out to his honor.
+33b	EPIDICUS	How so?
+33c	THESPRIO	Because it has been so to others before.
+34	EPIDICUS	Mulciber, I suppose, made the arms which Stratippocles had;
+35	EPIDICUS	they flew over to the enemy.
+35b	THESPRIO	Why, then, e’en let this son of Thetis lose them; the daughters of Nereus will bring him others.
+37	EPIDICUS	Only this must be looked to, that material may be found for the armourers, if in each campaign he yields a spoil to the enemy.
+39	THESPRIO	Have done now with these matters.
+39b	EPIDICUS	You yourself make an end of them when you please.
+40	THESPRIO	Cease your enquiries then.
+40b	EPIDICUS	Say, where is Stratippocles himself?
+41	THESPRIO	There is a reason, for which reason he has been afraid to come together with me.
+41b	EPIDICUS	Pray, what is it?
+42	THESPRIO	He doesn’t wish to see his father as yet.
+42b	EPIDICUS	For what reason?
+42c	THESPRIO	You shall hear; because he has purchased out of the spoil a young female captive of charming and genteel figure.
+44b	EPIDICUS	What is it I hear from you?
+44c	THESPRIO	That which I’m telling you.
+45	EPIDICUS	Why has he purchased her?
+45b	THESPRIO	To please his fancy.
+45c	EPIDICUS	How many fancies has this man? For assuredly, before he went away from home to the army, he himself commissioned me, that a music-girl whom he was in love with should be purchased of a Procurer for him. That I have managed to accomplish for him.
+49	THESPRIO	Whichever way the wind is at sea, Epidicus, in that direction the sail is shifted.
+50	EPIDICUS	Woe unto wretched me! He has utterly undone me!
+50b	THESPRIO	What’s the meaning of this? What’s the matter, pray?
+51	EPIDICUS	Well now—she whom he has bought, at what sum has he purchased her?
+51b	THESPRIO	A very little.
+51c	EPIDICUS	That I don’t ask you.
+52	THESPRIO	What then?
+52b	EPIDICUS	For how many minae?
+52c	THESPRIO	For so many.
+52cc	EPIDICUS	Forty minae?
+53	THESPRIO	For that purpose, he borrowed the money on interest of a Banker at Thebes, at a didrachm for each silver mina per day.
+54b	EPIDICUS	Surprising!
+55	THESPRIO	This Banker, too, has come together with him, and is dunning for his money.
+56	EPIDICUS	Immortal Gods! now I’m fairly done for!
+56b	THESPRIO	Why so, or.what’s the matter, Epidicus?
+57b	EPIDICUS	He has proved my ruin!
+57c	THESPRIO	Who?
+57d	EPIDICUS	Who? He who lost his arms.
+58	THESPRIO	But why so?
+58b	EPIDICUS	Because he himself was every day sending me letters from the army—but I shall hold my tongue; it’s best to do so.
+60	EPIDICUS	It’s best for a man in servitude to know more than he says; that’s true wisdom.
+61	THESPRIO	On my faith, I don’t understand why you are alarmed. You are frightened, Epidicus; I see it by your countenance. You seem here, in my absence, to have got into some scrape or other.
+63	EPIDICUS	Can’t you cease annoying me?
+63b	THESPRIO	I’ll be off.
+63c	EPIDICUS	Stand still; I’ll not let you go from here.
+64	THESPRIO	Why do you hold me back?
+64b	EPIDICUS	Is he in love with her whom he has purchased out of the spoil?
+64c	THESPRIO	Do you ask me?
+65	THESPRIO	He dotes to death upon her.
+65b	EPIDICUS	The hide will be stripped from off my back.
+66	THESPRIO	He loves her, too, more than ever he loved you.
+66b	EPIDICUS	May Jupiter confound you!
+67	THESPRIO	Let me go now; for he has forbidden me to go to our house; he ordered me to come here (pointing to the house) to our neighbour’s, Chaeribulus; there he bade me wait; he’s about to come there himself.
+69b	EPIDICUS	Why so?
+69c	THESPRIO	I’ll tell you;
+70	THESPRIO	because he doesn’t wish to meet with or see his father, before he has paid down this money which is owing for her.
+72	EPIDICUS	O dear! an involved business, i’ faith.
+72b	THESPRIO	Do let go of me, that I may now be off forthwith.
+73	EPIDICUS	When the old gentleman knows this, our ship will fairly founder.
+75	THESPRIO	What matters it to me in what way you come to your end?
+77	EPIDICUS	Because I don’t wish to perish alone; I’d like you to perish with me, well-wisher with well-wisher.
+78b	THESPRIO	Away with you from me to utter and extreme perdition with those terms of yours!
+79b	EPIDICUS	Be off, then, if you are in great haste about anything.
+80	THESPRIO	I never met with any person from whom I parted with greater pleasure.
+81	EPIDICUS	He’s gone away from here; you are now alone. In what plight this matter is, you now see, Epidicus. Unless you have some resources in your own self, you are done for. Ruination so great is impending over you—unless you support yourself stoutly, you cannot hold up; to such a degree are mountains of misfortune threatening to tumble on you.
+85	EPIDICUS	Neither does any plan just now please me by means of which to find myself disengaged from my entanglement. To my misfortune, by my trickeries I have forced the old man to imagine that he was making purchase of his own daughter; whereas he has bought for his own son
+90	EPIDICUS	a music-girl whom he was fond of, and whom on his departure he commissioned me about. He now, to please his fancy, has brought another one from the army. I’ve lost my hide, for when the old man finds out that he has been played tricks with, he’ll be flaying my back with twigs. But still, do you take all precautions.
+95	EPIDICUS	That’s of no use! clearly this head of mine is addled! You are a worthless fellow, Epidicus. (In another tone.) What pleasure have you in being abusive? Because you are forsaking yourself. What am I to do? Do you ask me the question? Why you yourself, in former days, were wont to lend advice to others.
+100	EPIDICUS	Well, well; something must be found out. But why delay to go meet the young man, that I may know how the matter stands? And here he is himself. He is in a grave mood. He’s coming with Chaeribulus, his year’s-mate. I’ll step aside here, whence at my leisure I’ll follow their discourse.
+104	STRATIPPOCLES	I’ve told you all the matter, Chaeribulus, and
+105	STRATIPPOCLES	I have fully disclosed to you the sum of my griefs and loves.
+106	CHAERIBULUS	You are foolish, Stratippocles, beyond your age and lineage. Does it shame you, because you have bought a captive girl, born of good family, from among the spoil? Who will there be to impute it as a fault to you?
+109	STRATIPPOCLES	Through doing this, I’ve found that those who are envious are all enemies to me;
+110	STRATIPPOCLES	but I’ve never offered or criminal assault against her chastity.
+111	CHAERIBULUS	Then, so far, in my opinion at least, you are a still more deserving man, inasmuch as you are temperate in your passion.
+112	STRATIPPOCLES	He effects nothing who consoles a desponding man with his words: he is a friend, who, in dubious circumstances, aids in deed when deeds are necessary.
+114	CHAERIBULUS	What do you wish me to do?
+114b	STRATIPPOCLES	To lend me forty minae of silver,
+115	STRATIPPOCLES	to be paid to the Banker from whom I borrowed it on interest.
+116	CHAERIBULUS	On my word, if I had it, I would not deny you.
+116b	STRATIPPOCLES	What then does it signify your being bounteous in talk, if all aid in the matter is dead outright.
+118	CHAERIBULUS	Why faith, I myself am quite wearied and distracted with being dunned.
+119	STRATIPPOCLES	I had rather my friends of that sort were thrust into a furnace than into litigation.
+120	STRATIPPOCLES	But now I could wish to buy me the assistance of Epidicus at a weighty price, a fellow whom I’ll hand over well-liquored with stripes to the baker, unless he this day finds me forty minae before I’ve mentioned to him the last syllable of the sum.
+124	EPIDICUS	The matter’s all right; he promises well; he’ll keep faith, I trust.
+125	EPIDICUS	Without any expenditure of my own, an entertainment is already provided for my shoulder-blades. I’ll accost the man. (He goes up to STRATIPPOCLES.) The servant Epidicus wishes health to his master Stratippocles, on his arrival from abroad.
+127b	STRATIPPOCLES	Where is he?
+127c	EPIDICUS	Here he is; I’m delighted that you have returned safe.
+128b	STRATIPPOCLES	I believe you as much in that as I do myself.
+129	EPIDICUS	Have you been well all along?
+129b	STRATIPPOCLES	I’ve been free from disease; in mind I’ve been ailing.
+130	EPIDICUS	As regarded myself, I’ve taken care of what you entrusted to me; it has been obtained; the female captive has been bought, about which matter you were sending me letters so often.
+132b	STRATIPPOCLES	You’ve lost all your labour.
+132c	EPIDICUS	But why have I lost it?
+133	STRATIPPOCLES	Because she is not dear to my heart, nor does she please me.
+133b	EPIDICUS	What means it, then, that you gave me such strict injunctions, and sent letters to me?
+135	STRATIPPOCLES	Formerly I did love her; but now another passion influences my heart.
+136	EPIDICUS	I’ faith, it is a shocking thing for that to be unpleasant for a man which you have managed well for him; where I’ve done well, I’ve in reality done ill, since love has shifted sides.
+138	STRATIPPOCLES	I wasn’t right in my mind when I sent those letters to you.
+139	EPIDICUS	Is it proper that I should be the atonement for your folly,
+140	EPIDICUS	so as for you to substitute my back as the scape-goat for your folly?
+141	STRATIPPOCLES	Why are we making words about that? This man (pointing to himself) has need of forty minae, ready money, and in all haste, for him to pay a Banker, and speedily too.
+143	EPIDICUS	Only tell me from what quarter you wish me to get them. From what banker am I to seek them?
+144	STRATIPPOCLES	From where you like. But if I don’t finger them before sunset,
+145	STRATIPPOCLES	don’t you enter my house; off with yourself to the mill.
+146	EPIDICUS	You easily say that without risk and concern, and with a gay heart. I know our floggers; I feel the pain when I’m beaten.
+148	STRATIPPOCLES	How say you now? Will you suffer me to destroy myself?
+148b	EPIDICUS	Don’t do that. I’ll cope with this peril and bold attempt in preference.
+150	STRATIPPOCLES	Now you please me; now do I commend you.
+150b	EPIDICUS	I’ll submit to this in any way that’s pleasing to you.
+151	STRATIPPOCLES	What then is to be done about this music-girl?
+151b	EPIDICUS	Some method shall be found out; by some means I’ll disengage myself; some way I shall get extricated.
+152b	STRATIPPOCLES	You are full of scheming; I know you of old.
+153b	EPIDICUS	There is a rich Captain of Eubœa, abounding in plenty of gold, who, when he knows that that one was bought for you, and that this other one has been brought here,
+156	EPIDICUS	will forthwith be entreating you, of his own accord, to transfer that other one to him. But where is she whom you have brought with you?
+156b	STRATIPPOCLES	I shall have her here just now.
+157	CHAERIBULUS	What are we now doing here?
+157b	STRATIPPOCLES	Let’s go in-doors here at your house, that, for the present, we may pass this day merrily.
+158b	EPIDICUS	Go in-doors; I’ll now call a council in my heart to adopt measures about this money business,
+160	EPIDICUS	against whom, in especial, war is to be declared, and out of whom I’m to get the money. Epidicus, consider what you are to do; thus suddenly has this business been thrown upon you. But now you must not be slumbering, nor have you any leisure for delay. Now must you be daring! ’Tis my fixed determination to lay siege to the old man. I’ll go indoors; I’ll tell the young man, my master’s son,
+165	EPIDICUS	not to walk abroad here, or come anywhere in the way of the old gentleman.
+166	APAECIDES	Mostly all men are ashamed when they have no occasion to be; when they ought to be ashamed, then does shame forsake them, when there’s a necessity for their being ashamed. That man, in fact, are you. What is there to be ashamed of
+170	APAECIDES	in your bringing home a wife, poor, but born of good family? Especially her, whose daughter you say this girl is, who is at your house?
+173	PERIPHIANES	I have some regard for my son.
+173b	APAECIDES	But, i’ faith, the wife whom you buried I thought you had felt some respect for;
+175	APAECIDES	whose tomb as oft as you see, you straightway sacrifice victims to Orcus; and not without reason, in fact, since you’ve been allowed to get the better of her by surviving her.
+177b	PERIPHIANES	Ah me! I was a Hercules while she was with me; and, upon my faith, the sixth labour was not more difficult to Hercules than the one that fell to my lot.
+180	APAECIDES	I’ faith, money’s a handsome dowry.
+180b	PERIPHIANES	Troth, so it is, which isn’t encumbered with a wife.
+181	EPIDICUS	Hist! hist! be silent, and have good courage; with a fair omen have I come out of doors, the bird upon the left hand. (Pointing to his head.) I’ve got a sharp knife, with which to embowel the old man’s purse;
+184_185	EPIDICUS	but see! here he is before the house of Apaecides, the two old fellows, just as I want. Now I shall change me into a leech, and suck out the blood of these who are called the pillars of the Senate.
+189_190	PERIPHIANES	Let him be married at once.
+189_190b	APAECIDES	I approve of your design.
+191	PERIPHIANES	For I’ve heard that he’s entangled with love with a certain music-girl, I don’t know who. At that I’m vexed to death.
+192b	EPIDICUS	By my troth, all the Deities do aid, amplify, and love me; really, these men themselves are pointing out to me the way by means of which I’m to get the money out of them. Now then, come, equip yourself, Epidicus, and throw your cloak about your neck (suiting the action to the word.)
+195	EPIDICUS	and pretend as though you had been in search of the man all the city over. On with it, if you are going to do it! (He hurries past the OLD MEN as though he didn’t see them, and calls out aloud.) Immortal Gods! I do wish I could meet with Periphanes at home, whom I’m tired with searching for all over the city, throughout the doctors’ shops, throughout the barbers’ shops, in the gymnasium, and in the Forum, at the perfumers’ shops and the butchers’ stalls, and round about the bankers’ shops.
+200	EPIDICUS	I’m become hoarse with enquiring; I’ve almost dropped down with running.
+201	PERIPHIANES	Epidicus!
+201b	EPIDICUS	Who is it that’s calling Epidicus back?
+201c	PERIPHIANES	It’s I, Periphanes.
+202	APAECIDES	And I, Apaecides.
+202b	EPIDICUS	And I, indeed, am Epidicus. But, master, I find that you’ve both met me at the nick of time.
+203b	PERIPHIANES	What’s the matter?
+204	EPIDICUS	Wait, wait! (puffs and blows.) prithee, do let me get breath!
+204b	PERIPHIANES	By all means, rest yourself.
+204c	EPIDICUS	I’m quite faint;
+205	EPIDICUS	I must recover my breath.
+205b	APAECIDES	Do rest yourself at your leisure.
+205c	EPIDICUS	Lend me your attention. All the men of the army have been remanded home from Thebes.
+206b	APAECIDES	Who knows for certain that this has been done?
+207b	EPIDICUS	I say that it has been done.
+207c	PERIPHIANES	Are you sure of that?
+207d	EPIDICUS	I am sure of it.
+208	PERIPHIANES	Why are you sure of it?
+208b	EPIDICUS	Because I’ve seen the soldiers marching through the streets in shoals. They are bringing back their arms and their baggage-horses.
+209b	PERIPHIANES	Very good indeed!
+210	EPIDICUS	Then, what prisoners they’ve got with them! boys, girls, in twos and threes; another one has got five; there’s a crowd in the streets; they are looking out each for his son.
+212b	PERIPHIANES	I’ troth, a business very well managed!
+213	EPIDICUS	Then, filly as many of the courtesans as there are in the whole city were going decked out each to meet her lover;
+215	EPIDICUS	they were going to trap them; that’s the fact, inasmuch as I gave especial attention to it; several of these had with them nets beneath their garments. When I came to the harbour, forthwith I espied her waiting there, and with her were four music-girls.
+218b	PERIPHIANES	With whom, Epidicus?
+219	EPIDICUS	With her whom your son has been loving and doting on for years,
+220	EPIDICUS	with whom he’s making all haste to ruin credit, property, himself, and yourself. She was on the lookout for him at the harbour.
+221b	PERIPHIANES	Just see the sorceress now!
+222	EPIDICUS	But decked out, sparkling with gold, and adorned so splendidly! so nicely! so fashionably!
+223	PERIPHIANES	What was she drest in? Was it a royal robe, or was it a plain dress?
+224	EPIDICUS	A skylight one, according as these women coin names for garments.
+225	PERIPHIANES	What! was she dressed in a skylight?
+225b	EPIDICUS	What’s there wonderful in that? As though many women didn’t go through the streets decked out with farms upon them. But when the tax is demanded, they declare it cannot be paid; while to these hussies, to whom a larger tax is paid, it can be paid. Why, what new names every year these women are finding for their clothing—
+230	EPIDICUS	the thin tunic, the thick tunic, your fulled linen cloth, chemises, bordered shifts’ the marigold or saffron-coloured dress, the under-petticoat or else the light vermilion dress, the hood, the royal or the foreign robe, the wave pattern or the feather-pattern, the wax or the apple-tint. The greatest nonsense! From dogs, too, do they even take the names.
+234b	PERIPHIANES	How so?
+234c	EPIDICUS	They call one the Laconian. These names compel men to make auctions.
+236	PERIPHIANES	But do you say on as you commenced.
+236b	EPIDICUS	Two other women behind me began to speak thus between themselves; I, like my wont, went away a little distance from them; I pretended that I wasn’t attending to their talk: I didn’t quite hear all, and still I wasn’t deceived
+240	EPIDICUS	in a word they said.
+240b	PERIPHIANES	I long to hear it.
+240c	EPIDICUS	Then one of them said to the other with whom she was talking—
+241b	PERIPHIANES	What?
+241c	EPIDICUS	Be quiet then, that you may hear. After they had caught sight of her whom your son is dying for: Prithee, how happily and luckily has it befallen that woman for her lover to be wishing to set her free. Who is he?
+245	EPIDICUS	said the other. She mentioned Stratippocles.
+246b	PERIPHIANES	Troth now, I’m undone; what is it I hear of you?
+247	EPIDICUS	That which really took place. After this, I myself, when I heard them talking, began again to draw closer towards them little by little, as though the crowd of people was pushing me, whether I would or no.
+249b	PERIPHIANES	I understand.
+250	EPIDICUS	Then the one asked the other, How do you know? Why, because a letter has been brought her to-day from Stratippocles; that he has borrowed money on interest from a banker at Thebes; that it is ready, and he himself has brought it for that purpose.
+253b	PERIPHIANES	Tell on—I’m undone!
+254	EPIDICUS	She said that she had heard so from her and from the letter which she had seen.
+255	PERIPHIANES	What am I to do now? I ask your advice, Apaecides.
+256	APAECIDES	Let us find some clever, useful expedient; for he, indeed, will either be here just now, or is here already.
+257b	EPIDICUS	If it were right for me to be wiser than you, I could give you some good advice, which you will praise, I fancy, both of you—
+259b	PERIPHIANES	Then where is it, Epidicus?
+260	EPIDICUS	Yes, and useful for this purpose,
+260b	APAECIDES	Why do you hesitate to mention it?
+261	EPIDICUS	It’s proper for yourselves, who are the wiser, to be the first to speak, and for me to speak afterwards.
+262b	PERIPHIANES	Aye, aye, of course—come, say on.
+262c	EPIDICUS	But you’ll laugh at me.
+263	APAECIDES	On my word, we will not do so.
+263b	EPIDICUS	Well then, if it pleases you, use my advice; if it doesn’t please you, find better.
+265	EPIDICUS	There’s neither sowing nor reaping for me in this matter; only that I do wish the same that you wish.
+266	PERIPHIANES	I return you thanks. Make us partakers in your wisdom.
+267	EPIDICUS	Let a wife at once be chosen for your son; and so take vengeance on this music-girl whom he wants to liberate, and who is corrupting him for you; and so let it be managed, that even until her dying day she may remain a slave.
+270	APAECIDES	It ought to be so managed.
+270b	PERIPHIANES	I am ready to do anything, so long only as this may be brought about
+270c	EPIDICUS	Well then, now there’s an opportunity of doing so, before he comes into the city, as to-morrow he will be here; to-day he will not have come.
+272b	PERIPHIANES	How do you know?
+272c	EPIDICUS	I do know, because another person told me, who came from there, that he would be here in the morning.
+274	PERIPHIANES	Then say you what we are to do.
+274b	EPIDICUS	I’m of opinion that you ought to do thus:
+275	EPIDICUS	you must pretend as though you were desirous to give her liberty to the music-girl for your own whim, and as though you were violently in love with her.
+276b	PERIPHIANES	To what advantage does that tend?
+276c	EPIDICUS	Do you ask that? Why, that you may purchase her beforehand with money, before your son comes, and may say that you bought her to set her at liberty—
+278b	PERIPHIANES	I understand.
+279	EPIDICUS	When she’s bought, you must remove her somewhere out of the city; unless your own
+280	EPIDICUS	feelings are any way opposed.
+280b	PERIPHIANES	O no, skilfully suggested.
+280c	EPIDICUS	But what say you, Apaecides?
+281	APAECIDES	Why, what should I? Except that I think you’ve contrived it very cleverly.
+282	EPIDICUS	Then, in consequence, all thoughts of marriage with her will be removed from him, so that he will make no difficulties as to what you wish.
+283b	APAECIDES	Long life to you, wise as you are, it really does please us.
+284b	EPIDICUS	Do you then skilfully do whatever you are going to do.
+285	PERIPHIANES	I’ faith, you speak to the purpose.
+285b	EPIDICUS	I have found, too, how this suspicion may be removed from yourself.
+286	PERIPHIANES	Let me know it.
+286b	EPIDICUS	You shall know it; just listen.
+286c	APAECIDES	He’s come with a breast full of counsel.
+287	EPIDICUS	There’s need of a person to carry the money there for the music-girl; but there’s no equal necessity for yourself to do it.
+288b	PERIPHIANES	Why so?
+288c	EPIDICUS	Lest he should think you are doing it for the sake of your son—
+289b	PERIPHIANES	Cleverly thought of!
+289c	EPIDICUS	By which means you’ll keep him away from her;
+290	EPIDICUS	lest any difficulty might arise by reason of that suspicion.
+291	PERIPHIANES	What person shall we find suited to this purpose?
+291b	EPIDICUS	He will be the best; he will be able to take all due precautions, as he understands the laws and ordinances.
+293	PERIPHIANES	Epidicus, receive my thanks. But I’ll attend to this with all care.
+293b	EPIDICUS	I’ll find him and bring him here to you, to whom the music-girl belongs;
+295	EPIDICUS	and I’ll take the money along with him.
+295b	PERIPHIANES	For how much, at the lowest, can she be bought?
+295c	EPIDICUS	What, she? Perhaps she might possibly be bought at the lowest for forty minae; but if you give me more, I shall return it. There’s no trickery in this matter. This money, too, of yours won’t be locked up ten days.
+299	PERIPHIANES	How so?
+299b	EPIDICUS	Why, because another young man is dying with love for this woman,
+300	EPIDICUS	one abounding in money, a great warrior, a Rhodian, a spoiler of his foes, a boaster; he’ll buy her of you, and give the money with pleasure. You only do it; there’s a large profit for you here.
+302b	PERIPHIANES	I really pray the Gods it may be so.
+302c	EPIDICUS	You’ll obtain your prayer.
+303	APAECIDES	Why then, don’t you go in-doors and bring the money out here? I’ll go visit the Forum. Epidicus, do you come thither.
+304b	EPIDICUS	Don’t you go away from there before I come to you.
+305	APAECIDES	I’ll wait till then.
+305b	PERIPHIANES	Do you follow me in-doors.
+305c	EPIDICUS	Go and count it out; I’ll not detain you at all.
+306	EPIDICUS	I do think that in the Attic land there is no spot of land so fertile as is this Periphanes of ours; why, from the locked and sealed-up money-chest I summon forth silver just as much as I please.
+310	EPIDICUS	But this, i’ troth, I am afraid of, that if the old man should come to know it, he’ll be making parasites of elm-twigs, to be shaving me quite clean. But one matter and consideration disturbs me—what music-girl, one that goes out on hire, I’m to show to Apaecides. (He muses.) And that as well I’ve got: this morning the old gentleman bade me
+315	EPIDICUS	bring for him on hire some music-girl to his house here, to sing for him while he was performing a sacrifice. She shall be hired, and be instructed beforehand in what way she’s to prove herself cunning towards the old man. I’ll away in-doors; I’ll get the money out of the swindled old fellow.
+320	STRATIPPOCLES	I’m distractedly in suspense and worn to the heart with waiting how the fair promises of Epidicus will turn out for me. I’ve been tormented too long. Whether there is to be anything, or whether there is not, I wish to know.
+323b	CHAERIBULUS	For all these resources you may still seek some other resources for yourself. For my part, I knew at the first, or the instant, that there was no help for you in him.
+325b	STRATIPPOCLES	Upon my faith, I’m ruined!
+326	CHAERIBULUS	You act absurdly in tormenting yourself in mind. By my troth, if I should catch him, I would never allow that slave of a fellow to be laughing at us with impunity.
+328	STRATIPPOCLES	What can you expect him to do, you, who have such great wealth at home, and have not a coin of it, as you say, and have in yourself no resources for your friend?
+331	CHAERIBULUS	I’ faith, if I had had it, I should have proffered it with pleasure; but something in some manner, in some way, in some direction, from some person, some hope I have for you, that there’ll be some good fortune for you to share with me.
+333	STRATIPPOCLES	Woe to you, you sneaking fellow.
+333b	CHAERIBULUS	Why does it please you to abuse me?
+334	STRATIPPOCLES	Why, because you are prating to me about something in some manner, from somewhere or other, from some persons,
+335	STRATIPPOCLES	that nowhere exists, and I won’t admit it to my ears. Of no more assistance are you unto me than he who never yet has been born.
+337	EPIDICUS	You’ve done your duty then; it now befits me to do mine. Through this care of mine, you may be allowed to be at ease. (In a lower voice.) This, in fact, is now lost to you; don’t at all be setting your hopes on it. (Holding some of the coins in his hands.) How very shining it is! You only trust me for that.
+340	EPIDICUS	This way I’m going to act, this way my forefathers have acted before me. O ye immortal Gods, what a brilliant day you have bestowed upon me in this how propitious and how favourable to my requests! But why do I delay to take my departure hence, that I may bear this supply with lucky auspices to the colony. I’m delaying while I’m standing here. But what means this? Before the house I see the two companions,
+345	EPIDICUS	my master and Chaeribulus. (Accosting them.) What are you doing? Take this, will you.
+346	STRATIPPOCLES	How much is there in this?
+346b	EPIDICUS	As much as is enough, and more than enough; a superabundance; I’ve brought more by ten minae than you owe to the Banker. So long as I please and obey you, I value my own back at a straw.
+349	STRATIPPOCLES	But why so?
+349b	EPIDICUS	Because I shall make your father a bag-murderer.
+350	STRATIPPOCLES	What kind of expression is that?
+350b	EPIDICUS	I don’t at all care for your old-fashioned and every-day words; you chouse by purses full, but I’ll chouse by bags full. For the procurer took away a whole lot of money for the music-girl (I paid it; with these hands I counted it out), her whom your father supposes to be his own daughter. Now, again, that your father may be deceived, and assistance be provided for you,
+355	EPIDICUS	I’ve discovered a method. In such a way have I persuaded the old gentleman—and had a talk to this effect, that, when you returned, you might not have possession of her—
+356b	STRATIPPOCLES	Bravo!—bravo!
+357	EPIDICUS	She’s now at your house in place of her.
+357b	STRATIPPOCLES	I understand.
+357c	EPIDICUS	Now he has given me Apaecides by way of guarantee in this matter (he’s waiting for me at the Forum), as if to seem the purchaser.
+359b	STRATIPPOCLES	Not a bad precaution!
+359c	EPIDICUS	The cautious man’s now taken in himself;
+360	EPIDICUS	your own father himself placed this purse around my neck. He’s making preparation, that immediately on your arrival home you shall be married.
+362	STRATIPPOCLES	In one way only will he persuade me; if Orcus takes her away from me, who has been brought with me.
+363b	EPIDICUS	Now I’ve hit upon this scheme: I’ll go by myself alone to the procurer’s house; I’ll instruct him,
+365	EPIDICUS	if any one comes to him, to say that the money has been paid him for the music-girl; inasmuch as, the day before yesterday, I paid it down with my own hands for this mistress of yours, whom your father takes to be his own daughter. Then the procurer, unknowingly, will be staking his accursed head,
+370	EPIDICUS	as though he had received the money for her who has now been brought here together with you.
+371	CHAERIBULUS	You are more versatile than a potter’s-wheel.
+371b	EPIDICUS	Now I’ll get ready some artful music-girl, who’s hired at a didrachm, to pretend that she has been purchased, and cleverly to trick the two old fellows: Apaecides, together with her, will bring her to your father.
+374b	STRATIPPOCLES	How adroitly managed!
+375	EPIDICUS	Her, prepared beforehand with my devices, and provided with my schemes, I shall send to him. But I’m talking at too great length; you have delayed me too long: you now know these things how they are to be; I’ll be off.
+377b	STRATIPPOCLES	Success attend you!
+378	CHAERIBULUS	He is very clever at artful tricks.
+378b	STRATIPPOCLES	Indeed, by his plans, he has saved me, that’s sure.
+379b	CHAERIBULUS	Let’s go hence into my house.
+380	STRATIPPOCLES	Yes, and a little more joyfully than I came out of your house, by the courage and conduct of Epidicus, do I return into camp with the spoil.
+382	PERIPHIANES	Not only for the sake of the face were it right for men to have a mirror for themselves wherein to look at their faces; but one with which they might be enabled to examine the heart of discretion,
+385	PERIPHIANES	and therefore be able to examine the resources of the mind; when they had looked in that, they might afterwards consider how they had once passed their lives in youth. Just as myself, for instance, who, for the sake of my son, began to torment myself in mind, as though my son
+390	PERIPHIANES	had been guilty of some offence against, me, or as though my own misdeeds had not been most heavy in my youth. In truth, we old fellows are out of our senses sometimes. This, in my own opinion at least, has proved advantageous. But my friend Apaecides is coming with the spoil.
+395	PERIPHIANES	I’m glad that the negotiator has returned safe.
+396	PERIPHIANES	How goes it?
+396b	APAECIDES	The Gods and Goddesses are favouring you.
+396c	PERIPHIANES	The omen pleases me.
+397	APAECIDES	A person with whom all things go on prosperously. But do you order her to be taken in-doors.
+398b	PERIPHIANES	Hallo there! come out of doors here, some one. (A SERVANT comes out.) Take that woman into the house!
+400	PERIPHIANES	And, do you hear?
+400b	SERVANT	What do you desire?
+400c	PERIPHIANES	Take care you don’t permit this woman to associate with my daughter, or to see her. Now do you understand? I wish her to be shut up apart in that little chamber; there’s a great difference between the manners of a maiden and a courtesan.
+404	APAECIDES	You speak cleverly and judiciously; each man cannot keep too strict a guard upon the chastity of his daughter.
+406	APAECIDES	Upon my faith, we certainly did forestall this woman from your son just in time.
+407b	PERIPHIANES	Why so?
+407c	APAECIDES	Because another person told me that he had just seen your son here.
+409	PERIPHIANES	I’ troth, he was stirring in this business.
+409b	APAECIDES	Upon my faith, it really is so, clearly.
+410	APAECIDES	You really have a clever servant, and worth any price.
+411	PERIPHIANES	At his weight in gold he would not be dear.
+411a	APAECIDES	How well he kept that Music-girl quite in ignorance that she was purchased for you; so full of joke and fun did he bring her hither along with him.
+414	PERIPHIANES	It’s wonderful how that could be managed.
+414b	APAECIDES	He said that you were going to offer a sacrifice at home for your son,
+416	APAECIDES	because he had returned safe from Thebes.
+416b	PERIPHIANES	He hit upon the right thing.
+417	APAECIDES	Yes, and he himself told her that she had been hired to assist you here in the sacrifice. He said that you were about to perform it, and that you had a sacrifice at home.
+420	APAECIDES	But I then made pretence that I was ignorant, as it were, inasmuch as I made myself out half-witted.
+421b	PERIPHIANES	Why yes; it was right to do so.
+422	APAECIDES	An important trial of a friend is going on at the Forum; I want to go as his advocate.
+423b	PERIPHIANES	Go, and when you have leisure, return to me mediately.
+424b	APAECIDES	I’ll be here just now.
+425	PERIPHIANES	Nothing is there more opportune to man than a friend in need; without labour of your own, what you want is done nevertheless. If I had commissioned any one upon this business, a less skilful person, and less fitted for this matter, he would have been gulled; and so, grinning with his white teeth,
+430	PERIPHIANES	my son would have most deservedly laughed at me.
+435	PERIPHIANES	But who is this I see coming this way, that with his swaggering makes his scarf to be streaming in the wind?
+437	A CAPTAIN	Take care not to pass by any house without asking where lives the old gentleman, Periphanes of Plothea. Take care that you don’t return to me without knowing it.
+440	PERIPHIANES	Young man, if I point out to you the person whom you are in search of, what thanks shall I get of you?
+443	A CAPTAIN	In arms, by the might of war, I’ve deserved that all people ought to give me thanks.
+444	PERIPHIANES	You haven’t found out, young man, a tranquil spot
+445	PERIPHIANES	where to recount your virtues as you wish; for, if an inferior vaunts his battles to a superior, by his lips they become soiled; but this Periphanes of Plothea whom you are seeking, I am he, if you want him for anything.
+4489b	A CAPTAIN	Him, you mean, who in his youth
+450	A CAPTAIN	among kings in arms, by his skill in war, gained vast wealth?
+451b	PERIPHIANES	Aye, if you were to hear of my achievements, drop ping your hands you would run off home.
+453	A CAPTAIN	I’ faith, I’m rather in search of one to whom to speak of my own, than of one to be speaking of his to me.
+454b	PERIPHIANES	This is not the place for it.
+455	PERIPHIANES	Do you then look out for another person, into whom to stuff your scraps of nonsense.
+431	PERIPHIANES	And yet this is folly, for me to impute that to him as a fault, which I myself used to do in my youth when I was a soldier; in recounting my battles I used to tear out men’s ears by the roots, when I had once begun.
+456	A CAPTAIN	Lend your attention, that you may learn what I’ve come to you about. I’ve heard that you have purchased my mistress.
+457b	PERIPHIANES	Heyday! now at last I know who he is; the officer whom Epidicus was telling me about a short time since. (To the OFFICER.) Young man, it is
+460	PERIPHIANES	as you say; I have purchased her.
+460b	A CAPTAIN	I want a few words with you, if it is not inconvenient to you.
+461b	PERIPHIANES	Upon my faith, I don’t know whether it’s convenient or not, until perhaps you say what you want.
+463	A CAPTAIN	I want you to transfer her to me, and take the ransom.
+463a	PERIPHIANES	You may have her.
+464	A CAPTAIN	But why should I hesitate to speak out to you? I wish at once to make her my freed-woman, that she may be my mistress.
+466b	PERIPHIANES	I’ll make short work with you; she was bought for me for fifty minae of silver; if sixty minae are paid down to me, I’ll let the damsel employ your holidays,
+470	PERIPHIANES	and so assuredly so, that, if you like, you may remove her from this country.
+471	A CAPTAIN	Is she then purchased by me?
+471b	PERIPHIANES	On those terms you may have her.
+472	PERIPHIANES	You have made a good bargain.
+472b	PERIPHIANES	Hallo there! bring out of doors the Music-girl you took in. The harp, too, as well, that was thrown in with her, I’ll make you a present of it for nothing.
+475	PERIPHIANES	Come, take her, please.
+475b	A CAPTAIN	What madness possesses you? What mystery are you devising for me? Why don’t you order the Music-girl to be brought from in-doors?
+477b	PERIPHIANES	Why, this is the Music-girl. There’s no other one here.
+478b	A CAPTAIN	You can’t impose on me. Why don’t you bring out here the Music-girl Acropolistis?
+480	PERIPHIANES	This, I tell you, is she.
+480b	A CAPTAIN	This, I tell you, is not she. Do you suppose that I can’t know my own mistress?
+481b	PERIPHIANES	It was this Music-girl, I tell you, for whom my son was dying with love.
+482b	A CAPTAIN	This is not she.
+483	PERIPHIANES	How, not she?
+483b	A CAPTAIN	It is not.
+483c	PERIPHIANES	Where in the world, then, does, she come from? For my part, i’ faith, I certainly paid the money for her.
+484b	A CAPTAIN	Foolishly paid, I guess, and a mighty mistake.
+485b	PERIPHIANES	Nay, but this is she; for I sent the servant who is in the habit of attending my son; he himself this moment purchased the Music-girl.
+488	A CAPTAIN	Well then, this fellow has cut you up joint by joint, old gentleman, this servant of yours.
+489b	PERIPHIANES	How, cut me up?
+489c	A CAPTAIN	Such is my suspicion;
+490	A CAPTAIN	for she has been palmed upon you for that Music-girl. Old gentleman, you’ve been bubbled clearly and cleverly. I shall now go seek her wherever she is.
+492b	A CAPTAIN	Warrior, farewell!
+493	PERIPHIANES	Bravo, bravo! Epidicus You’re a clever fellow! You have fought well—you’re a man! you’ve wiped my nose when snivelling, worthless fellow that I am!
+495	PERIPHIANES	Did Apaecides purchase you to-day of the procurer? (A pause.) Come now, tell me.
+496	MUSIC-GIRL	I never heard of that person before to-day, nor, indeed, was any one able to purchase me for any money; I’ve been free now for more than five years.
+499	PERIPHIANES	What business have you, then, at my house?
+499b	MUSIC-GIRL	You shall hear;
+500	MUSIC-GIRL	I came, being hired to perform for an old gentleman while he was sacrificing.
+501b	PERIPHIANES	I do confess that I am the most worthless of all men in Athens of Attica. But do you know Acropolistis the Music-girl?
+504	MUSIC-GIRL	As well as my own self.
+504b	PERIPHIANES	Where does she live?
+504c	MUSIC-GIRL	Since she has been made free,
+505	MUSIC-GIRL	I don’t know for certain.
+506	PERIPHIANES	Well now, I should like to know who has made her free, if you know?
+507b	MUSIC-GIRL	That which I have heard, you shall hear; I heard that Stratippocles, the son of Periphanes, had provided in his absence that she should be made free.
+510	PERIPHIANES	By heavens, I’m undone, most clearly, if these things are true. Epidicus has disembowelled my purse!
+512	MUSIC-GIRL	I’ve heard to that effect. Do you want me for anything else?
+513	PERIPHIANES	Away to perdition in the veriest torments, and off this instant!
+514	MUSIC-GIRL	Won’t you give me back my harp?
+514b	PERIPHANES	Neither harp nor pipes.
+515	PERIPHANES	Make haste, then, and escape from here, if the Gods love you!
+515b	MUSIC-GIRL	I’ll be off. At a future time, however, you’ll restore it, with the greater disgrace to yourself.
+517	PERIPHIANES	What now? Shall I, who have been placed before so many edicts, allow him to get with impunity? No; even though as much again should be required to be lost, I’ll lose it rather than
+520	PERIPHIANES	allow myself to be held in derision with impunity and plundered by them. That I should have been thus cheated openly to my face, and that I should have been set at nought before this Apaecides, who is famed as being the framer and founder of all the laws and ordinances! He too declares that he is a wise man! that the hammer,
+525	PERIPHIANES	forsooth, should be wiser than the handle!
+526	PHILIPPA	If a mortal being has aught of misery, through which, miserable creature, to be wretched from the heart, that same do I experience, for whom full many a woe unites in the same spot, which, all, at the same instant are beating against my breast. A multitude of troubles keep me in suspense.
+530	PHILIPPA	Poverty and misery alarm the thoughts of my heart; nor have I anywhere a spot of safety where to fix my hopes; in such a way has my daughter fallen into the power of the enemy; nor do I know where she now is.
+533	PERIPHIANES	Who is this woman coming from a distance with a breast filled with alarms, and who thus bewails her lot?
+534b	PHILIPPA	It was told me that Periphanes was living in this neighbourhood.
+535b	PERIPHIANES	She’s mentioning me; need of hospitality has befallen her, I suppose.
+536	PHILIPPA	I would be very willing to give a reward to any one who would point me out that man, or where he dwells.
+537	PERIPHIANES	I recognize her; for I think I have seen her before; where, I know not. Is it, or is it not she, whom my mind suspects her to be?
+539	PHILIPPA	Good Gods! I have seen this person before!
+540	PERIPHIANES	It surely is she, a poor woman whom I remember having an intrigue with at Epidaurus.
+541	PHILIPPA	Surely it is he, who at Epidaurus first violated my maiden modesty.
+542	PERIPHIANES	She who had the daughter by me whom I’ve now got at home.
+543	PHILIPPA	What if I accost him?
+543b	PERIPHIANES	I don’t know whether to make up to her.
+543c	PERIPHIANES	If this is she—
+543d	PHILIPPA	But if it is the man, as length of years renders me doubtful—
+545	PERIPHIANES	Length of time renders my mind uncertain. But if it is she, whom with some doubt I conjecture it to be, I’ll accost her circumspectly.
+546	PHILIPPA	A woman’s artfulness must be employed by me.
+547	PERIPHIANES	I’ll address her.
+547b	PHILIPPA	I’ll bring my powers of conversation to bear against him.
+548	PERIPHIANES	Health to you!
+548b	PHILIPPA	That health I accept for me and mine.
+548c	PERIPHIANES	What besides?
+549	PHILIPPA	Health to yourself; what you lent me, I return.
+549b	PERIPHIANES	I don’t impeach your punctuality.
+550	PERIPHIANES	Don’t I know you?
+550b	PHILIPPA	If I know you, I’ll move your feelings, so that you shall know me.
+551	PERIPHIANES	Where have I been in the habit of seeing you?
+551b	PHILIPPA	You are unfairly hard upon me.
+551c	PERIPHIANES	Why so?
+551d	PHILIPPA	Because you think it right that I should be the prompter of your memory.
+552b	PERIPHIANES	You speak to the purpose.
+553b	PHILIPPA	You say what’s strange to me, Periphanes.
+553d	PERIPHIANES	Ah now! that’s better.
+554	PERIPHIANES	Do you remember, Philippa—
+554b	PHILIPPA	Yes, I remember that.
+554c	PERIPHIANES	At Epidaurus—
+554d	PHILIPPA	Ah! you have moistened my burning breast with a little drop of comfort.
+555b	PERIPHIANES	How I relieved the poverty of you, a poor young maiden, and your mother?
+556b	PHILIPPA	What, are you he who for your own gratification brought heavy troubles upon me?
+558	PERIPHIANES	I am he. Health to you.
+558b	PHILIPPA	I am in health, since I see you in health.
+559	PERIPHIANES	Give me your hand.
+559b	PHILIPPA	Take it—you hold by the hand a woman distrest and full of woes.
+560b	PERIPHIANES	What is it that disturbs your features?
+561	PHILIPPA	The daughter whom I had by you—
+561b	PERIPHIANES	What of her?
+561c	PHILIPPA	When I had brought her up, I lost her; she fell into the hands of the enemy.
+562b	PERIPHIANES	Keep your mind in quiet and at rest. Why look, she’s here at my house safe and sound. For immediately I heard from my servant that she was a captive, instantly I gave the money for her to be purchased;
+565	PERIPHIANES	he managed this affair as discreetly and frugally as in other matters he is egregiously—dishonest.
+567	PHILIPPA	Let me see her, whether it is she or no.
+567b	PERIPHIANES	Hallo there! you—Canthara, this instant bid my daughter come out before the house, that she may see her mother.
+569b	PHILIPPA	My spirits now at last return to me.
+570	ACROPOLISTIS	Why is it, father, that you have called me out before the house?
+570b	PERIPHIANES	That you may see and accost your mother, and wish her health on her arrival, and give her kisses.
+572	ACROPOLISTIS	What mother of mine?
+572b	PERIPHIANES	She who, half dead, is following your gaze.
+573	PHILIPPA	Who is this that you are requesting to kiss me?
+573b	PERIPHIANES	Your own daughter.
+574	PHILIPPA	What, she?
+574b	PERIPHIANES	She.
+574c	PHILIPPA	What—am I to kiss her?
+574d	PERIPHIANES	Why not, her who was born of you?
+575	PHILIPPA	Man, you are mad.
+575b	PERIPHIANES	What, I?
+575c	PHILIPPA	Yes, you.
+575d	PERIPHANES	Why?
+575e	PHILIPPA	Because this woman—I neither know nor understand who she is, nor have I beheld her with my eyes before this day.
+577	PERIPHIANES	I know why you are mistaken; because this woman has her dress and ornaments changed.
+579	PHILIPPA	Puppies have one smell, pigs quite another;
+580	PHILIPPA	I say that I do not know her, who she is.
+580b	PERIPHIANES	Oh! by our trust in Gods and men, what is this? Am I following the calling of a Procurer, to be keeping strange women in my house, and to be emptying my house of my money? (To ACROPOLISTIS.) What are you to be calling me your father and kissing me? Why stand you stupidly there? Why do you keep silent?
+584	ACROPOLISTIS	What do you want me to say?
+584b	PERIPHIANES	She denies that she is your mother.
+584c	ACROPOLISTIS	Don’t let her be so,
+585	ACROPOLISTIS	if she don’t choose. For my own part, whether she likes it or not, I shall be my mother’s daughter still. It isn’t right for me to compel this woman to be my mother if she doesn’t like.
+587	PERIPHIANES	Why then did you call me father?
+587b	ACROPOLISTIS	That is your own fault, not mine; ought I not to call you father when you call me daughter? Her too, as well (pointing to PHILIPPA) if she were to call me daughter, I should call mother.
+590	ACROPOLISTIS	She declares that I am not her daughter; then she is not my mother. In fine, this is no fault of mine; what I’ve been taught, I’ve told you all of it. Epidicus was my instructor.
+592b	PERIPHIANES	I’m undone! I’ve upset my waggon!
+593	ACROPOLISTIS	Have I done anything amiss towards that?
+593b	PERIPHIANES	Upon my faith, if I ever hear you call me father, I’ll put an end to your life, you jade!
+594b	ACROPOLISTIS	I shan’t call you so.
+595	ACROPOLISTIS	When you want to be my father, then be so; when you don’t want, don’t be my father.
+596	PHILIPPA	What? Did you purchase her for that reason, because you supposed her to be your daughter? By what signs did you recognize her?
+597b	PERIPHIANES	By none.
+597c	PHILIPPA	Why did you suppose her to be our daughter?
+598b	PERIPHIANES	My servant Epidicus told me so.
+599	PHILIPPA	What if it had seemed to your servant otherwise? Prithee, could you not have known?
+600	PERIPHIANES	How should I, who had never seen her after having once beheld her.
+601	PHILIPPA	Wretched creature, I’m quite undone!
+601b	PERIPHIANES	Don’t weep, madam; go in-doors; be of good courage; I’ll find her out.
+602b	PHILIPPA	An Attic citizen from Athens here purchased her Indeed, they said it was a young man who had bought her.
+603b	PERIPHIANES	I will find her; hold your peace. Only do go in-doors, and keep an eye upon this Circe, this daughter of the Sun.
+605	PERIPHIANES	All business laid aside, I’ll give my attention to seeking for Epidicus. If I find him, I’ll make this day become the final one for him.
+607	STRATIPPOCLES	The Banker is inattentive to me, not to seek the money of me, or bring this woman who has been purchased out of the spoil. But see—here comes Epidicus How’s this, that in gloominess his brow is wrinkled?
+610	EPIDICUS	If Jupiter unto himself were to take the eleven Gods beside himself, even then, all of them would not be able to rescue Epidicus from torture. I’ve seen Periphanes buying the thongs; Apaecides was together with him; now, I do believe that these persons are in search of me. They have found it out; they know that they’ve been imposed upon.
+614b	STRATIPPOCLES	What are you about, my ready occasion?
+614c	EPIDICUS	That which a wretched fellow is about.
+615	STRATIPPOCLES	What’s the matter with you?
+615b	EPIDICUS	Why don’t you prepare for me the necessaries for flight before I’m quite undone? For the two fleeced old gentlemen are hunting for me through the city; they are carrying in their hands handcuffs an inch and a half thick.
+618	STRATIPPOCLES	Be of good heart—
+618b	EPIDICUS	Of course I will, whose freedom is so close at hand.
+619	STRATIPPOCLES	I will preserve you.
+619b	EPIDICUS	I’ faith, they’ll do it better for me, if they catch me.
+620	EPIDICUS	But who’s this young woman, this greyish old fellow, too, that’s coming along?
+621	STRATIPPOCLES	This is the Banker, and this is the woman whom I purchased out of the spoil.
+621b	EPIDICUS	What, is this she?
+622	STRATIPPOCLES	It is she. Isn’t she just like what I told you? Look at her.
+622a	EPIDICUS	Is it she?
+623	STRATIPPOCLES	Survey her, Epidicus. Even from her nail to the top of her hair she is most lovely! Is she not? Do look at her! Observe her! You’ll be looking at a picture beautifully painted.
+625	EPIDICUS	Judging from your words you are foretelling that my hide will be beautifully painted; me, whom Apelles and Zeuxis, the pair of them, will be painting with elm-tree pigments.
+627	STRATIPPOCLES	Immortal Gods! I’m surprised at your slowness. The man that’s spoken of in the proverb with swollen feet, would have got here sooner than you have arrived for me.
+629	A BANKER.	I’ faith, ’twas she delayed me.
+629b	STRATIPPOCLES	If indeed you delayed for her sake,
+630	STRATIPPOCLES	because she wished it, you have come too quickly.
+631	A BANKER	Well, well, dispatch with me and count out the money, that I mayn’t be detaining my friends.
+632	STRATIPPOCLES	It has been counted out.
+632b	A BANKER.	Take this bag; put it into it.
+632c	STRATIPPOCLES	You come discreetly provided! Wait till I bring out the money to you.
+633b	A BANKER	Make haste.
+633c	STRATIPPOCLES	It’s at home.
+634	EPIDICUS	Have I the use of my eyes quite unimpaired, or is it otherwise?
+635	EPIDICUS	Do I not behold in you, Telestis, the daughter of Periphanes, born at Thebes of your mother Philippa, and conceived at Epidaurus?
+637	TELESTIS	What person are you who are making mention of the name of my parents and my own?
+638	EPIDICUS	Don’t you know me?
+638b	TELESTIS	Not, indeed, so far as recurs to my mind just now.
+639	EPIDICUS	Don’t you remember my bringing you a crescent upon your birthday, and a little gold ring for your finger?
+640b	TELESTIS	I remember it. What, are you that person?
+641b	EPIDICUS	I am, and (pointing to STRATIPPOCLES, at a distance) he there is your brother by another mother and the same father.
+643	TELESTIS	What of my father? Is he alive?
+643b	EPIDICUS	Be of calm and composed feelings; hold your peace.
+644	TELESTIS	The Gods will that from being lost I should be saved, if you speak the truth.
+645	EPIDICUS	I have no occasion to be telling untruths to you.
+646	STRATIPPOCLES	Take this money, Banker; here are forty minae. If any piece shall be doubtful I’ll change it.
+647b	A BANKER	You do well. Kindly farewell.
+648	STRATIPPOCLES	Now then you are my own—
+648b	TELESTIS	Why yes—sister, i’ faith, that you may know it as well. Greetings to you, brother.
+649b	STRATIPPOCLES	Is this woman in her senses?
+649c	EPIDICUS	In her senses, if she calls you her brother.
+650	STRATIPPOCLES	How’s this? Have I just now become her brother while going in-doors and coming out?
+651	EPIDICUS	What good fortune there is, do you in silence keep your peace thereon and rejoice.
+652	STRATIPPOCLES	Sister, you have both lost and found me!
+652b	EPIDICUS	Simpleton, hold your tongue! Through my endeavours, there’s ready for you at home, in fact, a Music-girl for you to make love to; I too, through my endeavours, have restored your sister to liberty.
+655	STRATIPPOCLES	Epidicus, I confess—
+655b	EPIDICUS	Be off into the house, and order the water to be made warm for her. The rest I’ll let you know afterwards, when there’s leisure.
+657	STRATIPPOCLES	Follow me this way, sister.
+657b	EPIDICUS	I’ll bid Thesprio come across to you. But remember, if the old gentlemen are at all savage, you, with your sister, to run and help me.
+659b	STRATIPPOCLES	That will be easy.
+660	EPIDICUS	Thesprio, come this way through the garden. Come to my rescue at home! The matter’s of importance! (To himself.) I care much less for the old fellows than I did just now. I’ll return in-doors, that the strangers may be attended to on their arrival. I’ll tell these same things that I know, in-doors to Stratippocles. I shall not take to flight; I’m determined to be there at home, and he shan’t throw it in my teeth
+665	EPIDICUS	that he has been provoked by my running away. I’ll away in-doors; I’ve been talking too long.
+666	PERIPHIANES	Hasn’t this fellow quite made a laughing-stock of us two decrepit old people?
+667b	APAECIDES	Why yes, I’ faith, you’ve really kept me plagued in a shocking fashion.
+668	PERIPHIANES	Now do hold your tongue. Only let me catch the fellow!
+668b	APAECIDES	I’ll tell you now, that you may know it. It’s best for you to seek another companion; so much, while I’ve been following you,
+670	APAECIDES	has the congested blood, from weariness, come down into the knees of poor me.
+671	PERIPHIANES	After how many fashions has this fellow made sport of me and you to-day! besides, how he has disembowelled my silver resources for me!
+673	APAECIDES	Away with him from me; for surely he’s the son of Vulcan in his wrath: wherever he touches, he sets all on fire; if you stand by him, he scorches you with his heat.
+675	EPIDICUS	More than the twelve Gods, the immortal Gods as many as are in the heavens, are now assistants in my rescue, and are fighting on my side. As to whatever I have offended in, I have aid and assistance at home. All my enemies I quite spurn by the heels.
+678b	PERIPHIANES	Where in the world shall I look for him?
+679	APAECIDES	So long as you look for him without me, you may look for him even in the middle of the sea, as far as I’m concerned.
+680	EPIDICUS	Why are you looking for me? Why are you taking this trouble? Why are you worrying him? (Pointing to APAECIDES.) See, here I am. Have I run away from you? Have I betaken myself from the house? Have I hid myself from your sight? I don’t entreat you either. Do you wish to bind me? Look then, I present my hands. (Holding out his hands.) You have got thongs; I saw you purchase them. Why do you delay now? Do bind me!
+685	PERIPHIANES	It’s all over. He gives bail to me of his own accord for his appearance.
+685b	EPIDICUS	Why don’t you bind me?
+686	APAECIDES	A wicked slave, upon my faith!
+686b	EPIDICUS	Really, Apaecides, I don’t want you to intercede for me.
+687b	APAECIDES	You easily obtain your wish, Epidicus.
+688	EPIDICUS	Are you going to do anything?
+688b	PERIPHIANES	What, at your pleasure?
+688c	EPIDICUS	Troth, at my own, indeed, and not at yours, are these hands to be bound by you to-day.
+689b	PERIPHIANES	But I don’t choose; I shan’t bind them.
+690	APAECIDES	He’s preparing to throw a dragnet over you; he’s framing some plan, I know not what.
+691	EPIDICUS	You are causing delay to yourself, while I stand unbound; bind them, I tell you, bind them together.
+692	PERIPHIANES	But I choose rather to question you unbound.
+692b	EPIDICUS	But you shall know nothing.
+693	PERIPHIANES	What am I to do?
+693b	APAECIDES	What are you to do? Let him be complied with.
+693c	EPIDICUS	You are a worthy person, Apaecides.
+694	PERIPHIANES	Hold out your hands then.
+694b	EPIDICUS	They don’t at all object; bind them fast together too.
+695	EPIDICUS	Don’t be afraid.
+695b	EPIDICUS	I’m submissive.
+695c	EPIDICUS	When the job is done, then pronounce your judgment.
+696a	PERIPHIANES	There, that is good.
+696	EPIDICUS	Now then, to the point, with your enquiries of me; ask me what you please.
+697	PERIPHIANES	In the first place, with what assurance did you presume to say that she who was bought the day before yesterday was my daughter?
+698b	EPIDICUS	I chose to; on that assurance.
+699	PERIPHIANES	Do you say so? You chose to?
+699b	EPIDICUS	I do say so. Even lay me a wager that she is not the daughter—
+700	PERIPHIANES	A woman whom the mother declares she doesn’t know?
+700b	EPIDICUS	Then, if she isn’t the daughter of her mother, make me a bet about it, my didrachm to your talent.
+701b	PERIPHIANES	Why, that’s a mere catch. But who is this woman?
+702b	EPIDICUS	The mistress of your son, that you may know the whole matter.
+703	PERIPHIANES	Did I not give you the thirty minae for my daughter?
+703b	EPIDICUS	I confess that they were given, and that with that money I purchased this Music-girl, your son’s mistress,
+705	EPIDICUS	instead of your daughter. As to those thirty minae, in fact, I imposed upon you.
+706	PERIPHIANES	For what reason did you play a trick upon me about that hired Music-girl?
+707b	EPIDICUS	I’ faith, I really did do it, and I think it was rightly done.
+708	PERIPHIANES	In the last place, what has been done with the silver I gave you?
+708b	EPIDICUS	I’ll tell you; I gave it to a person neither bad nor yet good—your son Stratippocles.
+710	PERIPHIANES	Why did you dare to give it him?
+710b	EPIDICUS	Because it pleased me.
+710c	PERIPHIANES	Plague on it! what insolence is this?
+711	EPIDICUS	Am I to be bawled at just as if I were a slave?
+711b	PERIPHIANES	As you are a free man, I rejoice.
+712	EPIDICUS	I have deserved to become so.
+712b	PERIPHIANES	You—deserved?
+712c	EPIDICUS	Go look in-doors; I’ll let you know that this is the truth.
+713b	PERIPHIANES	What’s the matter?
+713c	EPIDICUS	The thing itself will tell you so at once. Only do go in-doors.
+714b	PERIPHIANES	Aye, aye! this is not without its meaning.
+714c	PERIPHIANES	Do you keep an eye on him, Apaecides.
+715	APAECIDES	What’s the meaning of this, Epidicus?
+715b	EPIDICUS	I’ faith, it’s with the greatest injustice that I’m standing here bound, through whose aid his daughter has been discovered to-day.
+717	APAECIDES	Do you say that you have found his daughter?
+717b	EPIDICUS	I have found her, and she is at home. But how hard it is, when, for services done, you reap a harvest of evil.
+719	APAECIDES	What, her whom this day we’ve both been weary with seeking throughout the city?
+720	EPIDICUS	I’m weary with finding, you weary with seeking.
+721	PERIPHIANES	Why do you entreat me thus earnestly in his behalf? For I find that he does deserve that I should be pleased to act according to his deserts. (To EPIDICUS.) Hold out your hands, you, that I may unbind them.
+723	EPIDICUS	Don’t you touch them.
+723b	PERIPHIANES	But do you present them to me.
+723c	EPIDICUS	I don’t choose.
+723d	PERIPHIANES	You don’t do right.
+724	EPIDICUS	Upon my faith, I’ll never allow myself to be unbound this day, unless you give me satisfaction.
+725	PERIPHIANES	You ask what’s very fair and very just. Shoes, a tunic, and a cloak I’ll give you.
+726b	EPIDICUS	What next, after that?
+726c	PERIPHIANES	Your freedom.
+726d	EPIDICUS	But after that? There’s need for a new-made freed-man to pick a bit.
+727b	PERIPHIANES	It shall be given; I’ll find you food.
+728	EPIDICUS	On my word, never this day shall you release me, unless you beg my pardon.
+728b	PERIPHIANES	I do entreat you, Epidicus, to forgive me, if unawares in fault I’ve done anything wrong.
+730	PERIPHIANES	But by way of return for this matter, be a free man.
+730b	EPIDICUS	Against my inclination do I grant you this pardon, but I’m compelled by necessity. Unbind them then, if you choose.
+732	EPIDICUS	(coming forward.) This is that man who by his roguery has gained his freedom. Clap your hands, and fare you well! Stretch your loins, and rise from your seats.

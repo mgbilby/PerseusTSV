@@ -1,0 +1,847 @@
+ref	speaker	text
+cast		Dramatis Personae TOXILUS, a servant. SAGARISTIO, a servant. SATURIO, a Parasite. PAEGNIUM, a boy. DORDALUS, a Procurer. LEMNISELENE, a Courtesan, beloved by Toxilus. SOPHOCLIDISCA, her attendant. A YOUNG WOMAN, daughter of Saturio.
+scene		(Scene.—Athens: before the houses of DORDALUS and of the Master of TOXILUS.)
+subject		THE SUBJECT. TOXILUS, who is left in charge of his master’s house in his absence, is desirous of obtaining the liberty of his mistress Lemniselene, who belongs to the Procurer Dordalus. He applies to his friend Sagaristio to lend him the sum necessary for that purpose. Sagaristio has not the money himself, but succeeds in finding some for the use of his friend. With the view of getting back the money when paid to Dordalus, Toxilus prevails on the Parasite Saturio to allow his daughter to be sold by Sagaristio to Dordalus, as though she were a slave. While these arrangements are being made, Lemniselene sends her attendant Sophoclidisca with a letter to Toxilus, and he at the same time sends the boy Paegnium with a message to Lemniselene. On receiving the money from Sagaristio, Toxilus pays it to Dordalus, who sets Lemniselene at liberty. Immediately after this, Sagaristio, dressed as a Persian, brings the daughter of Saturio, also dressed as a Persian captive, and sells her to Dordalus, without warranty, for a large sum of money. Immediately upon the departure of Sagaristio, Saturio makes his appearance, and claiming his daughter, takes her away Toxilus and Sagaristio conclude with a feast, and make merry over the Procurer’s misfortunes.
+argument		THE ACROSTIC ARGUMENT. HIS master being absent (Profecto), Toxilus purchases (Emit) his mistress, and contrives that the Procurer sets her at liberty; and he then persuades him to buy of her capturer a young woman, a captive (Raptam), the daughter of hit Parasite being dressed up (Subornatâ) for that purpose; and (Atque) as he carouses, he makes sport of Dordalus, thus cajoled.
+1	TOXILUS	He who, falling in love, destitute of means, has first entered upon the paths of love, has in his own labours exceeded all the labours of Hercules. For with the lion, and with the Hydra, with the stag, with the Aetolian boar, with the birds of Stamphalus, with Antaeus, would I rather contend
+5	TOXILUS	than with love. So wretched am I become with hunting after money to borrow; and yet, those whom I ask know of nothing to answer me, except I have got none.
+7	SAGARISTIO	The servant that is desirous faithfully to serve his master, i’ troth, it surely does behove him to treasure up full many a thing in his breast which he may think will please his master, both present and abroad.
+10	SAGARISTIO	I neither serve with cheerfulness, nor am I quite to my master’s satisfaction; but, as though from a running eye, my master is still unable to keep his hands off me, in giving me his commands, in making me the support of his affairs.
+13	TOXILUS	Who’s this that’s standing opposite to me?
+13b	SAGARISTIO	Who’s that that’s standing opposite to me?
+14	TOXILUS	It’s like Sagaristio.
+14b	SAGARISTIO	Surely this is my friend Toxilus.
+15	TOXILUS	Certainly it is he.
+15b	SAGARISTIO	I think it is he.
+15c	TOXILUS	I’ll go meet him.
+15d	SAGARISTIO	I’ll go up and accost him.
+16	TOXILUS	O Sagaristio, may the Gods bless you.
+16b	SAGARISTIO	O Sagaristio, the Gods grant you what you may desire. How fare you?
+17b	TOXILUS	Just as I can.
+17c	SAGARISTIO	What’s the matter?
+17d	TOXILUS	I still live.
+18	SAGARISTIO	Quite then to your satisfaction?
+18b	TOXILUS	If the things come to pass which I desire, quite.
+19	SAGARISTIO	You deal with your friends in a very silly fashion.
+19b	TOXILUS	How so?
+19c	SAGARISTIO	Because you ought to give them your commands.
+20	TOXILUS	As for myself, you were already dead to me, because I haven’t seen you.
+21	SAGARISTIO	Business, upon my faith—
+21b	TOXILUS	In the iron chain line, perhaps.
+21c	SAGARISTIO	For more than a twelvemonth I’ve been promoted in chains to be commanding officer in the basting line at the mill.
+23	TOXILUS	Why, that’s your old line of service.
+23b	SAGARISTIO	Have you been quite well all along?
+23c	TOXILUS	Not very.
+24	SAGARISTIO	I’ faith, it’s with reason then you are so pale.
+24b	TOXILUS	I’ve been wounded in the battles of Venus;
+25	TOXILUS	Cupid has pierced my heart with his arrow.
+25b	SAGARISTIO	Do servants then fall in love here?
+26	TOXILUS	Why, what could I do? Was I to be struggling against the Gods? Was I, like the sons of Titan, to be waging war with the Deities, with whom I am not quite able to cope?
+28	SAGARISTIO	Do you only take care that catapultae made of elm don’t pierce your sides.
+29	TOXILUS	In right royal manner I’m celebrating the feast of Freedom.
+29a	SAGARISTIO	How so?
+29ab	TOXILUS	Because my master’s gone abroad.
+29ac	SAGARISTIO	Do you say so?
+30	SAGARISTIO	Is he gone abroad?
+30b	TOXILUS	If you can bear to be enjoying yourself, do you come: you shall live with me; you shall be treated with right royal entertainment.
+32	SAGARISTIO	Out upon it (rubbing himself.) my shoulder-blades are quite itching now, because I’ve heard you mention these things.
+33	TOXILUS	But this one thing is torturing me.
+33b	SAGARISTIO	Why, what is it?
+34	TOXILUS	This day is the very last day, to determine whether my mistress is to be free, or whether she is to endure lasting servitude.
+34ab	SAGARISTIO	What, then, do you now desire?
+35	TOXILUS	You have it in your power to make me your friend for ever.
+35b	SAGARISTIO	In what way?
+36	TOXILUS	In lending me six hundred didrachms, for me to pay the same for her freedom, which I will forthwith refund you in the next three or four days. Come, do be good-natured; give me your help.
+39	SAGARISTIO	With what assurance, you impudent fellow, do you venture to ask so much money of me?
+40	SAGARISTIO	Why, if I myself were to be sold all in one lot, it’s hardly possible for as much to be received as you are asking me for; for now you are asking for water from a pumice-stone, which is all a-dry itself.
+42b	TOXILUS	Ought you to be treating me in this fashion?
+42c	SAGARISTIO	What am I to do?
+42d	TOXILUS	Do you ask the question? Beg it on loan from somebody.
+43	SAGARISTIO	You do the same as you are asking me.
+44	TOXILUS	I’ve been trying; I’ve found it nowhere.
+44b	SAGARISTIO	I really will try, if any one will trust me.
+45	TOXILUS	Am I then to consider it as a thing in possibility?
+45b	SAGARISTIO	If I had had it at home, I’d promise it at once. This is in my power, to use my best endeavours.
+46b	TOXILUS	Whatever it is, come you home to me.
+47b	SAGARISTIO	Still do you try to get it; I’ll carefully do the same. If anything shall turn up, I’ll let you know at once.
+48	TOXILUS	I entreat you, and entreat over and over again, do give me your stanch help in this.
+48ab	SAGARISTIO	O dear! you are worrying me to death by your importunity.
+49	TOXILUS	It’s through the fault of love, and not my own, that I’m now become a silly prater to you.
+50	SAGARISTIO	Then, i’ troth, I’ll now be taking my leave of you.
+50b	TOXILUS	Are you going away, then? A good walk to you. But betake yourself back as soon as you can, and do take care that I haven’t to seek you; I shall be close at home until I have cooked up a mishap for the Procurer.
+53	SATURIO	The old and ancient calling of my forefathers do I follow, and hold, and cultivate with great care.
+55	SATURIO	For never was there any one of my forefathers, but that by acting the parasite they filled their bellies: my father, grandfather, great-grandfather, great-great-grandfather, his father, and his grandfather, just like mice, always fed on the victuals of others, and in love of good eating no one could excel them.
+60	SATURIO	Hard Heads was their surname. From them have I derived this calling, and the station of my forefathers; nor do I wish myself to turn informer, nor indeed does it become me, without risk of my own, to go seize upon the goods of other people; nor do those persons please who do so; I’m speaking out.
+65	SATURIO	For whoever does this, more for the sake of the public than of his own benefit, my mind can be induced to believe that he is a citizen both faithful and deserving; but if he should not prosecute to conviction the breaker of the laws, let him pay one half of the intended penalty to the public. And let this, too, be written in that law;
+70	SATURIO	when an informer has prosecuted any one, let the other in his turn sue him for just as much, and upon equal terms let them come before the Triumvirs. If that were done, assuredly I’d make those nowhere to be seen, who here with their whitened nets lay siege to the property of others.
+75	SATURIO	But am I not a simpleton, to be taking care of the public interests when there are the magistrates, whose duty it is to take care of them? Now I’ll in-doors here; I’ll go look after the scraps from yesterday, whether they have rested well or not; whether they have had a fever; whether they’ve been well covered up or not, so that no one could creep up to them.
+80	SATURIO	But the door is opening; I must pause in my steps.
+81	TOXILUS	I’ve hit upon the whole matter, so that with his own money the Procurer may this day make her his freed-woman. But see, here’s the Parasite whose assistance I have need of. I’ll make believe as though I didn’t see him; in that way I’ll allure the fellow.
+85	TOXILUS	(Goes to the door, and calls to the SERVANTS within.) Do you attend, you there, and quickly make haste, that I mayn’t have any delay when I come in-doors. Mix the honied wine; get ready the quinces and the junkets, that they may be nicely warmed upon the dishes, and throw in some scented calamus. I’ faith, that boon-companion of mine, I fancy, will be here just now.
+90	SATURIO	He’s meaning me—bravo!
+90b	TOXILUS	I think that he’ll be here just now from the baths when he has bathed.
+91b	SATURIO	How he does keep everything in its due order.
+92	TOXILUS	Take you care that the gravy-cakes and the cheese-biscuits are hot; don’t be giving them to me unbaked.
+93b	SATURIO	He’s speaking the very fact; they are worth nothing raw, only if you swallow them warm.
+95	SATURIO	Then, unless the broth for the gravy-cakes is of a thick consistency, that miserable, thin, pale, transparent stuff, is worth nothing at all. The broth for a gravy-cake ought to be like a soup. I don’t want it to be going into my bladder, I want it for my stomach.
+99	TOXILUS	Some one, I know not who, is talking near me here.
+99b	SATURIO	O my earthly Jupiter, your fellow-feaster addresses you.
+101	TOXILUS	O Saturio, you’ve come opportunely for me.
+102	SATURIO	Upon my faith, you are telling a lie, and it becomes you not; for as Hungerio I’m come, not as Saturio am I come.
+104	TOXILUS	But you shall have something to eat; for now the creature-comforts for the stomach are smoking away in-doors.
+105	TOXILUS	I’ve ordered the remnants to be warmed.
+105b	SATURIO	Why, it’s the proper thing for the gammon to be served up cold the day after.
+107	TOXILUS	I’ve ordered it so to be done.
+107b	SATURIO	Any caviare?
+107c	TOXILUS	Get out—do you ask the question?
+108	SATURIO	You have a capital notion of what’s good.
+108b	TOXILUS	But do you at all remember the matter about which I was making mention to you yesterday?
+110	SATURIO	I recollect; that the lamprey and the conger ought not to be made warm; for they are much better stripped of their meat when cold. But why do we delay to commence the engagement? While it’s the morning, it befits all people to eat.
+114	TOXILUS	It’s almost too early in the morning.
+114b	SATURIO	The business that you begin to do in the morning, that same lasts on throughout the day.
+116	TOXILUS	Prithee, do give your attention to this. For yesterday I mentioned it to you, and entreated you to lend me six hundred didrachms.
+118b	SATURIO	I recollect it and am aware, both that you did ask me, and that I hadn’t any to lend.
+120	SATURIO	A Parasite’s good for nothing that has got money at home; he has a longing at once to begin upon an entertainment, and to gobble away at his own expense, if he has anything at home. A Parasite ought to be a right down needy Cynic; he ought to have a leather bottle, a strigil, an utensil, a pair of slippers, a cloak,
+125	SATURIO	and a purse; and in that a little of the needful, with which he may just cheer up the existence of his own household.
+127	TOXILUS	I don’t want money now; lend me your daughter.
+128b	SATURIO	By my troth, never to any person whatsoever have I lent her as yet.
+129	TOXILUS	Not for that purpose which you are insinuating.
+129b	SATURIO	Why do you want her then?
+129c	TOXILUS	You shall know;
+130	TOXILUS	because she’s of a pretty and genteel figure.
+130b	SATURIO	Such is the fact.
+131	TOXILUS	This Procurer (pointing to the house of DORDALUS.) neither knows yourself nor your daughter.
+132	SATURIO	How should any one know me, except him who finds me food?
+133	TOXILUS	Such is the fact. This way you can find some money for me.
+134	SATURIO	I’ faith, I wish I could.
+134b	TOXILUS	Then do you allow me to sell her.
+135	SATURIO	You to sell her?
+135b	TOXILUS	Why no, I’ll depute another person to sell her, and to say that he is a foreigner; since it isn’t six months since that Procurer removed hither from Megara.
+138b	SATURIO	The remnants are spoiling; this, however, can be done afterwards.
+139b	TOXILUS	Do you understand on what terms it can?
+140	TOXILUS	Never, on my word, shall you eat here this day, so don’t be mistaken, before you declare to me that you’ll do this that I’m requesting; and unless you bring your daughter with you hither at once as soon as you can, by my faith, I’ll cashier you from this squad. What now? What’s the matter? Why don’t you say what you will do?
+145	SATURIO	I’ troth, prithee sell even myself as well, if you like, so long as you sell me with my stomach full.
+146b	TOXILUS	If you are going to do this, do it.
+147	SATURIO	For my part, I’ll do what you desire,
+147b	TOXILUS	You act kindly. Make haste, be off home; cleverly tutor your daughter beforehand, instruct her cunningly, what she is to say, where she is to declare she was born,
+150	TOXILUS	who were her parents, how she was kidnapped. But let her declare that she was born at a distance from Athens; and let her shed tears when she makes mention of it.
+152b	SATURIO	Now won’t you hold your tongue? Three times more artful is she than you would have her be.
+154	TOXILUS	I’ troth, you say what’s excellent. But do you know what you are to do? Get
+155	TOXILUS	a tunic and a girdle, and bring a scarf and a broad-brimmed hat for him to wear who is to sell her to this Procurer—
+156b	SATURIO	Well-capital!
+157	TOXILUS	As though he were a foreigner.
+157b	SATURIO	I approve of it—
+157c	TOXILUS	And do you bring your daughter cleverly drest up after a foreign fashion.
+159	SAGARISTIO	Où sont the dresses?
+159b	TOXILUS	Borrow them of the chorus-leader.
+160	TOXILUS	He ought to lend them; the Aediles have contracted for them to be found.
+161	SATURIO	I’ll have them here just now. But I’m to be acquainted with nothing of these matters?
+162	TOXILUS	I’ faith, nothing, in fact. But, when I’ve got the money, do you at once claim her of the Procurer.
+164	SATURIO	Let him keep her for himself, if I don’t immediately carry her off from him.
+165	TOXILUS	Be off and attend to this. (Exit SATURIO.) In the meantime, I want to send a boy to my mistress; that she may be of good courage, and that I shall manage it to-day. I’m talking too much at length.
+168	SOPHOCLIDISCA	It were enough to tell an untaught, thoughtless, silly girl the same thing so many times over; really, in fact, I do imagine that I’m quite looked upon by you as a blockhead and a country booby.
+170	SOPHOCLIDISCA	Although I do drink wine, still I’m not in the habit of swallowing down your commands together with it. I really had fancied that both myself and my ways had now been sufficiently proved by you; for, as for me, I’ve attended you now these five years; whereas, in that time, a cuckoo even, I do believe, if he had gone to school, could by now have been made to know his letters well; while, in the meantime, whether speaking or not speaking, you have not made yourself acquainted with my disposition.
+175	SOPHOCLIDISCA	Can you not hold your tongue? Can you not cease advising me? I remember, and I know, and I understand, and I keep in mind; i’ faith, you are in love, poor thing; on that account your mind’s disturbed. I’ll cause that that shall be calmed for you.
+179	LEMNISELENE	Wretched is the person that’s in love.
+179b	SOPHOCLIDISCA	Good for nothing, indeed, he certainly is,
+180	SOPHOCLIDISCA	who is in love with nothing. What need has that person of life? I ought to go, that I may prove obedient to my mistress; that through my aid she may the sooner become a free woman. I’ll go meet this Toxilus, however; his ears I’ll stuff with what has been enjoined upon me.
+183	TOXILUS	Are these things quite clear and certain to you—do you quite remember and understand them?
+184	PAEGNIUM	Better than you who have instructed me.
+184b	TOXILUS	Say you so, you whip-rascal?
+185	PAEGNIUM	I really do say so.
+185b	TOXILUS	What did I say then P
+185c	PAEGNIUM	I’ll tell it to her all correctly.
+186	TOXILUS	I’ faith, you don’t know it.
+186b	PAEGNIUM	Troth now, lay me a wager that I don’t remember and know it all.
+187	TOXILUS	Why, for my part, I’ll lay a wager with you on this, whether you know your own self, how many fingers you have this day upon your hand.
+188b	PAEGNIUM	Without hesitation—if you are desirous to lose.
+189	TOXILUS	A fair truce rather let there be.
+189b	PAEGNIUM	For that reason, then, do you let me go.
+189c	TOXILUS	I both bid and permit you.
+190	TOXILUS	But I wish you so to attend to it, that you are back home while I’m thinking that you are there.
+191	PAEGNIUM	I’ll do so.
+191b	TOXILUS	Whither are you now going?
+191c	PAEGNIUM	Home; that I may be at home while you are thinking that I am there.
+192	TOXILUS	You are a rascal of a boy, and—for this service I’ll give you something to add to your savings.
+193	PAEGNIUM	I’m aware how want of shame is wont to be imputed to a master’s word, and that masters cannot ever be compelled to appear before the judge on account of those promises.
+195	TOXILUS	Be off now.
+195b	PAEGNIUM	I’ll give you reason to command me.
+195c	TOXILUS	But, Paegnium, take you care and give that letter to Lemniselene herself, and tell her what I bade you.
+197	SOPHOCLIDISCA	Do I delay to go whither I was sent?
+198	PAEGNIUM	I’m off.
+198b	TOXILUS	Then do be off; I’ll off home. Take care and manage this business with attention. Fly post haste.
+199b	PAEGNIUM	That’s what the ostrich is wont to do in the Circus.
+200	PAEGNIUM	He’s off from here in-doors there. But who’s this woman that’s coming towards me?
+201	SOPHOCLIDISCA	Surely this is Paegnium.
+201b	PAEGNIUM	This is Sophoclidisca, the private servant of her to whom I’m sent.
+202b	SOPHOCLIDISCA	There’s not a person this day that’s reported to be more artful than this boy. I’ll accost him.
+203c	PAEGNIUM	At this bar
+203	PAEGNIUM	I must come to a stop.
+204	SOPHOCLIDISCA	Paegnium, my charmer of a boy, save you; how are you? How do you do?
+205	PAEGNIUM	Sophoclidisca, the Gods will favour me.
+205b	SOPHOCLIDISCA	Why me? Which of us?
+205c	PAEGNIUM	I’ faith, I don’t know. But if they were to do as you deserve, by my troth they’d hold you in hate, and treat you but badly.
+207	SOPHOCLIDISCA	Do leave off your abusive talking.
+207b	PAEGNIUM	Since I’m saying just as you I’m talking to deserve, properly, not abusively.
+208	SOPHOCLIDISCA	What are you about now?
+208b	PAEGNIUM	Standing opposite to you, looking at a worthless woman.
+209	SOPHOCLIDISCA	For my own part, assuredly, I do not know any more good-for-nothing boy than yourself.
+210	PAEGNIUM	What mischief do I do, or to what person do I speak abusively?
+210b	SOPHOCLIDISCA	I’ faith, to every one that you have the opportunity.
+211	PAEGNIUM	Not an individual has ever thought so.
+211b	SOPHOCLIDISCA	But, i’ faith, full many a one knows that so it is.
+212	PAEGNIUM	Heyday, indeed!
+212b	SOPHOCLIDISCA	Heyday, indeed!
+212c	PAEGNIUM	According to your own disposition you judge of the ways of others.
+213	SOPHOCLIDISCA	I certainly do confess that I’m just as befits one of a Procurer’s household to be.
+214	PAEGNIUM	I’ve now had enough of your chattering.
+214b	SOPHOCLIDISCA	What say you? Do you plead guilty to what I take you to be?
+215	PAEGNIUM	If I were so, I should confess it.
+215b	SOPHOCLIDISCA	Be off then; you’ve got the victory.
+215c	PAEGNIUM	Now then be off with you.
+215d	SOPHOCLIDISCA	Do you then tell me this—whither are you going?
+216b	PAEGNIUM	Whither are you?
+216c	SOPHOCLIDISCA	Say you.
+216d	PAEGNIUM	Say you.
+216e	SOPHOCLIDISCA	I was the first to ask.
+216f	PAEGNIUM	Then you shall be the last to know.
+217	SOPHOCLIDISCA	I’m going not far hence.
+217b	PAEGNIUM	And I, indeed, not far.
+217c	SOPHOCLIDISCA	Whither then, you rascal?
+218	PAEGNIUM	Unless I know first of you, you shall never know this of me that you are enquiring.
+219	SOPHOCLIDISCA	On my honor you shall never this day know before I’ve heard it of you.
+220	PAEGNIUM	Is such the fact?
+220b	SOPHOCLIDISCA	Is such the fact?
+220c	PAEGNIUM	You are a worthless one.
+220d	SOPHOCLIDISCA	Rogue.
+220e	PAEGNIUM	That befits me.
+220f	SOPHOCLIDISCA	Me then it does not befit.
+221	PAEGNIUM	What do you say? Are you quite determined, you hussy, to conceal whither you are going?
+222	SOPHOCLIDISCA	And are you quite resolved to hide whither you are betaking yourself, you scoundrel?
+223	PAEGNIUM	You are giving answer to what I say like for like; be off with you then, since such is your determination. I don’t care at all to know. Good-bye.
+224b	SOPHOCLIDISCA	Stop!
+224c	PAEGNIUM	But I’m in a hurry.
+224d	SOPHOCLIDISCA	And, i’ faith, I as well.
+225	PAEGNIUM	Have you got anything?
+225b	SOPHOCLIDISCA	Have you anything?
+225c	PAEGNIUM	Really nothing whatever.
+225d	SOPHOCLIDISCA	Show me your hand then.
+225e	PAEGNIUM	Is this the hand?
+226	SOPHOCLIDISCA	Where is that other, the pilfering left hand?
+226b	PAEGNIUM	Why, it is at home, d’ye see; I’ve not brought one hither.
+227	SOPHOCLIDISCA	You’ve got something, what it is I know not.
+227b	PAEGNIUM	Don’t be mauling me about you she-groper.
+227c	SOPHOCLIDISCA	But suppose I’m in love with you.
+228	PAEGNIUM	You employ your pains to no purpose.
+228b	SOPHOCLIDISCA	Why so?
+228c	PAEGNIUM	Why, because you are in love with nothing at all, when you are in love with one who doesn’t return it.
+229	SOPHOCLIDISCA	It befits these youthful looks and age to be on the watch for pleasure in good time;
+230	SOPHOCLIDISCA	so that, when your hair comes to change its hue, you may not be always in a grovelling servitude. Why, really, as yet you are not eighty pounds in weight.
+231b	PAEGNIUM	Still, that warfare is waged much more successfully by spirit than by weight. But I’m losing my pains.
+233b	SOPHOCLIDISCA	Why so?
+233c	PAEGNIUM	Because I’m teaching those who know it all. But I’m loitering here.
+234b	SOPHOCLIDISCA	Do stop.
+234c	PAEGNIUM	You are annoying to me.
+234d	SOPHOCLIDISCA	And so I shall be then, if I don’t find out whither you are betaking yourself.
+235b	PAEGNIUM	To your house.
+235c	SOPHOCLIDISCA	And I to your house, i’ faith.
+235d	PAEGNIUM	Why thither?
+235e	SOPHOCLIDISCA	What’s that to you?
+236	PAEGNIUM	Why, you shan’t go now, unless, in return, I know.
+236b	SOPHOCLIDISCA	You are teazing.
+236c	PAEGNIUM	I choose to.
+237	SOPHOCLIDISCA	Never, upon my faith, shall you wring this out of me, so as to prove yourself more artful than I am.
+238	PAEGNIUM	It’s a misery to contend with you in artfulness.
+238b	SOPHOCLIDISCA	You are a mischievous baggage.
+239	PAEGNIUM	What is there for you to fear?
+239b	SOPHOCLIDISCA	The very same that there is for you.
+239c	PAEGNIUM	Say then, what is it?
+240	SOPHOCLIDISCA	But I’m forbidden to tell this to any person, and am instructed that all the dumb people are to speak of it before myself.
+241	PAEGNIUM	And most especially was I cautioned not to trust this to any person, so that all the dumb people were to mention this before myself.
+242b	SOPHOCLIDISCA	Still, do you do so; on giving our words, let’s trust each other.
+243b	PAEGNIUM	I know this—all procuresses are light of faith, and the weight of a water-gnat is not more light than is the word of a procurer.
+245	SOPHOCLIDISCA	Tell me, there’s a dear.
+245b	PAEGNIUM	Tell me, there’s a dear.
+245c	SOPHOCLIDISCA	I don’t want to be your dear.
+245d	PAEGNIUM	You’ll easily prevail upon me in that.
+246	SOPHOCLIDISCA	Keep it yourself.
+246b	PAEGNIUM	And you be mum about this.
+246c	SOPHOCLIDISCA	It shall be kept a secret.
+246d	PAEGNIUM	It shall not be known.
+247	SOPHOCLIDISCA	I’m carrying this letter to Toxilus, your master.
+247b	PAEGNIUM	Be off; he’s there at home. And I am carrying this pinewood tablet sealed, to Lemniselene, your mistress.
+249	SOPHOCLIDISCA	What’s written there.
+249b	PAEGNIUM	If you don’t know, pretty much like yourself, I don’t know,
+250	PAEGNIUM	except soft words, perhaps.
+250b	SOPHOCLIDISCA	I’m off.
+250c	PAEGNIUM	And I’ll be off.
+250d	SOPHOCLIDISCA	Move on then.
+251	SAGARISTIO	To Jove the opulent, the renowned, the son of Ops, the strong, the mighty in power, who riches, hopes, kind plenty does bestow, joyously and gratefully do I offer the sacrifice of thanksgiving,
+255	SAGARISTIO	inasmuch as in a friendly way they have bestowed for my friend this opportunity of satisfying his necessity and of borrowing the money, so that I can lend him aid in his need. Whereas I no more dreamed, or thought, or imagined that I should have this opportunity—that same has now fallen from heaven as it were.
+259	SAGARISTIO	For my master has sent me to Eretria; he has given me the money to purchase some trained oxen for him; but he said that the fair would take place seven days hence;
+261	SAGARISTIO	a simpleton to trust this money to me whose propensity he knew; for this money I shall misapply in some other purpose: there were no oxen for me to buy. Now I’ll both promote the success of my friend, and will give my inclination full enjoyment. The pleasures that belong to a long time will I serve up in a single day. Crack, crack it will be upon my back; I don’t care.
+265	SAGARISTIO	Now, to a person that is my friend I shall present these trained oxen from out of my purse; for this, in fact, is a delightful thing, handsomely to bite your thrice-dotted niggardly, antiquated, covetous, spiritless people, who against their servant seal up the saltcellar with the salt. It’s a virtue, when occasion prompts, to hold them in contempt. What will he do to me? He’ll order me to be beaten with stripes, the fetters to be put on. I may get a beating.
+270	SAGARISTIO	Don’t let him fancy that I shall go begging to him. Woe be unto him! Nothing new can now be inflicted upon me but what I have already experienced it. But see, here comes Paegnium, Toxilus’s boy.
+272	PAEGNIUM	My task that was set me I’ve finished; now I’m hastening home.
+272b	SAGARISTIO	Stop, although you are in haste—Paegnium, listen to me.
+273b	PAEGNIUM	You ought to buy a person, for you to desire to be obedient to you.
+273c	SAGARISTIO	Stop there, I say.
+274	PAEGNIUM	You’d be giving some trouble, I fancy, if I were to be owing you anything,
+275	PAEGNIUM	who are now so troublesome.
+275b	SAGARISTIO	You rascal, will you look back then?
+276	PAEGNIUM	I am aware of what age I am; for that reason you shall get off for this abuse with impunity.
+277	SAGARISTIO	Where is Toxilus, your master?
+277b	PAEGNIUM	Wherever he pleases, and he don’t ask your advice.
+277c	SAGARISTIO	Won’t you tell me, then, where he is, you villain?
+279	PAEGNIUM	I don’t know, I say, you elm-twig spoiler.
+280	SAGARISTIO	You are abusive to your senior.
+280b	PAEGNIUM	As you deserved it first, do you put up with it. My master bade me hold my labour at his bidding, my tongue in freedom.
+281	SAGARISTIO	Will you not tell me, where is Toxilus?
+281b	PAEGNIUM	I tell you that—you may go to perdition everlasting.
+282	SAGARISTIO	This day you shall be flogged with a rope’s end.
+282b	PAEGNIUM	On your account, indeed, you cuckoo! I’ faith, you carrion, if I were to give you a broken head, I shouldn’t be afraid of that.
+284	SAGARISTIO	I understand you, you’ve been up to some bad work just now.
+284b	PAEGNIUM	So I have. What business is that to you?
+285	PAEGNIUM	But I haven’t, like yourself, all for nothing.
+285b	SAGARISTIO	Assurance!
+285c	PAEGNIUM	I’ faith, I certainly am; for I am assured that I shall be free; don’t be hoping that you’ll ever be so.
+287	SAGARISTIO	Can’t you cease your impertinence?
+287b	PAEGNIUM	That which you are mentioning, you can’t do yourself.
+288	SAGARISTIO	Away with you to utter perdition.
+288b	PAEGNIUM	And off home with you; for there it’s all ready prepared for you.
+289	SAGARISTIO	He summons me on my recognizances.
+289b	PAEGNIUM	I only wish the sureties may be out of the way, so that you may get to prison.
+290	SAGARISTIO	Why’s this?
+290b	PAEGNIUM	Aye, why is it?
+290c	SAGARISTIO	Still abusing me, rascal?
+290d	PAEGNIUM	Why, inasmuch as you are a slave, it ought at least to be allowed a slave to abuse you.
+291b	SAGARISTIO	And is it so? Just look (holding up his fist.) what I shall give you.
+292b	PAEGNIUM	Nothing; for nothing have you.
+292c	SAGARISTIO	May all the Gods and Goddesses confound me,
+294	SAGARISTIO	if I don’t this very day, if I lay hold of you, fell you to the ground with blows.
+293	PAEGNIUM	I am your friend; I trust that what you wish may befall you,
+293b	PAEGNIUM	and that it may come to pass;
+295	PAEGNIUM	if you fell me, may others make you feel yourself fixed to the cross before long.
+296	SAGARISTIO	But you may the Gods and Goddesses—You understand what I was going to say after that, if I hadn’t been able to restrain my tongue. Can’t you be off?
+297b	PAEGNIUM	You drive me off with ease; for already my shadow’s getting a whipping in-doors.
+298b	SAGARISTIO	May the Gods and Goddesses confound that fellow! just like a crawling serpent he has got a double tongue, and is a wicked one.
+300	SAGARISTIO	Upon my faith, I’m glad he’s gone. (Going towards the door.) Open, you door. But look! he’s coming from within, the person that I most especially wished to meet with.
+302	TOXILUS	Tell her that it’s now arranged whence the money is to come. Bid her be of good heart; tell her that I love her exceedingly. When she cheers up, then does she cheer me up. What I’ve told you to tell her,
+305	TOXILUS	do you quite understand it?
+305b	SOPHOCLIDISCA	Better than your legs understand you, do I understand it.
+306	TOXILUS	Make all haste, be off home.
+306b	SAGARISTIO	Now I’ll make myself a perfect droll towards him; I’ll carry myself with arms a-kimbo, and assume a lordly air.
+308	TOXILUS	But who’s this that’s walking like a two-handled jug?
+308b	SAGARISTIO	I’ll spit about me in a dignified style.
+309	TOXILUS	Why, surely this is Sagaristio. How are you, Sagaristio? How do you do?
+310	TOXILUS	Is there any tiny hope in you as to that which I entrusted to you?
+310b	SAGARISTIO	Step this way; it shall be seen to; I would have it done. Advance—move forward.
+312	TOXILUS	What’s this swelling here upon your neck?
+312b	SAGARISTIO	It’s a tumour; forbear to press it, for when any person touches it with a rude hand, pain is the result.
+314	TOXILUS	When did that first come upon you?
+314b	SAGARISTIO	To-day.
+314c	TOXILUS	You should order it to be lanced.
+315	SAGARISTIO	I’m afraid to lance it before it’s ripe, lest it should cause me more trouble.
+316	TOXILUS	I’d like to examine your complaint.
+316b	SAGARISTIO	Be off, and do be careful, will you, of the horns.
+317b	TOXILUS	Why so?
+317c	SAGARISTIO	Because a couple of oxen are here in the purse.
+318	TOXILUS	Do let them out, please; don’t starve them with hunger—do let them go to pasture.
+319	SAGARISTIO	Why, I’m afraid that I mayn’t be able to drive them back to their stall, lest they should wander.
+320	TOXILUS	I’ll drive them back; be of good heart,
+320b	SAGARISTIO	You shall be trusted then; I’ll lend them you Follow this way, please (taking the purse from his neck.) in this there is the money which you were asking me for a short time since.
+322	TOXILUS	What is it you say?
+322b	SAGARISTIO	My master has sent me to Eretria to purchase some oxen; at present my Eretria shall be this house of yours.
+323b	TOXILUS	You speak quite enchantingly; and I shall very soon return you all the money safe;
+325	TOXILUS	for now I’ve arranged and put in readiness all my devices, in which way I’m to get this money out of this Procurer.
+326b	SAGARISTIO	So much the better.
+327	TOXILUS	Both for the damsel to be set at liberty, and, still further, for himself to pay the money. But follow me; I have need of your assistance in this affair.
+328b	SAGARISTIO	Make use of it just as you please.
+329	SATURIO	May this same matter turn out well for me, and for yourself, and for my stomach,
+330	SATURIO	and for everlasting victuals for it as well for all time to come; that I may have more than enough, a superfluity, and that it may outlast me. Follow me this way, my daughter, with the Gods’ good leave. The matter to which we are to give our attention, you know, you remember, you understand; to you I have communicated all my designs.
+335	SATURIO	For that reason have I dressed you out after this fashion; young woman, to-day you are to be sold.
+336b	DAUGHTER	Prithee, my dear father, although you do eagerly long for victuals at another’s cost, are you for the sake of your appetite going to sell your own daughter?
+339	SATURIO	It is a wonder, indeed, if I don’t sell you, who are my own, for the sake of King Philip or Attalus, rather than my own.
+341	DAUGHTER	Whether do you regard me as your slave or as your daughter?
+342	SATURIO	I’ faith, that of the two which shall appear most for the interest of my stomach; it’s my authority over you, I suppose, not yours over me.
+344	DAUGHTER	This power is yours, father; but still,
+345	DAUGHTER	although our circumstances are but very limited, it’s better to pass our lives with frugality and moderation; for if disgrace is added to poverty, poverty will be more unendurable, our character more frail.
+349	SATURIO	Why really you are impertinent.
+349b	DAUGHTER	I am not, nor do I think that I am,
+350	DAUGHTER	when, though of youthful age, I give good advice to my father. For enemies carry about slander not in the form in which it took its rise.
+352	SATURIO	Let them carry it about, and let them go to utter and extreme perdition. I don’t value all their enmities any more than if an empty table were now set before me.
+355	DAUGHTER	Father, the scandal of men is everlasting; even then does it survive, when you would suppose it to be dead.
+357	SATURIO	What? Are you afraid lest I should sell you?
+357b	DAUGHTER	I am not afraid of that, father; but I wish you not to pretend to do so.
+358b	SATURIO	Then it’s in vain you wish me not; this shall be done rather after my own fashion than yours.
+360a	DAUGHTER	Shall be done!
+360	SATURIO	What is the matter, now?
+360b	DAUGHTER	Father, reflect upon these words: if a master has threatened punishment to a slave, although it is not intended to be, still, when the whip is taken up, while he is taking off his tunics, with what an amount of misery is he afflicted. Now, that which is not to be, I’m still in fear of.
+365	SATURIO	Damsel or woman none will there ever be, but what she must be good for nothing, who is too wise to be giving satisfaction to her parents.
+367	DAUGHTER	Damsel and woman none can there be, but what she must be good for nothing, who holds her peace if she sees anything going on wrong.
+369	SATURIO	’Twere better for you to beware of a mischief.
+369b	DAUGHTER	But if I cannot
+370	DAUGHTER	beware, what am I to do? For it’s as to yourself I wish to beware.
+371	SATURIO	What, am I a mischief?
+371b	DAUGHTER	You are not, nor is it becoming for me to say so; but for this purpose am I using my endeavours, that others may not say so who have that liberty.
+373	SATURIO	Let each one say what he pleases; from this purpose I shall not be moved.
+374b	DAUGHTER	But, could it be after my own way,
+375	DAUGHTER	you would be acting prudently, rather than foolishly.
+375b	SATURIO	It is my pleasure.
+376	DAUGHTER	I know that I must let it be your pleasure so far as I’m concerned; but it should not please you to be your pleasure, if I had my way.
+378	SATURIO	Are you going to be obedient to your father’s orders, or not?
+379	DAUGHTER	To be obedient.
+379b	SATURIO	Do you know then what I instructed you?
+379c	DAUGHTER	Everything.
+380	SATURIO	Both this, how you were stolen?
+380b	DAUGHTER	I understand it perfectly well.
+381	SATURIO	And who your parents were?
+381b	DAUGHTER	I keep it in my memory. You cause me of necessity to be artful; but take you care, when you wish to give me in marriage, that this story doesn’t cause the match to be given up.
+385	SATURIO	Hold your tongue, simpleton. Do you not see the customs of people now-a-days, that marriage is easily effected here with a reputation of any kind? So long as there’s a marriage-portion, no fault is reckoned as a fault.
+388	DAUGHTER	Then take you care, and let this occur to your thoughts, that I am without a fortune.
+389b	SATURIO	Take you care, please, how you say that.
+390	SATURIO	By my faith, through the merits of the Gods and of my ancestors I’ll say it, you must not say that you are without a fortune, who have a marriage-portion at home. Why look, I’ve got a whole carriage-full of books at home. If you carefully give your attention to this matter in which we are exerting ourselves, six hundred bon-mots shall be given you out of them as a fortune,
+395	SATURIO	all Attic ones, too; you shall not receive a single Sicilian one. With this for a fortune, you might safely marry a beggar even.
+397	DAUGHTER	Why, then, don’t you take me, father, if you are going to take me anywhere? Either do you sell me, or do with me what you please.
+399	SATURIO	You ask what’s fair and right. Follow me this way.
+399b	DAUGHTER	I’m obedient to your command.
+400	DORDALUS	I wonder what I’m to say my neighbour is going to do, who swore to me that he would pay the money to-day? But if he should not pay it, and this day go by, I shall have forfeited the money, he his oath. But the door there makes a noise. I wonder who’s coming out of doors?
+405	TOXILUS	Take you care of that in-doors; I shall betake myself home just now.
+405b	DORDALUS	Toxilus, how are you?
+406b	TOXILUS	How now!—pimping filth mixed up with mud! How now!—public dung-heap! dirty, dishonest, lawless, enticer, disgrace to the public; you hawk after money, greedy and envious;
+410	TOXILUS	you impudent, rapacious, craving fellow (in three hundred lines no person could run through your villanies), will you take the money? (Holding out the purse.) Take the money, will you, shameless fellow. Take hold of the money, will you. Are you going to take the money, then? Can I make you take the money, filth? (Keeps moving it away.)
+415	TOXILUS	You didn’t suppose that I should have had so much money—you, who didn’t venture to trust me at all except upon oath?
+417	DORDALUS	Do let me recover breath, so as to give you an answer. Fellow, dregs of the populace, you stable for she-slaves, you liberator of harlots, you surface for the lash,
+420	DORDALUS	you wearer-out of the fetters, you citizen of the treadmill, you slave everlastingly, you gormandizer, glutton, pilferer, runaway, give me the money, will you. Give me the money, impudence. Can I get the money out of you? Give me the money, I say. Why don’t you give me the money? Are you ashamed of nothing?
+425	DORDALUS	You impersonation of slavery, a Procurer is asking money of you for the liberation of your mistress, so that all may hear it.
+427	TOXILUS	Troth now, prithee, do hold your tongue. For sure your voice is in first-rate strength.
+428	DORDALUS	I’ve got a tongue made for returning a compliment. Salt is provided for me at the same price as for yourself.
+430	DORDALUS	Unless this tongue protects me, it shall never lick a bit of salt.
+431	TOXILUS	I’ll cease to be angry now. It was for this I blamed you, because you refused to trust me for the money.
+433	DORDALUS	’Twas a wonder, indeed, that I didn’t trust you, that you might do the same to me that some of the bankers do.
+435	DORDALUS	When you’ve entrusted them with anything, they immediately run more quickly away from the Forum than a hare, when, at the games, he’s let out of the entrance of his cage.
+437	TOXILUS	Take this, will you.
+437b	DORDALUS	Why don’t you give it then?
+437c	TOXILUS	There will be here six hundred didrachms, full weight and counted; cause the damsel to be set at liberty, and bring her out here forthwith.
+439b	DORDALUS	I’ll have her here this moment.
+440	DORDALUS	I’ faith, I don’t know to whom now to give this money to be tested.
+441	TOXILUS	Perhaps you are afraid to entrust it to any one’s hands?
+442	DORDALUS	Strange if I wasn’t. More quickly, now-a-days, do bankers abscond from the Forum, than a wheel spins round in a race.
+444	TOXILUS	Do you go that way, through the alleys, the back way to the Forum;
+445	TOXILUS	let this damsel pass through the same way to our house, through the garden.
+446b	DORDALUS	I’ll have her here this moment.
+446c	TOXILUS	But not in public view.
+447	DORDALUS	Very discreet.
+447b	TOXILUS	To-morrow she must go to return thanks.
+448	DORDALUS	I’ faith, just so indeed.
+448b	TOXILUS	While you’ve been loitering, you might have got back.
+449	TOXILUS	If you give attention to any matter with steadiness or with good management,
+450	TOXILUS	that same is wont properly to thrive to your satisfaction. And, by my faith, pretty nearly according as each man gives attention to his business, in the same manner do the results finally ensure him success. If he is knavish or a rogue, the business turns out badly which he has commenced; but if he uses good management, it results profitably.
+455	TOXILUS	Cleverly and skilfully did I commence upon this business; for that reason do I trust that it will turn out well for me. Now, I’ll this day have the Procurer so hampered, that he shan’t know himself which way to extricate himself. (Goes to the door.) Sagaristio, hallo! Come forth, and bring out the young woman,
+460	TOXILUS	and that letter which I sealed for you, which you brought me all the way from Persia, from my master.
+462	SAGARISTIO	Have I delayed at all?
+462b	TOXILUS	Bravo! bravo! dressed out in splendid style. (To SAGARISTIO.) The tiara does finely set off your dress. Then, too, how beautifully does the slipper become this stranger damsel!
+465	TOXILUS	But are you thoroughly up in your parts?
+465b	SAGARISTIO	Tragedians and Comedians have never been up so well.
+466b	TOXILUS	Troth, you are giving me kind assistance. Come, be off that way (pointing.) to a distance out of sight, and hold your tongue. When you see me conversing with the Procurer, that will be the time to accost us; now be off, you,—away with you.
+470	DORDALUS	The man to whom the Deities are propitious, in his way they throw some profit. For I this day have made a saving of two loaves daily; this way, she who this day was my slave is now her own; by his cash he has prevailed; this day then she’ll be dining at the expense of another, she’ll be tasting nothing of mine. Am I not a worthy man, am I not a courteous citizen, who this day have made the extensive state of Attica
+475	DORDALUS	still larger, and increased it by a female citizen? But how obliging have I been to-day! To how many have I given credit, and have from no person taken surety; so readily did I give credit to all: and I don’t fear that of those whom I’ve trusted to-day any one will forswear himself against me upon trial. I wish from this day forth to be honest—a thing that never will be and never was.
+480	TOXILUS	This fellow, this very day, by clever contrivances, I’ll catch in a springe; and so the snare is cunningly laid for him; I’ll accost the fellow. (Aloud.) What are you about?
+482b	DORDALUS	Giving credit.
+482c	TOXILUS	Whence do you betake yourself, Dordalus?
+482d	DORDALUS	I’m going to give you credit.
+483	TOXILUS	May the Gods grant whatever you may desire.
+483b	TOXILUS	How now, have you given the damsel her liberty by this?
+484	DORDALUS	I’m going to give you credit, i’ faith, I’m going to give you credit, I repeat.
+484b	TOXILUS	Are you now increased in number by one freed-woman?
+484c	DORDALUS	You worry me to death.
+485_486	DORDALUS	Why, I tell you that I’ll give you credit.
+485_486b	TOXILUS	Tell me in sober truth, is she now at liberty?
+485_486c	DORDALUS	Go, go to the Forum, to the Praetor; make all enquiries, since you don’t choose to give me credit. She is at liberty, I say. Do you hear me at all?
+488b	TOXILUS	May all the Deities bless you then. And never from this time forward, will I wish to you or yours what you don’t wish.
+490	DORDALUS	Be off: don’t be swearing that. I quite believe you.
+491	TOXILUS	Where is your freed-woman now?
+491b	DORDALUS	At your house.
+491c	TOXILUS	Do you say so? Is she at our house?
+491d	DORDALUS	I do say so, I tell you; she is at your house, I say.
+492	TOXILUS	So may the Deities favour me, for this thing many blessings from me are in store for you: for there’s a certain matter, which I refrained from mentioning to you; now I’ll disclose it, and from it you can make a very large profit. I’ll give you cause to remember me so long as you exist.
+495b	DORDALUS	My ears are wanting some kind deeds by way of assistance to these kind words.
+496	TOXILUS	It’s only your deserts, that I should do as you deserve. And that you may know that I will do so, take this letter (showing him a letter.) read it over.
+497b	DORDALUS	What has this got to do with me?
+497c	TOXILUS	Why yes, it bears reference to yourself, and it does relate to you. But it has just now been brought me from Persia, from my master.
+498b	DORDALUS	When?
+498c	TOXILUS	Not long since.
+499	DORDALUS	What does it say?
+499b	TOXILUS	Make enquiry of its own self: it will tell you itself.
+500	DORDALUS	Give it me, then.
+500b	TOXILUS	But read it aloud.
+500c	DORDALUS	Be silent while I read it over.
+500d	TOXILUS	I’ll not utter a word.
+501	DORDALUS	Timarchides sends health to Toxilus and all the family. If you are well, I am glad; I am quite well, and carrying on my business, and am making money; and I am not able to return home for these eight months,
+505	DORDALUS	for there is some business which detains me here; the Persians have taken Chrysopolis, a city of Arabia, full of good things, and an ancient town; there the booty is being collected, that a public auction may be made; this matter causes me to be absent from home.
+510	DORDALUS	I wish attention and hospitality to be shown to the person who brings this letter to you. Attend to what he wants; for at his own house at home he has shown me the greatest attentions.
+513	DORDALUS	What has it to do with me or my welfare, what matters the Persians are about, or what your master is doing?
+514b	TOXILUS	Hold your tongue, silly babbler; you don’t know what blessing awaits you.
+515	TOXILUS	It’s in vain that Fortune is ready to light for you her torch that leads to profit.
+516	DORDALUS	What Fortune is this that leads to profit?
+516b	TOXILUS	Ask that which knows: I know about as much as yourself, except that I was the first to read it through. But as you’ve begun, learn the matter from the letter.
+518b	DORDALUS	You counsel me aright. Keep silence.
+519b	TOXILUS	Now you’ll come to that which does relate to your interest.
+520	DORDALUS	The person that brings this letter, has taken with him a well-bred female of engaging charms, who has been stolen, and brought from the inmost parts of Arabia; I wish you to take charge of her that she may be sold there; but he who makes purchase of her, must buy her at his own risk;
+525	DORDALUS	nobody will promise or give a warranty. Take you care that he receives money full weight and counted. Pay attention to this, and give attention that the stranger is attended to. Farewell.
+528	TOXILUS	What then? After you have read over what has been committed to the wax, do you believe me now?
+529b	DORDALUS	Where now is this stranger that brought this letter?
+530	TOXILUS	He’ll be here just now, I believe; he has sent for her from the ship.
+530b	DORDALUS	I don’t want any lawsuits or quirks at all. Why should I be laying out so much money at such a distance? Unless I get her on warranty, what need have I of this purchase?
+533	TOXILUS	Will you, or will you not, hold your tongue? I never did believe you to be such a blockhead. What are you afraid of?
+534b	DORDALUS	I’ faith, I really am afraid; I’ve experienced it now so many times,
+535	DORDALUS	and it will not befall me without having already experienced it, to be getting stuck in such a quagmire.
+536	TOXILUS	There seems to be no risk.
+536b	DORDALUS	I know that; but I’m afraid about myself.
+537	TOXILUS	It matters nothing whatever to me, so far as I’m concerned; it’s for your sake I mentioned it, that I might at the earliest moment give you an opportunity of advantageously purchasing her.
+539_540	DORDALUS	I return you thanks; but it’s a nicer thing for you to become wise through others, than for others through yourself.
+541b	TOXILUS	Surely no person can follow after her from the inmost parts of Arabia. Will you make purchase of her, then?
+542b	DORDALUS	Only let me see the commodity.
+543b	TOXILUS	You say what’s fair. But look, most à propos, the stranger is coming himself, who brought this letter hither.
+544b	DORDALUS	Is that he?
+544c	TOXILUS	That’s he.
+545	DORDALUS	And is that the girl that was stolen?
+545b	TOXILUS	I know just about as well as yourself, except that I have seen her. Upon my faith, she certainly is genteel looking, whoever she is.
+547	DORDALUS	Faith, she has pretty regular features.
+547b	TOXILUS	With what contempt the hang-dog does speak of her. (To DORDALUS.) Let’s examine her beauty in silence.
+548b	DORDALUS	I approve of your advice.
+549	SAGARISTIO	Doesn’t Athens seem to you a rich and opulent place?
+550	DAUGHTER	I’ve seen the appearance of the city; the customs of the people I’ve observed but little of.
+551	TOXILUS	At the very outset has she forborne to make a wise remark.
+552	DORDALUS	I cannot by her very first words form an estimate of her wisdom.
+553	SAGARISTIO	What as to that which you have seen? How does the city seem fortified to you, with its wall?
+554	DAUGHTER	If the inhabitants have good morals, I think it’s properly fortified.
+555	DAUGHTER	If Perfidiousness, and Peculation, and Avarice are exiled from the city, Envy in the fourth place, Ambition in the fifth, Scandal in the sixth, Perjury in the seventh.
+557b	TOXILUS	Bravo!
+557c	DAUGHTER	Idleness in the eighth, Injustice in the ninth, Immorality, which is the very worst in its attack, in the tenth.
+560	DAUGHTER	If these things shall not be away from it, a wall a hundred-fold were too little for preserving its interests.
+561	TOXILUS	What say you?
+561b	DORDALUS	What do you mean?
+561c	TOXILUS	You are among those ten companions; you must depart in banishment from here.
+562b	DORDALUS	Why so?
+562c	TOXILUS	Because you are perjured.
+563	DORDALUS	Really she has spoken not without some cleverness.
+563b	TOXILUS	That’s to your advantage, I say; you buy her.
+564	DORDALUS	Upon my faith, the more I look at her, the more she pleases me.
+564b	TOXILUS	If you do buy her,
+565	TOXILUS	immortal Gods, no other Procurer will be more wealthy than yourself; at your will you’ll be turning people out of their estates and households; you’ll be transacting business with men of the highest rank; they’ll be longing for your favour; they’ll be coming to make merry at your house.
+568b	DORDALUS	But I shan’t allow them to be admitted.
+569	TOXILUS	But then at night they’ll be singing before your threshold, and be burning down your door;
+570	TOXILUS	do you at once order your house to be fastened with a door of iron, change for a house of iron, fix in thresholds of iron, a bar of iron and a ring; if you don’t prove sparing of the iron, do you order thick fetters of iron to be rivetted upon yourself.
+574	DORDALUS	Away to utter perdition!
+574b	TOXILUS	Go then, make purchase of her, and follow my advice.
+575	DORDALUS	Only let me know how much he asks for her.
+575b	TOXILUS	Should you like me to call him here?
+575c	DORDALUS	I’ll go to him.
+576	TOXILUS	How fare you, guest?
+576b	SAGARISTIO	I’m come; I’ve brought her (pointing to the DAMSEL.) as I just now said I would. For yesterday at night the ship arrived in harbour: I want her to be sold, if she can; if she cannot, I intend to go away from here as soon as I can.
+579	DORDALUS	Greetings to you, young man.
+579b	SAGARISTIO	If indeed I shall dispose of her at her own price—
+580	TOXILUS	Why, you’ll either sell her handsomely with him for your purchaser, or you can to no one.
+581	SAGARISTIO	Are you a friend of his?
+581b	TOXILUS	In the same measure as all the Divinities who inhabit the heavens.
+582	DORDALUS	Then you are an assured enemy to me; for to the race of procurers no God was ever so kind as to prove propitious.
+584	SAGARISTIO	Attend to the business in hand. Have you any need to purchase her?
+584b	DORDALUS	If you have need for her to be sold,
+585	DORDALUS	I, too, have need to purchase her; if you have no sudden occasion to sell, just in the same degree have I to buy.
+586	SAGARISTIO	State a sum; name a price.
+586b	DORDALUS	The commodity is your own; it’s for you to name a sum.
+587	TOXILUS	He asks what’s right.
+587b	SAGARISTIO	Do you wish to buy at a bargain?
+587c	DORDALUS	Do you wish to sell at a handsome profit?
+588	TOXILUS	I’ faith, I’m sure that both of you would like to do so.
+588b	DORDALUS	Come, boldly name your price.
+589	SAGARISTIO	I tell you beforehand; no one will dispose of her to you on warranty. Do you so understand it, then?
+589b	DORDALUS	I understand it.
+590	DORDALUS	Declare what’s the lowest price at which you’ll offer her, for which she may be taken by the purchaser.
+591	TOXILUS	Hold your tongue, hold your tongue. Really, upon my faith, you are a very simple man, with your childish ways.
+592	DORDALUS	Why so?
+592b	TOXILUS	Why because I wish you first to make enquiries of the damsel which relate to your interest.
+593b	DORDALUS	And really, upon my faith, you’ve given me no bad advice. Look at that, will you. I, an experienced Procurer, had almost fallen into the pit,
+595	DORDALUS	if you had not been here. How important a point it is to have a person your friend at hand when you are about anything.
+596	TOXILUS	I want you to make enquiry of her, of what family or in what country she was born, or of what parents, so that you mayn’t say that you’ve bought her at hazard by my persuasion or suggestion.
+598b	DORDALUS	On the contrary, I approve of your counsel, I tell you.
+599	TOXILUS	Unless it’s troublesome, he’s desirous to make a few enquiries of her.
+599b	SAGARISTIO	By all means;
+600	SAGARISTIO	at his own pleasure.
+600b	TOXILUS	Why do you delay? Go to him yourself; and do you yourself ask him as well, that you may be allowed to make such enquiries as you please; although he has told me that he gives permission to do so of her, still I had rather that you yourself should go to him, that he mayn’t be holding you in contempt.
+603b	DORDALUS	You give me very proper advice. (Accosting SAGARISTIO.) Stranger, I should like to ask some questions of her.
+604b	SAGARISTIO	From earth to heaven, whatever you like.
+605	DORDALUS	Just bid her to step this way to me.
+605b	SAGARISTIO	Go you, then, and humour him. (To DORDALUS.) Make enquiry, question her, just as you please.
+606b	TOXILUS	Well, well, get on then; make your preparations. (Aside to the YOUNG WOMAN.) Take you care to commence with a good omen.
+607b	DAUGHTER	The auspices are favourable.
+609	TOXILUS	Hold your tongue. (To DORDALUS.) Step you aside here; I will now conduct her to you.
+609b	DORDALUS	Do what you think is most for my interest.
+611	TOXILUS	Follow me. (To DORDALUS.) I’ve brought her, if you are wishful to make any enquiries of her.
+612	DORDALUS	But I want you to be present.
+612b	TOXILUS	I cannot do otherwise than pay attention to this stranger (pointing to SAGARISTIO.) whom my master bade me show courtesy to. What if he doesn’t choose that I should be present together with you?
+613b	SAGARISTIO	Yes, but do come.
+614	TOXILUS	I’ll lend you my assistance, then.
+614b	DORDALUS	You’re lending it yourself as well when you are assisting your friend.
+615	TOXILUS	Examine her. (Aside to the YOUNG WOMAN.) Hark you, be on your guard.
+615b	DAUGHTER	Enough has been said to me. (Aloud.) Although I am a slave, I know my duty, so that whatever he asks I’ll tell the truth as I have heard it.
+617	TOXILUS	Young woman, this is an honorable man.
+617b	DAUGHTER	I believe you.
+617c	TOXILUS	You’ll not be long in servitude with him.
+618	DAUGHTER	I’ faith, and so I trust, if my parents do their duty.
+619	DORDALUS	I do not wish you to be surprised, if we make enquiries of you
+620	DORDALUS	about either your country or your parents.
+620b	DAUGHTER	Why should I be surprised at that, my dear sir? My state of servitude has forbidden me to be surprised at any misfortune of my own.
+622b	TOXILUS	May the Gods confound her! so cunning and crafty is she. She has got shrewd sense: how readily she does say what’s needed.
+623b	DORDALUS	What’s your name?
+624	TOXILUS	Now I’m afraid she’ll be tripping.
+624b	DAUGHTER	My name was Lucris in my own country.
+625	TOXILUS	The name and the omen are worth any price. Why don’t you make purchase of her? (Aside.) I was greatly afraid that she would be tripping. She has got herself free.
+626b	DORDALUS	If I make purchase of you, I trust that you’ll prove Lucris to myself as well.
+627b	TOXILUS	If you do make purchase of her, never, on my word, do I think that she’ll remain your slave throughout the month.
+629	DORDALUS	And so indeed I’d hope, i’ faith.
+629b	TOXILUS	That what you wish may come to pass, employ your own energies.
+630	TOXILUS	(Aside.) In nothing even as yet has she made a slip.
+630b	DORDALUS	Where were you born?
+630c	DAUGHTER	According to what my mother told me,in the kitchen, in a corner on the left hand.
+632	TOXILUS	This woman will prove a lucky Courtesan for you; she has been born in a warm spot, where full oft there is an abundance of all good things. (Aside.) The Procurer was taken in when he asked where she was born.
+635	TOXILUS	She has played him off nicely.
+635b	DORDALUS	But I ask of you, what is your country?
+636	DAUGHTER	What should be mine but that where I now am?
+636b	DORDALUS	But this I’m asking, what was?
+637	DAUGHTER	Everything that was, do I consider as nothing, since it was, and is not now. Just like a man when he has breathed forth his spirit; why enquire of him who he was?
+639	TOXILUS	So may the Deities kindly favour me, right cleverly. And yet I really do pity her.
+640	DORDALUS	But still, young woman, come, tell me at once which is your country? Why are you silent?
+641b	DAUGHTER	For my part, I really am telling you my country. Since I’m in servitude here, this is my country.
+642	TOXILUS	Do cease now making enquiries about that. Don’t you see that she’s unwilling to declare, lest you should recall to her the remembrance of her misfortunes?
+643b	DORDALUS	What’s the matter? Is your father in captivity?
+644b	DAUGHTER	Not in captivity; but what he had, he has lost.
+645	TOXILUS	She will prove to be born of a good family; she knows how to say nothing but the truth.
+646	DORDALUS	Who was he? Tell me his name?
+646b	DAUGHTER	Why should I tell of him, wretched man, who he was? For the present ’twere proper for him to be called Miserable, and me Miserable.
+648	DORDALUS	What kind of a person was he considered by the public?
+648b	DAUGHTER	Not a person more acceptable; slaves and free persons all liked him.
+649b	TOXILUS	You do speak of a miserable man,
+650	TOXILUS	inasmuch as he’s almost lost himself, and has lost his friends.
+651	DORDALUS	I shall purchase her, I think.
+651b	TOXILUS	What, still I think?
+651a	DORDALUS	I imagine that she’s of a noble family.
+652	TOXILUS	You’ll make riches by her.
+652b	DORDALUS	May the Gods grant it so.
+652c	TOXILUS	Do you only buy her.
+653	DAUGHTER	Now this I tell you: my father will be here directly, when he knows that I’ve been sold, and will ransom me thus separated from him.
+654b	TOXILUS	What say you now?
+654c	DORDALUS	What’s the matter?
+655	TOXILUS	Do you hear what she says?
+655b	DAUGHTER	For although his fortunes are broken, he still has friends.
+656	DORDALUS	Don’t weep, please; you’ll soon be at liberty, if—you have sweethearts enough. Would you like to belong to me?
+657b	DAUGHTER	So long, indeed, as I don’t belong to you too long. I’d like.
+658	TOXILUS	How well she does keep in mind her liberty. She’ll be producing you fine hauls. About it, if you are about it. I’ll go back to him. (To the YOUNG WOMAN.) Do you follow me. (To SAGARISTIO) I’ve brought her back to you.
+660	DORDALUS	Young man, are you disposed to sell her?
+660b	SAGARISTIO	I’d like it, rather than lose her.
+661	DORDALUS	Do you compress it then into a few words; state the price at which she’s offered.
+662	SAGARISTIO	I’ll do so, as I see you wish it. Take her for a hundred minae.
+663	DORDALUS	That’s too much.
+663b	SAGARISTIO	For eighty.
+663c	DORDALUS	That’s too much.
+663d	SAGARISTIO	There can’t a didrachm be abated from the price which I shall now name.
+664b	DORDALUS	What is it, then? Speak out at once and name it.
+665	SAGARISTIO	At your own risk, she’s offered at sixty minae.
+666	DORDALUS	Toxilus, what am I to do?
+666b	TOXILUS	The Gods and Goddesses are pursuing you with their vengeance, you rogue, for not making haste to purchase her.
+667b	DORDALUS	Take them, then.
+667c	TOXILUS	Well done, you have got a rich prize! Be off, and fetch the money out here. On my faith, she’s not dear at three hundred minae.
+669	SAGARISTIO	Hark you, for her clothing there’ll be ten minae added to this as well.
+670	DORDALUS	Yes, be deducted, not added.
+670b	TOXILUS	Do hold your tongue, will you; don’t you see that he’s seeking an excuse to have the bargain broken? Why don’t you be off and fetch the money?
+672	DORDALUS	Hark you, do you keep an eye upon him.
+672b	TOXILUS	Why don’t you then go in?
+672c	DORDALUS	I’ll go and fetch the money.
+673	TOXILUS	Upon my word, young lady, you have given us praiseworthy aid, good. and wise, and sensible.
+674b	DAUGHTER	If for good persons
+675	DAUGHTER	anything good is done, the same is wont to be both important and pleasing.
+676	TOXILUS	Do you hear, you Persian, when you’ve got the money of him, do you pretend as though you are going straight to the ship.
+677b	SAGARISTIO	Don’t teach me.
+678	TOXILUS	Betake yourself back again to our house, that way (pointing.) down the lane through the garden.
+679b	SAGARISTIO	You are naming what’s intended to be done.
+680	TOXILUS	But don’t you at once be changing your quarters with the money, I recommend you.
+681b	SAGARISTIO	What’s worthy of yourself, do you take to be worthy of me?
+682	TOXILUS	Hold your tongue; lower your voice; the spoil is coming out of doors.
+683	DORDALUS	Sixty minae of assayed silver are here (pointing at the bag.) less two didrachms.
+684b	SAGARISTIO	What’s the meaning of those didrachms?
+685	DORDALUS	To pay for this bag, or else to cause it to come home again.
+686	SAGARISTIO	Lest you mightn’t be enough of a Procurer, did you fear, wretched, filthy, avaricious creature, that you might lose your bag?
+688	TOXILUS	Pray, let him alone; since he is a Procurer, he isn’t doing anything surprising.
+689	DORDALUS	I’ve judged from omens that I should make some profit to-day;
+690	DORDALUS	nothing is of value so small to me, but that I grudge to lose it. Come, take this, will you?
+691b	SAGARISTIO	Place it around my neck, if it is not too much trouble.
+692b	DORDALUS	Certainly, it shall be done.
+692c	SAGARISTIO	Is there anything else that you wish with me?
+693b	TOXILUS	Why are you in such haste?
+693c	SAGARISTIO	My business is of that nature; the letters that have been entrusted me, I want to deliver;
+695	SAGARISTIO	and I’ve heard that my twin-brother’s a slave here; I wish to be off to seek him out, and redeem him.
+697	TOXILUS	And, i’ faith, you’ve not badly put me in mind of it; I think that I’ve seen here one very like you in figure, of just the same size.
+699b	SAGARISTIO	Why, it must surely be my brother.
+700	DORDALUS	But we’d like to know what your name is.
+701	TOXILUS	What does it matter to us to know?
+701b	SAGARISTIO	Listen then, that you may know; my name is Lying- speakerus, Virgin-seller-onides, Trifle-great-talker-ides, Silver-screwer-outides, Thee-worthy-to-talk-to-ides, Wheedler-out-of-coin-ides,
+705	SAGARISTIO	What-he-has-once-got-hold-of-ides, Never-again-part-with-it-ides.
+706	DORDALUS	Dear me; upon my faith, this name of yours is written in many ways.
+707	SAGARISTIO	Such is the way with the Persians; we have long names of many words twisted together. Do you wish for anything else?
+709b	DORDALUS	Farewell!
+709c	SAGARISTIO	And you farewell; for my mind’s aboard ship already.
+710	DORDALUS	You’d better have gone to-morrow, and dined here to-day.
+710b	DORDALUS	(SAGARISTIO is going.) Farewell!
+711	TOXILUS	Since that fellow’s gone, I may say here whatever I please. This day has assuredly shone a gainful one for you; for you’ve not been buying her, but making a clear profit of her.
+714	DORDALUS	He indeed quite understands what he has been about,
+715	DORDALUS	in having sold me a stolen woman at my own risk; he has got the money, and taken himself off. How do I know now whether she mayn’t be claimed at once? Whither am I to follow him? To the Persians, nonsense.
+718b	TOXILUS	I imagined that my services would be a cause for thankfulness with you.
+719b	DORDALUS	Why, yes, indeed, I do return you thanks,
+720	DORDALUS	Toxilus, for I found that you zealously gave me your assistance.
+721b	TOXILUS	What, I, to you?
+722	DORDALUS	In seriousness, yes. By-the-bye, I forgot just now to give some directions in-doors, which I intended to be given. Do keep watch on her.
+723b	TOXILUS	She’s all safe, for certain.
+724	DAUGHTER	My father’s delaying now.
+724b	TOXILUS	What, if I put him in mind?
+724c	DAUGHTER	It’s full time.
+725	TOXILUS	Hallo! Saturio, come forward; now’s the opportunity for taking vengeance on the enemy.
+726b	SAGARISTIO	See, here I am. Have I delayed at all?
+727	TOXILUS	Well, go you off there at a distance out of sight; keep silence. When you see me talking to the Procurer, do you then make a row.
+729b	SATURIO	A word’s enough to the wise.
+731	DORDALUS	On coming into the house, I lashed them all with the whip; my house and furniture are in such a dirty state.
+733	TOXILUS	Are you returned at last?
+733b	DORDALUS	I’m returned.
+733c	TOXILUS	Assuredly, I have this day done you many services.
+734b	DORDALUS	I confess it; I give you thanks.
+735	TOXILUS	Do you want anything else with me?
+735b	DORDALUS	That happiness may. attend you.
+736	TOXILUS	I’ faith, all that indeed I shall surely enjoy at home now; for I shall now go take my place at table with your freed-woman.
+730	TOXILUS	You, when I’m gone—
+730b	DORDALUS	Why don’t you hold your tongue? I know what it is you want.
+738	SATURIO	If I don’t prove the destruction of that fellow—
+738a	DORDALUS	I’m undone.
+738aa	SATURIO	And most luckily there he is, himself, before the door.
+739b	DAUGHTER	Most welcome, my dear father.
+740	SATURIO	Welcome, my child.
+740b	DORDALUS	That Persian has utterly ruined me!
+741	DAUGHTER	This is my father.
+741b	DORDALUS	Ha!—what?—father? I’m utterly undone! Why then, in my misery, do I delay to bewail my sixty minae?
+743b	SATURIO	By my faith, you scoundrel, I’ll give you cause to bewail your own self as well.
+744b	DORDALUS	I’m undone!
+745	SATURIO	Come, walk before a magistrate, Procurer.
+745b	DORDALUS	Why do you summon me before a magistrate?
+746	SATURIO	I’ll tell you there, before the Praetor. But before the magistrate I summon you.
+747	DORDALUS	Don’t you summon a witness?
+747b	SATURIO	What, for your sake, hangdog, am I to be touching the ear of any being that’s free—you, who are here trading in persons, free citizens?
+750	DORDALUS	Let me but speak—
+750b	SATURIO	I won’t.
+750c	DORDALUS	Hear me.
+750d	SATURIO	I’m deaf. Walk on—follow me this way (dragging him.) you villanous mouser after maidens! Follow after me this way, my daughter, to the Praetor.
+752b	DAUGHTER	I’ll follow.
+753	TOXILUS	The foe subdued, the citizens safe, the state in tranquillity, peace fully ratified, the war finished, our affairs prospering, the army and the garrisons untouched;
+755	TOXILUS	inasmuch, Jupiter, and all you other Deities potent in the heavens, you have kindly aided us, for that reason do I return and give you thanks; because I have been fully revenged upon my foe. Now, for this reason, among my partners will I divide and allot the spoil.
+758	TOXILUS	(To the SLAVES in the house, who obey his orders.) Come out of doors; here, before the entrance and the door, I wish to entertain my commates with hospitality. Lay down the couches here; place here the things that are usual.
+759a	TOXILUS	Here am I determined that my eagle shall be first pitched;
+760	TOXILUS	from which spot I’ll cause all to become merry, joyous, and delighted, by the aid of whom those things which I wished to be effected have been rendered for me easy to be done; for worthless is the man who knows how to receive a kindness, and knows not how to return it.
+763	LEMNISELENE	My Toxilus, why am I without you? And why are you without me?
+763b	TOXILUS	Come then, my own one, approach me, and embrace me, please.
+764b	LEMNISELENE	Indeed I will.
+764c	TOXILUS	O, nothing is there more sweet than this.
+765	TOXILUS	But, there’s a dear, apple of my eye, why don’t we at once betake us to the couches?
+766	LEMNISELENE	Everything that you wish, the same do I desire.
+766b	TOXILUS	It’s mutual. Come, come-come then. You, Sagaristio, recline in the upper place.
+767b	SAGARISTIO	I don’t at all care for it. Give ne but equal shares in what I’ve earned.
+768	TOXILUS	All in good time.
+768b	SAGARISTIO	For me that good time is too late.
+768c	TOXILUS	Attend to the matter in hand. Take your place; this delightful day let’s keep as a joyous birthday of mine. (To the SLAVES.) Bring water for our hands; arrange the table.
+770	TOXILUS	(The SLAVES obey, and the GUESTS take their places.) To you, blooming one (addressing LEMNISELENE.) I give this blooming wreath. (Places a garland on her head.) You shall be our governess here.
+771	TOXILUS	Come, lad, commence these games from the top with a round of seven cups.
+772	TOXILUS	Bestir your hands; make haste. Paegnium, you are slow in giving me the cups; really, do give them. Here’s luck to me, luck to you, luck to my mistress, luck to us all. This much wished-for day has been sent me by the Gods this day, inasmuch as I am allowed to embrace you a free woman.
+774b	LEMNISELENE	By your own agency it was effected.
+775	LEMNISELENE	(Giving him the cup.) This cup my hand presents to you, as it becomes a mistress to her love.
+776b	TOXILUS	Give it me.
+776c	LEMNISELENE	Take it.
+776d	TOXILUS	Here’s luck to him who envies me, and to him who rejoices in this joy.
+777	DORDALUS	Those who are, and those who shall be, and those who have been, and those who are to be hereafter, all of them I singly by far surpass, in being the most wretched of men alive.
+779_780	DORDALUS	I’m undone, ruined quite! This day has shone upon me the most unfortunate of days; that ruiner Toxilus has so outmanœuvred me, and has so laid waste my property! A whole cartload of silver, to my misfortune, have I upset, and lost, and have not that for which I did upset it. May all the Deities utterly confound that Persian, and all Persians, and all persons besides! in such a way has Toxilus, the wretch, conjured this up against me.
+785	DORDALUS	Because I didn’t trust him for the money, for that reason has he contrived this plan against me,—a fellow, that, by my faith, if I only live, I’ll bring to torture and the fetters; if, indeed, his master ever returns here, as I trust he will. (Catching sight of the REVELLERS.) But what is it I see? Do look at that. What play is this? By my troth, they’re carousing here surely. I’ll accost them. (He goes up to them.) O worthy sir (to TOXILUS.) my greetings to you—you, too (to LEMNISELENE.) my worthy freed-woman.
+789_790b	TOXILUS	Why surely this is Dordalus.
+789_790c	SAGARISTIO	Invite him, then, to come.
+791	TOXILUS	Come here, if you like.
+791b	TOXILUS	(Aside.) Come, let’s sing his praises.
+791c	TOXILUS	(Aloud.) Dordalus, most delightful fellow, welcome, here’s a place for you; take your place here (pointing to a couch.) Bring water for his feet (to the SLAVES.) Are you going to give it, lad?
+793	DORDALUS	Don’t you, please, be touching me with a single finger, lest I should fell you to the ground, you villain.
+794	PAEGNIUM	And I this very instant will be striking out your eye with this tankard.
+795	DORDALUS	What do you say, gallows, you wearer-away of the whip? How have you imposed upon me to-day? Into what embarrassments have you thrown me? How have I been baulked about the Persian?
+797	TOXILUS	You’ll be off with your abuse from here, if you are wise.
+798	DORDALUS	But, my worthy freed-woman, you knew of this, and concealed it from me.
+798b	LEMNISELENE	It’s folly
+799_800	LEMNISELENE	for a person who can enjoy himself to turn to brawling in preference. ’Twere more proper for you to arrange about those matters another time.
+801b	DORDALUS	My heart’s in flames.
+801c	TOXILUS	Give him a goblet, then; put out the fire, if his heart’s in flames, that his head mayn’t be burnt.
+803	DORDALUS	You’re making sport of me, I find.
+804	TOXILUS	Would you like a new playfellow for you, Paegnium? (Pointing at DORDALUS.)
+805	TOXILUS	But sport on as you are wont, as this is a place of freedom. (PAEGNIUM struts about round DORDALUS.) O rare! you do stalk in a princely style and right merrily.
+807	PAEGNIUM	It befits me to be merry, and I’ve a longing to play this Procurer some pranks, since he’s deserving of it.
+809	TOXILUS	As you commenced, proceed.
+809b	PAEGNIUM	Take that, Procurer!
+810	DORDALUS	I’m undone! he has almost knocked me down!
+810b	PAEGNIUM	Hey—be on your guard again.
+811	DORDALUS	Sport on just as you please, while your master’s away from here.
+812	PAEGNIUM	Don’t you see how obedient I am to your request? But why, on the other hand, are not you obedient to my request as well, and why don’t you do that which I advise you?
+814b	DORDALUS	What’s that?
+815	PAEGNIUM	Do you take a stout rope for yourself, and go hang yourself.
+816	DORDALUS	Take you care, will you, that you don’t touch me, lest I give you a heavy return with this walking-stick.
+817b	PAEGNIUM	Make use of it; I give you leave.
+818	TOXILUS	Come, come, Paegnium, put an end to it.
+819	DORDALUS	By my faith, I’ll utterly destroy you all.
+819b	TOXILUS	But he, who dwells above us,
+820	TOXILUS	wishes you all ill, and will do you all ill. It’s not they that tell you so, but I.
+821	TOXILUS	Come (to the SLAVES.) carry round the honied wine; give us drink in goblets quite full: it’s a long time now since we last drank; we’ve been athirst too long.
+823	DORDALUS	May the Gods grant that you may drink that which may never pass through you.
+824	PAEGNIUM	I cannot forbear, Procurer, from at least dancing a hornpipe for you, which Hegea formerly
+825	PAEGNIUM	composed. But just look if it quite pleases you.
+825b	SAGARISTIO	I’d like also to repeat that one which Diodorus formerly composed in Ionia.
+827	DORDALUS	I’ll be doing you a mischief, if you are not off!
+827b	SAGARISTIO	Still muttering, impudence? If you provoke me, I’ll just now be bringing you the Persian again.
+829	DORDALUS	I’ faith, I’m silenced now. Why, you are the Persian that has been fleecing me to the quick!
+830	TOXILUS	Hold your tongue, simpleton; this is his twin-brother.
+830b	DORDALUS	Is it he?
+830c	TOXILUS	Aye, and a very twin of twins.
+831	DORDALUS	May the Gods and Goddesses rack both yourself and your twin-brother.
+831b	SAGARISTIO	Him, you mean, who has been ruining you; for I don’t deserve anything.
+832b	DORDALUS	But still, what he deserves, I hope that that may prove to your undoing.
+833	TOXILUS	Come, if you like, let’s have some sport with this fellow,
+833b	TOXILUS	unless he isn’t deemed worthy of it.
+833a	SAGARISTIO	Just now it’s right.
+834	LEMNISELENE	But it isn’t proper for me.
+834b	TOXILUS	For the reason, I suppose, that he made no difficulties when I purchased you.
+835	LEMNISELENE	But still—
+835b	TOXILUS	No still. Beware, then, of a mishap, will you, and obey me. It becomes you to be heedful of my orders; for, i’ faith, had it not been for me and my protection, he would before long have made a street-walker of you. But such are some of those who have gained their freedom, unless they thwart their patron, they don’t appear to themselves free enough, or wise enough, or honest enough,
+840	TOXILUS	unless they oppose him, unless they abuse him, unless they are found ungrateful to him who has been kind.
+841	LEMNISELENE	I’ troth, your kindnesses command me to pay obedience to your commands.
+842	TOXILUS	I clearly am your patron, who paid the money for you to that man (pointing to DORDALUS.) in return for that, I choose that he shall be made sport of.
+843b	LEMNISELENE	For my part, I’ll do my utmost.
+844	DORDALUS	For sure, these persons are consulting to do something, I know not what, to injure me.
+844b	SAGARISTIO	Hark you.
+845	TOXILUS	What do you say?
+845b	SAGARISTIO	Is this person here, Dordalus the Procurer, who deals in free women? Is this he who was formerly st stalwart?
+846b	DORDALUS	What means this? (PAEGNIUM strikes him.) Oh, oh! he has given me a slap in the face! I’ll do you a mischief.
+847b	TOXILUS	But we have done you one, and shall do it again too.
+847c	DORDALUS	Oh, oh! he’s pinching my behind.
+848	PAEGNIUM	Of course; it has been many a time twitched before this.
+848b	DORDALUS	Are you still prating, you bit of a boy?
+849	LEMNISELENE	My patron, do, there’s a dear, come in-doors to dinner.
+850	DORDALUS	My lump of laziness, are you now scoffing at me?
+851	LEMNISELENE	What, because I invite you to enjoy yourself?
+851b	DORDALUS	I don’t want to enjoy myself.
+851c	LEMNISELENE	Then don’t.
+852	TOXILUS	How then? The six hundred didrachms, how are they? What disturbances they do cause.
+853	DORDALUS	I’m utterly undone! They understand full well how to return the compliment to an enemy.
+854	TOXILUS	Have we now had satisfaction enough?
+854b	DORDALUS	I confess it; I hold up my hands to you.
+855	TOXILUS	And, ere long, you shall be holding them beneath the bilboes . Be off in-doors.
+856	SAGARISTIO	To perdition!
+856b	DORDALUS	Have these fellows here worked me in too slight a degree?
+857b	TOXILUS	Keep in mind that you met with a Toxilus. (To the AUDIENCE.) Spectators, kindly fare you well. The Procurer is demolished. Grant us your applause.

@@ -1,0 +1,967 @@
+ref	speaker	text
+1	Panegyris	Crédo egó miserám
+1a	Panegyris	fuísse Penelopam,
+2	Panegyris	sorór, suo ex animo,
+2a	Panegyris	quae tám diu vidua
+3	Panegyris	viró suo caruit;
+3a	Panegyris	nam nós eius ánimum
+4	Panegyris	de nóstris factis nóscimus, quarúm viri hinc ápsunt,
+5	Panegyris	quorúmque nos negótiis apséntum, ita ut aéquom est,
+6	Panegyris	sollícitae noctes ét dies, sorór, sumus sémper.
+7	Soror	Nostrum ófficium
+7a	Soror	nos fácere aequomst,
+8	Soror	neque id mágis facimus
+8a	Soror	quam nós monet píetas.
+9	Soror	sed híc, soror, assíde dum: multá volo tecum
+10	Soror	loquí de re viri.
+10b	Panegyris	Salvéne, amabo?
+11	Soror	Speró quidem et volo; sed hóc, soror, crúcior,
+12	Soror	patrém tuom meúmque adeo, unice qui unus †
+13	Soror	civíbus ex omnibus probús perhibetur,
+14	Soror	eúm nunc improbi viri ófficio uti,
+15	Soror	virís qui tantas apséntibus nóstris
+16	Soror	facit íniurias immérito
+17	Soror	nosque áb eis abducére volt.
+18	Soror	haec rés vitae me, sóror, saturant,
+19	Soror	haec míhi dividiae et sénio sunt.
+20	Panegyris	Ne lácruma, soror, neu túo id animo
+21	Panegyris	fac quod tíbi tuos pater faceré minatur:
+22	Panegyris	spes ést eum melius fácturum.
+23	Panegyris	novi égo illum: ioculo istaec dicit,
+24	Panegyris	neque illé sibi mereat Pérsarum
+25	Panegyris	montís, qui esse aurei pérhibentur,
+26	Panegyris	ut istúc faciat quod tú metuis.
+27	Panegyris	tamen sí faciat, minime irasci
+28	Panegyris	decet, néque id immerito evéniet.
+29	Panegyris	nam víri nostri domo ut ábierunt,
+30	Panegyris	hic tértius annus.
+30b	Soror	Ita út memoras.
+31	Panegyris	Quom ipsi ínterea vivánt, valeant,
+32	Panegyris	ubi sínt, quid agant, ecquíd agant,
+33	Panegyris	neque párticipant nos, néque redeunt.
+34_35	Soror	An id dóles, soror, quia illi suom ófficium
+36	Soror	non cólunt, quom tu tuom fácis?
+36b	Panegyris	Ita pol.
+37	Soror	Tace sís, cave sis audíam ego istuc
+38	Soror	posthác ex te.
+38b	Panegyris	Nam quíd iam?
+39	Soror	Quia pól meo animo omnis sápientis
+40	Soror	suom offícium aequom est colere ét facere.
+41	Soror	quam ob rem égo te hoc, soror, tametsi és maior,
+42	Soror	moneo, út tuom memineris ófficium:
+43	Soror	etsi ílli improbi sint átque aliter
+44	Soror	nobís faciant quam aequómst, tam pol
+45	Soror	ne quíd magis simus omnibus obníxe opibus
+46	Soror	nostrum ófficium meminísse decet.
+47	Panegyris	Placet; táceo.
+47b	Soror	At memineris fácito.
+48	Panegyris	Nolo égo, soror, me credi esse immemorem viri,
+49	Panegyris	neque ille éos honores, mihi quos habuit, perdidit;
+50	Panegyris	nam pol mihi grata acceptaque eiust benignitas.
+51	Panegyris	et me quidem haec condicio nunc non paenitet,
+52	Panegyris	neque est cur non studeam has nuptias mutarier;
+53	Panegyris	verum postremo in patris potestate est situm:
+54	Panegyris	faciendum id nobis quod parentes imperant.
+55	Soror	Scio, atque in cogitando maerore augeor,
+56	Soror	nam propemodum iam ostendit suam sententiam.
+57	Panegyris	Igitur quaeramus, nobis quid facto usus sit.
+58	Antipho	Quí manet ut moneatur semper servos homo officium suom
+59	Antipho	nec voluntáte id facere meminit, servos is habitu hau probust.
+60	Antipho	vos meministis quot kalendis petere demensum cibum:
+61	Antipho	qui minus méministis quod opus sit facto facere in aedibus?
+62	Antipho	iam quidem in súo quicqué loco nisi erit mihi situm supellectilis,
+63	Antipho	quom ego revortar, vos monimentis commonefaciam bubulis.
+64	Antipho	non homines habitare mecum mi hic videntur, sed sues.
+65	Antipho	facite sultis, nitidae ut aedes meae sint, quom redeam domum.
+66	Antipho	iam ego domi adero: ad meam maiorem filiam inviso modo;
+67	Antipho	siquis me quaéret, inde vocátote aliqui; aut iam egomet hic ero.
+68	Soror	Quid agimus, soror, si óffirmabit pater adversum nos?
+68b	Panegyris	Pati
+69	Panegyris	nos oportet quod ille faciat, cuius potestas plus potest.
+70	Panegyris	exorando, haud adversando sumendam operam censeo:
+71	Panegyris	gratiam per si petimus, spero áb eo impetrassere;
+72	Panegyris	adversari sine dedecore et scelere summo haud possumus,
+73	Panegyris	neque equidem id factura neque tu ut facias consilium dabo,
+74	Panegyris	verum ut exoremus. novi ego nostros: exorabilest.
+75	Antipho	Principium ego quo pacto cum illis occipiam, id ratiocinor:
+76	Antipho	utrum ego perplexim lacessam oratione ad hunc modum,
+77	Antipho	quasi numquam quicquam in eas simulem, quasi nil indaudiverim
+78	Antipho	eas in se meruisse culpam, an potius temptem saeviter,
+79	Antipho	an minaciter. scio litis fore, ego meas novi optume.
+80	Antipho	si manere hic sese malint potius quam alio nubere.
+81	Antipho	non faciam. quid mi ópust decurso aetatis spatio cum meis
+82	Antipho	gerere bellum, quom nil, quam ob rem id faciam, meruisse arbitror?
+83	Antipho	minime, nolo turbas, séd hoc mihi optumum factu arbitror:
+84	Antipho	sic faciam: adsimulabo quasi quam culpam in sese admiserint.
+85	Antipho	perplexabilitér earum hodie perpavefaciam pectora;
+86	Antipho	post id agam igitur deinde, ut animus meus erit, faciam palam.
+87	Antipho	multa scio faciunda verba. ibo intro. sed apertast foris.
+88	Soror	Certo enim míhi paternae vocis sonitus auris accidit.
+89	Panegyris	Is est ecastor. ferre advorsum homini occupemus osculum.
+90	Soror	Salve, mi pater.
+90b	Antipho	Et vos ambae. ílico agite assidite.
+91	Soror	Osculum—
+91b	Antipho	Sat est ósculi mihi vostri.
+91c	Panegyris	Quí, amabo, pater?
+92	Antipho	Quia ita meae animae salsura evenit.
+92b	Soror	Asside hic, pater.
+93	Antipho	Non sedeo istic, vos sedete; ego sedero in subsellio.
+94	Panegyris	Mane pulvinum.
+94b	Antipho	Bene procuras. mihi satis sic fultumst. sede.
+95	Soror	Sine, pater.
+95b	Antipho	Quid opust?
+95c	Panegyris	Opust.
+95d	Antipho	Mórem tibi geram. atque hoc est satis.
+96	Soror	Numquam enim nímis curare possunt suom parentem filiae.
+97	Soror	quem aequiust nós potiorem habere quam te? postidea, pater,
+98	Soror	viros nostros, quibus tú voluisti ésse nos matres familias.
+99	Antipho	Bonas ut aequomst facere facitis, quom tamen apsentis viros
+100	Antipho	proinde habetis quasi praesentes sint.
+100b	Soror	Pudicitiast, pater,
+101	Soror	eos nos magnificare, qui nos socias sumpserunt sibi.
+102	Antipho	Num quis hic ést alienus nostris dictis auceps auribus?
+103	Panegyris	Nullus praeter nosque teque.
+103b	Antipho	Vostrum animum adhiberi volo;
+104	Antipho	nám ego ad vos nunc imperitus rerum et morum mulierum,
+105	Antipho	discipulus venio ad magistras: quibus matronas moribus,
+106	Antipho	quae optumae sunt, esse oportet? sed utraque ut dicat mihi.
+107	Soror	Quid istuc est quod huc éxquaesitum mulierum mores venis?
+108	Antipho	Pol ego uxorem quaero, postquam vostra mater mortuast.
+109	Soror	Facile invenies et peiorem et peius moratam, pater,
+110	Soror	quam illa fuit: meliorem neque tu reperies neque sol videt.
+111	Antipho	At ego ex te éxquaero atque ex istac tua sorore.
+111b	Soror	Edepol pater,
+112	Soror	scio ut oportet esse: si sint—ita ut ego aequom censeo.
+113	Antipho	Volo scire ergo, ut aequom censes.
+113b	Soror	Vt, per urbem quom ambulent,
+114	Soror	omnibus os opturent, ne quis merito male dicat sibi.
+115	Antipho	Dic vicissim nunciam tu.
+115b	Panegyris	Quid vis tibi dicam, pater?
+116	Antipho	Vbi facillime spectatur mulier, quae ingenio est bono?
+117	Panegyris	Quoi male faciundi est potestas, quae ne id faciat temperat.
+118	Antipho	Hau male istuc. age tu altera, utra sit condicio pensior,
+119	Antipho	virginemne an viduam habere?
+119b	Soror	Quanta méa sapientiast,
+120	Soror	ex malis multis malum quod minimumst, id minimest malum.
+121	Antipho	Qui potest mulier vitare vitiis?
+121b	Soror	Vt cottidie
+122	Soror	pridie caveat ne faciat quod pigeat postridie.
+123	Antipho	Quae tibi muliér videtur multo sapientissuma?
+124	Panegyris	Quae tamen, cum res secundae sunt, se poterit noscere,
+125	Panegyris	et illa quae aequo animo patietur sibi esse peius quam fuit.
+126	Antipho	Edepol vos lepide temptavi vostrumque ingenium ingeni.
+127	Antipho	sed hoc est quod ad vos venio quodque esse ambas conventas volo:
+128	Antipho	mi auctores ita sunt amici, ut vos hinc abducam domum.
+129	Soror	At enim nos, quarum res agitur, aliter auctores sumus.
+130	Soror	nam aut olim, nisi tibi placebant, non datas oportuit,
+131	Soror	aut nunc non aequomst abduci, pater, illisce apsentibus.
+132	Antipho	Vosne ego patiar cum mendicis nuptas me vivo viris?
+133	Soror	Placet ille meus mihi mendicus: suos rex reginae placet.
+134	Soror	idem animust in paupertate qui olim in divitiis fuit:
+135	Antipho	Vosne latrones et mendicos homines magni penditis?
+136	Soror	non tu me argento dedisti, opinor, nuptum, sed viro.
+137	Antipho	Quid illos exspectatis, quí abhinc iam abierunt triennium?
+138	Antipho	quin vos capitis condicionem ex pessuma primariam?
+139	Panegyris	Stultitiast, pater, venatum ducere invitas canes.
+140	Panegyris	hostis est uxor, invita quae viro nuptum datur.
+141	Antipho	Certumne est neutram vostrarum persequi imperium patris?
+142	Panegyris	Persequimur, nam quo dedisti nuptum, abire nolumus.
+143	Antipho	Bene valete. ibo atque amicis vostra consilia eloquar.
+144	Panegyris	Probiores credo arbitrabunt, si probis narraveris.
+145	Antipho	Curate igitur familiarem rem ut potestis.
+145b	Panegyris	Optume,
+146	Panegyris	nunc places, quom recte monstras; nunc tibi auscultabimus.
+147	Panegyris	nunc, soror, abeamus intro.
+147b	Soror	Ímmo intervisam domum.
+148	Soror	si a viro tibi forte veniet nuntius, facito ut sciam.—
+149	Panegyris	Neque ego te celabo, neque tu me celassis quod scias.
+150	Panegyris	eho, Crocotium, i, parasitum Gelasimum huc arcessito,
+151	Panegyris	tecum adduce; nam illum ecastor mittere ad portum volo,
+152	Panegyris	si quae forte ex Asia navis heri aut hodie venerit.
+153	Panegyris	nam dies totos apud pórtum servos unus assidet;
+154	Panegyris	sed tamen volo intervisi. propera atque actutum redi.—
+155	Gelasimvs	Famem ego fuisse suspicor matrem mihi,
+156	Gelasimvs	nam postquam natus sum, satur numquam fui.
+157	Gelasimvs	neque quisquam melius referet matri gratiam
+157a	Gelasimvs	quam egó meae matri refero ínvitissimus.
+158	Gelasimvs	neque rettulit, quam ego refero meae matri Fami.
+159	Gelasimvs	nam illa me in alvo menses gestavit decem,
+160	Gelasimvs	at ego illam in alvo gesto plus annos decem.
+161	Gelasimvs	atque illa puerum me gestavit parvolum,
+162	Gelasimvs	quo minus laboris cepisse illam existumo:
+163	Gelasimvs	ego non pauxillulam in utero gesto famem,
+164	Gelasimvs	verum hercle multo maximam et gravissimam;
+165	Gelasimvs	uteri dolores mihi oboriuntur cotidie, †
+166	Gelasimvs	sed matrem parere nequeo, nec quid agam scio.
+167	Gelasimvs	atque auditavi saepe hoc volgo dicier,
+168	Gelasimvs	solere elephantum gravidam perpetuos decem
+169	Gelasimvs	esse annos; eius ex sémine haec certost fames,
+170	Gelasimvs	nam iam complures annos utero haeret meo.
+171	Gelasimvs	nunc si ridiculum hominem quaerat quispiam,
+172	Gelasimvs	venalis ego sum cum ornamentis omnibus;
+173	Gelasimvs	inanimentis explementum quaerito.
+174	Gelasimvs	Gelasimo nomen mi indidit parvo pater,
+175	Gelasimvs	quia inde iam a pausillo puero ridiculus fui. †
+176	Gelasimvs	propter pauperiem hoc adeo nomen repperi,
+177	Gelasimvs	eo quía paupertas fecit ridiculus forem;
+178	Gelasimvs	nam illa artis omnis perdocet, ubi quem attigit.
+179	Gelasimvs	per annónam caram dixit me natum pater:
+180	Gelasimvs	propterea, credo, nunc essurio ácrius.
+181	Gelasimvs	sed generi nostro haec redditast benignitas:
+182	Gelasimvs	nulli negare soleo, siquis me essúm vocat.
+183	Gelasimvs	oratio una interiit hominum pessume,
+184	Gelasimvs	atque optuma hercle meo animo et scitissuma,
+185	Gelasimvs	qua ante utebantur: “véni illo ad cenam, sic face,
+186	Gelasimvs	promitte vero, ne gravare. est commodum?
+187	Gelasimvs	volo inquam fieri, non amittam quin eas.”
+188	Gelasimvs	nunc reppererunt iam ei verbo vicarium
+189	Gelasimvs	(nihili quidem hercle verbumst ac vilissimum):
+190	Gelasimvs	vocem te ad cenam, nisi egomet cenem foris.
+191	Gelasimvs	ei hércle ego verbo lumbos diffractos velim,
+192	Gelasimvs	ni vere perierit, si cenassit domi.
+193	Gelasimvs	haec verba subigunt mé uti mores barbaros
+194	Gelasimvs	discam atque ut faciam praeconis compendium
+195	Gelasimvs	itaque auctionem praedicem, ipse ut venditem.
+196	Crocotivm	Hic illést parasitus, quem arcessitum missa sum.
+197	Crocotivm	quae loquitur auscultabo prius quam conloquar.
+198	Gelasimvs	Sed curiosi sunt hic complures mali,
+199	Gelasimvs	alienas res qui curant studio maximo,
+200	Gelasimvs	quibus ipsis nullast res, quam procurent, sua:
+201	Gelasimvs	ei quando quem auctionem facturum sciunt,
+202	Gelasimvs	adeunt, perquirunt quid sit causae ilico:
+203	Gelasimvs	alienum aes cogat an pararit praedium,
+204	Gelasimvs	uxorin sit reddenda dos divortio.
+205	Gelasimvs	eos ómnis tametsi hercle haud indignos iudico
+206	Gelasimvs	qui multum miseri sint, laborent, nil moror:
+207	Gelasimvs	dicam auctionis causam, ut damno gaudeant;
+208	Gelasimvs	nam curiosus nemo est quin sit malevolus.
+208a	Gelasimvs	ipse egomet quam ob rem aúctionem praedicem
+209	Gelasimvs	damna evenerunt maxuma misero mihi,
+210	Gelasimvs	ita me mancupia miserum adfecerunt male,
+211	Gelasimvs	potationes plurumae demortuae,
+212	Gelasimvs	quot adeo cenae, quas deflevi, mortuae,
+213	Gelasimvs	quot potiones mulsi, quae autem prandia,
+214	Gelasimvs	quae inter continuom perdidi triennium.
+215	Gelasimvs	prae maerore adeo miser atque aegritudine
+216	Gelasimvs	consenui; paene sum famé emortuos.
+217	Crocotivm	Ridiculus aeque nullus est quando esurit.
+218	Gelasimvs	Nunc auctionem facere decretumst mihi:
+219	Gelasimvs	foras necessumst quidquid habeo vendere.
+220	Gelasimvs	adeste sultis, praeda erit praesentium.
+221	Gelasimvs	logos ridiculos vendo. áge licemini.
+222	Gelasimvs	qui cena poscit? ecqui poscit prandio?
+223	Gelasimvs	hercle aestumavi prandio, cena tibi.
+224	Gelasimvs	ehem, adnuistin? nemo meliores dabit.
+225	Gelasimvs	nulli meliores esse parasito sinam.
+226	Gelasimvs	vel unctiones Graecas sudatorias
+227	Gelasimvs	vendo vel alias malacas, crapularias;
+228	Gelasimvs	cavillátiones, adsentatiunculas
+229	Gelasimvs	ac perieratiunculas parasiticas;
+230	Gelasimvs	robiginosam strigilem, ampullam rubidam,
+231	Gelasimvs	parasitum inanem quo recondas reliquias.
+232	Gelasimvs	haec veniisse iám opus est quantum potest,
+233	Gelasimvs	ut decumam partem Hérculi polluceam.
+234_235	Crocotivm	Ecastor auctionem haúd magni preti.
+236	Crocotivm	adhaesit homini ad infimum ventrem fames.
+237	Crocotivm	adibo ad hominem.
+237b	Gelasimvs	Quis haec est quae advorsum it mihi?
+238	Gelasimvs	Epignómi ancilla haéc quidem est Crocotium.
+239	Crocotivm	Gelasime, salve.
+239b	Gelasimvs	Non id est nomen mihi.
+240	Crocotivm	Certo mecastor id fuit nomen tibi.
+241	Gelasimvs	Fuit disertim, verum id usu perdidi:
+242	Gelasimvs	nunc Miccotrogus nomine e vero vocor.
+243	Crocotivm	† Eu ecastor, risi te hodie multum.
+243b	Gelasimvs	Quando aut quo in loco?
+244_245	Crocotivm	Hic quom auctionem praedicabas,
+244_245b	Gelasimvs	Pessuma,
+246	Gelasimvs	eho an audivisti?
+246b	Crocotivm	Te quidem dignissumam.
+247	Gelasimvs	Quo nunc is?
+247b	Crocotivm	Ad te.
+247c	Gelasimvs	Quid venis?
+247d	Crocotivm	Panegyris
+248	Crocotivm	rogare iussit ted ut opere maximo,
+249	Crocotivm	mecum simitu ut ires ad sese domum.
+250	Gelasimvs	Ego illo mehercle vero eo quantum potest.
+251	Gelasimvs	iamne exta cocta sunt? quot agnis fecerat?
+252	Crocotivm	Illa quidem nullum sacrificavit.
+252b	Gelasimvs	Quo modo?
+253	Gelasimvs	quid igitur me volt?
+253b	Crocotivm	Tritici modios decem
+254	Crocotivm	rogare, opinor te volt.
+254b	Gelasimvs	Mene, ut ab sese petam?
+255	Crocotivm	Immo ut a vobis mutuom nobis dares.
+256	Gelasimvs	Nega esse quod dem nec mihi nec mutuom,
+257	Gelasimvs	neque aliud quicquam nisi hoc quod habeo pallium;
+258	Gelasimvs	linguam quoque etiam vendidi datariam.
+258b	Crocotivm	Au,
+259_260	Crocotivm	nullan tibi lingua est?
+259_260b	Gelasimvs	Quae quidem dicat dabo;
+261	Gelasimvs	ventri reliqui eccam aliam quae dicat cedo.
+262	Crocotivm	Malum quidem sí vis—
+262b	Gelasimvs	Haec eadem dicit tibi.
+263	Crocotivm	Quid nunc? ituru's iturus es an non?
+263b	Gelasimvs	Abi sane domum,
+264_265	Gelasimvs	iam illo venturum dicito. propera atque abi.—
+266	Gelasimvs	demiror quid illaec me ad se arcessi iusserit,
+267	Gelasimvs	quae numquam iussit me ad se arcessi ante hunc diem,
+268	Gelasimvs	postquam vir abiit eius. miror quid siet,
+269	Gelasimvs	nisi ut periclum fiat: visam quid velit.
+270	Gelasimvs	sed eccum Pinacium eius puerum. hoc vide,
+271	Gelasimvs	satin ut facete, aeque atque ex pictura, astitit?
+272	Gelasimvs	ne iste edepol vinum poculo pauxillulo
+273	Gelasimvs	saepe exanclavit submerum scitissume.
+274	Pinacivm	Mercúrius, Iovis qui núntius perhibétur, numquam aequé patri
+275	Pinacivm	suo núntium lepidum áttulit quam égo nunc meae erae núntiabo:
+276	Pinacivm	ítaque onustum péctus porto laétitia lubéntiaque
+277	Pinacivm	néque lubet nisi gloriose quicquam proloqui profecto.
+278	Pinacivm	amoénitates omnium venerum et venustatum adfero
+279	Pinacivm	ripísque superat mi atque abundat pectus laetitia meum.
+280	Pinacivm	própera, Pinacium, pedes hortare, honesta dicta factis
+281	Pinacivm	(nunc tíbi potestas adipiscendist gloriam laudem decus)
+282	Pinacivm	eraéque egenti subveni, benefacta maiorum tuom
+283	Pinacivm	quae mísera in exspectatione est Epignomi adventum viri.
+284	Pinacivm	proinde út decet, amat vírum suom, cupide expetit. nunc, Pinacium,
+285	Pinacivm	age út placet, curre ut lubet, cave quémquam flocci feceris,
+286	Pinacivm	cubitis depulsa de via, tranquillam concinna viam;
+287	Pinacivm	si rex obstabit obviam, regem ipsum prius pervortito.
+288	Gelasimvs	Quídnam dicam Pínacium
+288a	Gelasimvs	lascívibundum tam lubentem currere?
+289	Gelasimvs	harúndinem fert sportulamque et hamulum piscarium.
+290	Pinacivm	Sed tandem, opinor, aequiust eram mihi esse supplicem
+291	Pinacivm	atque óratores mittere ad me donaque ex auro et quadrigas,
+292	Pinacivm	quí vehar, nam pedibus ire non queo. ergo iam revortar.
+293	Pinacivm	ad me adiri et supplicari égomet mi aequom censeo.
+294	Pinacivm	an véro nugas censeas, nihil esse quod ego nunc scio?
+295	Pinacivm	tantum a portu adporto bonum, tam gaudium grande adfero,
+296	Pinacivm	vix ipsa domina hoc, nisi sciat, exoptare ab deis audeat.
+297	Pinacivm	nunc ultro id deportem? hau placet, neque id viri officium arbitror.
+298	Pinacivm	sic hoc videtur mihi magis meo cónvenire huic nuntio:
+299	Pinacivm	adversum veniat, opsecret, se ut nuntio hoc impertiam;
+300	Pinacivm	secundas fortunas decent superbiae.
+301	Pinacivm	sed tandem cum recogito, qui potuit scire haec scire me?
+302	Pinacivm	nón enim póssum quin revortar, quin loquar, quin edissertem
+303	Pinacivm	erámque ex maerore eximam, bene facta maiorum meum
+304	Pinacivm	exaugeam atque illam augeam insperato opportuno bono:
+305	Pinacivm	contundam facta Talthubi contemnamque omnis nuntios;
+306	Pinacivm	símulque ad cursuram meditabor me ad ludos Olympios.
+307	Pinacivm	sed spátium hoc occidit: brevest curriculo; quam me paenitet.
+308	Pinacivm	quid hoc? occlusam ianuam video. ibo et pultabo fores.
+309	Pinacivm	aperíte atque adproperáte, fores facite út pateant, removéte moram;
+310	Pinacivm	nimis haéc res sine curá geritur. vide quám dudum hic asto ét pulto.
+311	Pinacivm	somnóne operam datis? éxperiar, fores án cubiti ac pedes plús valeant.
+312	Pinacivm	nimis véllem hae fores erum fúgissent, ea caúsa ut haberent malum magnum;
+313	Pinacivm	deféssus sum pultándo.
+314	Pinacivm	hoc póstremumst. vae vobis.
+315	Gelasimvs	Ibo átque hunc compellábo.
+316	Gelasimvs	salvós sis.
+316b	Pinacivm	Et tu sálve.
+317	Gelasimvs	Iam tú piscator fáctu's factus es ?
+318	Pinacivm	Quam prídem non edísti?
+319_320	Gelasimvs	Vnde ís? quid fers? quid féstinas?
+319_320b	Pinacivm	Tua quód nil refert, né cures.
+321	Gelasimvs	Quid istíc inest?
+321b	Pinacivm	Quas tu edés colubras.
+321c	Gelasimvs	Quid tam íracundu's iracundus es ?
+321d	Pinacivm	Si ín te
+322	Pinacivm	pudor ádsit, non me appélles.
+323	Gelasimvs	Possúm scire ex te vérum?
+324_325	Pinacivm	Potes: hódie non cenábis.
+326	Panegyris	Quisnam, ópsecro, has frangit fóres? ubi est?
+326a	Panegyris	tun haéc facis? tun mihi huc hóstis venis?
+327	Gelasimvs	Salvé, tuo arcessitú venio huc.
+327b	Panegyris	Ean grátia fores effríngis?
+328	Gelasimvs	Tuos ínclama, tui délinquont: ego quíd me velles vísebam;
+329	Gelasimvs	nam mé quidem harum míserebat.
+329b	Pinacivm	Ergo aúxilium properé latumst.
+330	Panegyris	Quisnam híc loquitur tam própe nos?
+330b	Pinacivm	Pinacium.
+330c	Panegyris	Úbi is est?
+331	Pinacivm	Réspice ad me et relínque egentem párasitum, Panégyris.
+332	Panegyris	Pinacium.
+332b	Pinacivm	Istuc indiderunt nomen maiores mihi.
+333	Panegyris	Quid agis?
+333b	Pinacivm	Quid agam rogitas?
+333c	Panegyris	Quidni rogitem?
+333d	Pinacivm	Quid mecum est tibi?
+334	Panegyris	Mein fastidis, propudiose? eloquere propere, Pinacium.
+335	Pinacivm	Iube me omittere igitur hos, qui retinent.
+335b	Panegyris	Qui retinent?
+335c	Pinacivm	Rogas?
+336	Pinacivm	omnia membra lassitudo mihi tenet.
+336b	Panegyris	Linguam quidem
+337	Panegyris	sat scio tibi non tenere.
+337b	Pinacivm	Ita celeri curriculo fui
+338	Pinacivm	propere a portu, tui honoris causa.
+338b	Panegyris	Ecquid adportas boni?
+339	Pinacivm	Nimio † inparti multo tanto plus quam speras.
+339b	Panegyris	Salva sum.
+340	Pinacivm	At ego perii, quoi medullam lassitudo perbibit.
+341	Gelasimvs	Quid ego, quoi misero medullam ventris percepit fames.
+342	Panegyris	Ecquem convenisti?
+342b	Pinacivm	Multos.
+342c	Panegyris	At virum?
+342d	Pinacivm	Equidem plurimos:
+343	Pinacivm	verum ex multis nequiorem nullum quám hic est.
+343b	Gelasimvs	Quo modo?
+344	Gelasimvs	iam dudum ego ístum patior dicere iniuste mihi.
+345	Gelasimvs	praeterhac si me inritassis—
+345b	Pinacivm	Edepol essuries male.
+346	Gelasimvs	Animum inducam, ut istuc verum te elocutum esse arbitrer.
+347	Pinacivm	Munditias volo fieri. ecferte huc scopas simulque harundinem,
+348	Pinacivm	ut operam omnem araneorum perdam et texturam improbem
+349	Pinacivm	deiciamque eorum ómnis telas.
+349b	Gelasimvs	Miseri algebunt postea.
+350	Pinacivm	Quid? illos itidemne esse censes quasi te, cum veste unica?
+351	Pinacivm	cape illas scopas.
+351b	Gelasimvs	Cápiam.
+351c	Pinacivm	Hoc egomet, tu hoc converre.
+351d	Gelasimvs	Ego fecero.
+352	Pinacivm	Ecquis huc effert nassiternam cúm aqua?
+352b	Gelasimvs	Sine suffragio
+353	Gelasimvs	populi tamen aedilitatem hic quidém gerít.
+353b	Pinacivm	Age tu ocius
+354	Pinacivm	† pinge, humum consperge ante aedis.
+354b	Gelasimvs	Faciam.
+354c	Pinacivm	Factum oportuit.
+355	Pinacivm	ego hinc araneas de foribus deiciam et de pariete.
+356	Gelasimvs	Edepol rem negotiosam.
+356b	Panegyris	Quid sit, nil etiam scio,
+357	Panegyris	nisi forte hospites venturi sunt.
+357b	Pinacivm	Vos lectos sternite.
+358	Gelasimvs	Principium placet de lectis.
+358b	Pinacivm	Alii ligna caedite,
+359	Pinacivm	alii piscis depurgate, quos piscatu rettuli,
+360	Pinacivm	pernam et glandium deicite.
+360b	Gelasimvs	Hic hercle homo nimium sapit.
+361	Panegyris	Non ecastor, ut ego opinor, satis erae morem geris.
+362	Pinacivm	Immo res omnis relictas habeo prae quod tu velis.
+363	Panegyris	Tum tu igitur, qua causa missus es ad portum, id expedi.
+364	Pinacivm	Dicam. postquam me misisti ad portum, cum luci simul,
+365	Pinacivm	commodum radiosus sese sol superabat ex mari.
+366	Pinacivm	dum percontor portitores, ecquae navis venerit
+367	Pinacivm	ex Asia, negant venisse, conspicatus sum interim
+368	Pinacivm	cercurum, quo ego me maiorem non vidisse censeo.
+369	Pinacivm	in portum vento secundo, velo passo pervenit.
+370	Pinacivm	alius alium percontamur: quoiast navis? quid vehit?
+371	Pinacivm	interibi Epignomúm conspicio tuom virum et servom Stichum.
+372	Panegyris	Hem quid? Epignomum elocutu's elocutus es ?
+372b	Pinacivm	Tuom virum.
+372c	Gelasimvs	Et vitam meam.
+373	Pinacivm	Venit inquam.
+373b	Panegyris	Tutin ipsus ipsum vidisti?
+373c	Pinacivm	Lubens.
+374	Pinacivm	argentí aurique advexit nimium.
+374b	Gelasimvs	Nimis factum bene.
+375	Gelasimvs	hercle vero capiam scopas atque hoc convorram lubens.
+376	Pinacivm	Lanam purpuramque multam.
+376b	Gelasimvs	Em qui ventrem vestiam.
+377	Pinacivm	Lectos eburatos, auratos.
+377b	Gelasimvs	Accubabo regie.
+378	Pinacivm	Tum Babylonica et peristroma tonsilia et tappetia
+379	Pinacivm	advexit, nimium bonae rei.
+379b	Gelasimvs	Hercle rem gestam bene.
+380	Pinacivm	Poste, ut occepi narrare, fidicinas, tibicinas,
+381	Pinacivm	sambucas advexit secum forma eximia.
+381b	Gelasimvs	Eugepae,
+382	Gelasimvs	quando adbibero, adludiabo: tum sum ridiculissumus.
+383	Pinacivm	Poste unguenta multigenerum multa.
+383b	Gelasimvs	Non vendo logos.
+384	Gelasimvs	iam non facio aúctionem, mi optigit hereditas:
+385	Gelasimvs	malivoli, perquisitores auctionum, perierint.
+386	Gelasimvs	Hercules, decumam esse adauctam tibi quam vovi gratulor.
+387	Gelasimvs	spes est, tandem aliquando inportunam exigere ex utero famem.
+388	Pinacivm	Poste autem advexit parasitos secum.
+388b	Gelasimvs	Ei, perii miser.
+389	Pinacivm	Ridiculissumos.
+389b	Gelasimvs	Revorram hercle hoc quod converri modo.
+390	Panegyris	Vidistin virum sororis Pamphilum?
+390b	Pinacivm	Non.
+390c	Panegyris	Non adest?
+391	Pinacivm	Immo venisse eum simitu aiebat ille: ego huc citus
+392	Pinacivm	praecucurri, ut nuntiarem nuntium exoptabilem.
+393	Gelasimvs	Venales logi sunt illi, quos negabam vendere.
+394	Gelasimvs	ilicet, iam meo malost quod malevolentes gaudeant.
+395	Gelasimvs	Hercules, qui deus sis, sane discessisti non bene.
+396	Panegyris	I intro, Pinacium, iube fámulos rem divinam mi apparent.
+397	Panegyris	bene vale.
+397b	Gelasimvs	Vin administrem?
+397c	Panegyris	Sat servorum habeo domi.—
+398	Gelasimvs	Enim vero, Gelasime, opinor provenisti futtile,
+399	Gelasimvs	si neque ille adest neque hic, qui venit, quicquam subvenit.
+400	Gelasimvs	ibo intro ad libros et discam de dictis melioribus;
+401	Gelasimvs	nam ni illos homines expello, ego occidi planissume.—
+402	Epignomvs	Quom bene re gesta salvos convortor domum,
+403	Epignomvs	Neptuno grates habeo et Tempestatibus;
+404	Epignomvs	simul Mercurio, qui me in mercimoniis
+405	Epignomvs	iuvit lucrisque quadruplicavit rem meam.
+406	Epignomvs	olim quos abiens adfeci aegrimonia,
+407	Epignomvs	eos núnc laetantis faciam ádventu meo.
+408	Epignomvs	nam iam Antiphonem conveni adfinem meum
+409	Epignomvs	cumque eo reveni ex inimicitia in gratiam.
+410	Epignomvs	videte, quaeso, quid potest pecunia:
+411	Epignomvs	quoniam bene gesta re rediisse me videt
+412	Epignomvs	magnasque adportavisse divitias domum,
+413	Epignomvs	sine advocatis ibidem in cercuro in stega
+414	Epignomvs	in amicitiam atque in gratiam convortimus.
+415	Epignomvs	et is hodie apud me cenat et frater meus;
+416	Epignomvs	nam heri ambo in uno portu fuimus, sed mea
+417	Epignomvs	hodie solutast navis aliquanto prius.
+418	Epignomvs	age abdúce hasce intro, quas mecum adduxi, Stiche.
+419	Stichvs	Ere, sí ego taceam seu loquar, scio scire te
+420	Stichvs	quam multas tecum miserias mulcaverim.
+421	Stichvs	nunc hunc diem unum ex illis multis miseriis
+422	Stichvs	volo mé eleutheria capere advenientem domum.
+423	Epignomvs	Et ius et aequom postulas: sumas, Stiche.
+424	Epignomvs	in hunc diem te nil moror; abi quo lubet.
+425	Epignomvs	cadum tibi veteris vini propino.
+425b	Stichvs	Papae,
+426	Stichvs	ducam hodie amicam.
+426b	Epignomvs	Vel decem, dum de tuo.
+427	Stichvs	Quid? hoc etiam unum?
+427b	Epignomvs	Quid id autem unumst? expedi.
+428	Stichvs	Ad cenam ibone?
+428b	Epignomvs	Si vocatu's vocatus es , censeo.
+429	Stichvs	Sic hoc placet; rogatu necne, nil moror.
+430	Epignomvs	Vbi cenas hodie?
+430b	Stichvs	Sic hanc rationem institi:
+431	Stichvs	amicam ego habeo Stephanium hinc ex proxumo,
+432	Stichvs	tui frátris ancillam: eo condixi in symbolam
+433	Stichvs	ad cenam, ad eius consérvom Sangarinum Syrum.
+434	Stichvs	eademst amica ambobus, rivales sumus.
+435	Epignomvs	Age abduce hasce intro. hunc tibi dedo diem.
+436	Stichvs	Meam culpam habeto, nisi probe excruciavero.
+437	Stichvs	iam hercle ego per hortum ad amicam transibo meam
+438	Stichvs	mi hanc occupatum noctem; eadem symbolam
+439	Stichvs	dabo et iubebo ad Sangarinum cenam coqui.
+440	Stichvs	aut egomet ibo atque opsonabo opsonium.
+441	Stichvs	Sangarinus scio iam hic aderit cum domino suo,
+442	Stichvs	servos homo, qui nisi temperi ad cenam meat,
+443	Stichvs	advorsitores pol cum verberibus decet
+444	Stichvs	dari, uti eum verberabundi adducant domum.
+445	Stichvs	parata res faciam ut sit. egomet me moror.
+446	Stichvs	atque id ne vos miremini, hominis servolos
+447	Stichvs	potare, amare atque ad cenam condicere:
+448	Stichvs	licet haec Athenis nobis. sed quom cogito,
+449	Stichvs	potius quam invidiam inveniam, est etiam hic ostium
+450	Stichvs	aliud posticum nostrarum harunc aedium:
+450a	Stichvs	posticam partem magis utuntur aedium
+451	Stichvs	ea ibo opsonatum, eadem referam opsonium:
+452	Stichvs	per hortum utroque commeatus continet.
+453	Stichvs	ite hac secundum vos me. ego hunc lacero diem.—
+454	Gelasimvs	Libros inspexi; tam confido quam potis,
+455	Gelasimvs	me meum optenturum regem ridiculis meis.
+456	Gelasimvs	nunc interviso, iamne a portu advenerit,
+457	Gelasimvs	ut eum ádvenientem meis dictis deleniam.
+458	Epignomvs	Hic quidém Gelasimus est parasitus, qui venit.
+459	Gelasimvs	Auspicio hodie óptumo exivi foras:
+460	Gelasimvs	mustela murem ábstulit praeter pedes;
+461	Gelasimvs	cum strena óbscaevavit; spectatum hoc mihist.
+462	Gelasimvs	nam ut illa vitam repperit hodie sibi,
+463	Gelasimvs	item me spero facturum: augurium hac facit.
+464	Gelasimvs	Epignómus hic quidemst qui ástat. ibo atque adloquar.
+465	Gelasimvs	o Épignome, ut ego nunc te conspicio libens,
+466	Gelasimvs	ut prae laetitia lacrimae prosiliunt mihi.
+467	Gelasimvs	valuistin usque?
+467b	Epignomvs	Sustentatumst sedulo.
+468	Gelasimvs	Propino tibi salutem plenis faucibus.
+469	Epignomvs	Bene atque amice dicis. di dent quae velis.
+470_471	Gelasimvs	Cenem illi apud te, quoniam salvos advenis.
+472	Epignomvs	Locatast opera nunc quidem; tam gratiast.
+473	Gelasimvs	Promitte.
+473b	Epignomvs	Certumst.
+473c	Gelasimvs	Sic face inquam.
+473d	Epignomvs	Certa res.
+474	Gelasimvs	Lubente me hercle facies.
+474b	Epignomvs	Idem ego istuc scio.
+475	Epignomvs	quando usus veniet, fiet.
+475b	Gelasimvs	Nunc ergo usus est.
+476	Epignomvs	Non edepol possum.
+476b	Gelasimvs	Quid gravare? censeas.
+477	Gelasimvs	nescio quid vero hábeo in mundo.
+477b	Epignomvs	I modo,
+478	Epignomvs	alium convivam quaerito tibi in hunc diem.
+479	Gelasimvs	Quin tu promittis?
+479b	Epignomvs	Non graver, si possiem.
+480	Gelasimvs	Vnum quidem hercle certo promitto tibi:
+481	Gelasimvs	libens accipiam certo, si promiseris.
+482	Epignomvs	Valeas.
+482b	Gelasimvs	Certumnest?
+482c	Epignomvs	Certum. cenabo domi.
+483	Gelasimvs	Quando quidem tu ad me non vis promittere
+484	Gelasimvs	sed—quoniam nil processit hac, ego ivero
+485	Gelasimvs	apertiore magis via; ita plane loquar:
+486	Gelasimvs	vin ad te ad cenam veniam?
+486b	Epignomvs	Si possim, velim;
+487	Epignomvs	verum hic apud me cenant alieni novem.
+488	Gelasimvs	Hau postulo equidem med in lecto accumbere:
+489	Gelasimvs	scis tu me esse unisubselli virum.
+490	Epignomvs	At ei óratores sunt popli, summi viri;
+491	Epignomvs	Ambracia veniunt huc legati publice.
+492	Gelasimvs	Ergo oratores populi, summates viri,
+493	Gelasimvs	summi accubent, ego infimatis infimus.
+494	Epignomvs	Haud aequomst te inter oratores accipi.
+495	Gelasimvs	Equidem hercle orator sum, sed procedit parum.
+496	Epignomvs	Cras de reliquiis nos volo. multum vale.—
+497	Gelasimvs	Perii hercle vero plane, nihil obnoxie.
+498	Gelasimvs	uno Gelasimo minus est quam dudum fuit.
+499	Gelasimvs	certumst mustelae posthac numquam credere,
+500	Gelasimvs	nam incertiorem nullam novi bestiam;
+501	Gelasimvs	quaen eapse deciens in die mutat locum,
+502	Gelasimvs	ea ego auspicavi ín re capitali mea?
+503	Gelasimvs	certumst amicos convocare, ut consulam
+504	Gelasimvs	qua lege nunc med essurire oporteat.—
+505	Antipho	Íta me di bene amént measque mihi bene servassint filias,
+506	Antipho	ut mihi volup est, Pamphilippe, quia vos in patriam domum
+507	Antipho	rediisse video bene gesta re ambos, te et fratrem tuom.
+508	Pamphilippvs	Satis abs te accipiam, nisi videam mihi te amicum esse, Antipho;
+509	Pamphilippvs	nunc quia té amicum mihi experior esse, credetur tibi.
+510	Antipho	Vocem ego te ad me ad cenam, frater tuos ni dixisset mihi,
+511	Antipho	te apud se cenaturum esse hodie, quom me ad se ad cenam vocat.
+512	Antipho	et magis pár fuerat me vobis dare cenam advenientibus,
+513	Antipho	quam me ad illúm promittere, nisi nollem ei advorsarier.
+514	Antipho	nunc me gratiam abs te inire verbis nil desidero:
+515	Antipho	cras apud me éritis et tu et ille cum vostris uxoribus.
+516	Pamphilippvs	At apud mé perendie. nam ille heri me iam vocaverat
+517	Pamphilippvs	in hunc diem. sed satin ego tecum pacificatus sum, Antipho?
+518	Antipho	Quando ita rem gessistis ut vos velle amicosque addecet,
+519	Antipho	pax commersque est vobis mecum. nam hoc tu facito ut cogites:
+520	Antipho	ut cuique homini res paratast, périnde amicis utitur:
+521	Antipho	si res firma, item fírmi amici sunt; sin res laxe labat,
+522	Antipho	itidem amici conlabascunt: res amicos invenit.
+523	Epignomvs	Iam redeo. nimiast voluptas, ubi diu afueris domo,
+524	Epignomvs	domum ubi rédieris, sí tibi nullast aegritudo animo obviam.
+525	Epignomvs	nam ita me absente familiarem rem uxor curavit meam,
+526	Epignomvs	omnium me éxilem atque inanem fecit aegritudinum.
+527	Epignomvs	sed eccum fratrem Pamphilippum, incedit cum socero suo.
+528	Pamphilippvs	Quid agitur, Epignome?
+528b	Epignomvs	Quid tu? quam dudum in portum venis?
+529	Pamphilippvs	Hau longissume.
+529b	Epignomvs	Postilla iam iste est tranquillus tibi?
+530	Antipho	Magis quam mare quo ambo estis vecti.
+530b	Epignomvs	Facis ut alias res soles.
+531	Epignomvs	hodiene exoneramus navem, frater?
+531b	Pamphilippvs	Clementer volo.
+532	Pamphilippvs	nos potius oneremus nosmet vícissatim voluptátibus.
+533	Pamphilippvs	quam mox coctast cena? inpransus ego sum.
+533b	Epignomvs	Abi intro ad me et lava.
+534	Pamphilippvs	Deos salutatum atque uxorem módo intro devortor domum;
+535	Pamphilippvs	haec si ita ut volo conficio, continuo ad te transeo.
+536	Epignomvs	Apud nos eccillam festinat cum sorore uxor tua.
+537	Pamphilippvs	Optumest, iam istoc morai minus erit. iam ego apud te ero.
+538	Antipho	Prius quam abis, praesente ted huic apologum agere unum volo.
+539	Pamphilippvs	Maxume.
+539b	Antipho	Fuit olim, quasi ego sum, senex; ei filiae
+540	Antipho	duae erant, quasi nunc meae sunt; eae erant duobus nuptae fratribus,
+541	Antipho	quasi nunc meae sunt vobis.
+541b	Epignomvs	Miror quo evasurust apologus.
+542	Antipho	Erant minori illi adulescenti fidicina et tibicina,
+543	Antipho	peregre advexerat, quasi nunc tu; sed ille erat caeleps senex,
+544	Antipho	quasi ego nunc sum.
+544b	Epignomvs	Perge porro. praesens hic quidem est apologus.
+545	Antipho	Deinde senex ille illi dixit, cuius erat tibicina,
+546	Antipho	quasi ego nunc tibi dico:
+546b	Epignomvs	Ausculto atque animum advorto sedulo.
+547	Antipho	“Ego tibi meam filiam, bene quicum cubitares, dedi:
+548	Antipho	nunc mihi reddi ego aequom esse abs te quicum cubitem censeo.”
+549	Epignomvs	Quis istuc dicit? an ille quasi tu?
+549b	Antipho	Quasi ego nunc dico tibi.
+550	Antipho	Immo duas dabo, inquit ille adulescens “una si parumst;
+551	Antipho	et si duarum paenitebit,” inquit addentur duae.
+552	Epignomvs	Quis istuc quaeso? an ille quasi ego?
+552b	Antipho	Is ipse quasi tu. tum senex
+553	Antipho	ille quasi ego: si vis, inquit “quattuor sane dato,
+554	Antipho	dúm equidem hercle quod edint addas, meum ne contruncent cibum.”
+555	Epignomvs	Videlicet parcum illum fuisse senem, qui illi istaec dixerit,
+556	Epignomvs	quóm ille, illi qui pollicetur, eum cibum poposcerit.
+557	Antipho	Videlicet non fuisse illum aequom ádulescentem, qui ilico
+558	Antipho	ubi ille poscit denegavit dare se granum tritici.
+559	Antipho	hercle qui aequom postulabat ille senex, quando quidem
+560	Antipho	filiae illae dederat dotem, accipere pro tibicina.
+561	Epignomvs	Hercle ille quidem certo adulescens docte vorsutus fuit,
+562	Epignomvs	qui seni illi concubinam dare dotatam noluit.
+563	Antipho	Senex quidem voluit, si posset, indipisci de cibo;
+564	Antipho	quia nequit, qua lege licuit velle dixit fieri.
+565	Antipho	fiat ille inquít adulescens. facis benigne inquit senex.
+566	Antipho	habeon rem pactam? inquit. faciam ita inquit ut fieri voles.
+567	Antipho	sed ego ibo intro et gratulabor vostrum adventum filiis.
+568	Antipho	poste ibo lautum ín pyelum, ibi fovebo sénectutem meam.
+569	Antipho	post ubi lavero, otiosus vos opperiar accubans.—
+570	Pamphilippvs	Graphicum mortalem Antiphonem, ut apologum fecit quam fabre.
+571	Epignomvs	Etiam nunc scelestus se esse ducit pro adulescentulo.
+572	Epignomvs	dabitur homini amica, noctu quae in lecto occentet senem;
+573	Epignomvs	namque edepol aliud quidem illi quid amica opus sit nescio.
+574	Pamphilippvs	Sed quid agit parasitus noster Gelasimus? etiam valet?
+575	Epignomvs	Vidi edepol hominem haud perdudum.
+575b	Pamphilippvs	Quid agit?
+575c	Epignomvs	Quod famelicus.
+576	Pamphilippvs	Quin vocavisti hominem ad cenam?
+576b	Epignomvs	Ne quid advéniens perderem.
+577	Epignomvs	atque eccum tibi lúpum in sermone: praesens esuriens adest.
+578	Pamphilippvs	Ludificemur hominem.
+578b	Epignomvs	Capti consili memorem mones.
+579	Gelasimvs	Sed ita ut occepi narrare vobis: quom hic non adfui,
+580	Gelasimvs	cúm amicis deliberavi iam et cum cognatis meis.
+581	Gelasimvs	ita mi auctores fuere, ut egomet me hodie iugularem fame.
+582	Gelasimvs	sed videone ego Pamphilippum cum fratre Epignomo? atque is est.
+583	Gelasimvs	adgrediar hominem. o sperate Pamphilippe, o spes mea,
+584	Gelasimvs	o mea vita, o mea voluptas, salve. salvom gaudeo
+585	Gelasimvs	peregre te in patriam rediisse.
+585b	Pamphilippvs	Salvo salve, Gelasime.
+586	Gelasimvs	Valuistin bene?
+586b	Pamphilippvs	Sustentatumst sedulo.
+586c	Gelasimvs	Edepol gaudeo.
+587	Gelasimvs	edepol ne ego nunc mihi medimnum mille esse argenti velim.
+588	Epignomvs	Quid eo tibi opust?
+588b	Gelasimvs	Hunc hercle ad cenam ut vocem, te non vocem.
+589	Epignomvs	Advorsum te fabulare.
+589b	Gelasimvs	Illud quidem, ambos ut vocem;
+590	Gelasimvs	et equidem simitu hau maligne vos invitassem domum
+591	Gelasimvs	ad me, sed mihi ipsi domi meae nihil est. atque hoc scitis vos.
+592	Epignomvs	Edepol te vocem lubenter, si superfiat locus.
+593	Gelasimvs	Quin tum stans obstrusero aliquid strenue.
+593b	Epignomvs	Immo unum hoc potest.
+594	Gelasimvs	Quid?
+594b	Epignomvs	Vbi convivae abierint, tum venias.
+594c	Gelasimvs	Vae aetati tuae.
+595	Epignomvs	Vasa lautum, non ad cenam dico.
+595b	Gelasimvs	Di te perduint.
+596	Gelasimvs	quid ais, Pamphilippe?
+596b	Pamphilippvs	Ad cenam hercle alio promisi foras.
+597	Gelasimvs	Quid, foras?
+597b	Pamphilippvs	Foras hércle vero.
+597c	Gelasimvs	Qui malum tíbi lasso libet
+598	Gelasimvs	foris cenare?
+598b	Pamphilippvs	Vtrum tu censes?
+598c	Gelasimvs	Iuben domi cenam coqui
+599	Gelasimvs	atque ad illúm renuntiari?
+599b	Pamphilippvs	Solus cenabo domi?
+600	Gelasimvs	Non enim sólus: me vocato.
+600b	Pamphilippvs	At ille ne suscenseat,
+601	Pamphilippvs	mea qui causa sumptum fecit.
+601b	Gelasimvs	Facile excusari potest.
+602	Gelasimvs	mihi modo ausculta, iube cénam domi coqui.
+602b	Epignomvs	Non me quidem
+603	Epignomvs	faciet auctore, hodie ut illum decipiat.
+603b	Gelasimvs	Non tu hinc abis?
+604	Gelasimvs	nisi me non perspicere censes quid agas. cave sis tu tibi,
+605	Gelasimvs	nam illic homó tuam hereditatem inhiát, quasi esuriens lupus.
+606	Gelasimvs	non tu scis, quam éfflictentur homines noctu hic in via?
+607	Pamphilippvs	Tanto pluris qui defendant ire advorsum iussero.
+608	Epignomvs	Non it, non it, quia tanto opere suades ne ebitat.
+608b	Gelasimvs	Iube
+609	Gelasimvs	domi mi tibique tuaeque uxori celeriter cenam coqui.
+610	Gelasimvs	si hercle faxis, non opinor dices deceptum fore.
+611	Pamphilippvs	Per hanc tibi cenam incenato, Gelasime, esse hodie licet.
+612	Gelasimvs	Ibisne ad cenam foras?
+612b	Pamphilippvs	Apud frátrem ceno in proxumo.
+613	Gelasimvs	Certumnest?
+613b	Pamphilippvs	Certum.
+613c	Gelasimvs	Edepol te hodie lapide percussum velim.
+614	Pamphilippvs	Non metuo: per hortúm transibo, non prodibo in publicum.
+615	Epignomvs	Quid ais, Gelasime?
+615b	Gelasimvs	Oratores tu accipis, habeas tibi.
+616	Epignomvs	Tua pol refert.
+616b	Gelasimvs	Enim, si quidem meá refert, opera utere.
+617	Epignomvs	Posse edepol tibi opinor etiam uni locum condi
+618	Epignomvs	ubi accubes.
+618b	Pamphilippvs	Sane faciundum censeo.
+618c	Gelasimvs	O lux oppidi.
+619	Epignomvs	Si arte poteris accubare.
+619b	Gelasimvs	Vél inter cuneos ferreos;
+620	Gelasimvs	tantillum loculi, ubi catellus cubet, id mi satis est loci.
+621	Epignomvs	Exorabo aliquo modo. veni.
+621b	Gelasimvs	Hucine?
+621c	Epignomvs	Immo in carcerem;
+622	Epignomvs	nam hic quidem genium meliorem tuom non facies. eamus, tu.
+623	Pamphilippvs	Deos salutabo modo, poste ad te continuo transeo.—
+624	Gelasimvs	Quid igitur?
+624b	Epignomvs	Dixi equidem, in carcerem ires.
+624c	Gelasimvs	Quin si iusseris,
+625	Gelasimvs	eo quoque ibo.
+625b	Epignomvs	Di immortales, hic quidem pól summam in crucem
+626	Epignomvs	cena aut prandio perduci potest.
+626b	Gelasimvs	Ita ingenium meumst:
+627	Gelasimvs	quicumvis depugno multo facilius quam cum fame.
+628	Epignomvs	Dum parasitus mi atque fratri fuisti, rem confregimus.
+629	Gelasimvs	Non nego ista ápud te.
+629b	Epignomvs	Satis spectatast mihi iam tua felicitas;
+630	Epignomvs	nunc ego nolo ex Gelasimo mihi fieri te Catagelasimum.—
+631	Gelasimvs	Iamne abiisti? Gelasime, vide quíd es capturus consili.
+632	Gelasimvs	egone? tune. mihine? tibine. viden ut annonast gravis?
+633	Gelasimvs	viden, benignitates hominum ut periere et prothymiae?
+634	Gelasimvs	viden ridiculos nihili fieri, atque ipsos parasitarier?
+635	Gelasimvs	numquam edepol me vivom quisquam in crastinum inspiciet diem;
+636	Gelasimvs	nam mihi iam intus potione iuncea onerabo gulam,
+637_640	Gelasimvs	neque ego hoc committam, ut me esse homines mortuom dicant fame.—
+641	Stichvs	More hoc fit, atque stulte mea sententia:
+642	Stichvs	si quem hominem exspectant, eum solent provisere;
+643	Stichvs	qui hercle illa causa ócius nihilo venit.
+644	Stichvs	idem ego nunc facio, qui proviso Sagarinum,
+645	Stichvs	qui nihilo citius veniet tamen hac gratia.
+646	Stichvs	iam hercle ego decumbam solus, si ille huc non venit.
+647	Stichvs	cadum modo hinc a me huc cum vino transferam,
+648	Stichvs	postidea accumbam. quasi nix tabescit dies.—
+649	Sangarinvs	Salvete, Athenae, quae nutrices Graeciae,
+650	Sangarinvs	sperata erilis patria, te video libens.
+651	Sangarinvs	sed amica mea et conserva quid agat Stephanium
+652	Sangarinvs	curaest, ut valeat. nam Sticho mandaveram,
+653	Sangarinvs	salutem ut nuntiaret atque ei ut diceret
+654	Sangarinvs	me hodie venturum, ut cenam coqueret temperi.
+655	Sangarinvs	sed Stichus est hic quidem.
+655b	Stichvs	Fecisti, ere, facetias,
+656	Stichvs	quom hoc donavisti dono tuom servom Stichum.
+657	Stichvs	pro di immortales, quot ego voluptates fero,
+658	Stichvs	quot risiones, quot iocos, quot savia,
+659	Stichvs	saltationes, blanditias, prothymias.
+660	Sangarinvs	Stiche.
+660b	Stichvs	Hem.
+660c	Sangarinvs	Quíd fit?
+660d	Stichvs	Euge, Sangarine lepidissume.
+661	Stichvs	fero convivam Dionysum mihique et tibi.
+662	Stichvs	namque edepol cena cocta est, locus liber datust
+663	Stichvs	mihi et tibi apud vos (nam apud nos est convivium,
+664	Stichvs	ibi voster cenat cum uxore adeo et Antipho,
+665	Stichvs	ibidem erus est noster), hoc mihi dono datumst.
+666	Sangarinvs	Quis somniavit aurum?
+666b	Stichvs	Quid id ad te attinet?
+667	Stichvs	proin tu lavare propera.
+667b	Sangarinvs	Lautus sum.
+667c	Stichvs	Optime,
+668	Stichvs	sequere ergo hác me íntro.
+668b	Sangarinvs	Ego vero sequor.
+669	Stichvs	volo eluamus hodie, peregrina omnia
+670	Stichvs	relinque, Athenas nunc colamus. sequere me.—
+671	Sangarinvs	Sequor, et domum redeunti principium placet.
+672	Sangarinvs	bona scaeva strenaque obviam occessit mihi.—
+673	Stephanivm	Mirúm videri némini vestrúm volo, spectatóres,
+674_675	Stephanivm	quid ego hinc, quae illic habito, exeam: faciam vos certiores.
+676	Stephanivm	domo dúdum huc arcessita sum, nam quoniam nuntiatum est
+677	Stephanivm	istarum venturos viros, ibi festinamus omnes;
+678	Stephanivm	lectis sternendis studuimus munditiisque apparandis.
+679	Stephanivm	intér illud tamen negotium meis curavi amicis,
+680	Stephanivm	Sticho et conservo Sagarino meo, cena cocta ut esset.
+681	Stephanivm	Stichus obsonatust, ceterum ego operam do: is adlegavit.
+682	Stephanivm	nunc ibo hinc et amicos meos curabo hic advenientes.—
+683	Sangarinvs	Ágite ite foras: férte pompam. cádo te praefició, Stiche.
+684	Sangarinvs	omnibus módis temptare certumst nostrum hodie convivium.
+685	Sangarinvs	ita me di ament, lepide accipimur quom hoc recipimur in loco.
+686	Sangarinvs	quisquis praetéreat, comissatum volo vocari.
+686b	Stichvs	Convenit,
+687	Stichvs	dum quidem hercle quisque veniat, veniat cum vino suo.
+688	Stichvs	nam hinc quidem hodie polluctura praeter nos dabitur nemini. †
+689	Stichvs	nosmet inter nos ministrémus monotropi.
+689b	Sangarinvs	Hoc conviviumst
+690	Sangarinvs	pro opibus nostris satis commodule nucibus, fabulis, ficulis,
+691	Sangarinvs	oleae † interiplio, lupillo, comminuto crustulo.
+692	Stichvs	Sat est: servo homini módeste melius facere sumptum quam ampliter.
+693	Stichvs	suom quemque decet: quibus divitiae domi sunt, scaphiis cantharis
+694	Stichvs	batiocis bibunt, át nos nostro Samiolo poterio:
+695	Stichvs	tamen bibimús nos, tamen efficimus pro opibus nostra moenia.
+696	Sangarinvs	Age dice uter utrubi áccumbamus.
+696b	Stichvs	Abi tu sane superior.
+697	Stichvs	atque adeo, ut tu scire possis, pacto ego hoc técum divido:
+698	Stichvs	vide, utram tibi libet etiam nunc capere, cape provinciam.
+699	Sangarinvs	Quid istuc est provinciai?
+699b	Stichvs	Vtrum Fontine an Libero
+700	Stichvs	imperium te inhibere mavis?
+700b	Sangarinvs	Nimio liquido Libero.
+701	Sangarinvs	sed amica mea et tua dum cenat dumque se exórnat, nos volo
+702	Sangarinvs	tamen ludere inter nós. strategum te facio huic convivio.
+703	Stichvs	Nimium lepide in mentem venit: potius quam in subsellio
+704	Stichvs	cynice hic accipimur quam in lectis.
+704b	Sangarinvs	Immo enim nímio hic dulcius.
+705	Sangarinvs	sed interim, stratege noster, cur hic cessat cantharus?
+706	Sangarinvs	vide, quot cyathos bibimus.
+706b	Stichvs	Tot quot digiti tibi sunt in manu.
+707	Stichvs	cantio Graecast: ἢ πέντ' ἢ τρία πῖν' ἢ μὴ τέτταρα.
+708	Sangarinvs	Tibi propino. decumam a fonte tibi tute inde, si sapis.
+709	Sangarinvs	bene vos, bene nos, bene te, bene me, bene nostram etiam Stephanium.
+710	Stichvs	Bibe si bibis.
+710b	Sangarinvs	Non mora erit apud me.
+710c	Stichvs	Edepol convivi sat est,
+711	Stichvs	modo nostra huc amica accedat: id abest, aliud nil abest.
+712	Stichvs	Lepide hoc actum est. tibi propino cantharum. vinum tu habes.
+713	Sangarinvs	Nimis vellem aliquid pulpamenti.
+713b	Stichvs	Si horum, quae adsunt, paenitet,
+714	Stichvs	nihil est. tene aquam.
+714b	Sangarinvs	Melius dicis; nil moror cuppedia.
+715	Sangarinvs	bibe, tibicen. age si quid agis, bíbendum hercle hoc est, ne nega.
+716	Sangarinvs	quid hic fastidis quod faciundum vides esse tibi? quin bibis?
+717	Sangarinvs	age si quid agis accipe inquam. non hoc tuo fit sumptu: inpendet publicum.
+718	Sangarinvs	haud tuom istúc est te vereri. éripe ex ore tibias.
+719	Stichvs	Vbi illic biberit, vel servato meum modum vel tu dabo. †
+720	Stichvs	nolo ego nos † prosumo bibere. nulli rei erimus postea;
+721	Stichvs	namque edepol quam vis desubito vel cadus verti potest.
+722	Sangarinvs	Quid igitur? quamquam gravatus fuisti, non nocuit tamen.
+723	Sangarinvs	age, tibicen, quando bíbisti, refer ad labeas tibias,
+724	Sangarinvs	suffla celeriter tibi buccas quasi proserpens bestia,
+725	Sangarinvs	agedum. Stiche, uter démutassit, poculo multabitur.
+726	Stichvs	Bonum ius dicis. impetrare oportet qui aequom postulat.
+727	Sangarinvs	Age ergo observa. si pecassis, multam hic retinebo ilico.
+728	Stichvs	Optimum atque aequissimum oras. em tibi hoc primum omnium:
+729	Stichvs	haec facetiast, amare inter se rivalis duos,
+730	Stichvs	uno cantharo potare, únum scortum ducere.
+731	Stichvs	hoc memorabilest: ego tu sum, tu es ego, unianimi sumus,
+732	Stichvs	unam amicam amamus ambo, mecum ubi est, tecum est tamen;
+733	Stichvs	tecum ubi autem est, mecum ibi autemst: neuter neutri ínvidet.
+734	Sangarinvs	Ohe, iam satis, nolo obtaedescat; alium ludum nunc volo.
+735	Stichvs	Vin amicam huc evocemus? ea saltabit.
+735b	Sangarinvs	Censeo.
+736	Stichvs	Mea suavis, amabilis, amoena Stephanium, ad amores tuos
+737	Stichvs	foras egredere, satis mihi pulchra és.
+737b	Sangarinvs	At enim pulcherrima.
+738	Stichvs	Fac nos hilaros hilariores opera atque adventu tuo.
+739_740	Sangarinvs	Peregre advenientes te expetimus, Stephaniscidium, mel meum,
+741	Sangarinvs	sí amabilitas tibi nostrá placet, si tibi ambo áccepti sumus.
+742	Stephanivm	Mórem vobis geram, meaé deliciae. nam íta me Venus amoéna amet,
+743	Stephanivm	ut ego huc iam dudum simitu exissem vobiscum foras,
+744	Stephanivm	nisi me vobis exornarem. nam ita est ingenium muliebre:
+745	Stephanivm	bene cum lauta est, tersa ornata ficta est, infecta est tamen;
+746	Stephanivm	nimioque sibi mulier meretrix repperit odium ocius
+747	Stephanivm	sua inmunditia, quam in perpetuom ut placeat munditia sua.
+748	Stichvs	Nimium lepide fabulata est.
+748b	Sangarinvs	Veneris mera est oratio,
+749	Stichvs	Sangarine.
+749b	Sangarinvs	Quid est?
+749c	Stichvs	Totus doleo.
+749d	Sangarinvs	Totus? tanto miserior.
+750	Stephanivm	Vtrubi accumbo?
+750b	Sangarinvs	Vtrubí tu vis?
+750c	Stephanivm	Cum ambobus volo, nam ambos amo.
+751	Stichvs	Vapulat peculium, actum est.
+751b	Sangarinvs	Fugit hoc libertas caput.
+752	Stephanivm	Date mihi lócum, ubi accumbam, amabo, siquidem placeo.
+752b	Stichvs	Tun mihi?
+753	Stephanivm	Cupio cúm utroque.
+753b	Stichvs	Ei mihi, bene ego dispereo. quid ais?
+753c	Sangarinvs	Quid est?
+754	Stichvs	Ita me di ament, numquam enim fíet hodie, haec quin saltet tamen.
+755	Stichvs	age, mulsa mea suavitudo, salta: saltabo ego simul.
+756	Sangarinvs	Numquam edepol med istoc vinces, quin ego ibidem pruriam.
+757	Stephanivm	Siquidem mihi saltandum est, tum vos date bibat tibicini.
+758	Stichvs	Et quidem nóbis.
+758b	Sangarinvs	Tene, tibicen, primum; postidea loci
+759	Sangarinvs	si hoc eduxeris, proinde ut consuetu's consuetus es antehac, celeriter
+760	Sangarinvs	lepidam et suavem cantionem aliquam occupito cinaedicam,
+761	Sangarinvs	ubi perpruriscamus usque ex unguiculis. inde huc aquam.
+762	Sangarinvs	tene tu hóc, educe. dudum placuit potio:
+763	Sangarinvs	nunc minus gravate iam accipit. tene tu. interim,
+764	Sangarinvs	meus oculus, da mihi savium, dum illic bibit.
+765	Stichvs	Prostibilest tandem? stantem stanti savium
+766	Stichvs	dare amicum amicae? euge euge, sic furi datur.
+767	Sangarinvs	Age, iam infla buccas, nunciam aliquid suaviter.
+768	Sangarinvs	redde cántionem veteri pro vino novam.
+769	Sangarinvs	qui Iónicus aut cinaédicust, qui hoc tále facere póssiet?
+770	Stichvs	Si istóc me vorsu víceris, alió me provocáto:
+771	Sangarinvs	Fac tu hóc modo.
+771b	Stichvs	At tu hoc módo.
+771c	Sangarinvs	Babae.
+771d	Stichvs	Tataé.
+771e	Sangarinvs	Papae.
+771f	Stichvs	Pax.
+772	Sangarinvs	Nunc páriter ambo. omnís voco cinaédos contra.
+773	Sangarinvs	satis ésse nobis nón magis potis quám fungo imber.
+774	Stichvs	Intro hínc abeamus nunciam: saltátum satis pro vinost.
+775	Stichvs	vos, spectatores, plaudite atque ite ad vos comissatum.

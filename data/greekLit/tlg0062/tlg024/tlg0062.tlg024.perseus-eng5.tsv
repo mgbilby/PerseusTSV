@@ -1,0 +1,263 @@
+ref	speaker	text
+1	Zeus	(to his assistants) Set the benches in order, and get the place ready for visitors; and you, range the lives in order and usher them in, but tidy them up first so that they may make a good appearance and attract a crowd. You, Hermes, make a proclamation, and, by the grace of heaven, summon the buyers to the sale-room forthwith. We are going to announce for sale philosophic lives of every description and varied principles, and if any one is not able to lay down his money on the nail he can pay up next year if he gives security.
+1b	Hermes	A crowd is gathering, so we must not waste time nor keep them waiting.
+1c	Zeus	Then let us proceed to sell.
+2	Hermes	Which of them shall we put up first?
+2b	Zeus	This one with the long hair, the Ionian, for he seems to be a reverend person.
+2c	Hermes	Let the Pythagorean there show his points to the company.
+2d	Zeus	Announce him, pray.
+2e	Hermes	I offer the noblest life, the most reverend. Who will buy? Who wishes to be more than human, to know the harmony of the all, and rise from the dead?
+2f	Buyer	He is not bad to look at, but just what does he know?
+2g	Hermes	Arithmetic, astronomy, magic, geometry, music, jugglery. A finished fortune-teller is before you.
+2h	Buyer	May one question him?
+2i	Hermes	With all my heart.
+3	Buyer	What country are you of?
+3b	Pythagoras	Samos.
+3c	Buyer	Where were you educated?
+3d	Pythagoras	In Egypt, among the sages there.
+3e	Buyer	Well, then, if I buy you what will you teach me?
+3f	Pythagoras	I will not teach you anything. I will remind you.
+3g	Buyer	How will you remind me?
+3h	Pythagoras	By first making your soul clean, and washing off the filth that is on it.
+3i	Buyer	Now, suppose me already purified, what is your method of reminding?
+3j	Pythagoras	The first step is a long, speechless silence; you must not say a word for five whole years.
+3k	Buyer	You ought to teach mutes, my friend. But I am a talker with no desire to become a graven image. All the same, what comes after the silence and the five-year term?
+3l	Pythagoras	Practise in music and geometry.
+3m	Buyer	That is a nice statement! If I am to become a philosopher I must first learn to play the harp!
+4	Pythagoras	In addition to these, counting.
+4b	Buyer	I can count now.
+4c	Pythagoras	How do you do it?
+4d	Buyer	One, two, three, four.
+4e	Pythagoras	Look, now; what you deem four is really ten, and a perfect triangle, and what we swear by.
+4f	Buyer	Hear me swear a mighty oath: by Four, I never heard diviner or more holy words.
+4g	Pythagoras	And after that, stranger, you will have knowledge concerning earth and air and water and fire-the mass of each, and what form it has, and what motion by consequence.
+4h	Buyer	Then has fire form, or air, or water?
+4i	Pythagoras	Very clear forms, for the formless and shapeless is immovable; and besides these things you will know that God is number and mind and harmony.
+4j	Buyer	This is startling!
+5	Pythagoras	Beyond what I have already said, you will know that you yourself, who seem to be a unit, are one person in appearance and another in reality.
+5b	Buyer	What do you say? Am I somebody else and not this person now talking to you?
+5c	Pythagoras	Now you are he, but formerly you appeared in another body and with another name; and in time you will change again into another.
+5d	Buyer	You mean this: that I shall be immortal, changing into one form after another? But that is enough on this subject.
+6	Buyer	What are your habits of life?
+6b	Pythagoras	I touch no sort of animal food, but anything else except beans.
+6c	Buyer	What is the reason of that? Perhaps you dislike beans?
+6d	Pythagoras	Not at all, but they are sacred and of a marvellous nature. But, what is more important, it is the custom of the Athenians to vote for officers with beans.
+6e	Buyer	All your remarks are lofty and priestlike. But take off your clothes and let me see you stripped. Good heavens, his thigh is golden! He seems to be a god, not a mortal. I will buy him, by all means. How much do you ask for him?
+6f	Hermes	Two hundred dollars.
+6g	Buyer	I will take him at the price.
+6h	Zeus	Make a note of the buyer's name and country.
+6i	Hermes	He is an Italian, I should think, from Croton or Tarentum, or somewhere in Magna Graecia. But he is not the sole purchaser; almost three hundred clubbed together with him.
+6j	Zeus	Let them take him off. Put up another.
+7	Hermes	What do you say to that dirty one from Pontos?
+7b	Zeus	By all means.
+7c	Hermes	Come here, you with the wallet slung from your shoulder, and the bare arms. Walk round the room. I offer a manly life, a noble and generous life, a free life! Who buys?
+7d	Buyer	What do you say, salesman? You offer a free man for sale?
+7e	Hermes	I do.
+7f	Buyer	Then are you not afraid he will sue you for kidnapping, and bring you before the criminal court?
+7g	Hermes	He does not mind being sold at all, for he believes he is free in all circumstances.
+7h	Buyer	What use could one put such a dirty, ill-conditioned fellow to, unless you set him to digging or carrying water?
+7i	Hermes	Those are not his only uses. If you make a hall-porter of him you will find you can rely on him better than on your dogs; in fact, he has even the name of a dog.
+7j	Buyer	Where does he come from and what discipline does he profess?
+7k	Hermes	Ask the man himself; that is the better way.
+7l	Buyer	I am afraid of him, with his sullen, dark look, lest he should bark and spring at me, and bite me, too, by Zeus! See how he brandishes his club, and knits his brows, and scowls beneath them in that threatening, angry way!
+7m	Hermes	Don't be afraid; he is tame.
+8	Buyer	In the first place, my friend, where are you from?
+8b	Diogones	Everywhere.
+8c	Buyer	What do you mean?
+8d	Diogones	You see before you a citizen of the world.
+8e	Buyer	And who is your model?
+8f	Diogones	Herakles.
+8g	Buyer	Then why don't you wear the lion-skin, too? You are like him as far as the club goes.
+8h	Diogones	This is my lion-skin, my threadbare coat. Like him, I make war on pleasures; not under orders, but of my own will, deliberately choosing to purify life.
+8i	Buyer	A noble choice! But just what are we to understand that you know? What art are you master of?
+8j	Diogones	I am the liberator of mankind and the physician of their passions; but, above all, I wish to be the prophet of truth and free speech.
+9	Buyer	Come, prophet, if I buy you, what training will you put me through?
+9b	Diogones	First, I will take you in hand and strip you of your luxury, locking you up with poverty and clothing you in a threadbare cloak. Next, I will drive you to travail and toil, with the ground for your bed, water for your drink, and for your food whatever comes along. As for your money, if you have any, you will carry it down to the sea and throw it in, if you will be guided by me, and you will have no care for wife or child or fatherland; everything of that sort will seem trumpery to you. You will leave your paternal house, and take up your dwelling in a tomb, or in a deserted tower, or even in a tub. Let your wallet be full of pease and bescribbled books, and in this plight you will declare yourself happier than the great king. If any one should flog you or stretch you on the rack you will feel no pain.
+9c	Buyer	What do you mean by that feeling no pain when one is flogged? I have not got the covering of a turtle or a lobster on my shoulders!
+9d	Diogones	You will admire that little saying of Euripides, with a word or two altered.
+9e	Buyer	What one?
+9f	Diogones	Your heart will suffer, but your tongue will feel no pain.
+10	Diogones	But the most necessary qualities are these: you must be reckless and daring, and abuse all alike, kings and subjects. By this means you will be noticed and thought manly. Let your speech be uncouth, your voice discordant and strongly resembling a dog's. Wear a strenuous face, and choose a gait in keeping with 5 it; and let all your ways be wild and boorish. But let shame and reason and moderation stand afar off, and strip your blushes from your cheeks altogether. Haunt the most frequented spots, and even in those let your desire be for unshared solitude; and attach yourself to neither friend nor stranger, for that would upset your empire. And at last, if you see fit, eat a raw polyp or a jelly-fish, and die. Such is the happiness we procure for you.
+11	Buyer	Be off with you! Your ways are foul and unnatural.
+11b	Diogones	But the easiest, at least, sirrah, and handy for every one to pursue; for they will not ask education of you, or oratory, or nonsense. No; this road is a short cut to fame; for even if you are a private citizen, a tanner, or a fishmonger, or a carpenter, or a cabinet-maker, nothing prevents your being a wonder if only you are shameless and bold, and have acquired the art of skilful abuse.
+11c	Buyer	I do not want your services in that line, but you might perhaps be convenient as a sailor or a gardener-particularly if the vendor is willing to sell you for not more than five cents.
+11d	Hermes	Take him; we shall be glad to get rid of him. He is a nuisance, yelling and abusing everybody generally with his foul tongue.
+12	Zeus	Call another, the Cyrenaic, the one in the purple robe with the garland on his head.
+12b	Hermes	Come now, attention, all! This article is expensive, and only for the rich. This is a life of sweetness, a thrice-blessed life! Who wants luxury? Who will buy the daintiest thing going?
+12c	Buyer	Step forward, you, and tell me what you happen to know. I will buy you if you are useful.
+12d	Hermes	Do not annoy him, my good fellow, or ask him questions. He is drunk and cannot answer you, for his tongue is thick, as you perceive.
+12e	Buyer	And who in his senses would buy such an abandoned, dissipated slave? How he reeks of perfumes, and how reeling and uncertain his gait is! But tell me yourself, Hermes, if need be, what his points are, and what his pursuits.
+12f	Hermes	Primarily he is a clever man to live with you, able to drink with you, and just the man to go with a flute-girl on the revels of an amorous and spendthrift master. Moreover, he is a connoisseur of made dishes, a most experienced cook, and a complete professor of the art of pleasant living. In fact, he was educated at Athens, and also served various despots in Sicily, and is highly esteemed by them. This is the substance of his principles: to despise everything, make use of everything, and gather pleasure from every source.
+12g	Buyer	You had better cast your eye on some one of these rich men with full purses. Certainly for buying a gay life I am not your man.
+12h	Hermes	It looks, Zeus, as though this one would be left on your hands.
+13	Zeus	Set him aside and put up another. These two, for choice, the laugher from Abdera and the weeper from Ephesus, for I should like to sell the two together.
+13b	Hermes	Let them come down into full view. I offer the noblest lives; we announce the sagest of all!
+13c	Buyer	Heavens, what a contrast! The one never stops laughing, and the other seems to be in grief for somebody. He is consumed with weeping. What is the matter, fellow? Why are you laughing?
+13d	Demokritos	What a question! Because all your doings and you yourselves strike me as so funny!
+13e	Buyer	What? You are laughing at us all, and don't take our doings seriously?
+13f	Demokritos	Even so, for there is nothing serious in them. They are all empty, a whirl of atoms, the infinite.
+13g	Buyer	By no means; it is you that are really empty and infinitesimal. What impudence! Will you not stop laughing?
+14	Buyer	But what are you weeping for, my good fellow? I imagine it will be much pleasanter to talk with you.
+14b	Herakleitos	Because, friend, I deem human life a lamentable thing, worthy of tears, so soon passeth it all away. Therefore, I pity you and bewail your lot. The present does not strike me as important, and what is to come hereafter is unmixed woe-I mean the final conflagration and the catastrophe of the universe. These are the things I lament. Nothing is steadfast, but all things are somehow pressed together into an olla-podrïda and the same thing is a joyless joy, a knowing without knowledge, a great littleness, drifting up and down and changing at the caprice of the playful Aeon.
+14c	Buyer	What may the Aeon be?
+14d	Herakleitos	A child at play, moving the chessmen, changing them by hazard.
+14e	Buyer	What, then, are men?
+14f	Herakleitos	Mortal gods.
+14g	Buyer	And what are the gods?
+14h	Herakleitos	Immortal men.
+14i	Buyer	Are you talking in riddles, fellow, or setting me conundrums? You make your meaning as dim, actually, as Apollo does.
+14j	Herakleitos	Because I am at no pains about you.
+14k	Buyer	Very well; neither will any but a lunatic buy you.
+14l	Herakleitos	I bid each of you go to the devil from his youth up, whether he purchase or purchase not.
+14m	Buyer	His affliction is not much removed from melancholia. For my part, I am not going to buy either of them.
+14n	Hermes	These two are left on our hands.
+14o	Zeus	Put up another!
+15	Hermes	That Athenian there, the chatterbox?
+15b	Zeus	By all means.
+15c	Hermes	Come here, you! We offer a good, sensible life. Who buys the most holy?
+15d	Buyer	Tell me, just what do you happen to know?
+15e	Sokrates	I am a lover and wise in the science of love.
+15f	Buyer	Then how in the world could I buy you? For what I want is a tutor for my pretty boy.
+15g	Sokrates	Well, who could be a better man than I to associate with the fair? It is beautiful souls that I love, not bodies.
+16	Sokrates	Indeed, I swear it to you by the dog and the plane-tree.
+16b	Buyer	Heavens, what strange gods!
+16c	Sokrates	What's that you say? Don't you think the dog is a god? Perhaps you have not noticed how great Anoubis is in Egypt, and Seirios in the heavens, and Kerberos among the dead.
+17	Buyer	You are right, it was my mistake. But what is your manner of life?
+17b	Sokrates	I live by myself in a sort of state that I fashioned with a foreign form of government, and I enact my own laws.
+17c	Buyer	I should like to hear one of your principles.
+17d	Sokrates	Well, this is the most important: my decision about women. No woman is assigned to one man alone, but to every one who wishes her in marriage. Have you, then, abrogated the laws about marriage?
+17e	Buyer	What!
+17f	Sokrates	Dear me, yes, and all such petty formalities. Beauty shall be the reward of the bravest-those who have accomplished some brilliant feat of daring.
+18	Buyer	A fine reward! And what is the substance of your philosophy?
+18b	Sokrates	The ideas and the types of existing things; for, indeed, everything that you see-the earth and all upon it, the sky, the sea-all these things have invisible images outside the universe.
+18c	Buyer	Where are they?
+18d	Sokrates	Nowhere; for if they were anywhere they could not be.
+18e	Buyer	I don't see these types you speak of.
+18f	Sokrates	Naturally; for your soul's eye is blind. But I see the images of all things: an invisible you, another me, and everything double.
+18g	Buyer	Then you will do to buy, for you are wise and have good eyes. Come, Hermes, how much will you charge me for him?
+18h	Hermes	Two thousand dollars.
+18i	Buyer	I take him at the price. However, I will pay you later.
+19	Hermes	What is your name?
+19b	Buyer	Dion of Syracuse.
+19c	Hermes	Take him, with my best wishes. Next I call you, the Epicurean. Who will buy this one? He is the pupil of that laugher and of the drunkard whom I offered a little while ago. But he has made one step in advance of them, inasmuch as he has less regard for holy things. For the rest, he is pleasant and the friend of good living.
+19d	Buyer	What's the price?
+19e	Hermes	Forty dollars.
+19f	Buyer	Here you are. But tell me what sort of food he likes.
+19g	Hermes	He lives on sweet things like honey, and particularly figs.
+19h	Buyer	That is easy enough. I will buy him penny-loaves of fig-cake.
+20	Zeus	Call up another-that scowling fellow with the shaved head from the Porch.
+20b	Hermes	Very well. At all events, a great crowd of those who have come to the sale seem to be waiting for him. I offer for sale virtue herself, the most perfect of lives. Who wishes to know everything, alone of all men?
+20c	Buyer	What do you mean?
+20d	Hermes	This man alone is wise, he alone is beautiful, he alone is just, manly, a king, an orator, a millionaire, a legislator, and everything else.
+20e	Buyer	Then, friend, is he alone a cook, and a tanner, by Jove! and a carpenter, and everything of that sort?
+20f	Hermes	Apparently.
+21	Buyer	Come, my friend, and tell me, your purchaser, what sort of person you are, and, to begin with, whether it is not an affliction to you to be sold and in slavery.
+21b	Chrysippos	Not at all; for those things are not under our control, and what is not under our control is therefore indifferent.
+21c	Buyer	I don't understand just what you mean.
+21d	Chrysippos	What, do you not understand that in such matters some things are preferred and some again rejected?
+21e	Buyer	I don't understand even yet.
+21f	Chrysippos	Naturally, for you are not accustomed to our terminology, nor have you the perceptive imagination. But the virtuous man, he who has mastered logical theory, knows not only these things, but also the nature of an accident and a secondary accident, and how much difference there is between them.
+21g	Buyer	In the name of wisdom, kindly take the trouble to tell me this, too: what accidents and secondary accidents are. I am indescribably impressed by the roll of the words.
+21h	Chrysippos	No trouble at all. If a lame man, stumbling with that lame foot itself against a stone gets unexpectedly hurt, this man's lameness is evidently a primary accident to which he adds a secondary accident in the way of the wound.
+22	Buyer	What else, now, do you claim to know?
+22b	Buyer	How clever!
+22c	Chrysippos	The meshes of argument wherewith I trip up my interlocutors and block their passage and reduce them to silence by actually muzzling them. The name of this faculty is the famous syllogism.
+22d	Buyer	By Herkules, it is an irresistible, mighty weapon, from your description.
+22e	Chrysippos	I will give you a specimen. Have you a child?
+22f	Buyer	Certainly.
+22g	Chrysippos	If a crocodile should manage to snatch it, finding it wandering too near the river, and if, then, he should promise to restore it if you could tell him truly whether he had determined to give it back or not, what would you tell him he had in mind?
+22h	Buyer	That is a difficult question, for I do not see which answer would be the more likely to get the child back. But do you, in Heaven's name, answer for me, and save my child before he eats him.
+22i	Chrysippos	Never fear, I will teach you other things still more surprising.
+22j	Buyer	What sort of things?
+22k	Chrysippos	The Reaper, the Master, and, above all, the Elektra, and the Veiled.
+22l	Buyer	What do you mean by the "Veiled," or the "Elektra?"
+22m	Chrysippos	Elektra is that famous person, the daughter of Agamemnon, who at the same moment knows a thing and does not know it; for when Orestes stands beside her, still incognito, she knows, indeed, that Orestes is her brother, but that this is Orestes she does not know. And I will tell you about the "Veiled," too, a most extraordinary figure. Answer me, do you know your father?
+22n	Buyer	Yes.
+22o	Chrysippos	Well, then, if I present some veiled person to you and ask whether you know him, what would you say?
+22p	Buyer	That I do not, of course.
+23	Chrysippos	And yet this very person was your father! Therefore, if you do not know him, it is plain you do not know your father.
+23b	Buyer	Not at all, for if I unveil him I shall know the truth. However, what is the object of your philosophy? What do you do when you have reached the pinnacle of virtue?
+23c	Chrysippos	I shall then be occupied with the first things in the order of nature-riches, I mean, and health, and such like things. But before that one must needs toil much, sharpening his sight on books in fine print, taking notes, and filling himself with solecisms aand uncouth phrases. Most important of all, it is not permitted to become a sage until you have drunk hellebore three times in succession.
+23d	Buyer	This is all very noble in you and extremely manly. But what are we to say when a man, who has already drunk the hellebore and arrived at virtue, turns money - lender at fifty per cent., for I see this belongs to your principles too?
+23e	Chrysippos	By all means. The sage is the only man fit to lend money; for since ratiocination is his peculiar function, and calculating ratios and per cents. seems to be the next thing to ratiocinating, it follows from these premises that the special business of the good man alone is to get not only simple interest like other people, but compound. For you know there are two sorts of interest, one sort coming first, and the other second, as it were the offspring of the first, and of course you see what the syllogism has to say about it if he gets the simple interest, he will also get the compound, but he does get the simple interest, therefore he will also get the compound.
+24	Buyer	And must we say the same of the fees you take for imparting your wisdom to young men? Is it clear that the good man alone will make money out of his virtue?
+24b	Chrysippos	You grasp the idea. It is not on my own account that I take fees, but for the good of the giver himself. For since one party in a transaction must give and the other receive, I train myself to receive and my pupil to give.
+24c	Buyer	It ought to be the other way about. The young man ought to receive, and you, who alone are rich, to give out.
+24d	Chrysippos	You are chaffing, fellow; but be careful lest I let fly at you with the apodeiktic syllogism.
+24e	Buyer	What are the frightful effects of the weapon?
+24f	Chrysippos	Embarrassment, silence, confusion of mind.
+25	Chrysippos	If you like, I will give you an extreme example, and prove in a twinkling that you are a stone.
+25b	Buyer	How a stone? You do not look to me like Perseus with the Gorgon's head, my friend.
+25c	Chrysippos	This is the way. Is the stone a body?
+25d	Buyer	Yes.
+25e	Chrysippos	Well, is not a living creature a body?
+25f	Buyer	Yes.
+25g	Chrysippos	But you are a living creature?
+25h	Buyer	Certainly, I have that appearance.
+25i	Chrysippos	Then you are a stone, for you are a body.
+25j	Buyer	Heaven forbid! In Zeus' name, release me and make me a man again!
+25k	Chrysippos	That is easy; be a man once more. For, tell me, is every body a living creature?
+25l	Buyer	No.
+25m	Chrysippos	Well, is a stone a living creature?
+25n	Buyer	No.
+25o	Chrysippos	But you are a body?
+25p	Buyer	Yes.
+25q	Chrysippos	And being a body you are a living creature?
+25r	Buyer	Yes.
+25s	Chrysippos	Then you are not a stone, because you are a living creature.
+25t	Buyer	Thank you. My legs were getting lifeless already and stiff, like Niobe's. But I am certainly going to buy you. What is his price?
+25u	Hermes	Two hundred and forty dollars.
+25v	Buyer	Here it is.
+25w	Hermes	Are you the sole purchaser?
+25x	Buyer	Dear me, no. All these people are with me.
+25y	Hermes	There are plenty of them, and strong in the shoulder. They are fit for "the Mower."
+26	Zeus	Don't waste time. Call up another, the Peripatetic.
+26b	Hermes	You are the man I want-the handsome, the rich one. Come now, buy the most intelligent life-the one whose forte is omniscience!
+26c	Buyer	What sort of a person is he?
+26d	Hermes	He leads a reasonable, well-ordered life, never doing either too much or too little. Most important of all, he is double.
+26e	Buyer	What do you mean?
+26f	Hermes	It seems that his visible man is one person and his inward man another; so, if you buy him, remember to call the one "exoteric," the other "esoteric."
+26g	Buyer	What does he know best?
+26h	Hermes	That there are three classes of goods, relating to the soul, the body, and to externals.
+26i	Buyer	He thinks like a human being. What is his price?
+26j	Hermes	Three hundred and seventy-five dollars.
+26k	Buyer	That is high.
+26l	Hermes	No, my good fellow, for he seems to have some money himself, so you can't buy him too quickly. Moreover, you will presently learn from him how long the gnat lives, how far down the sea is lighted by the sun, and the nature of the soul of the oyster.
+26m	Buyer	Herakles! there's precision for you.
+26n	Hermes	What would you say if you should hear things a great deal shrewder than these— how man is a laughing animal, but the ass neither a laughing, nor a house-building, nor a seafaring animal?
+26o	Buyer	Edifying and profitable knowledge! I will take him for four hundred dollars.
+27	Hermes	Done.
+27b	Zeus	Whom have we still left?
+27c	Hermes	The sceptic here. Come forward, Pyrrhias, and be published as fast as you can. Most of the people have already stolen away, and there will be few buyers. All the same, who wants this fellow, too?
+27d	Buyer	I do. But first tell me, what is your line of knowledge?
+27e	Philosopher	Nothing.
+27f	Buyer	What do you mean by that?
+27g	Philosopher	That in my opinion nothing at all exists.
+27h	Buyer	Then are we nobody, too?
+27i	Philosopher	I don't even know that.
+27j	Buyer	Nor whether you happen to be somebody, either?
+27k	Philosopher	I am still more ignorant of that, by a good deal.
+27l	Buyer	What an uncertainty! But, tell me, what do you want with these balances?
+27m	Philosopher	I weigh arguments in them and get them even, and when I see them exactly equal and of the same weight, then I am ignorant which is the truer.
+27n	Buyer	What else are you clever at?
+27o	Philosopher	Everything, except chasing a runaway slave.
+27p	Buyer	Why can't you do that?
+27q	Philosopher	Because, good sir, I never appresee. hend.
+27r	Buyer	Of course. You do seem to be a slow, dull person. But what is the aim of your science?
+27s	Philosopher	Ignorance; neither to hear nor to apprehend.
+27t	Buyer	You mean, then, to be blind and deaf?
+27u	Philosopher	Yes, and incapable of judgment and sensation, and, in a word, the double of an earthworm.
+27v	Buyer	I must buy you for that. How much do you say he is worth?
+27w	Hermes	Twenty dollars.
+27x	Buyer	Here it is. What have you to say, fellow? Have I bought you?
+27y	Philosopher	Doubtful.
+27z	Buyer	Not at all. I have purchased you and paid the money.
+27aa	Philosopher	I suspend my judgment about it and consider.
+27ab	Buyer	You will follow me, as my slave should.
+27ac	Philosopher	Who knows whether you are telling the truth?
+27ad	Buyer	The salesman and the eighteen dollars and the by-standers.
+27ae	Philosopher	Are there, then, any standing by?
+27af	Buyer	I will clap you into the mill in a moment, and persuade you by a vicious argument that I am your master.
+27ag	Philosopher	Suspend your judgment about that.
+27ah	Buyer	No, by Heaven, I have formed my opinion already!
+27ai	Hermes	Here, stop your resistance and follow your purchaser. We will summon you again to-morrow, for we are going to put up the lives of the private citizens and artisans and tradesfolk.

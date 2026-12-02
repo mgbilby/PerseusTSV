@@ -1,0 +1,996 @@
+ref	speaker	text
+1	Octavia	Iam vaga caelo sidera fulgens
+2	Octavia	Aurora fugat.
+3	Octavia	surgit Titan radiante coma
+4	Octavia	mundoque diem reddit clarum,
+5	Octavia	age. tot tantis onerata malis,
+6	Octavia	repete assuetos iam tibi questus
+7	Octavia	atque aequoreas vince Alcyonas,
+8	Octavia	vince et volucres Pandionias:
+9	Octavia	gravior namque his fortuna tua est.
+10	Octavia	semper, genetrix, deflenda mihi,
+11	Octavia	prima meorum causa malorum,
+12	Octavia	tristes questus natae exaudi,
+13	Octavia	si quis remanet sensus in umbris,
+14	Octavia	utinam ante manu grandaeva sua
+15	Octavia	mea rupisset stamina Clotho,
+16	Octavia	tua quam maerens vulnera vidi
+17	Octavia	oraque foedo sparsa cruore!
+18	Octavia	o lux semper funesta mihi,
+19	Octavia	tempore ab illo
+20	Octavia	lux es tenebris invisa magis:
+21	Octavia	tulimus saevae iussa novercae,
+22	Octavia	hostilem animum vultusque truces,
+23	Octavia	illa illa meis tristis Erinys
+24	Octavia	thalamis Stygios praetulit ignes
+25	Octavia	teque extinxit, miserande pater,
+26	Octavia	modo cui totus paruit orbis
+28a	Octavia	cuique Britanni
+27	Octavia	ultra Oceanum terga dedere,
+29	Octavia	ducibus nostris ante ignoti
+30	Octavia	iurisque sui.
+31	Octavia	coniugis, heu me, pater, insidiis
+32	Octavia	oppresse iaces servatque domus
+33	Octavia	cum prole tua capta tyranno.
+34	Nutrix	Fulgore primo captus et fragili bono
+35	Nutrix	fallacis aulae quisquis attonitus stupet,
+36	Nutrix	subito† latentis ecce Fortunae impetu
+37	Nutrix	modo praepotentem cernat eversam domum
+38	Nutrix	stirpem que Claudi, cuius imperio fuit
+39	Nutrix	subiectus orbis, paruit liber diu
+40	Nutrix	Oceanus et recepit invitus rates.
+41	Nutrix	en qui Britannis primus imposuit iugum,
+42	Nutrix	ignota tantis classibus texit freta
+43	Nutrix	interque gentes barbaras tutus fuit
+44	Nutrix	et saeva maria, coniugis scelere occidit;
+45	Nutrix	mox illa gnati: cuius extinctus iacet
+46	Nutrix	frater venenis, maeret infelix soror
+47	Nutrix	eademque coniunx nec graves luctus valet
+48	Nutrix	ira coacta tegere crudelis viri;
+49	Nutrix	quem sancta refugit semper, atque odio pari
+50	Nutrix	ardens maritus mutua flagrat face.
+51	Nutrix	animum dolentis nostra solatur fides
+52	Nutrix	pietasque frustra: vincit immitis dolor
+53	Nutrix	consilia nostra nec regi mentis potest
+54	Nutrix	generosus ardor, sed malis vires capit.
+55	Nutrix	heu quam nefandum prospicit noster timor
+56	Nutrix	scelus, quod utinam numen avertat deum.
+57	Octavia Nutrix	O mea nullis aequanda malis
+58	Octavia Nutrix	fortuna, licet
+59	Octavia Nutrix	repetam luctus, Electra tuos.
+60	Octavia Nutrix	tibi maerenti caesum licuit
+61	Octavia Nutrix	flere parentem,
+62	Octavia Nutrix	scelus ulcisci vindice fratre,
+63	Octavia Nutrix	tua quem pietas hosti rapuit
+64	Octavia Nutrix	texitque fides:
+65	Octavia Nutrix	me crudeli sorte parentes
+66	Octavia Nutrix	raptos prohibet lugere timor
+67	Octavia Nutrix	fratrisque necem deflere vetat,
+68	Octavia Nutrix	in quo fuerat spes una mihi
+69	Octavia Nutrix	totque malorum breve solamen.
+70	Octavia Nutrix	nunc in luctus servata meos
+71	Octavia Nutrix	magni resto nominis umbra.
+72	Nvtr.	Vox en nostras perculit aures
+73	Nvtr.	tristis alumnae; cesset thalamis
+74	Nvtr.	inferre gradus tarda senectus?
+75	Oct.	Excipe nostras lacrimas, nutrix,
+76	Oct.	testis nostri fida doloris.
+77	Nvtr.	Quis te tantis solvet curis,
+78	Nvtr.	miseranda, dies?
+79	Oct.	Qui me Stygias mittet ad umbras.
+80	Nvtr.	Omina quaeso sint ista procul.
+81	Oct.	Non vota meos tua nunc casus,
+82	Oct.	sed fata regunt.
+83	Nvtr.	Dabit afflictae meliora deus
+84	Nvtr.	tempora mitis; tu modo blando
+85	Nvtr.	vince obsequio placata virum
+86	Oct.	Vincam saevos ante leones
+87	Oct.	tigresque truces,
+88	Oct.	fera quam saevi corda tyranni.
+89	Oct.	odit genitos sanguine claro,
+90	Oct.	spernit superos hominesque simul,
+91	Oct.	nec fortunam capit ipse suam
+92	Oct.	quam dedit illi per scelus ingens
+93	Oct.	infanda parens, licet ingratum
+94	Oct.	dirae pudeat munere matris
+95	Oct.	hoc imperium cepisse, licet
+96	Oct.	tantum munus morte rependat,
+97	Oct.	feret hunc titulum post fata tamen
+98	Oct.	femina longo semper in aevo.
+99	Nvtr.	Animi retine verba furentis,
+99b	Nvtr.	temere emissam comprime vocem.
+100	Oct.	Toleranda quamvis patiar, haud umquam queant
+101	Oct.	nisi morte tristi nostra finiri mala.
+102	Oct.	genetrice caesa, per scelus rapto patre,
+103	Oct.	orbata fratre, miseriis luctu obruta,
+104	Oct.	maerore pressa, coniugi invisa ac meae
+105	Oct.	subiecta famulae luce non grata fruor,
+106	Oct.	trepidante semper corde non mortis metu,
+107	Oct.	sed sceleris— absit crimen a fatis meis,
+108	Oct.	mori iuvabit; poena nam gravior nece est
+109	Oct.	videre tumidos et truces miserae mihi
+110	Oct.	vultus tyranni iungere atque hosti oscula. no
+111	Oct.	timere nutus cuius obsequium meus
+112	Oct.	haud ferre posset fata post fratris dolor
+113	Oct.	scelere interempti, cuius imperium tenet
+114	Oct.	et sorte gaudet auctor infandae necis.
+115	Oct.	quam saepe tristis umbra germani meis
+116	Oct.	offertur oculis, membra cum solvit quies
+117	Oct.	et fessa fletu lumina oppressit sopor:
+118	Oct.	modo facibus atris armat infirmas manus
+119	Oct.	oculosque et ora fratris infestus petit,
+120	Oct.	modo trepidus idem refugit in thalamos meos
+121	Oct.	persequitur hostis atque inhaerenti mihi
+122	Oct.	violentus ensem per latus nostrum rapit.
+123	Oct.	tunc tremor et ingens excutit somnos pavor
+124	Oct.	renovatque luctus et metus miserae mihi.
+125	Oct.	adice his superbam paelicem, nostrae domus
+126	Oct.	spoliis nitentem”, cuius in munus suam
+127	Oct.	Stygiae parentem natus imposuit rati,
+128	Oct.	quam dira post naufragia superato mari
+129	Oct.	ferro interemit saevior pelagi fretis:
+130	Oct.	quae spes salutis post nefas tantum mihi?
+131	Oct.	inimica victrix imminet thalamis meis
+132	Oct.	odioque nostri flagrat et pretium stupri
+133	Oct.	iustae maritum coniugis poscit caput.
+134	Oct.	emergere umbris et fer auxilium tuae
+135	Oct.	natae invocanti, genitor, aut Stygios sinus
+136	Oct.	tellure rupta pande, quo praeceps ferar.
+137	Nvtr.	Frustra parentis invocas manes tui,
+138	Nvtr.	miseranda, frustra, nulla cui prolis suae
+139	Nvtr.	manet inter umbras cura: qui nato suo
+140	Nvtr.	praeferre potuit sanguine alieno satum
+141	Nvtr.	genitamque fratris coniugem pactus sibi
+142	Nvtr.	toris nefandis flebili iunxit face.
+143	Nvtr.	hinc orta series facinorum: caedes, doli,
+144	Nvtr.	regni cupido, sanguinis clari sitis;
+145	Nvtr.	mactata soceri concidit thalamis gener
+146	Nvtr.	victima, tuis ne fieret hymenaeis potens.
+147	Nvtr.	pro facinus ingens! feminae est munus datus
+148	Nvtr.	Silanus et cruore foedavit suo
+149	Nvtr.	patrios penates,-criminis ficti reus.
+150	Nvtr.	intravit hostis, ei mihi, captam domum,
+151	Nvtr.	dolis novercae principis factus gener
+152	Nvtr.	idemque natus, iuvenis infandi ingeni,
+153	Nvtr.	scelerum capacis, dira cui genetrix facem
+154	Nvtr.	accendit et te iunxit invitam metu.
+155	Nvtr.	tantoque victrix facta successu ferox
+156	Nvtr.	ausa imminere est orbis imperio sacri.
+157	Nvtr.	quis tot referre facinorum formas potest
+158	Nvtr.	et spes nefandas feminae et blandos dolos
+159	Nvtr.	regnum petentis per gradus scelerum omnium?
+160	Nvtr.	tunc sancta Pietas extulit trepidos gradus
+161	Nvtr.	vacuamque Erinys saeva funesto pede
+162	Nvtr.	intravit aulam, polluit Stygia face
+163	Nvtr.	sacros penates, iura naturae furens
+164	Nvtr.	fasque omne rupit: miscuit coniunx viro
+165	Nvtr.	venena saeva, cecidit atque eadem sui
+166	Nvtr.	mox scelere nati; tu quoque extinctus iaces,
+167	Nvtr.	deflende nobis semper infelix puer,
+168	Nvtr.	modo sidus orbis, columen augustae domus,
+169	Nvtr.	Britanniae, heu me, nunc levis tantum cinis
+170	Nvtr.	et tristis umbra; saeva cui lacrimas dedit
+171	Nvtr.	etiam noverca, cum rogis artus tuos
+172	Nvtr.	dedit cremandos membraque et vultus deo
+173	Nvtr.	similes volanti funebris flamma abstulit.
+174	Oct.	Extinguat et me, ne manu nostra cadat!
+175	Nvtr.	Natura vires non dedit tantas tibi.
+176	Oct.	Dolor ira maeror miseriae luctus dabunt.
+177	Nvtr.	Vince obsequendo potius immitem virum.
+178	Oct.	Vt fratrem ademptum scelere restituat mihi?
+179	Nvtr.	Incolumis ut sis ipsa, labentem ut domum
+180	Nvtr.	genitoris olim subole restituas tua.
+181	Oct.	Expectat aliam principis subolem domus;
+182	Oct.	me dira miseri fata germani trahunt.
+183	Nvtr.	Confirmet animum civium tantus favor.
+184	Oct.	Solatur iste nostra, non relevat mala.
+185	Nvtr.	Vis magna populi est.
+186	Nvtr.	Respiciet ipse coniugem,
+187	Nvtr.	Invisa cunctis nempe.
+188	Nvtr.	Nondum uxor est.
+189	Nvtr.	Iuvenilis ardor impetu primo furit,
+190	Nvtr.	languescit idem facile nec durat diu
+191	Nvtr.	in Venere turpi, ceu levis flammae vapor:
+192	Nvtr.	amor perennis coniugis castae manet.
+193	Nvtr.	violare prima quae toros ausa est tuos
+194	Nvtr.	animumque domini famula possedit diu,
+195	Nvtr.	iam metuit eadem—
+196	Nvtr.	Subiecta et humilis, atque monumenta extruit
+197	Nvtr.	quibus timorem fassa testatur suum.
+198	Nvtr.	et hanc levis fallaxque destituet deus
+199	Nvtr.	volucer Cupido: «it licet forma eminens.
+200	Nvtr.	opibus superba, gaudium capiet breve.
+201	Nvtr.	Passa est similes ipsa dolores
+202	Nvtr.	regina deum,
+203	Nvtr.	cum se formas vertit in omnes
+204	Nvtr.	dominus caeli divumque pater-
+205	Nvtr.	et modo pennas sumpsit oloris
+206	Nvtr.	modo Sidonii cornua tauri,
+207	Nvtr.	aureus idem fluxit in imbri;
+208	Nvtr.	fulgent caelo sidera Ledae,
+209	Nvtr.	patrio residet Bacchus Olympo,
+210	Nvtr.	deus Alcides possidet Heben
+211	Nvtr.	nec Iunonis iam timet iras,
+212	Nvtr.	cuius gener est qui fuit hostis,
+213	Nvtr.	vicit sapiens tamen obsequium
+214	Nvtr.	coniugis altae pressusque dolor:
+215	Nvtr.	sola Tonantem tenet aetherio'
+216	Nvtr.	secura toro maxima Iuno,
+217	Nvtr.	nec mortali captus forma
+218	Nvtr.	deserit altam Iuppiter aulam,
+219	Nvtr.	tu quoque, terris altera Iuno,
+220	Nvtr.	soror Augusti coniunxque, graves
+221	Nvtr.	vince dolores.
+222	Oct.	Iungentur ante saeva sideribus freta
+223	Oct.	et ignis undae, Tartaro tristi polus,
+224	Oct.	lux alma tenebris, roscidae nocti dies,
+225	Oct.	quam cum scelesti coniugis mente impia
+226	Oct.	mens nostra, semper fratris extincti memor.
+227	Oct.	utinam nefandi principis dirum caput
+228	Oct.	obruere flammis caelitum rector paret,
+229	Oct.	qui saepe terras fulmine infesto quatit
+230	Oct.	mentesque nostras ignibus terret sacris
+231	Oct.	novisque monstris; vidimus caelo iubar
+232	Oct.	ardens cometam pandere infestam facem,
+233	Oct.	qua plaustra tardus noctis aeterna vice
+234	Oct.	regit Bootes, frigore Arctoo rigens:
+235	Oct.	en ipse diro spiritu saevi ducis
+236	Oct.	polluitur aether, gentibus clades novas
+237	Oct.	minantur astra, quas regit dux impius.
+238	Oct.	non tam ferum Typhona neglecto Iove
+239	Oct.	irata Tellus edidit quondam parens:
+240	Oct.	hic gravior illo pestis, hic hostis deum
+241	Oct.	hominumque templis expulit superos suis
+242	Oct.	civesque patria, spiritum fratri abstulit,
+243	Oct.	hausit cruorem matris— et lucem videt
+244	Oct.	fruiturque vita noxiam atque animam trahit!
+245	Oct.	pro summe genitor, tela cur frustra iacis
+246	Oct.	invicta totiens temere regali manu?
+247	Oct.	in tam nocentem dextra cur cessat tua?
+248	Oct.	utinam suorum facinorum poenas luat
+250	Oct.	orbis tyrannus, quem premit turpi iugo
+251	Oct.	morumque vitiis nomen Augustum inquinat!
+252	Nvtr.	Indignus ille, fateor, est thalamis tuis,
+249	Nvtr.	Nero insitivus, Domitio genitus patre,
+253	Nvtr.	sed cede fatis atque fortunae tuae,
+254	Nvtr.	alumna, quaeso neve violentam move
+255	Nvtr.	iram mariti, forsitan vindex deus
+256	Nvtr.	existet aliquis, Iactus et veniet dies.
+257	Oct.	Gravi deorum nostra iam pridem domus
+258	Oct.	urgetur ira, prima quam pressit Tenus
+259	Oct.	furore miserae dura genetricis meae,
+260	Oct.	quae nupta demens nupsit incesta face,
+261	Oct.	oblita nostri, coniugis, legum immemor.
+262	Oct.	illi soluta crine, succincta anguibus
+263	Oct.	ultrix Erinys venit ad Stygios toros
+264	Oct.	raptasque thalamis sanguine extinxit faces:
+265	Oct.	incendit ira principis pectus truci
+266	Oct.	caedem in nefandam: cecidit infelix parens,
+267	Oct.	heu, nostra ferro meque perpetuo obruit
+268	Oct.	extincta luctu; coniugem traxit suum
+269	Oct.	natumque ad umbras, prodidit lapsam domum.
+270	Nvtr.	Renovare luctus parce cum fletu pios,
+271	Nvtr.	manes parentis neve sollicita tuae,
+272	Nvtr.	graves furoris quae sui poenas dedit.
+273	Chorus Romanorum	Quae fama modo venit ad aures?
+274	Chorus Romanorum	utinam falso credita perdat
+275	Chorus Romanorum	frustra totiens iactata fidem,
+276	Chorus Romanorum	nec nova coniunx nostri thalamos
+277	Chorus Romanorum	principis intret teneatque suos
+278	Chorus Romanorum	nupta penates Claudia proles;
+279	Chorus Romanorum	edat partu pignora pacis
+280	Chorus Romanorum	qua tranquillus gaudeat orbis
+281	Chorus Romanorum	servetque decus Roma aeternum,
+282	Chorus Romanorum	fratris thalamos sortita tenet
+283	Chorus Romanorum	maxima Iuno;
+284	Chorus Romanorum	soror Augusti sociata toris
+285	Chorus Romanorum	cur a patria pellitur aula?
+286	Chorus Romanorum	sancta quid illi prodest pietas
+286b	Chorus Romanorum	divusque pater,
+287	Chorus Romanorum	quid virginitas castusque pudor?
+288	Chorus Romanorum	nos quoque nostri sumus immemores
+289	Chorus Romanorum	post fata ducis, cuius stirpem
+290	Chorus Romanorum	prodimus aegro suadente metu.
+291	Chorus Romanorum	vera priorum virtus quondam
+292	Chorus Romanorum	Romana fuit verumque genus
+293	Chorus Romanorum	Martis in illis sanguisque viris,
+294	Chorus Romanorum	illi reges hac expulerunt
+295	Chorus Romanorum	urbe superbos
+296	Chorus Romanorum	ultique tuos sunt bene manes,
+297	Chorus Romanorum	virgo, dextra caesa parentis
+298	Chorus Romanorum	ne servitium paterere grave et
+299	Chorus Romanorum	improba ferret praemia victrix
+300	Chorus Romanorum	dira libido.
+301	Chorus Romanorum	te quoque bellum triste secutum est,
+302	Chorus Romanorum	mactata tua miseranda manu,
+302b	Chorus Romanorum	nata Lucreti,
+303	Chorus Romanorum	stuprum saevi passa tyranni.
+304	Chorus Romanorum	dedit infandi sceleris poenas
+305	Chorus Romanorum	cum Tarquinio Tullia coniunx,
+306	Chorus Romanorum	quae per caesi membra parentis
+307	Chorus Romanorum	egit saevos impia currus
+308	Chorus Romanorum	laceroque seni violenta rogos
+309	Chorus Romanorum	nata negavit.
+310	Chorus Romanorum	haec quoque nati videre nefas
+311	Chorus Romanorum	saecula magnum,
+312	Chorus Romanorum	cum Tyrrhenum rate ferali
+313	Chorus Romanorum	princeps captam fraude parentem
+313b	Chorus Romanorum	misit in aequor.
+314	Chorus Romanorum	properant placidos linquere portus
+315	Chorus Romanorum	iussi nautae,
+316	Chorus Romanorum	resonant remis pulsata freta:
+317	Chorus Romanorum	fertur in altum provecta ratis,
+318	Chorus Romanorum	quae resoluto robore labens
+319	Chorus Romanorum	pressa dehiscit sorbetque mare.
+320	Chorus Romanorum	tollitur ingens clamor ad astra
+321	Chorus Romanorum	cum femineo mixtus planctu.
+322	Chorus Romanorum	mors ante oculos dira vagatur;
+323	Chorus Romanorum	quaerit leti sibi quisque fugam:
+324	Chorus Romanorum	alii lacerae puppis tabulis
+325	Chorus Romanorum	haerent nudi fluctusque secant,
+326	Chorus Romanorum	repetunt alii litora nantes;
+327	Chorus Romanorum	multos mergunt fata profundo,
+328	Chorus Romanorum	scindit vestes Augusta suas
+329	Chorus Romanorum	laceratque comas
+330	Chorus Romanorum	rigat et maestis fletibus ora.
+331	Chorus Romanorum	postquam spes est nulla salutis,
+332	Chorus Romanorum	ardens ira, iam victa malis:
+333	Chorus Romanorum	'haec' exclamat 'mihi pro tanto
+334	Chorus Romanorum	munere reddis praemia, nate?
+335	Chorus Romanorum	hac sum, fateor, digna carina,
+336	Chorus Romanorum	quae te genui, quae tibi lucem
+337	Chorus Romanorum	atque imperium nomenque dedi
+338	Chorus Romanorum	Caesaris amens.
+339	Chorus Romanorum	exere vultus Acheronte tuos
+340	Chorus Romanorum	poenisque meis pascere, coniunx:
+341	Chorus Romanorum	ego causa tuae, miserande, necis
+342	Chorus Romanorum	natoque tuo funeris auctor
+343	Chorus Romanorum	en, ut merui, ferar ad manes
+344	Chorus Romanorum	inhumata tuos,
+345	Chorus Romanorum	obruta saevis aequoris undis'.
+346	Chorus Romanorum	feriunt fluctus ora loquentis,
+347	Chorus Romanorum	ruit in pelagus
+348	Chorus Romanorum	rursumque salo pressa resurgit,
+349	Chorus Romanorum	pellit palmis cogente metu
+350	Chorus Romanorum	freta, set cedit fessa labori.
+351	Chorus Romanorum	mansit tacitis in pectoribus
+352	Chorus Romanorum	spreta tristi iam morte fides:
+353	Chorus Romanorum	multi dominae ferre auxilium
+354	Chorus Romanorum	pelago fractis viribus audent,
+355	Chorus Romanorum	bracchia quamvis lenta trahentem
+356	Chorus Romanorum	voce hortantur manibusque levant.
+356b	Chorus Romanorum	quid tibi saevi
+357	Chorus Romanorum	fugisse maris profuit undas?
+358	Chorus Romanorum	ferro es nati moritura tui,
+359	Chorus Romanorum	cuius facinus vix posteritas,
+360	Chorus Romanorum	tarde semper saecula credent.
+361	Chorus Romanorum	furit ereptam pelagoque dolet
+362	Chorus Romanorum	vivere matrem
+363	Chorus Romanorum	impius, ingens geminatque nefas:
+364	Chorus Romanorum	ruit in miserae fata parentis
+365	Chorus Romanorum	patiturque moram sceleris nullam.
+366	Chorus Romanorum	missus peragit iussa satelles:
+367	Chorus Romanorum	reserat dominae pectora ferro.
+368	Chorus Romanorum	caedis moriens illa ministrum
+369	Chorus Romanorum	rogat infelix,
+370	Chorus Romanorum	utero dirum condat ut ensem:
+371	Chorus Romanorum	'hic est, hic est fodiendus' ait
+372	Chorus Romanorum	'ferro, monstrum qui tale tulit
+373	Chorus Romanorum	post hanc vocem
+374	Chorus Romanorum	cum supremo mixtam gemitu
+375	Chorus Romanorum	animam tandem
+376	Chorus Romanorum	per fera tristem vulnera reddit.
+377	Seneca	Quid me, potens Fortuna, fallaci mihi
+378	Seneca	blandita vultu, sorte contentum mea
+379	Seneca	alte extulisti, gravius ut ruerent edita
+380	Seneca	.receptus arce totque prospicerem metus?
+381	Seneca	melius latebam procul ab invidiae malis
+382	Seneca	remotus inter Corsici rupes maris,
+383	Seneca	ubi liber animus et sui iuris mihi
+384	Seneca	semper vacabat studia recolenti mea.
+385	Seneca	o quam iuvabat, quo nihil maius parens
+386	Seneca	Natura genuit, operis immensi artifex,
+387	Seneca	caelum intueri, solis et currus sacros
+388	Seneca	mundique motus solis alternas vices
+389	Seneca	orbemque Phoebea, astra quem cingunt vaga,
+390	Seneca	lateque fulgens aetheris magni decus;
+391	Seneca	qui si senescit, tantus in caecum chaos
+392	Seneca	casurus iterum: tunc adest mundo dies
+393	Seneca	supremus ille, qui premat genus impium
+394	Seneca	caeli ruina, rursus ut stirpem novam
+395	Seneca	generet renascens melior, ut quondam tulit
+396	Seneca	iuvenis, tenente regna Saturno poli.
+397	Seneca	tunc illa virgo, numinis magni dea,
+398	Seneca	Iustitia, caelo missa cum sancta Fide
+399	Seneca	terris regebat mitis humanum genus.
+400	Seneca	non bella norant, non tubae fremitus truces,
+401	Seneca	non arma gentes, cingere assuerant suas
+402	Seneca	muris nec urbes: pervium cunctis iter,
+403	Seneca	communis usus omnium rerum fuit;
+404	Seneca	et ipsa Tellus laeta fecundos sinus
+405	Seneca	pandebat ultro, tam piis felix parens
+406	Seneca	et tuta alumnis. alia sed suboles minus
+407	Seneca	conspecta mitis, tertium sollers genus
+408	Seneca	novas ad artes extitit, sanctum tamen;
+409	Seneca	mox inquietum, quod sequi cursu feras
+410	Seneca	auderet acres, fluctibus tectos gravi
+411	Seneca	extrahere pisces rete vel calamo levi
+412	Seneca	decipere volucres crate vel
+413	Seneca	tenere laqueo, premere subiectos iugo
+414	Seneca	tauros feroces, vomere immunem prius
+415	Seneca	sulcare terram, laesa quae fruges suas
+416	Seneca	interius alte condidit sacro sinu.
+417	Seneca	sed in parentis viscera intravit suae
+418	Seneca	deterior aetas: eruit ferrum grave
+419	Seneca	aurumque, saevas mox et armavit manus;
+420	Seneca	partita fines regna constituit, novas
+421	Seneca	extruxit urbes/ tecta defendit sua,
+422	Seneca	aliena telis aut petit praedae imminens.
+423	Seneca	neglecta terras fugit et mores feros
+424	Seneca	hominum et cruenta caede pollutas manus
+425	Seneca	Astraea virgo, siderum magnum decus.
+426	Seneca	cupido belli crevit atque auri fames
+427	Seneca	totum per orbem, maximum exortum est malum
+428	Seneca	luxuria, pestis blanda, cui vires dedit
+429	Seneca	roburque longum tempus atque error gravis.
+430	Seneca	collecta vitia per tot aetates diu
+431	Seneca	in nos redundant: saeculo premimur gravi,
+432	Seneca	quo scelera regnant, saevit impietas furens,
+433	Seneca	turpi libido Venere dominatur potens,
+434	Seneca	luxuria victrix orbis immensas opes
+435	Seneca	iam pridem avaris manibus, ut perdat, rapit.
+436	Seneca	sed ecce, gressu fertur attonito Nero
+437	Seneca	trucique vultu, quid ferat mente horreo.
+438	Nero Praefectus Seneca	Perage imperata: mitte, qui Plauti mihi
+438b	Nero Praefectus Seneca	Sullaeque caesi referat abscisum caput.
+439	Praef.	Iussa haud morabor: castra confestim petam.
+440	Sen.	Nihil in propinquos temere constitui decet.
+441	Ner.	Iustum esse facile est cui vacat pectus metu.
+442	Sen.	Magnum timoris remedium clementia est.
+443	Ner.	Extinguere hostem maxima est virtus ducis.
+444	Sen.	Servare cives maior est patriae patri.
+445	Ner.	Praecipere mitem convenit pueris senem.
+446	Sen.	Regenda magis est fervida adolescentia.
+447	Ner.	Aetate in hac sat esse consilii reor.
+448	Sen.	Vt facta superi comprobent semper tua.
+449	Ner.	Stulte verebor, ipse cum faciam, deos.
+450	Sen.	Hoc plus verere quod licet tantum tibi.
+451	Ner.	Fortuna nostra cuncta permittit mihi.
+452	Sen.	Crede obsequenti parcius: levis est dea.
+453	Ner.	Inertis est nescire quid liceat sibi.
+454	Sen.	Id facere laus est quod decet, non quod licet.
+455	Ner.	Calcat iacentem vulgus.
+456	Ner.	Ferrum tuetur principem.
+457	Ner.	Decet timeri Caesarem.
+458	Ner.	Metuant necesse est—
+459	Ner.	Iussisque nostris pareant.
+460	Ner.	Statuam ipse.
+461	Ner.	Respectus ensis faciet.
+462	Ner.	An patiar ultra sanguinem nostrum peti,
+463	Ner.	inultus et contemptus ut subito opprimar?
+464	Ner.	exilia non fregere summotos procul
+465	Ner.	Plautum atque Sullam, pertinax quorum furor
+466	Ner.	armat ministros sceleris in caedem meam,
+467	Ner.	absentium cum maneat etiam ingens favor
+468	Ner.	in urbe nostra, qui fovet spes exulum.
+469	Ner.	tollantur hostes ense suspecti mihi,
+470	Ner.	invisa coniunx pereat et carum sibi
+471	Ner.	fratrem sequatur, quicquid excelsum est cadat.
+472	Sen.	Pulcrum eminere est inter illustres viros,
+473	Sen.	consulere patriae, parcere afflictis, fera
+474	Sen.	caede abstinere tempus atque irae dare,
+475	Sen.	orbi quietem, saeculo pacem suo.
+476	Sen.	haec summa virtus, petitur hac caelum via.
+477	Sen.	sic ille patriae primus Augustus parens
+478	Sen.	complexus astra est colitur et templis deus.
+479	Sen.	illum tamen Fortuna iactavit diu
+480	Sen.	terra marique per graves belli vices,
+481	Sen.	hostes parentis donec oppressit, sui;
+482	Sen.	tibi numen incruenta summisit suum
+483	Sen.	et dedit habenas imperi facili manu
+484	Sen.	nutuque terras maria subiecit tuo.
+485	Sen.	invidia tristis victa consensu pio
+486	Sen.	cessit; senatus, equitis accensus favor;
+487	Sen.	plebisque votis atque iudicio patrum
+488	Sen.	tu pacis auctor, generis humani arbiter
+489	Sen.	electus orbem iam sacra specie regis
+490	Sen.	patriae parens: quod nomen ut serves petit
+491	Sen.	suosque cives Roma commendat tibi.
+492	Ner.	Munus deorum est, ipsa quod servit mihi
+493	Ner.	Roma et senatus quodque ab invitis preces
+494	Ner.	humilesque voces exprimit nostri metus.
+495	Ner.	servare cives principi et patriae graves,
+496	Ner.	claro tumentes genere quae dementia est,
+497	Ner.	cum liceat una voce suspectos sibi
+498	Ner.	mori iubere? Brutus in caedem ducis,
+499	Ner.	a quo salutem tulerat, armavit manus:
+500	Ner.	invictus acie, gentium domitor, Iovi
+501	Ner.	aequatus altos ipse per honorum gradus
+502	Ner.	Caesar nefando civium scelere occidit.
+503	Ner.	quantum cruoris Roma tum vidit sui.
+504	Ner.	lacerata totiens! ille qui meruit pia
+505	Ner.	virtute caelum, divus Augustus, viros
+506	Ner.	quot interemit nobiles, iuvenes senes
+507	Ner.	sparsos per orbem, cum suos mortis metu
+508	Ner.	fugerent penates et trium ferrum ducum,
+509	Ner.	tabula notante deditos tristi neci!
+510	Ner.	exposita rostris capita caesorum patres
+511	Ner.	videre maesti, flere nec licuit suos,
+512	Ner.	non gemere dira tabe polluto foro,
+513	Ner.	stillante sanie per putres vultus gravi.
+514	Ner.	nec finis hic cruoris aut caedis stetit:
+515	Ner.	pavere volucres et feras saevas diu
+516	Ner.	tristes Philippi, † hausit et Siculum mare
+517	Ner.	classes virosque † saepe cedentes suos.
+518	Ner.	concussus orbis viribus magnis ducum:
+519	Ner.	superatus acie puppibus Nilum petit
+520	Ner.	fugae paratis, ipse periturus brevi:
+521	Ner.	hausit cruorem incesta Romani ducis
+522	Ner.	Aegyptus iterum; nunc leves umbras tegit.
+523	Ner.	illic sepultum est impie gestum diu
+524	Ner.	civile bellum, condidit tandem suos
+525	Ner.	iam fessus enses victor hebetatos feris
+526	Ner.	vulneribus, et continuit imperium metus.
+527	Ner.	armis fideque militis tutus fuit,
+528	Ner.	pietate nati factus eximia deus,
+529	Ner.	post fata consecratus et templis datus.
+530	Ner.	nos quoque manebunt astra, si saevo prior
+531	Ner.	ense occuparo quicquid infestum est mihi
+532	Ner.	dignaque nostram subole fundaro domum.
+533	Sen.	Implebit aulam stirpe caelesti tuam
+534	Sen.	generata divo Claudiae gentis decus,
+535	Sen.	sortita fratris more Iunonis toros.
+536	Ner.	Incesta genetrix detrahit generi fidem,
+537	Ner.	animusque numquam coniugis iunctus mihi.
+538	Sen.	Teneris in annis haud satis clara est fides,
+539	Sen.	pudore victus cum tegit flammas amor.
+540	Ner.	Hoc equidem et ipse credidi frustra diu,
+541	Ner.	manifesta quamvis pectore insociabili
+542	Ner.	vultuque signa properent odium mei,
+543	Ner.	tandem quod ardens statuit ulcisci dolor.
+544	Ner.	dignamque thalamis coniugem inveni meis
+545	Ner.	genere atque forma, victa cui cedat Venus
+546	Ner.	Iovisque coniunx et ferox armis dea.
+547	Sen.	Probitas fidesque coniugis, mores pudor
+548	Sen.	placeant marito: sola perpetuo manent
+549	Sen.	subiecta nulli mentis atque animi bona;
+550	Sen.	florem decoris singuli carpunt dies.
+551	Ner.	Omnes in unam contulit laudes deus
+552	Ner.	talemque nasci fata voluerunt mihi.
+553	Sen.	Recedet a te (temere ne credas) amor.
+554	Ner.	Quem summovere fulminis dominus nequit,
+555	Ner.	caeli tyrannum, saeva qui penetrat freta
+556	Ner.	Ditisque regna, detrahit superos polo?
+557	Sen.	Volucrem esse Amorem fingit immitem deum
+558	Sen.	mortalis error, armat et telis manus
+559	Sen.	arcuque sacras, instruit saeva face
+560	Sen.	genitumque credit Venere, Vulcano satum:
+561	Sen.	vis magna mentis blandus atque animi calor
+562	Sen.	Amor est; iuventa gignitur, luxu otio
+563	Sen.	nutritur inter laeta Fortunae bona.
+564	Sen.	quem si fovere atque alere desistas, cadit
+565	Sen.	brevique vires perdit extinctus suas.
+566	Ner.	Hanc esse vitae maximam causam reor,
+567	Ner.	per quam voluptas oritur; interitu caret,
+568	Ner.	cum procreetur semper humanum genus
+569	Ner.	Amore grato, qui truces mulcet feras.
+570	Ner.	hic mihi iugales praeferat taedas deus
+571	Ner.	iungatque nostris igne Poppaeam toris.
+572	Sen.	Vix sustinere possit hos thalamos dolor
+573	Sen.	videre populi, sancta nec pietas sinat.
+574	Ner.	Prohibebor unus facere quod cunctis licet?
+575	Sen.	Maiora populus semper a summo exigit.
+576	Ner.	Libet experiri, viribus fractus meis
+577	Ner.	an cedat animis temere conceptus favor.
+578	Sen.	Obsequere potius civibus placidus tuis.
+579	Ner.	Male imperatur, cum regit vulgus duces.
+580	Sen.	Nihil impetrare cum valet, iuste dolet.
+581	Ner.	Exprimere ius est, ferre quod nequeunt preces?
+582	Sen.	Negare durum est.
+583	Sen.	Remittat ipse.
+584	Sen.	Levis atque vana.
+585	Sen.	Excelsa metuit.
+586	Sen.	Facile opprimetur. merita te divi patris
+587	Sen.	aetasque frangat coniugis, probitas pudor.,
+588	Ner.	Desiste tandem, iam gravis nimium mihi,
+589	Ner.	instare: liceat facere quod Seneca improbat.
+590	Ner.	et ipse populi vota iam pridem moror,
+591	Ner.	cum portet utero pignus et partem mei.
+592	Ner.	quin destinamus proximum thalamis diem?
+593	Ner.	Tellure rupta Tartaro gressum extuli,
+594	Ner.	Stygiam cruenta praeferens dextra facem
+595	Ner.	thalamis scelestis: nubat his flammis meo
+596	Ner.	Poppaea nato iuncta, quas vindex manus
+597	Ner.	dolorque matris vertet ad tristes rogos.
+598	Ner.	manet inter umbras impiae caedis mihi
+599	Ner.	semper memoria, manibus nostris gravis
+600	Ner.	adhuc inultis: reddita est meritis meis
+601	Ner.	funesta merces puppis et pretium imperi
+602	Ner.	nox illa qua naufragia deflevi mea;
+603	Ner.	comitum necem natique crudelis nefas
+604	Ner.	deflere votum fuerat— haud tempus datum est
+605	Ner.	lacrimis, sed ingens scelere geminavit nefas.
+606	Ner.	perempta ferro, foeda vulneribus sacros
+607	Ner.	intra penates spiritum effudi gravem
+608	Ner.	erepta pelago, sanguine extinxi meo
+609	Ner.	nec odia nati: saevit in nomen ferus
+610	Ner.	matris tyrannus, obrui meritum cupit,
+611	Ner.	simulacra, titulos destruit matris metu
+612	Ner.	totum per orbem quem dedit poenam in meam
+613	Ner.	puero regendum noster infelix amor.
+614	Ner.	extinctus umbras agitat infestus meas
+615	Ner.	flammisque vultus noxios coniunx petit,
+616	Ner.	instat', minatur, imputat fatum mihi
+617	Ner.	tumulumque nati, poscit auctorem necis,
+618	Ner.	iam parce: dabitur, tempus haud longum peto.
+619	Ner.	ultrix Erinys impio dignum parat
+620	Ner.	letum tyranno, verbera et turpem fugam
+621	Ner.	poenasque quis et Tantali vincat sitim,
+622	Ner.	dirum laborem Sisyphi, Tityi alitem
+623	Ner.	Ixionisque membra rapientem rotam.
+624	Ner.	licet extruat marmoribus atque auro tegat
+625	Ner.	superbus aulam, limen armatae ducis
+626	Ner.	servent cohortes, mittat immensas opes
+627	Ner.	exhaustus orbis, supplices dextram petant
+628	Ner.	Parthi cruentam, regna divitias ferant:
+629	Ner.	veniet dies tempusque quo reddat sui3
+630	Ner.	animam nocentem sceleribus, iugulum hostibus
+631	Ner.	desertus ac destructus et cunctis egens.
+632	Ner.	heu, quo labor, quo vota ceciderant mea?
+633	Ner.	quo te furor provexit attonitum tuus
+634	Ner.	et fata, nate, cedat ut tantis malis
+635	Ner.	genetricis ira quae tuo scelere occidit?
+636	Ner.	utinam antequam te parvulum in lucem edidi
+637	Ner.	aluique, saevae nostra lacerassent ferae
+638	Ner.	viscera: sine ullo scelere, sine sensu innocens
+639	Ner.	meus occidisses; iunctus atque haerens mihi
+640	Ner.	semper quietam cerneres sedem inferum,
+641	Ner.	proavos patremque, nominis magni viros,
+642	Ner.	quos nunc pudor luctusque perpetuus manet
+643	Ner.	ex te, nefande, meque quae talem tuli.
+644	Ner.	quid tegere cesso Tartaro vultus meos,
+645	Ner.	noverca coniunx mater infelix meis?
+646	Octavia Chorus	Parcite lacrimis urbis festo
+647	Octavia Chorus	laetoque die, ne tantus amor
+648	Octavia Chorus	nostrique favor principis acres
+649	Octavia Chorus	suscitet iras vobisque ego sim
+650	Octavia Chorus	causa malorum, non hoc primum
+651	Octavia Chorus	pectora vulnus mea senserunt:
+652	Octavia Chorus	graviora tuli; dabit hic nostris
+653	Octavia Chorus	finem curis vel morte dies:
+654	Octavia Chorus	non ego saevi cernere cogar
+655	Octavia Chorus	coniugis ora,
+656	Octavia Chorus	non invisos intrare mihi
+657	Octavia Chorus	thalamos famulae;
+658	Octavia Chorus	soror Augusti, non uxor ero.
+659	Octavia Chorus	absint tantum tristes poenae
+660	Octavia Chorus	letique metus.
+661	Octavia Chorus	scelerum diri, miseranda, viri
+662	Octavia Chorus	potes hoc demens sperare memor?
+663	Octavia Chorus	hos ad thalamos servata diu
+664	Octavia Chorus	victima tandem funesta cades.
+665	Octavia Chorus	sed quid patrios saepe penates
+666	Octavia Chorus	respicis udis confusa genis?
+667	Octavia Chorus	propera tectis efferre gradus,
+668	Octavia Chorus	linque cruentam principis aulam.
+669	Chor.	En illuxit suspecta diu,
+670	Chor.	fama totiens iactata dies:
+671	Chor.	cessit thalamis Claudia diri
+672	Chor.	pulsa Neronis,
+673	Chor.	quos iam victrix Poppaea tenet,
+674	Chor.	cessat pietas dum nostra gravi
+675	Chor.	compressa metu segnisque dolor.
+676	Chor.	ubi Romani vis est populi,
+677	Chor.	fregit claros quae saepe duces,
+678	Chor.	dedit in victae leges patriae,
+679	Chor.	fasces dignis civibus olim,
+680	Chor.	iussit bellum pacemque, feras
+681	Chor.	gentes domuit,
+682	Chor.	captos reges carcere clausit?
+683	Chor.	gravis en oculis undique nostris
+684	Chor.	iam Poppaeae fulget imago,
+685a	Chor.	iuncta Neroni!
+685b	Chor.	affligat humo violenta manus
+686	Chor.	similes nimium vultus dominae
+687	Chor.	ipsamque toris detrahat altis
+688	Chor.	petat infestis mox et flammis
+689	Chor.	telisque feris principis aulam.
+690	Nutrix Poppaea	Quo trepida gressum coniugis thalamis tui
+691	Nutrix Poppaea	effers, alumna, quidve secretum petis
+692	Nutrix Poppaea	turbata vultu? cur genae fletu madent?
+693	Nutrix Poppaea	certe petitus precibus et votis dies
+694	Nutrix Poppaea	nostris refulsit: Caesari iuncta es tuo
+695	Nutrix Poppaea	taeda iugali, quem tuus cepit decor
+696	Nutrix Poppaea	et culpa †Senecae, tradidit vinctum tibi
+697	Nutrix Poppaea	genetrix Amoris, maximum numen, Venus.
+698	Nutrix Poppaea	o qualis altos quanta pressisti toros
+699	Nutrix Poppaea	residens in aula! vidit attonitus tuam
+700	Nutrix Poppaea	formam senatus, tura cum superis dares
+701	Nutrix Poppaea	sacrasque grato spargeres aras mero,
+702	Nutrix Poppaea	velata summum flammeo tenui caput;
+703	Nutrix Poppaea	et ipse lateri iunctus atque haerens tuo
+704	Nutrix Poppaea	sublimis inter civium laeta omina
+705	Nutrix Poppaea	incessit habitu atque ore laetitiam gerens
+706	Nutrix Poppaea	princeps superbo: talis emersam freto
+707	Nutrix Poppaea	spumante Peleus coniugem accepit Thetin,
+708	Nutrix Poppaea	quorum toros celebrasse caelestes ferunt,
+709	Nutrix Poppaea	pelagique numen omne consensu pari.
+710	Nutrix Poppaea	quae subita vultus causa mutavit tuos?
+711	Nutrix Poppaea	quid pallor iste, quid ferant lacrimae doce.
+712	Pop.	Confusa tristi proximae noctis metu
+713	Pop.	visuque, nutrix, mente turbata feror,
+714	Pop.	defecta sensu. laeta nam postquam dies
+715	Pop.	'sideribus atris cessit et nocti polus,
+716	Pop.	inter Neronis iuncta complexus mei
+717	Pop.	somno resolvor; nec diu placida frui
+718	Pop.	quiete licuit. visa nam thalamos meos
+719	Pop.	celebrare turba est maesta: resolutis comis
+720	Pop.	matres Latinae flebiles planctus dabant;
+721	Pop.	inter tubarum saepe terribilem sonum
+722	Pop.	sparsam cruore coniugis genetrix mei
+723	Pop.	vultu minaci saeva quatiebat facem,
+724	Pop.	quam dum sequor coacta praesenti metu,
+725	Pop.	diducta subito patuit ingenti mihi
+726	Pop.	tellus hiatu; lata quo praeceps toros
+727	Pop.	cerno iugales pariter et miror meos,
+728	Pop.	in quis residi fessa. venientem intuor
+729	Pop.	comitante turba coniugem quondam meum
+730	Pop.	natumque; properat petere complexus meos
+731	Pop.	Crispinus, intermissa, libare oscula:
+732	Pop.	irrupit intra tecta cum trepidus mea
+733	Pop.	ensemque iugulo condidit saevum Nero.
+734	Pop.	tandem quietem magnus excussit timor;
+735	Pop.	quatit ossa et artus horridus nostros tremor
+736	Pop.	pulsatque pectus; continet vocem timor,
+737	Pop.	quam nunc fides pietasque produxit tua.
+738	Pop.	heu quid minantur inferum manes mihi
+739	Pop.	aut quem cruorem coniugis vidi mei?
+740	Nvtr.	Quaecumque mentis agitat intentus vigor,
+741	Nvtr.	ea per quietem sacer et arcanus refert
+742	Nvtr.	veloxque sensus. coniugem thalamos toros
+743	Nvtr.	vidisse te miraris amplexu novi
+744	Nvtr.	haerens mariti? sed movent laeto die
+745	Nvtr.	pulsata palmis pectora et fusae comae?
+746	Nvtr.	Octaviae discidia planxerunt sacros
+747	Nvtr.	inter penates fratris et patrium larem.
+748	Nvtr.	fax illa, quam secuta es, Augustae manu
+749	Nvtr.	praelata clarum nomen invidia tibi
+750	Nvtr.	partum ominatur. inferum sedes toros
+751	Nvtr.	stabiles futuros spondet aeternae domus.
+752	Nvtr.	iugulo quod ensem condidit princeps tuus:
+753	Nvtr.	bella haud movebit, pace sed ferrum teget.
+754	Nvtr.	recollige animum, recipe laetitiam, precor.
+755	Nvtr.	timore pulso redde te thalamis tuis.
+756	Pop.	Delubra et aras petere constitui sacras,
+757	Pop.	caesis litare victimis numen deum,
+758	Pop.	ut expientur noctis et somni minae
+759	Pop.	terrorque in hostes redeat attonitus meos.
+760	Pop.	tu vota pro me suscipe et precibus piis
+761	Pop.	superos adora, maneat ut praesens status.
+762	Chorus	Si vera loquax fama Tonantis
+763	Chorus	furta et gratos narrat amores
+764	Chorus	(quem modo Ledae pressisse sinum
+765	Chorus	tectum plumis pennisque ferunt,
+766	Chorus	modo per fluctus raptam Europen
+767	Chorus	taurum tergo portasse trucem),
+768	Chorus	quae regit et nunc deseret astra,
+769	Chorus	petet amplexus, Poppaea, tuos,
+770	Chorus	quos et Ledae praeferre potest
+771	Chorus	et tibi, quondam cui miranti
+772	Chorus	fulvo, Danae, fluxit in auro.
+773	Chorus	formam Sparte iactet alumnae
+774	Chorus	licet et Phrygius praemia pastor:
+775	Chorus	vincet vultus haec Tyndaridos
+776	Chorus	qui moverunt horrida bella
+777	Chorus	Phrygiaeque solo regna dedere.
+778	Chorus	Sed quis gressu ruit attonito
+779	Chorus	aut quid portat pectore anhelo?
+780	Nuntius Chorus	Quicumque tectis excubat miles ducis,
+781	Nuntius Chorus	defendat aulam cui furor populi imminet,
+782	Nuntius Chorus	trepidi cohortes ecce praefecti trahunt
+783	Nuntius Chorus	praesidia ad urbis, victa nec cedit metu
+784	Nuntius Chorus	concepta rabies temere, sed vires capit.
+785	Chor.	Quis iste mentes agitat attonitus furor?
+786	Nvnt.	Octaviae favore percussa agmina
+787	Nvnt.	et efferata per nefas ingens ruunt.
+788	Chor.	Quid ausa facere quove consilio doce.
+789	Nvnt.	Reddere penates Claudiae divi parant
+790	Nvnt.	torosque fratris, debitam partem imperi.
+791	Chor.	Quos iam tenet Poppaea concordi fide?
+792	Nvnt.	Hic urit animos pertinax nimium favor
+793	Nvnt.	et in furorem temere praecipites agit:
+794	Nvnt.	quaecumque claro marmore effigies stetit
+795	Nvnt.	aut aere fulgens, ora Poppaeae gerens,
+796	Nvnt.	afflicta vulgi manibus et saevo iacet
+797	Nvnt.	eversa ferro; membra per partes trahunt
+798	Nvnt.	deducta laqueis, obruunt turpi diu
+799	Nvnt.	calcata caeno, verba conveniunt feris
+800	Nvnt.	immixta factis quae timor reticet meus.
+801	Nvnt.	sepire flammis principis sedem parant,
+802	Nvnt.	populi nisi irae coniugem reddat novam,
+803	Nvnt.	reddat penates Claudiae victus suos.
+804	Nvnt.	ut noscat ipse civium motus, mea
+805	Nvnt.	voce haud morabor iussa praefecti exequi.
+806	Chor.	Quid fera frustra bella movetis?
+807	Chor.	invicta gerit tela Cupido:
+808	Chor.	flammis vestros obruet ignes
+809	Chor.	quis extinxit fulmina saepe
+810	Chor.	captumque Iovem caelo traxit.
+811	Chor.	laeso tristes dabitis poenas
+812	Chor.	sanguine vestro.
+813	Chor.	non est patiens fervidus irae
+813b	Chor.	facilisque regi:
+814	Chor.	ille ferocem iussit Achillem
+815	Chor.	pulsare lyram,
+816	Chor.	fregit Danaos, fregit Atridem,
+817	Chor.	regna evertit Priami, claras
+817b	Chor.	diruit urbes:
+818	Chor.	et nunc animus quid ferat horret
+819	Chor.	vis immitis violenta dei.
+820	Nero	O lenta nimium militis nostri manus
+821	Nero	et ira patiens post nefas tantum mea,
+822	Nero	quod non cruor civilis accensas faces
+823	Nero	extinguit in nos, caede nec populi madet
+824	Nero	funerea Roma quae viros tales tulit.
+827	Nero	at illa. cui me civium subicit furor,
+828	Nero	suspecta coniunx et soror semper mihi,
+829	Nero	tandem dolori spiritum reddat meo
+830	Nero	iramque nostram sanguine extinguat suo.
+825	Nero	admissa sed iam morte puniri parum est:
+826	Nero	graviora meruit impium plebis scelus:
+831	Nero	mox tecta flammis" concitant urbis meis,
+832	Nero	ignes ruinae noxium populum premant
+833	Nero	turpisque egestas, saeva cum luctu fames.
+834	Nero	exultat ingens saeculi nostri bonis
+835	Nero	corrupta turba nec capit clementiam
+836	Nero	ingrata nostram ferre nec pacem potest,
+837	Nero	sed inquieta rapitur hinc audacia,
+838	Nero	hinc temeritate fertur in praeceps sua:
+839	Nero	malis domanda est et gravi semper iugo
+840	Nero	premenda, ne quid simile temptare audeat
+841	Nero	contraque sanctos coniugis vultus meae
+842	Nero	attollere oculos: fracta per poenas metu
+843	Nero	parere discet principis nutu sui.
+844	Nero	sed adesse cerno rara quem pietas virum
+845	Nero	fidesque castris nota praeposuit meis.
+846	Praefectus Nero	Populi furorem caede paucorum, diu
+847	Praefectus Nero	qui restiterunt temere, compressum affero.
+848	Ner.	Et hoc sat est? sic miles audisti ducem?
+849	Ner.	compressit! haec vindicta debetur mihi?
+850	Praef.	Cecidere motus impio ferro duces.
+851	Ner.	Quid illa turba, petere quae flammis meos
+852	Ner.	ausa est penates, principi legem dare,
+853	Ner.	abstrahere nostris coniugem caram toris,
+854	Ner.	violare quantum licuit incesta manu
+855	Ner.	et voce dira? debita poena vacat?
+856	Praef.	Poenam dolor constituet in cives tuos?
+857	Ner.	Constituet, aetas nulla quam famae eximat.
+858	Praef.	Tua temperet nos ira, non noster timor.
+859	Ner.	Iram expiabit prima quae meruit meam.
+860	Praef.	Quam poscat ede, nostra ne parcat manus.
+861	Ner.	Caedem sororis poscit et dirum caput.
+862	Praef.	Horrore vinctum trepidus astrinxit rigor.
+863	Ner.	Parere dubitas?
+864	Ner.	Quod parcis hosti.
+865	Ner.	Si scelera cepit.
+866	Ner.	Populi furor.
+867	Ner.	Qui concitare potuit.
+868	Ner.	Mulier, dedit natura cui pronum malo
+869	Ner.	animum, ad nocendum pectus instruxit dolis.
+870	Praef.	Sed vim negavit,
+871	Ner.	esset, sed aegras frangeret vires timor
+872	Ner.	vel poena; quae iam sera damnatam premet
+873	Ner.	diu nocentem, tolle consilium ac preces
+874	Ner.	et imperata perage: devectam rate
+875	Ner.	procul in remotum litus interimi iube,
+876	Ner.	tandem ut residat pectoris nostri timor.
+877	Chorus Octavia	O funestus multis populi
+878	Chorus Octavia	dirusque favor,
+879	Chorus Octavia	qui cum flatu vela secundo
+880	Chorus Octavia	ratis implevit vexitque procul,
+880b	Chorus Octavia	languidus idem
+881	Chorus Octavia	deserit alto saevoque mari.
+882	Chorus Octavia	flevit Gracchos miseranda parens,
+883	Chorus Octavia	perdidit ingens quos plebis amor
+884	Chorus Octavia	nimbisque favor genere illustres,
+885	Chorus Octavia	pietate fide lingua claros,
+886	Chorus Octavia	pectore fortes, legibus acres.
+887	Chorus Octavia	te quoque, Livi, simili leto
+888	Chorus Octavia	Fortuna dedit,
+889	Chorus Octavia	quem neque fasces texere suae
+890	Chorus Octavia	nec tecta domus, plura referre
+891	Chorus Octavia	prohibet praesens exempla dolor:
+892	Chorus Octavia	modo cui patriam reddere cives
+893	Chorus Octavia	aulam et fratris voluere toros,
+894	Chorus Octavia	nunc ad poenam letumque trahi
+895	Chorus Octavia	flentem miseram cernere possunt.
+896	Chorus Octavia	bene paupertas humili tecto
+896b	Chorus Octavia	contenta latet:
+897	Chorus Octavia	quatiunt altas saepe procellae
+898	Chorus Octavia	aut evertit Fortuna domos.
+899	Oct.	Quo me trahitis quodve tyrannus
+900	Oct.	aut exilium regina iubet,
+901	Oct.	si mihi vitam fracta remittit
+902	Oct.	tot iam nostris et victa malis?
+903	Oct.	sin caede mea cumulare parat
+904	Oct.	luctus nostros, invidet etiam
+905	Oct.	cur in patria mihi saeva mori?
+906	Oct.	sed iam spes est nulla salutis:
+907	Oct.	fratris cerno miseranda ratem.
+908	Oct.	hac en cuius vecta carina
+909	Oct.	quondam genetrix, nunc et thalamis
+910	Oct.	expulsa soror miseranda vehar.
+911	Oct.	nullum Pietas nunc numen habet
+912	Oct.	nec sunt superi:
+913	Oct.	regnat mundo tristis Erinys.
+914	Oct.	quis mea digne deflere potest
+915	Oct.	mala? quae lacrimis nostris questus
+916	Oct.	reddere aedon? cuius pennas
+917	Oct.	utinam miserae mihi fata darent!
+918	Oct.	fugerent luctus ablata meos
+919	Oct.	penna volucri procul et coetus
+920	Oct.	hominum tristes caedemque feram.
+921	Oct.	sola in vacuo nemore et tenui
+922	Oct.	ramo pendens querulo possem
+923	Oct.	gutture maestum fundere murmur.
+924	Chor.	Regitur fatis mortale genus,
+925	Chor.	nec sibi quisquam spondere potest
+926	Chor.	firmum et stabile
+927	Chor.	per quam casus volvit varios
+928	Chor.	semper nobis metuenda dies;
+929	Chor.	animum firment exempla tuum,
+930	Chor.	iam multa domus quae vestra tulit:
+931	Chor.	quid saevior est Fortuna tibi?
+932	Chor.	tu mihi primum
+933	Chor.	tot natorum memoranda parens,
+934	Chor.	nata Agrippae, nurus Augusti,
+935	Chor.	Caesaris uxor, cuius nomen
+936	Chor.	clarum toto fulsit in orbe,
+937	Chor.	utero totiens enixa gravi
+938	Chor.	pignora pacis,
+939	Chor.	mox exilium verbera, saevas
+940	Chor.	passa catenas, funera, luctus,
+941	Chor.	tandem letum cruciata diu.
+942	Chor.	felix thalamis Livia Drusi
+942b	Chor.	natisque ferum
+943	Chor.	ruit in facinus poenamque suam.
+944	Chor.	Iulia matris fata secuta est;
+945	Chor.	post longa tamen tempora ferro
+946	Chor.	caesa est, quamvis crimine nullo.
+947	Chor.	quid non potuit quondam genetrix
+948	Chor.	tua quae rexit principis aulam
+949	Chor.	cara marito partu que potens?
+950	Chor.	eadem famulo subiecta suo
+951	Chor.	cecidit diri militis ense.
+952	Chor.	quid cui licuit regnum in caelum
+953	Chor.	sperare, parens tanta Neronis?
+954	Chor.	non funesta violata manu
+955	Chor.	remigis ante,
+956	Chor.	mox et ferro lacerata diu
+957	Chor.	saevi iacuit victima nati?
+958	Oct.	Me quoque tristes mittit ad umbras
+959	Oct.	ferus et manes ecce tyrannus,
+960	Oct.	quid iam frustra miseranda moror?
+961	Oct.	rapite ad letum quis ius in nos
+962	Oct.	Fortuna dedit, testor superos—
+963	Oct.	quid agis, demens? parce precari
+964	Oct.	quis invisa es numina divum.
+965	Oct.	Tartara testor
+966	Oct.	Erebique deas scelerum ultrices
+967	Oct.	et te. genitor,
+968	Oct.	dignum tali morte et poena:
+969	Oct.	non invisa est mors ista mihi.
+970	Oct.	armate ratem, date vela fretis
+971	Oct.	ventisque petat puppis rector
+972	Oct.	Pandatariae litora terrae.
+973	Chor.	Leues aurae zephyrique leves,
+974	Chor.	tectam quondam nube aetheria
+975	Chor.	qui vexistis raptam saevae
+976	Chor.	virginis aris Iphigeniam,
+977	Chor.	hanc quoque tristi procul a poena
+978	Chor.	portate, precor, templa ad Triviae.
+979	Chor.	urbe est nostra mitior Aulis
+980	Chor.	et Taurorum barbara tellus:
+981	Chor.	hospitis illic caede Utatur
+982	Chor.	numen superum,
+983	Chor.	civis gaudet Roma cruore.

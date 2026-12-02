@@ -1,0 +1,503 @@
+ref	speaker	text
+1	Nurse	Ah! would to Heaven the good ship Argo ne’er had sped its course to the Colchian land through the misty blue Symplegades, nor ever in the glens of Pelion the pine been felled to furnish with oars the chieftain’s hands,
+5	Nurse	who went to fetch the golden fleece for Pelias; for then would my own mistress Medea never have sailed to the turrets of Iolcos, her soul with love for Jason smitten, nor would she have beguiled the daughters of Pelias
+10	Nurse	to slay their father and come to live here in the land of Corinth with her husband and children, where her exile found favour with the citizens to whose land she had come, and in all things of her own accord was she at one with Jason, the greatest safeguard this
+15	Nurse	when wife and husband do agree; but now their love is all turned to hate, and tenderest ties are weak. For Jason hath betrayed his own children and my mistress dear for the love of a royal bride, for he hath wedded the daughter of Creon, lord of this land.
+20	Nurse	While Medea his hapless wife, thus scorned, appeals to the oaths he swore, recalls the strong pledge his right hand gave, and bids heaven be witness what requital she is finding from Jason. And here she lies fasting, yielding her body to her grief,
+25	Nurse	wasting away in tears ever since she learnt that she was wronged by her husband, never lifting her eye nor raising her face from off the ground; and she lends as deaf an ear to her friend’s warning as if she were a rock or ocean billow, save when she turns her snow-white neck aside
+30	Nurse	and softly to herself bemoans her father dear, her country and her home, which she gave up to come hither with the man who now holds her in dishonour. She, poor lady, hath by sad experience learnt how good a thing it is
+35	Nurse	never to quit one’s native land. And she hates her children now and feels no joy at seeing them; I am afeard she may contrive some untoward scheme; for her mood is dangerous nor will she brook her cruel treatment; full well I know her, and I much do dread
+40	Nurse	that she will plunge the keen sword through their heart, stealing without a word into the chamber where their marriage couch is spread, or else that she will slay the prince and bridegroom too, and so find some calamity still more grievous than the present; for dreadful is her wrath;
+45	Nurse	verily the man that doth incur her hate will have no easy task to raise o’er her a song of triumph. Lo! where her sons come hither from their childish sports; little they reck of their mother’s woes, for the soul of the young is no inend to sorrow.
+49	Attendant	Why dost thou, so long my lady’s own handmaid,
+50	Attendant	stand here at the gate alone, loudly lamenting to thyself the piteous tale? how comes it that Medea will have thee leave her to herself?
+53	Nurse	Old man, attendant on the sons of Jason, our masters’ fortunes when they go awry make good slaves grieve
+55	Nurse	and touch their hearts. Oh! I have come to such a pitch of grief that there stole a yearning wish upon me to come forth hither and proclaim to heaven and earth my mistress’s hard fate.
+59	Attendant	What! has not the poor lady ceased yet from her lamentation?
+60	Nurse	Would I were as thou art! the mischief is but now beginning; it has not reached its climax yet.
+61	Attendant	O foolish one, if I may call my mistress such a name; how little she recks of evils yet more recent!
+63	Nurse	What mean’st, old man? grudge not to tell me.
+64	Attendant	’Tis naught; I do repent me even of the words I have spoken.
+65	Nurse	Nay, by thy beard I conjure thee, hide it not from thy fellow-slave; I will be silent, if need be, on that text.
+67	Attendant	I heard one say, pretending not to listen as I approached the place where our greybeards sit playing draughts near Pirene’s sacred spring,
+70	Attendant	that Creon, the ruler of this land, is bent on driving these children and their mother from the boundaries of Corinth; but I know not whether the news is to be relied upon, and would fain it were not.
+74	Nurse	What! will Jason brook such treatment of his sons,
+75	Nurse	even though he be at variance with their mother?
+76	Attendant	Old ties give way to new; he bears no longer any love to this family.
+78	Nurse	Undone, it seems, are we, if to old woes fresh ones we add, ere we have drained the former to the dregs.
+80	Attendant	Hold thou thy peace, say not a word of this; ’tis no time for our mistress to learn hereof.
+82	Nurse	O children, do ye hear how your father feels towards you? Perdition catch him, but no! he is my master still; yet is he proved a veiy traitor to his nearest and dearest.
+85	Attendant	And who ’mongst men is not? Art learning only now, that every single man cares for himself more than for his neighbour, some from honest, motives, others for mere gain’s sake? seeing that to indulge his passion their father has ceased to love these children.
+89	Nurse	Go, children, within the house; all will be well.
+90	Nurse	Do thou keep them as far away as may be, and bring them not near their mother in her evil hour. For ere this have I seen her eyeing them savagely, as though she were minded to do them some hurt, and well I know she will not cease from her fury till she have pounced on some victim.
+95	Nurse	At least may she turn her hand against her foes, and not against her friends.
+96	Medea	(within). Ah, me! a wretched suffering woman I! O would that I could die!
+98	Nurse	’Tis as I said, my dear children; wild fancies stir your mother’s heart, wild fury goads her on.
+100	Nurse	Into the house without delay, come not near her eye, approach her not, beware her savage mood, the fell tempest of her reckless heart.
+105	Nurse	In, in with what speed ye may. For ’tis plain she will soon redouble her fury; that cry is but the herald of the gathering storm-cloud whose lightning soon will flash; what will her proud restless
+110	Nurse	soul, in the anguish of despair, be guilty of? [Exit Attendant with the children.
+111	Medea	(within). Ah, me! the agony I have suffered, deep enough to call for these laments! Curse you and your father too, ye children damned, sons of a doomed mother! Ruin seize the whole family!
+115	Nurse	Ah me! ah me! the pity of it! Why, pray, do thy children share their father’s crime? Why hatest thou them? Woe is you, poor children, how do I grieve for you lest ye suffer some outrage! Strange are the tempers of princes,
+120	Nurse	and maybe because they seldom have to obey, and mostly lord it over others, change they their moods with difficulty. ’Tis better then to have been trained to live on equal terms. Be it mine to reach old age, not in proud pomp, but in security!
+125	Nurse	Moderation wins the day first as a better word for men to use, and likewise it is far the best course for them to pursue; but greatness that doth o’erreach itself, brings no blessing to mortal men; but pays a penalty of greater ruin whenever
+130	Nurse	fortune is wroth with a family.
+131	Chorus	I heard the voice, uplifted loud, of our poor Colchian lady, nor yet is she quiet; speak, aged dame,
+135	Chorus	for as I stood by the house with double gates I heard a voice of weeping from within, and I do grieve, lady, for the sorrows of this house, for it hath won my love.
+139	Nurse	’Tis a house no more; all that is passed away long since;
+140	Nurse	a royal bride keeps Jason at her side, while our mistress pines away in her bower, finding no comfort for her soul in aught her friends can say.
+144	Medea	(within). Oh, oh! Would that Heaven’s levin bolt would cleave this head in twain!
+145	Medea	What gain is life to me? Woe, woe is me! O, to die and win release, quitting this loathed existence!
+148	Chorus	Didst hear, O Zeus, thou earth, and thou, O light, the piteous note of woe
+150	Chorus	the hapless wife is uttering? How shall a yearning for that insatiate resting-place ever hasten for thee, poor reckless one, the end that death alone can bring? Never pray for that.
+155	Chorus	And if thy lord prefers a fresh love, be not angered with him for that; Zeus will judge ’twixt thee and him herein. Then mourn not for thy husband’s loss too much, nor waste thyself away.
+160	Medea	(within). Great Themis, and husband of Themis, behold what I am suffering now, though I did bind that accursed one, my husband, by strong oaths to me? O, to see him and his bride some day brought to utter destruction, they and their house with them,
+165	Medea	for that they presume to wrong me thus unprovoked. O my father, my country, that I have left to my shame, after slaying my own brother.
+168	Nurse	Do ye hear her words, how loudly she adjures Themis, oft invoked, and Zeus, whom
+170	Nurse	men regard as keeper of their oaths? On no mere trifle surely will our mistress spend her rage.
+173	Chorus	Would that she would come forth for us to see, and
+175	Chorus	listen to the words of counsel we might give, if haply she might lay aside the fierce fury of her wrath, and her temper stern. Never be my zeal at any rate denied my friends!
+180	Chorus	But go thou and bring her hither outside the house, and tell her this our friendly thought; haste thee ere she do some mischief to those inside the house, for this sorrow of hers is mounting high.
+184	Nurse	This will I do; but I have my doubts whether I shall persuade
+185	Nurse	my mistress; still willingly will I undertake this trouble for you; albeit, she glares upon her servants with the look of a lioness with cubs, whenso anyone draws nigh to speak to her.
+190	Nurse	Wert thou to call the men of old time rude uncultured boors thou wouldst not err, seeing that they devised their hymns for festive occasions, for banquets, and to grace the board, a pleasure to catch the ear, shed o’er our life,
+195	Nurse	but no man hath found a way to allay hated grief by music and the minstrel’s varied strain, whence arise slaughters and fell strokes of fate to o’erthrow the homes of men. And yet this were surely a gain,
+200	Nurse	to heal men’s wounds by music’s spell, but why tune they their idle song where rich banquets are spread? for of itself doth the rich banquet, set before them, afford to men delight.
+204	Chorus	I heard a bitter cry of lamentation!
+205	Chorus	loudly, bitterly she calls on the traitor of her marriage bed, her perfidious spouse; by grievous wrongs oppressed she invokes Themis, bride of Zeus, witness of oaths, who brought her
+210	Chorus	unto Hellas, the land that fronts the strand of Asia, o’er the sea by night through ocean’s boundless gate.
+214	Medea	From the house I have come forth, Corinthian ladies,
+215	Medea	for fear lest you be blaming me; for well I know that amongst men many by showing pride have gotten them an ill name and a reputation for indifference, both those who shun men’s gaze and those who move amid the stranger crowd, and likewise they who choose a quiet walk in life. For there is no just discernment in the eyes of men,
+220	Medea	for they, or ever they have surely learnt their neighbour’s heart, loathe him at first sight, though never wronged by him; and so a stranger most of all should adopt a city’s views; nor do I commend that citizen, who, in the stubbornness of his heart, from churlishness resents the city’s will.
+225	Medea	But on me hath fallen this unforeseen disaster, and sapped my life; ruined I am, and long to resign the boon of existence, kind friends, and die. For he who was all the world to me, as well thou knowest, hath turned out the veriest villain, my own husband.
+230	Medea	Of all things that have life and sense we women are the most hapless creatures; first must we buy a husband at an exorbitant price, and o’er ourselves a tyrant set which is an evil worse than the first;
+235	Medea	and herein lies the most important issue, whether our choice be good or bad. For divorce is discreditable to women, nor can we disown our lords. Next must the wife, coming as she does to ways and customs new, since she hath not learnt the lesson in her home, have a diviner’s eye to see
+240	Medea	how best to treat the partner of her life. If haply we perform these tasks with thoroughness and tact, and the husband live with us, without resenting the yoke, our life is a happy one; if not, ’twere best to die. But when a man is vexed with what he finds indoors,
+245	Medea	he goeth forth and rids his soul of its disgust, betaking him to some friend or comrade of like age; whilst we must needs regard his single self.
+249	Medea	And yet they say we live secure at home, while they are at the wars,
+250	Medea	with their sorry reasoning, for I would gladly take my stand in battle array three times o’er, than once give birth.
+252	Medea	But enough! this language suits not thee as it does me; thou hast a city here, a father’s house, some joy in life, and friends to share thy thoughts,
+255	Medea	but I am destitute, without a city, and therefore scorned by my husband, a captive I from a foreign shore, with no mother, brother, or kinsman in whom to find a new haven of refuge from this calamity. Wherefore this one boon and only this I wish to win from thee,—
+260	Medea	thy silence, if haply I can some way or means devise to avenge me on my husband for this cruel treatment, and on the man who gave to him his daughter, and on her who is his wife. For though a woman be timorous enough in all else, and as regards courage, a coward at the mere sight of steel,
+265	Medea	yet in the moment she finds her honour wronged, no heart is filled with deadlier thoughts than hers.
+267	Chorus	This will I do; for thou wilt be taking a just vengeance on thy husband, Medea. That thou shouldst mourn thy lot surprises me not. But lo! I see Creon, king of this land coming hither,
+270	Chorus	to announce some new resolve.
+271	Creon	Hark thee, Medea, I bid thee take those sullen looks and angry thoughts against thy husband forth from this land in exile, and with thee take both thy children and that without delay, for I am judge in this sentence,
+275	Creon	and I will not return unto my house till I banish thee beyond the borders of the land.
+277	Medea	Ah, me! now is utter destruction come upon me, unhappy that I am! For my enemies are bearing down on me full sail, nor have I any landing-place to come at in my trouble.
+280	Medea	Yet for all my wretched plight I will ask thee, Creon, wherefore dost thou drive me from the land?
+282	Creon	I fear thee,—no longer need I veil my dread ’neath words,—lest thou devise against my child some cureless ill. Many things contribute to this fear of mine;
+285	Creon	thou art a witch by nature, expert in countless sorceries, and thou art chafing for the loss of thy husband’s affection. I hear, too, so they tell me, that thou dost threaten the father of the bride, her husband, and herself with some mischief; wherefore I will take precautions ere our troubles come.
+290	Creon	For ’tis better for me to incur thy hatred now, lady, than to soften my heart and bitterly repent it hereafter.
+292	Medea	Alas! this is not now the first time, but oft before, O Creon, hath my reputation injured me and caused sore mischief. Wherefore whoso is wise in his generation ought
+295	Medea	never to have his children taught to be too clever; for besides the reputation they get for idleness, they purchase bitter odium from the citizens. For if thou shouldst import new learning amongst dullards, thou will be thought a useless trifler, void of knowledge;
+300	Medea	while if thy fame in the city o’ertops that of the pretenders to cunning knowledge, thou wilt win their dislike. I too myself share in this ill-luck. Some think me clever and hate me, others say I am too reserved, and some the very reverse;
+305	Medea	others find me hard to please and not so very clever after all. Be that as it may, thou dost fear me lest I bring on thee something to mar thy harmony. Fear me not, Creon, ray position scarce is such that I should seek to quarrel with princes. Why should I, for how hast thou injured me? Thou hast betrothed thy daughter
+310	Medea	where thy fancy prompted thee. No, ’tis my husband I hate, though I doubt not thou hast acted wisely herein. And now I grudge not thy prosperity; betroth thy child, good luck to thee, but let me abide in this land, for though I have been wronged
+315	Medea	I will be still and yield to my superiors.
+316	Creon	Thy words are soft to hear, but much I dread lest thou art devising some mischief in thy heart, and less than ever do I trust thee now; for a cunning woman, and man likewise,
+320	Creon	is easier to guard against when quick-tempered than when taciturn. Nay, begone at once! speak me no speeches, for this is decreed, nor hast thou any art whereby thou shalt abide amongst us, since thou hatest me.
+324	Medea	O, say not so! by thy knees and by thy daughter newly-wed, I do implore!
+325	Creon	Thou wastest words; thou wilt never persuade me.
+326	Medea	What, wilt thou banish me, and to my prayers no pity yield?
+327	Creon	I will, for I love not thee above my own family.
+328	Medea	O my country! what fond memories I have of thee in this hour!
+329	Creon	Yea, for I myself love my city best of all things save my children.
+330	Medea	Ah me! ah me! to mortal man how dread a scourge is love!
+331	Creon	That, I deem, is according to the turn our fortunes take.
+332	Medea	O Zeus! let not the author of these my troubles escape thee.
+333	Creon	Begone, thou silly woman, and free me from my toil.
+334	Medea	The toil is mine, no lack of it.
+335	Creon	Soon wilt thou be thrust out forcibly by the hand of servants.
+336	Medea	Not that, not that, I do entreat thee, Creon!
+337	Creon	Thou wilt cause disturbance yet, it seems.
+338	Medea	I will begone; I ask thee not this boon to grant.
+339	Creon	Why then this violence? why dost thou not depart?
+340	Medea	Suffer me to abide this single day and devise some plan for the manner of my exile, and means of living for my children, since their father cares not to provide his babes therewith. Then pity them; thou too hast children of thine own;
+345	Medea	thou needs must have a kindly heart. For my own lot I care naught, though I an exile am, but for those babes I weep, that they should learn what sorrow means.
+348	Creon	Mine is a nature anything but harsh; full oft by showing pity have I suffered shipwreck;
+350	Creon	and now albeit I clearly see my error, yet shalt thou gain this request, lady; but I do forewarn thee, if to-morrow’s rising sun shall find thee and thy children within the borders of this land, thou diest; my word is spoken and it will not lie.
+355	Creon	So now, if abide thou must, stay this one day only, for in it thou canst not do any of the fearful deeds I dread.
+357	Chorus	Ah! poor lady, woe is thee! Alas, for thy sorrows! Whither wilt thou turn? What protection,
+360	Chorus	what home or country to save thee from thy troubles wilt thou find? O Medea, in what a hopeless sea of misery heaven hath plunged thee!
+364	Medea	On all sides sorrow pens me in. Who shall gainsay this?
+365	Medea	But all is not yet lost! think not so. Still are there troubles in store for the new bride, and for her bridegroom no light toil. Dost think I would ever have fawned on yonder man, unless to gain some end or form some scheme?
+370	Medea	Nay, I would not so much as have spoken to him or touched him with my hand. But he has in folly so far stepped in that, though he might have checked my plot by banishing me from the land, he hath allowed me to abide this day, in which I will lay low in death three of my enemies—
+375	Medea	a father and his daughter and my husband too. Now, though I have many ways to compass their death, I am not sure, friends, which I am to try first. Shall I set fire to the bridal mansion, or plunge the whetted sword through their hearts,
+380	Medea	softly stealing into the chamber where their couch is spread? One thing stands in my way. If I am caught making my way into the chamber, intent on my design, I shall be put to death and cause my foes to mock. ’Twere best to take the shortest way—the way we women are
+385	Medea	most skilled in—by poison to destroy them. Well, well, suppose them dead; what city will receive me? What friendly host will give me a shelter in his land, a home secure, and save my soul alive? None. So I will wait yet a little while
+390	Medea	in case some tower of defence rise up for me; then will I proceed to this bloody deed in crafty silence; but if some unexpected mischance drive me forth, I will with mine own hand seize the sword, e’en though I die for it, and slay them, and go forth on my bold path of daring.
+395	Medea	By that dread queen whom I revere before all others and have chosen to share my task, by Hecate who dwells within my inmost chamber, not one of them shall wound my heart and rue it not. Bitter and sad will I make their marriage for them;
+400	Medea	bitter shall be the wooing of it, bitter my exile from the land. Up, then, Medea, spare not the secrets of thy art in plotting and devising; on to the danger. Now comes a struggle needing courage. Dost see what thou art suffering? ’Tis not for thee to be a laughing-stock
+405	Medea	to the race of Sisyphus by reason of this wedding of Jason, sprung, as thou art, from a noble sire, and of the Sun-god’s race. Thou hast cunning; and, more than this, we women, though by nature little apt for virtuous deeds, are most expert to fashion any mischief.
+410	Chorus	Back to their source the holy rivers turn their tide. Order and the universe are being reversed. ’Tis men whose counsels are treacherous, whose oath by heaven is no longer sure.
+415	Chorus	Rumour shall bring a change o’er my life, bringing it into good repute. Honour’s dawn is breaking for woman’s sex;
+420	Chorus	no more shall the foul tongue of slander fix upon us.
+421	Chorus	The songs of the poets of old shall cease to make our faithlessness their theme. Phoebus, lord of minstrelsy, hath not implanted in our mind
+425	Chorus	the gift of heavenly song, else had I sung an answering strain to the race of males, for time’s long chapter affords
+430	Chorus	many a theme on their sex as well as ours.
+431	Chorus	With mind distraught didst thou thy father’s house desert on thy voyage betwixt ocean’s twin rocks, and on a foreign
+435	Chorus	strand thou dwellest, thy bed left husbandless, poor lady and thou an exile from the land, dishonoured, persecuted.
+439	Chorus	Gone is the grace that oaths once had. Through all the breadth
+440	Chorus	of Hellas honour is found no more; to heaven hath it sped away. For thee no father’s house is open, woe is thee! to be a haven from the troublous storm, while o’er thy home is set another queen, the bride that is
+445	Chorus	preferred to thee.
+446	Jason	It is not now I first remark, but oft ere this, how unruly a pest is a harsh temper. For instance, thou, hadst thou but patiently endured the will of thy superiors, mightest have remained here in this land and house,
+450	Jason	but now for thy idle words wilt thou be banished. Thy words are naught to roe. Cease not to call Jason basest of men; but for those words thou hast spoken against our rulers, count it all gain that exile is thy only punishment.
+455	Jason	I ever tried to check the outbursts of the angry monarch, and would have had thee stay, but thou wouldst not forego thy silly rage, always reviling our rulers, and so thou wilt be banished. Yet even after all this I weary not of my goodwill,
+460	Jason	but am come with thus much forethought, lady, that thou mayst not be destitute nor want for aught, when, with thy sons, thou art cast out. Many an evil doth exile bring in its train with it; for even though thou hatest me, never will I harbour hard thoughts of thee.
+465	Medea	Thou craven villain (for that is the only name my tongue can find for thee, a foul reproach on thy unmanliness)! comest thou to me, thou, most hated foe of gods, of me, and of all mankind? Tis no proof of courage or hardihood
+470	Medea	to confront thy friends after injuring them, but that worst of all human diseases—loss of shame. Yet hast thou done well to come; for I shall ease ray soul by reviling thee, and thou wilt be vexed at my recital.
+475	Medea	I will begin at the very beginning. I saved thy life, as every Hellene knows who sailed with thee aboard the good ship Argo, when thou wert sent to tame and yoke fire-breathing bulls, and to sow the deadly tilth.
+480	Medea	Yea, and I slew the dragon which guarded the golden fleece, keeping sleepless watch o’er it with many a wreathed coil, and I raised for thee a beacon of deliver arice. Father and home of my free will I left and came with thee to Iolcos, ’neath Pelion’s hills,
+485	Medea	for my love was stronger than my prudence. Next I caused the death of Pelias by a doom most grievous, even by his own children’s hand, beguiling them of all their fear. All this have I done for thee, thou traitor! and thou hast cast me over, taking to thyself another wife,
+490	Medea	though children have been bom to us. Hadst thou been childless still, I could have pardoned thy desire for this new union.
+492	Medea	Gone is now the trust I put in oaths. I cannot even understand whether thou thinkest that the gods of old no longer rule, or that fresh decrees are now in vogue amongst mankind,
+495	Medea	for thy conscience must tell thee thou hast not kept faith with me. Ah! poor right hand, which thou didst often grasp. These knees thou didst embrace! All in vain, I suffered a traitor to touch me! How short of my hopes I am fallen! But come, I will deal with thee as though thou wert my friend.
+500	Medea	Yet what kindness can I expect from one so base as thee? but yet I will do it, for my questioning will show thee yet more base. Whither can I turn me now? to my father’s house, to my own country, which I for thee deserted to come hither? to the hapless daughters of Pelias? A glad
+505	Medea	welcome, I trow, would they give me in their home, whose father’s death I compassed! My case stands even thus: I am become the bitter foe to those of mine own home, and those whom I need ne’er have wronged I have made mine enemies to pleasure thee. Wherefore to reward me for this thou hast made me doubly blest in the eyes of many a wife in Hellas;
+510	Medea	and in thee I own a peerless, trusty lord. O woe is me, if indeed I am to be cast forth an exile from the land, without one friend; one lone woman with her babes forlorn! Yea, a fine reproach to thee in thy bridal hour,
+515	Medea	that thy children and the wife who saved thy life are beggars and vagabonds! O Zeus! why hast thou granted unto man clear signs to know the sham in gold, white on man’s brow no brand is stamped whereby to gauge the villain’s heart?
+520	Chorus	There is a something terrible and past all cure, when quarrels arise ’twixt those who are near and dear.
+522	Jason	Needs must I now, it seems, turn orator, and, like a good helmsman on a ship with close-reefed sails, weather
+525	Jason	that wearisome tongue of thine. Now, I believe, since thou wilt exaggerate thy favours, that to Cypris alone of gods or men I owe the safety of my voyage. Thou hast a subtle wit enough; yet were it a hateful thing for me
+530	Jason	to say that the Love-god constrained thee by his resistless shaft to save my life. However, I will not reckon this too nicely; ’twas kindly done, however thou didst serve me. Yet for my safety
+535	Jason	hast thou received more than ever thou gavest, as I will show. First, thou dwellest in Hellas, instead of thy barbarian land, and hast learnt what justice means find how to live by law, not by the dictates of brute force; and all the Hellenes recognize thy cleverness,
+540	Jason	and thou hast gained a name; whereas, if thou hadst dwelt upon the confines of the earth, no tongue had mentioned thee. Give me no gold within my halls; nor skill to sing a fairer strain than ever Orpheus sang, unless therewith my fame be spread abroad!
+545	Jason	So much I say to thee about my own toils, for ’twas thou didst challenge me to this retort. As for the taunts thou urgest against my marriage with the princess, I will prove to thee, first, that I am prudent herein, next chastened in my love, and last a powerful friend
+550	Jason	to thee and to thy sons; only hold thy peace. Since I have here withdrawn from Iolcos with many a hopeless trouble at my back, what happier device could I, an exile, frame than marriage with the daughter of the king?
+555	Jason	’Tis not because I loathe thee for my wife—the thought that rankles in thy heart; ’tis not because I am smitten with desire fot a new bride, nor yet that I am eager to vie with others in begetting many children, for those we have are quite enough, and I do not complain. Nay, ’tis that we—and this is most important—
+560	Jason	may dwell in comfort, instead of suffering want (for well I know that every whilom friend avoids the poor), and that I might rear my sons as doth befit my house; further, that I might be the father of brothers for the children thou hast born, and raise these to the same high rank, uniting the family in one,—
+565	Jason	to my lasting bliss. Thou, indeed, hast no need of more children, but me it profits to help my present family by that which is to be. Have I miscarried here? Not even thou wouldest say so unless a rival’s charms rankled in thy bosom. No, but you women have such strange ideas,
+570	Jason	that you think all is well so long as your married life runs smooth; but if some mischance occur to ruffle your love, all that was good and lovely erst you reckon as your foes. Yea, men should have begotten children from some other source, no female race existing;
+575	Jason	thus would no evil ever have fallen on mankind.
+576	Chorus	This speech, O Jason, hast thou with specious art arranged; but yet I think—albeit in saying so I betray indiscretion—that thou hast sinned in casting over thy wife.
+579	Medea	No doubt I differ from the mass of men on many points;
+580	Medea	for, to my mind, whoso hath skill to fence with words in an unjust cause, incurs the heaviest penalty; for such an one, confident that he can cast a decent veil of words o’er his injustice, dares to practise it; and yet he is not so very clever after all. So do not thou put forth thy specious pleas
+585	Medea	and clever words to me now, for one word of mine will lay thee low. Hadst thou not had a villain’s heart, thou shouldst have gained my consent, then made this match, instead of hiding it from those who loved thee.
+588	Jason	Thou wouldest have lent me ready aid, no doubt, in this proposal, if I had told thee of my marriage, seeing that not even now
+590	Jason	canst thou restrain thy soul’s hot fury.
+591	Medea	This was not what restrained thee; but thine eye was turned towards old age, and a foreign wife began to appear discreditable to thee.
+593	Jason	Be well assured of this: ’twas not for the woman’s sake I wedded the king’s daughter, my present wife;
+595	Jason	but, as I have already told thee, I wished to insure thy safety and to be the father of royal sons bound by blood to my own children—a bulwark to our house.
+598	Medea	May that prosperity, whose end is woe, ne’er be mine, nor such wealth as would ever sting my heart!
+600	Jason	Change that prayer as I will teach thee, and thou wilt show more wisdom. Never let happiness appear in sorrow’s guise, nor, when thy fortune smiles, pretend she frowns!
+603	Medea	Mock on; thou hast a place of refuge; I am alone, an exile soon to be.
+605	Jason	Thy own free choice was this; blame no one else.
+606	Medea	What did I do? Marry, then betray thee?
+607	Jason	Against the king thou didst invoke an impious curse.
+608	Medea	On thy house too maybe I bring the curse.
+609	Jason	Know this, I will no further dispute this point with thee.
+610	Jason	But, if thou wilt of my fortune somewhat take for the children or thyself to help thy exile, say on; for I am ready to grant it with ungrudging hand, yea and to send tokens to my friends elsewhere who shall treat thee well. If thou refuse this offer, thou wilt do a foolish deed,
+615	Jason	but if thou cease from anger the greater will be thy gain.
+616	Medea	I will have naught to do with friends of thine, naught will I receive of thee, offer it not to me; a villain’s gifts can bring no blessing.
+619	Jason	At least I call the gods to witness,
+620	Jason	that I am ready in all things to serve thee and thy children, but thou dost scorn my favours and thrustest thy friends stubbornly away; wherefore thy lot will be more bitter still.
+623	Medea	Away! By love for thy young bride entrapped, too long thou lingerest outside her chamber;
+625	Medea	go wed, for, if God will, thou shalt have such a marriage as thou wouldst fain refuse.
+627	Chorus	When in excess and past all limits Love doth come, he brings not glory or repute
+630	Chorus	to man; but if the Cyprian queen in moderate might approach, no goddess is so full of charm as she. Never, O never, lady mine, discharge at me from thy golden bow a shaft invincible, in passion’s venom dipped.
+635	Chorus	On me may chastity, heaven’s fairest gift, look with a favouring eye;
+640	Chorus	never may Cypris, goddess dread, fasten on me a temper to dispute, or restless jealousy, smiting my soul with mad desire for unlawful love, but may she hallow peaceful married life and shrewdly decide whom each of us shall wed.
+643	Chorus	O my country, O my own dear home! God grant I may never be an outcast from my city,
+645	Chorus	leading that cruel helpless life, whose every day is misery. Ere that may I this life complete and yield to death, ay, death;
+650	Chorus	for there is no misery that doth surpass the loss of fatherland.
+652	Chorus	I have seen with mine eyes, nor from the lips of others have I the lesson learnt;
+655	Chorus	no city, not one friend doth pity thee in this thine awful woe. May he perish and find no favour,
+660	Chorus	whoso hath not in him honour for his friends, freely unlocking his heart to them. Never shall he be friend of mine.
+663	Aegeus	All hail, Medea! no man knoweth fairer prelude to the greeting of friends than this.
+665	Medea	All hail to thee likewise, Aegeus, son of wise Pandion. Whence comest thou to this land?
+667	Aegeus	From Phoebus’ ancient oracle.
+668	Medea	What took thee on thy travels to the prophetic centre of the earth?
+669	Aegeus	The wish to ask how I might raise up seed unto myself.
+670	Medea	Pray tell me, hast thou till now dragged on a childless life?
+671	Aegeus	I have no child owing to the visitation of some god.
+672	Medea	Hast thou a wife, or hast thou never known the married state?
+673	Aegeus	I have a wife joined to me in wedlock’s bond.
+674	Medea	What said Phoebus to thee as to children?
+675	Aegeus	Words too subtle for man to comprehend.
+676	Medea	Surely I may learn the god’s answer?
+677	Aegeus	Most assuredly, for it is just thy subtle wit it needs.
+678	Medea	What said the god? speak, if I may hear it.
+679	Aegeus	He bade me not loose the wineskin’s pendent neck.
+680	Medea	Till when? what must thou do first, what country visit?
+681	Aegeus	Till I to my native home return.
+682	Medea	What object hast thou in sailing to this land?
+683	Aegeus	O’er Troezen’s realm is Pittheus king.
+684	Medea	Pelops’ son, a man devout they say.
+685	Aegeus	To him I fain would impart the oracle of the god.
+686	Medea	The man is shrewd and versed in such-like lore.
+687	Aegeus	Aye, and to me the dearest of all my warrior friends.
+688	Medea	Good luck to thee! success to all thy wishes!
+689	Aegeus	But why that downcast eye, that wasted cheek?
+690	Medea	O Aegeus, my husband has proved a monster of iniquity.
+691	Aegeus	What meanest thou? explain to me clearly the cause of thy despondency.
+692	Medea	Jason is wronging me though I have given him no cause.
+693	Aegeus	What hath he done? tell me more clearly.
+694	Medea	He is taking another wife to succeed me as mistress of his house.
+695	Aegeus	Can he have brought himself to such a dastard deed?
+696	Medea	Be assured thereof; I, whom he loved of yore, am in dishonour now.
+697	Aegeus	Hath he found a new love? or does he loathe thy bed?
+698	Medea	Much in love is he! A traitor to his friend is he become.
+699	Aegeus	Enough! if he is a villain as thou sayest.
+700	Medea	The alliance he is so much enamoured of is with a princess.
+701	Aegeus	Who gives his daughter to him? go on, I pray.
+702	Medea	Creon, who is lord of this land of Corinth.
+703	Aegeus	Lady, I can well pardon thy grief.
+704	Medea	I am undone, and more than that, am banished from the land.
+705	Aegeus	By whom? fresh woe this word of thine unfolds.
+706	Medea	Creon drives me forth in exile from Corinth.
+707	Aegeus	Doth Jason allow it? This too I blame him for.
+708	Medea	Not in words, but he will not stand out against it. Ο, I implore thee by this beard
+710	Medea	and by thy knees, in suppliant posture, pity, O pity my sorrows; do not see me cast forth forlorn, but receive me in thy country, to a seat within thy halls. So may thy wish by heaven’s grace be crowned with a full harvest
+715	Medea	of offspring, and may thy life close in happiness! Thou knowest not the rare good luck thou findest here, for I will make thy childlessness to cease and cause thee to beget fair issue; so potent are the spells I know.
+719	Aegeus	Lady, on many grounds I am most fain to grant thee this thy boon,
+720	Aegeus	first for the gods’ sake, next for the children whom thou dost promise I shall beget; for in respect of this I am completely lost. ’Tis thus with me; if e’er thou reach my land, I will attempt to champion thee as I am bound to do.
+725	Aegeus	Only one warning I do give thee first, lady; I will not from this land bear thee away, yet if of thyself thou reach my halls, there shalt thou bide in safety and I will never yield thee up to any man. But from this land escape without my aid,
+730	Aegeus	for I have no wish to incur the blame of my allies as well.
+731	Medea	It shall be even so; but wouldst thou pledge thy word to this, I should in all be well content with thee.
+733	Aegeus	Surely thou dost trust me? or is there aught that troubles thee?
+734	Medea	Thee I trust; but Pelias’ house and Creon are my foes.
+735	Medea	Wherefore, if thou art bound by an oath, thou wilt not give me up to them when they come to drag me from the land, but, having entered into a compact and sworn by heaven as well, thou wilt become my friend and disregard their overtures. Weak is any aid of mine,
+740	Medea	whilst they have wealth and a princely house.
+741	Aegeus	Lady, thy words show much foresight, so if this is thy will, I do not refuse. For I shall feel secure and safe if I have some pretext to offer to thy foes,
+745	Aegeus	and thy case too the firmer stands. Now name thy gods.
+746	Medea	Swear by the plain of Earth, by Helios my father’s sire, and, in one comprehensive oath, by all the race of gods.
+748	Aegeus	What shall I swear to do, from what refrain? tell me that.
+749	Medea	Swear that thou wilt never of thyself expel me from thy land,
+750	Medea	nor, whilst life is thine, permit any other, one of my foes maybe, to hale me thence if so he will.
+752	Aegeus	By earth I swear, by the sun-god’s holy beam and by all the host of heaven that I will stand fast to the terms, I hear thee make.
+754	Medea	’Tis enough. If thou shouldst break this oath, what curse dost thou invoke upon thyself?
+755	Aegeus	Whate’er betides the impious.
+756	Medea	Go in peace; all is well, and I with what speed I may, will to thy city come, when I have wrought my purpose and obtained my wish.
+759	Chorus	May Maia’s princely son
+760	Chorus	go with thee on thy way to bring thee to thy home, and mayest thou attain that on which thy soul is set so firmly, for to my mind thou seemest a generous man, O Aegeus.
+764	Medea	O Zeus, and Justice, child of Zeus, and sun-god’s light,
+765	Medea	now will I triumph o’er my foes, kind friends; on victory’s road have I set forth; good hope have I of wreaking vengeance on those I hate. For where we were in most distress this stranger hath appeared, to be a haven in my counsels;
+770	Medea	to him will we make fast the cables of our ship when we come to the town and citadel of Pallas. But now will I explain to thee my plans in full; do not expect to hear a pleasant tale. A servant of mine will I to Jason
+775	Medea	send and crave an interview; then when he comes I will address him with soft words, say, this pleases me, and, that is well, even the marriage with the princess, which my treacherous lord is celebrating, and add it suits us both, ’twas well thought out;
+780	Medea	then will I entreat that here my children may abide, not that I mean to leave them in a hostile land for foes to flout, but that I may slay the king’s daughter by guile. For I will send them with gifts in their hands,
+785	Medea	carrying them unto the bride to save them from banishment, a robe of finest woof and a chaplet of gold. And if these ornaments she take and put them on, miserably shall she die, and likewise everyone who touches her; with such fell poisons will I smear my gifts.
+790	Medea	And here I quit this theme; but I shudder at the deed I must do next; for I will slay the children I have borne; there is none shall take them from my toils; and when I have utterly confounded Jason’s house
+795	Medea	I will leave the land, escaping punishment for my dear children’s murder, after my most unholy deed. For I cannot endure the taunts of enemies, kind friends; enough! what gain is life to me? I have no country, home, or refuge left.
+800	Medea	Ο, I did wrong, that hour I left my father’s home, persuaded by that Hellene’s words, who now shall pay the penalty, so help me God. Never shall he see again alive the children I bore to him,
+805	Medea	nor from his new bride shall he beget issue, for she must die a hideous death, slain by my drugs. Let no one deem me a poor weak woman who sits with folded hands, but of another mould, dangerous to foes and well-disposed to friends;
+810	Medea	for they win the fairest fame who live their life like me.
+811	Chorus	Since thou hast imparted this design to me, I bid thee hold thy hand, both from a wish to serve thee and because I would uphold the laws men make.
+814	Medea	It cannot but be so; thy words
+815	Medea	I pardon since thou art not in the same sorry plight that I am.
+816	Chorus	O lady, wilt thou steel thyself to slay thy children twain?
+817	Medea	I will, for that will stab my husband to the heart.
+818	Chorus	It may, but thou wilt be the saddest wife alive.
+819	Medea	No matter; wasted is every word that comes ’twixt now and then.
+820	Medea	(To the Nurse.) Ho! thou, go call me Jason hither, for thee I do employ on every mission of trust. No word divulge of all my purpose, as thou art to thy mistress loyal and likewise of my sex.
+824	Chorus	Sons of Erechtheus, heroes happy from of yore,
+825	Chorus	children of the blessed gods, fed on wisdom’s glorious food in a holy land ne’er pillaged by its foes, ye who move with sprightly step through a climate ever bright
+830	Chorus	and clear, where, as legend tells, the Muses nine, Pieria’s holy maids, were brought to birth by Harmonia with the golden hair;
+835	Chorus	and poets sing how Cypris drawing water from the streams of fair-flowing Cephissus breathes o’er the land a gentle breeze
+840	Chorus	of balmy winds, and ever as she crowns her tresses with a garland of sweet rose-buds sends forth the Loves to sit by wisdom’s side,
+845	Chorus	to take a part in every excellence.
+846	Chorus	How then shall the city of sacred streams, the land that welcomes those it loves, receive thee, the murderess of thy children,
+850	Chorus	thee whose presence with others is a pollution? Think on the murder of thy children, consider the bloody deed thou takest on thee. Nay, by thy knees we, one and all, implore thee,
+855	Chorus	slay not thy babes.
+856	Chorus	Where shall hand or heart find hardihood enough in wreaking such a fearsome deed upon thy sons?
+860	Chorus	How wilt thou look upon thy babes, and still without a tear retain thy bloody purpose? Thou canst not, when they fall at thy feet for mercy, steel thy heart and dip
+865	Chorus	in their blood thy hand.
+866	Jason	I am come at thy bidding, for e’en though thy hate for me is bitter thou shalt not fail in this small boon, but I will hear what new request thou hast to make of me, lady.
+869	Medea	Jason, I crave thy pardon
+870	Medea	for the words I spoke, and well thou mayest brook my burst of passion, for ere now we twain have shared much love. For I have reasoned with my soul and railed upon me thus, Ah! poor heart 1 why am I thus distraught, why so angered ’gainst all good advice,
+875	Medea	why have I come to hate the rulers of the land, my husband too, who does the best for me he can, in wedding with a princess and rearing for my children noble brothers? Shall I not cease to fret? What possesses me, when heaven its best doth offer?
+880	Medea	Have I not my children to consider? do I forget that we are fugitives, in need of friends? When I had thought all this I saw how foolish I had been, how senselessly enraged. So now I do commend thee and think thee most wise in forming
+885	Medea	this connexion for us; but I was mad, I who should have shared in these designs, helped on thy plans, and lent my aid to bring about the match, only too pleased to wait upon thy bride. But what we are, we are, we women, evil I will not say;
+890	Medea	wherefore thou shouldst not sink to our sorry level nor with our weapons meet our childishness.
+892	Medea	I yield and do confess that I was wrong then, but now have I come to a better mind. Come hither, my children, come, leave the house,
+895	Medea	step forth, and with me greet and bid farewell to your father, be reconciled from all past bitterness unto your friends, as now your mother is; for we have made a truce and anger is no more. Enter the Children. Take his right hand; ah me! my sad fate!
+900	Medea	when I reflect, as now, upon the hidden future. O my children, since there awaits you even thus a long, long life, stretch forth the hand to take a fond farewell. Ah me! how new to tears am I, how full of fear! For now that I have at last released me from my quarrel with your father,
+905	Medea	I let the tear-drops stream adown my tender cheek.
+906	Chorus	From my eyes too bursts forth the copious tear; O, may no greater ill than the present e’er befall!
+908	Jason	Lady, I praise this conduct, not that I blame what is past; for it is but natural to the female sex to vent their spleen against a husband
+910	Jason	when he trafficks in other marriages besides his own. But thy heart is changed to wiser schemes and thou art determined on the better course, late though it be; this is acting like a woman of sober sense. And for you, my sons, hath your father provided
+915	Jason	with all good heed a sure refuge, by God’s grace; for ye, I trow, shall with your brothers share hereafter the foremost rank in this Corinthian realm. Only grow up, for all the rest your sire and whoso of the gods is kind to us is bringing to pass.
+920	Jason	May I see you reach man’s full estate, high o’er the heads of those I hate! But thou, lady, why with fresh tears dost thou thine eyelids wet, turning away thy wan cheek, with no welcome for these my happy tidings?
+925	Medea	’Tis naught; upon these children my thoughts were turned.
+926	Jason	Then take heart; for I will see that it is well with them.
+927	Medea	I will do so; nor will I doubt thy word; woman is a weak creature, ever given to tears.
+929	Jason	Why prithee, unhappy one, dost moan o’er these children?
+930	Medea	I gave them birth; and when thou didst pray long life for them, pity entered into my soul to think that these things must be. But the reason of thy coming hither to speak with me is partly told, the rest will I now mention. Since it is the pleasure of the rulers of the land to banish me,
+935	Medea	and well I know ’twere best for me to stand not in the way of thee or of the rulers by dwelling here, enemy as I am thought unto their house, forth from this land in exile am I going, but these children,—that they may know thy fostering hand,
+940	Medea	beg Creon to remit their banishment
+941	Jason	I doubt whether I can persuade him, yet must I attempt it.
+942	Medea	At least do thou bid thy wife ask her sire this boon, to remit the exile of the children from this land.
+944	Jason	Yea, that will I; and her methinks I shall persuade,
+945	Jason	since she is a woman like the rest.
+946	Medea	I too will aid thee in this task, for by the children’s hand I will send to her gifts that far surpass in beauty, I well know, aught that now is seen ’mongst men, a robe of finest tissue and a chaplet of chased gold.
+950	Medea	But one of my attendants must haste and bring the ornaments hither. Happy shall she be not once alone but ten thousandfold, for in thee she wins the noblest soul to share her love, and gets these gifts as well which on a day my father’s sire, the Sun-god,
+955	Medea	bestowed on his descendants. My children, take in your hands these wedding gifts, and bear them as an offering to the royal maid, the happy bride; for verily the gifts she shall receive are not to be scorned.
+959	Jason	But why so rashly rob thyself of these gifts?
+960	Jason	Dost think a royal palace wants for robes or gold? Keep them, nor give them to another. For well I know that if my lady hold me in esteem, she will set my price above all wealth.
+964	Medea	Say not so; ’tis said that gifts tempt even gods;
+965	Medea	and o’er men’s minds gold holds more potent sway than countless words. Fortune smiles upon thy bride, and heaven now doth swell her triumph; youth is hers and princely power; yet to save my children from exile I would barter life, not dross alone. Children, when ye are come to the rich palace,
+970	Medea	pray your father’s new bride, my mistress, with suppliant voice to save you from exile, offering her these ornaments the while; for it is most needful that she receive the gifts in her own hand. Now go and linger not; may ye succeed and to your mother bring back
+975	Medea	the glad tidings she fain would hear!
+976	Chorus	Gone, gone is every hope I had that the children yet might live; forth to their doom they now proceed. The hapless bride will take, ay, take the golden crown that is to be her ruin;
+980	Chorus	with her own hand will she lift and place upon her golden locks the garniture of death.
+983	Chorus	Its grace and sheen divine will tempt her to put on the robe and crown of gold,
+985	Chorus	and in that act will she deck herself to be a bride amid the dead. Such is the snare whereinto she will fall, such is the deadly doom that waits the hapless maid, nor shall she from the curse escape.
+990	Chorus	And thou, poor wretch, who to thy sorrow art wedding a king’s daughter, little thinkest of the doom thou art bringing on thy children’s life, or of the cruel death that waits thy bride.
+995	Chorus	Woe is thee! how art thou fallen from thy high estate!
+996	Chorus	Next do I bewail thy sorrows, O mother hapless in thy children, thou who wilt slay thy babes because thou hast a rival, the babes
+1000	Chorus	thy husband hath deserted impiously to join him to another bride.
+1002	Attendant	Thy children, lady, are from exile freed, and gladly did the royal bride accept thy gifts in her own hands, and so thy children made their peace with her.
+1005	Medea	Ah!
+1005a	Attendant	Why art so disquieted in thy prosperous hour? Why turnest thou thy cheek away, and hast no welcome for my glad news?
+1008	Medea	Ah me!
+1008a	Attendant	These groans but ill accord with the news I bring.
+1009	Medea	Ah me! once more I say.
+1009b	Attendant	Have I unwittingly announced some evil tidings?
+1010	Attendant	Have I erred in thinking my news was good?
+1011	Medea	Thy news is as it is; I blame thee not.
+1012	Attendant	Then why this downcast eye, these floods of tears?
+1013	Medea	Old friend, needs must I weep; for the gods and I with fell intent devised these schemes.
+1015	Attendant	Be of good cheer; thou too of a surety shalt by thy sons yet be brought home again.
+1016	Medea	Ere that shall I bring others to their home, ah! woe is me!
+1017	Attendant	Thou art not the only mother from thy children reft. Bear patiently thy troubles as a mortal must.
+1019	Medea	I will obey; go thou within the house
+1020	Medea	and make the day’s provision for the children. O my babes, my babes, ye have still a city and a home, where far from me and my sad lot you will live your lives, reft of your mother for ever; while I must to another land in banishment,
+1025	Medea	or ever I have had my joy of you, or lived to see you happy, or ever I have graced your marriage couch, your bride, your bridal bower, or lifted high the wedding torch. Ah me! a victim of my own self-will. So it was all in vain I reared you, O my sons;
+1030	Medea	in vain did suffer, racked with anguish, enduring the cruel pangs of childbirth. ’Fore Heaven I once had hope, poor me! high hope of ye that you would nurse me in my age and deck my corpse with loving hands,
+1035	Medea	a boon we mortals covet; but now is my sweet fancy dead and gone; for I must lose you both and in bitterness and sorrow drag through life. And ye shall never with fond eyes see your mother more, for o’er your life there comes a change.
+1040	Medea	Ah me! ah me! why do ye look at me so, my children? why smile that last sweet smile? Ah me! what am I to do? My heart gives way when I behold my children’s laughing eyes. Ο, I cannot; farewell to all my former schemes;
+1045	Medea	I will take the children from the land, the babes I bore. Why should I wound their sire by wounding them, and get me a twofold measure of sorrow? No, no, I will not do it. Farewell my scheming!
+1049	Medea	And yet what am I coming to? Can I consent
+1050	Medea	to let those foes of mine escape from punishment, and incur their mockery? I must face this deed. Out upon my craven heart! to think that I should even have let the soft words escape my soul. Into the house, children! and whoso feels he must not be present at my sacrifice,
+1055	Medea	must see to it himself; I will not spoil my handiwork. Ah! ah! do not, my heart, O do not do this deed! Let the children go, unhappy one, spare the babes! For if they live, they will cheer thee in our exile there. Nay, by the fiends of hell’s abyss,
+1060	Medea	never, never will I hand my children over to their foes to mock and flout. Die they must in any case, and since ’tis so, why I, the mother who bore them, will give the fatal blow. In any case their doom is fixed and there is no escape.
+1065	Medea	Already the crown is on her head, the robe is round her, and she is dying, the royal bride; that do I know full well. But now since I have a piteous path to tread, and yet more piteous still the path I send my children on, fain would I say farewell to them. O my babes,
+1070	Medea	my babes, let your mother kiss your hands. Ah! hands I love so well, O lips most dear to me! O noble form and features of my children, I wish ye joy, but in that other land, for here your father robs you of your home. O the sweet embrace,
+1075	Medea	the soft young cheek, the fragrant breath! my children! Go, leave me; I cannot bear to longer look upon ye; my sorrow wins the day. At last I understand the awful deed I am to do; but passion, that cause of direst woes to mortal man,
+1080	Medea	hath triumphed o’er my sober thoughts.
+1081	Chorus	Oft ere now have I pursued subtler themes and have faced graver issues than woman’s sex should seek to probe;
+1085	Chorus	but then e’en we aspire to culture, which dwells with us to teach us wisdom; I say not all; for small is the class amongst women—(one maybe shalt thou find ’mid many)— that is not incapable of culture.
+1090	Chorus	And amongst mortals I do assert that they who are wholly without experience and have never had children far surpass in happiness those who are parents. The childless, because they have never proved
+1095	Chorus	whether children grow up to be a blessing or curse to men are removed from all share in many troubles; whilst those who have a sweet race of children growing up in their houses do wear away, as I perceive,
+1100	Chorus	their whole life through; first with the thought how they may train them up in virtue, next how they shall leave their sons the means to live; and after all this ’tis far from clear whether on good or bad children they bestow their toil.
+1105	Chorus	But one last crowning woe for every mortal man I now will name; suppose that they have found sufficient means to live, and seen their children grow to man’s estate and walk in virtue’s path, still if
+1110	Chorus	fortune so befall, comes Death and bears the children’s bodies off to Hades. Can it be any profit to the gods to heap upon us mortal men beside our other woes this further grief for children lost,
+1115	Chorus	a grief surpassing all?
+1116	Medea	Kind friends, long have I waited expectantly to know how things would at the palace chance. And lo! I see one of Jason’s servants coming hither, whose hurried gasps for breath
+1120	Medea	proclaim him the bearer of some fresh tidings.
+1121	Messenger	Fly, fly, Medea! who hast wrought an awful deed, transgressing every law; nor leave behind or sea-borne bark or car that scours the plain.
+1124	Medea	Why, what hath chanced that calls for such a flight of mine?
+1125	Messenger	The princess is dead, a moment gone, and Creon too, her sire, slain by those drugs of thine.
+1127	Medea	Tidings most fair are thine! Henceforth shalt thou be ranked amongst my friends and benefactors.
+1129	Messenger	Ha! What? Art sane? Art not distraught, lady,
+1130	Messenger	who hearest with joy the outrage to our royal house done, and art not at the horrid tale afraid?
+1132	Medea	Somewhat have I, too, to say in answer to thy words. Be not so hasty, friend, but tell the manner of their death, for thou wouldst give me double joy,
+1135	Medea	if so they perished miserably.
+1136	Messenger	When the children twain whom thou didst bear came with their father and entered the palace of the bride, right glad were we thralls who had shared thy griefs, for instantly from ear to ear a rumour spread
+1140	Messenger	that thou and thy lord had made up your former quarrel. One kissed thy children’s hands, another their golden hair, while I for very joy went with them in person to the women’s chambers. Our mistress, whom now we do revere in thy room,
+1145	Messenger	cast a longing glance at Jason, ere she saw thy children twain; but then she veiled her eyes and turned her blanching cheek away, disgusted at their coming; but thy husband
+1150	Messenger	tried to check his young bride’s angry humour with these words: O, be not angered ’gainst thy friends; cease from wrath and turn once more thy face this way, counting as friends whomso thy husband counts, and accept these gifts, and for my sake crave thy sire
+1155	Messenger	to remit these children’s exile. Soon as she saw the ornaments, no longer she held out, but yielded to her lord in all; and ere the father and his sons were far from the palace gone, she took the broidered robe and put it on,
+1160	Messenger	and set the golden crown about her tresses, arranging her hair at her bright mirror, with many a happy smile at her breathless counterfeit. Then rising from her seat she passed across the chamber, tripping lightly on her fair white foot,
+1165	Messenger	exulting in the gift, with many a glance at her uplifted ankle. When lo! a scene of awful horror did ensue. In a moment she turned pale, reeled backwards, trembling in every limb,
+1170	Messenger	and sinks upon a seat scarce soon enough to save herself from falling to the ground. An aged dame, one of her company, thinking belike it was a fit from Pan or some god sent, raised a cry of prayer, till from her mouth she saw the foam-flakes issue, her eyeballs
+1175	Messenger	rolling in their sockets, and all the blood her face desert; then did she raise a loud scream far different fiom her former cry. Forthwith one handmaid rushed to her father’s house, another to her new bridegroom to tell his bride’s sad fate,
+1180	Messenger	and the whole house echoed with their running to and fro.
+1181	Messenger	By this time would a quick walker have made the turn in a course of six plethra and reached the goal, when she with one awful shriek awoke, poor sufferer, from her speechless trance and oped her closed eyes,
+1185	Messenger	for against her a twofold anguish was warring. The chaplet of gold about her head was sending forth a wondrous stream of ravening flame, while the fine raiment, thy children’s gift, was preying on the hapless maiden’s fair white flesh;
+1190	Messenger	and she starts from her seat in a blaze and seeks to fly, shaking her hair and head this way and that, to cast the crown therefrom; but the gold held firm to its fastenings, and the flame, as she shook her locks, blazed forth the more with double fury.
+1195	Messenger	Then to the earth she sinks, by the cruel blow o’ercome, past all recognition now save to a father’s eye; for her eyes had lost their tranquil gaze, her face no more its natural look preserved, and from the crown of her head blood and fire in mingled stream ran down;
+1200	Messenger	and from her bones the flesh kept peeling off beneath the gnawing of those secret drugs, e’en as when the pine-tree weeps its tears of pitch, a fearsome sight to see. And all were afraid to touch the corpse, for we were warned by what had chanced. Anon came her hapless father
+1205	Messenger	unto the house, all unwitting of her doom, and stumbles o’er the dead, and loud he cried, and folding his arms about her kissed her, with words like these the while, O my poor, poor child, which of the gods hath destroyed thee thus foully? Who is robbing me of thee, old as I am and
+1210	Messenger	ripe for death? O my child, alas! would I could die with thee! He ceased his sad lament, and would have raised his aged frame, but found himself held fast by the finespun robe as ivy that clings to the branches of the bay, and then ensued a fearful struggle.
+1215	Messenger	He strove to rise, but she still held him back; and if ever he pulled with all his might, from off his bones his aged flesh he tore. At last he gave it up, and breathed forth his soul in awful suffering; for he could no longer master the pain.
+1220	Messenger	So there they lie, daughter and aged sire, dead side by side, a grievous sight that calls for tears. And as for thee, I leave thee out of my consideration, for thyself must discover a means to escape punishment. Not now for the first time I think this human life a shadow;
+1225	Messenger	yea, and without shrinking I will say that they amongst men who pretend to wisdom and expend deep thought on words do incur a serious charge of folly; for amongst mortals no man is happy; wealth may pour in and make
+1230	Messenger	one luckier than another, but none can happy be.
+1231	Chorus	This day the deity, it seems, will mass on Jason, as he well deserves, a heavy load of evils. Woe is thee, daughter of Creon! We pity thy sad fate, gone as thou art to Hades’ halls
+1235	Chorus	as the price of thy marriage with Jason.
+1236	Medea	My friends, I am resolved upon the deed; at once will I slay my children and then leave this land, without delaying long enough to hand them over to some more savage hand to butcher.
+1240	Medea	Needs must they die in any case; and since they must, I will slay them—I, the mother that bare them. O heart of mine, steel thyself! Why do I hesitate to do the awful deed that must be done? Come, take the sword, thou wretched hand of mine!
+1245	Medea	Take it, and advance to the post whence starts thy life of sorrow! Away with cowardice! Give not one thought to thy babes, how dear they are or how thou art their mother This one brief day forget thy children dear, and after that lament; for though thou wilt slay them yet
+1250	Medea	they were thy darlings still, and am a lady of sorrows.
+1251	Chorus	O earth, O sun whose beam illumines all, look, look upon this lost woman, ere she stretch forth, her murderous hand upon her sons for blood;
+1255	Chorus	for lo! these are scions of thy own golden seed, and the blood of gods is in danger of being shed by man. O light, from Zeus proceeding, stay her, hold her hand, forth from the house
+1260	Chorus	chase this fell bloody fiend by demons led.
+1261	Chorus	Vainly wasted were the throes thy children cost thee; vainly hast thou born, it seems, sweet babes, O thou who hast left behind thee that passage through the blue Symplegades, that strangers justly hate.
+1265	Chorus	Ah! hapless one, why doth fierce anger thy soul assail? Why in its place is fell murder growing up? For grievous unto mortal men are pollutions that come of kindred blood poured on the earth,
+1270	Chorus	woes to suit each crime hurled from heaven on the murderer’s house.
+1270a	Sons	Ah!
+1273	Chorus	Didst hear, didst hear the children’s cry? O lady, born to sorrow, victim of an evil fate!
+1271	1st Son	(within). Ah, me; what can I do? Whither fly to escape my mother’s blows?
+1272	2nd Son	(within). I know not, sweet brother mine; we are undone.
+1275	Chorus	Shall I enter the house? For the children’s sake I am resolved to ward off the murder.
+1277	1st Son	(within). Yea, by heaven I adjure you; help, your aid is needed.
+1278	2nd Son	(within). Even now the toils of the sword are closing round us.
+1279	Chorus	O hapless mother, surely thou hast a heart of stone or steel
+1280	Chorus	to slay the offspring of thy womb by such a murderous doom.
+1282	Chorus	Of all the wives of yore I know but one who laid her hand upon her children dear, even Ino, whom the gods did madden in the day
+1285	Chorus	that the wife of Zeus drove her wandering from her home. But she, poor sufferer, flung herself into the sea because of the foul murder of her children, leaping o’er the wave-beat cliff, and in her death was she united to her children twain.
+1290	Chorus	Can there be any deed of horror left to follow this? Woe for the wooing of women fraught with disaster! What sorrows hast thou caused for men ere now!
+1293	Jason	Ladies, stationed near this house, pray tell me is the author of these hideous deeds,
+1295	Jason	Medea, still within, or hath she fled from hence? For she must hide beneath the earth or soar on wings towards heaven’s vault, if she would avoid the vengeance of the royal house. Is she so sure she will escape herself unpunished from this house,
+1300	Jason	when she hath slain the rulers of the land? But enough of this! I am forgetting her children. As for her, those whom she hath wronged will do the like by her; but I am come to save the children’s life, lest the victim’s kin visit their wrath on me, in vengeance for the murder foul,
+1305	Jason	wrought by my children’s mother.
+1306	Chorus	Unhappy man, thou knowest not the full extent of thy misery, else had thou never said those words.
+1308	Jason	How now? Can she want to kill me too?
+1309	Chorus	Thy sons are dead; slain by their own mother’s hand.
+1310	Jason	O God! what sayest thou? Woman, thou hast sealed my doom.
+1311	Chorus	Thy children are no more; be sure of this.
+1312	Jason	Where slew she them; within the palace or outside?
+1313	Chorus	Throw wide the doors and see thy children’s murdered corpses.
+1314	Jason	Haste, ye slaves, loose the bolts,
+1315	Jason	undo the fastenings, that I may see the sight of twofold woe, my murdered sons and her, whose blood in vengeance I will shed. [Medea in mid air, on a chariot drawn by dragons; the children’s corpses by her.
+1317	Medea	Why shake those doors and attempt to loose their bolts, in quest of the dead and me their murderess? From such toil desist. If thou wouldst aught with me,
+1320	Medea	say on, if so thou wilt; but never shalt thou lay hand on me, so swift the steeds the sun, my father’s sire, to me doth give to save me from the hand of my foes.
+1323	Jason	Accursed woman! by gods, by me and all mankind abhorred as never woman was,
+1325	Jason	who hadst the heart to stab thy babes, thou their mother, leaving me undone and childless; this hast thou done and still dost gaze upon the sun and earth after this deed most impious. Curses on thee! I now perceive what then I missed
+1330	Jason	in the day I brought thee, fraught with doom, from thy home in a barbarian land to dwell in Hellas, traitress to thy sire and to the land that nurtured thee. On me the gods have hurled the curse that dogged thy steps, for thou didst slay thy brother at his hearth
+1335	Jason	ere thou cam’st aboard our fair ship Argo. Such was the outset of thy life of crime; then didst thou wed with me, and having born me sons to glut thy passion’s lust, thou now hast slain them. Not one amongst the wives of Hellas e’er had dared
+1340	Jason	this deed; yet before them all I chose thee for my wife, wedding a foe to be my doom, no woman, but a lioness fiercer than Tyrrhene Scylla in nature. But with reproaches heaped a thousandfold
+1345	Jason	I cannot wound thee, so brazen is thy nature. Perish, vile sorceress, murderess of thy babes! Whilst I must mourn my luckless fate, for I shall ne’er enjoy my new-found bride, nor shall I have the children,
+1350	Jason	whom I bred and reared, alive to say the last farewell to me; nay, I have lost them.
+1351	Medea	To this thy speech I could have made a long retort, but Father Zeus knows well all I have done for thee, and the treatment thou hast given me. Yet thou wert not ordained to scorn my love
+1355	Medea	and lead a life of joy in mockery of me, nor was thy royal bride nor Creon, who gave thee a second wife, to thrust me from this land and rue it not. Wherefore, if thou wilt, call me e’en a lioness, and Scylla, whose home is in the Tyrrhene land;
+1360	Medea	for I in turn have wrung thy heart, as well I might.
+1361	Jason	Thou, too, art grieved thyself, and sharest in my sorrow.
+1362	Medea	Be well assured I am; but it relieves my pain to know thou canst not mock at me.
+1363	Jason	O my children, how vile a mother ye have found!
+1364	Medea	My sons, your father’s feeble lust has been your ruin!
+1365	Jason	’Twas not my hand, at any rate, that slew them.
+1366	Medea	No, but thy foul treatment of me, and thy new marriage.
+1367	Jason	Didst think that marriage cause enough to murder them?
+1368	Medea	Dost think a woman counts this a trifling injury?
+1369	Jason	So she be self-restrained; but in thy eyes all is evil.
+1370	Medea	Thy sons are dead and gone. That will stab thy heart.
+1371	Jason	They live, methinks, to bring a curse upon thy head.
+1372	Medea	The gods know, whoso of them began this troublous coil.
+1373	Jason	Indeed, they know that hateful heart of thine.
+1374	Medea	Thou art as hateful. I am aweary of thy bitter tongue.
+1375	Jason	And I likewise of thine. But parting is easy.
+1376	Medea	Say how; what am I to do? for I am fain as thou to go.
+1377	Jason	Give up to me those dead, to bury and lament
+1378	Medea	No, never! I will bury them myself, bearing them to Hera’s sacred field, who watches o’er the Cape,
+1380	Medea	that none of their foes may insult them by pulling down their tombs; and in this land of Sisyphus I will ordain hereafter a solemn feast and mystic rites to atone for this impious murder. Myself will now to the land of Erechtheus,
+1385	Medea	to dwell with Aegeus, Pandion’s son. But thou, as well thou mayest, shalt die a caitiff’s death, thy head crushed ’neath a shattered relic of Argo, when thou hast seen the bitter ending of my marriage.
+1389	Jason	The curse of our sons’ avenging spirit and of Justice,
+1390	Jason	that calls for blood, be on thee!
+1391	Medea	What god or power divine hears thee, breaker of oaths and every law of hospitality?
+1393	Jason	Fie upon thee! cursed witch! child-murderess!
+1394	Medea	To thy house! go, bury thy wife.
+1395	Jason	I go, bereft of both my sons.
+1396	Medea	Thy grief is yet to come; wait till old age is with thee too.
+1397	Jason	O my dear, dear children!
+1397b	Medea	Dear to their mother, not to thee.
+1398	Jason	And yet thou didst slay them?
+1398b	Medea	Yea, to vex thy heart.
+1399	Jason	One last fond kiss, ah me!
+1400	Jason	I fain would on their lips imprint.
+1401	Medea	Embraces now, and fond farewells for them; but then a cold repulse!
+1402b	Jason	By heaven I do adjure thee, let me touch their tender skin.
+1404	Medea	No, no! in vain this word has sped its flight.
+1405	Jason	O Zeus, dost hear how I am driven hence; dost mark the treatment I receive from this she-lion, fell murderess of her young? Yet so far as I may and can, I raise for them a dirge,
+1410	Jason	and do adjure the gods to witness how thou hast slain my sons, and wilt not suffer me to embrace or bury their dead bodies. Would I had never begotten them to see thee slay them after all!
+1415	Chorus	Many a fate doth Zeus dispense, high on his Olympian throne; oft do the gods bring things to pass beyond man’s expectation; that, which we thought would be, is not fulfilled, while for the unlooked-for god finds out a way; and such hath been the issue of this matter.

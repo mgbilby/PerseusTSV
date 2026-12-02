@@ -1,0 +1,1455 @@
+ref	speaker	text
+cast		FABULAE INTERLOCUTORES. BYRRHIA, servus. CHARINTUS, adolescens. CHREMES, senex. CRITO, hospes. DAVUS, servus. DROMO, lorarius. GLYCERIUM, meretrix. LESBIA, obstetrix. MYSIS, ancilla. PAMPHILUS, adolescens. SIMO, senex. SOSIA, libertus.
+subject_1		INTRODUCTION. THE Andria derives its name from Glycerium, the heroine of the play; who was from Andros. Upon her previous history turns the dénouement of the plot. Chremes and Phania were brothers, two Athenian citizens. On occasion of a voyage to Asia Chremes had left his only daughter Pasibula with Phania, who shortly afterwards followed his brother to Asia to escape from a war that was raging in Greece. He was overtaken by a storm, and shipwrecked, together with Pasibula, upon the island Andros. He there attached himself as a client to a citizen, who entertained him liberally, and upon his death, which occurred shortly after, adopted Pasibula and brought her up with his own daughter Chrysis, having changed her name to Glycerium. Chrysis upon the death of her father went to Athens with her reputed sister, and, after making shift for an honest livelihood, at last took up the profession of a courtezan. At her house many young men congregated, and among others Pamphilus, the son of Simo, who there saw and fell in love with Glycerium, and became her accepted lover, making her a promise of marriage, which was rendered more binding by the parting injunctions of Chrysis, who upon her deathbed commended Glycerium as a sacred trust to Pamphilus. Meanwhile Pamphilus has another affair on his hands. For Chremes has had another daughter since the loss of Pasibula, and is very anxious that she should be well married to such an excellent young man as Pamphilus, who, happily, while enjoying himself in his own way, has gained a character which is the admiration of every one. So Philumena and Pamphilus are betrothed by their parents, entirely without the knowledge of the bridegroom elect. All this time Simo has fully believed in his son’s excellence; but is undeceived by an event which takes place at the funeral of Chrysis, where Pamphilus shows something more than an ordinary solicitude for a young woman whom Simo ascertains to be the sister of Chrysis. The matter takes wind, and reaches the ears of Chremes, with the additional circumstance of Pamphilus’ connexion with her, upon which he breaks off the match.
+subject_2		This brings us to the point at which the action of the play commences. Simo determines to tell Pamphilus that he is to be married to Philumena, hoping to place him in a dilemma; for if he refused, then he could take him severely to task; if he consented, then Chremes might be gained over, and after all the match might take place. Accordingly he tells Pamphilus by the way in the Forum that he is to be married that very day. Pamphilus returns home in amazement; but is met by Mysis, servant of Glycerium, who revives his old affection for her mistress. Davus meanwhile sifts the whole matter to the bottom; finds that the marriage is a pretence, and accordingly recommends Pamphilus to humour his father to the utmost, and express his entire readiness to marry as soon as he pleases. At the same time he is to keep up his intimacy with Glycerium, that Chremes may be as shy of his connexion as he is now. Meanwhile there is a by-plot at work. One Charinus, a friend of Pamphilus, who is in love with Philumena, hears with dismay that she is to be married to his friend, and urges him to do all in his power to defer the marriage if possible. So affairs stand when Glycerium is brought to bed of a son, Simo, who hears what is going on, imagining, and being confirmed by Davus in the belief, that this is merely an artifice of Glycerium and her friends to prevent Pamphilus’ marriage. He accordingly again treats with Chremes on the subject of the marriage of Pamphilus and Philumena, and extorts a reluctant consent. This places Davus in a great strait; for Pamphilus now reproaches him with his untoward advice, which has got him into this mischief; and Charinus too is indignant to the last degree at the treachery of Pamphilus. As a last resource Davus places the child before Simo’s door, and contrives that Chremes shall hear its history from Mysis. This causes a fresh rupture between Chremes and Simo. At this moment there arrives a native of Andros, Crito, next of kin to Chrysis, who has come to Athens to claim her property. He clears up the previous history of Glycerium, who is joyfully recognized as Chremes’ daughter, and all parties are made happy; Simo being with some difficulty gained over to forgive past offences, and to receive his son and Davus into favour again.
+production		ANDRIA. ACTA LUDIS MEGALENSIB M. FULVIO ET M. GLABRIONE AEDILIB. CURULIB. EGERUNT L. AMBIVIUS TURPIO, L. ATTILIUS PRAENESTINUS. MODOS FECIT FLACCUS CLAUDII FILIUS, TIBIIS PARIBUS DEXTRIS ET SINISTRIS. ET EST TOTA GRAECA. EDITA M. MARCELLO, CN. SULPITIO COSS.
+1	PROLOGUS	Poeta quum primum animum ad scribendum appulit,
+2	PROLOGUS	Id sibi negoti credidit solum dari
+3	PROLOGUS	Populo ut placerent quas fecisset fabulas.
+4	PROLOGUS	Verum aliter evenire multo intelligit.
+5	PROLOGUS	Nam in prologis scribundis operam abutitur,
+6	PROLOGUS	Non qui argumentum narret, sed qui malevoli
+7	PROLOGUS	Veteris poetae maledictis respondeat.
+8	PROLOGUS	Nunc quam rem vitio dent quaeso animum advortite.
+9	PROLOGUS	Menander fecit Andriam et Perinthiam.
+10	PROLOGUS	Qui utramvis recte norit ambas noverit.
+11	PROLOGUS	Non ita dissimili sunt argumento, sed tamen
+12	PROLOGUS	Dissimili oratione sunt factae ac stilo.
+13	PROLOGUS	Quae convenere in Andriam ex Perinthia
+14	PROLOGUS	Fatetur transtulisse atque usum pro suis.
+15	PROLOGUS	Id isti vituperant factum; atque in eo disputant,
+16	PROLOGUS	Contaminari non decere fabulas.
+17	PROLOGUS	Faciuntne intelligendo ut nihil intelligant.
+18	PROLOGUS	Qui quum hunc accusant Naevium, Plautum, Ennium
+19	PROLOGUS	Accusant, quos hic noster auctores habet:
+20	PROLOGUS	Quorum aemulari exoptat negligentiam
+21	PROLOGUS	Potius, quam istorum obscuram diligentiam.
+22	PROLOGUS	Dehinc ut quiescant porro moneo et desinant
+23	PROLOGUS	Maledicere, malefacta ne noscant sua.
+24	PROLOGUS	Favete, adeste aequo animo, et rem cognoscite,
+25	PROLOGUS	Ut pernoscatis, ecquid spei sit reliquum,
+26	PROLOGUS	Posthac quas faciet de integro comoedias,
+27	PROLOGUS	Spectandae an exigendae sint vobis prius.
+28	SIMO	Vos istaec intro auferte: abite. Sosia,
+29	SIMO	Adesdum: paucis te volo.
+29b	SOSIA	Dictum puta:
+30	SOSIA	Nempe ut curentur recte haec.
+30b	SIMO	Immo aliud.
+30c	SOSIA	Quid est
+31	SOSIA	Quod tibi mea ars efficere hoc possit amplius?
+32	SIMO	Nihil istac opus est arte ad hanc rem quam paro:
+33	SIMO	Sed iis quas semper in te intellexi sitas,
+34	SIMO	Fide et taciturnitate.
+34b	SOSIA	Exspecto quid velis.
+35	SIMO	Ego postquam te emi, a parvulo ut semper tibi
+36	SIMO	Apud me iusta et clemens fuerit servitus
+37	SIMO	Scis: feci e servo ut esses libertus mihi.
+38	SIMO	Propterea quod servibas liberaliter.
+39	SIMO	Quod habui summum pretium, persolvi tibi.
+40	SOSIA	In memoria habeo.
+40b	SIMO	Haud muto factum.
+40c	SOSIA	Gaudeo
+41	SOSIA	Si tibi quid feci aut facio quod placet, Simo,
+42	SOSIA	Et gratum id fuisse advorsum te habeo gratiam.
+43	SOSIA	Sed mihi hoc molestum est: nam istaec commemoratio
+44	SOSIA	Quasi exprobratio est immemoris benefici.
+45	SOSIA	Quin tu uno verbo dic quid est quod me velis.
+46	SIMO	Ita faciam: hoc primum in hac re praedico tibi;
+47	SIMO	Quas credis esse has non sunt verae nuptiae.
+48	SOSIA	Cur simulas igitur?
+48b	SIMO	Rem omnem a principio audies;
+49	SIMO	Eo pacto et gnati vitam, et consilium meum
+50	SIMO	Cognosces, et quid facere in hac re te velim.
+51	SIMO	Nam is postquam excessit ex ephebis, Sosia,
+52	SIMO	Liberius vivendi fuit potestas: nam antea
+53	SIMO	Qui scire posses, aut ingenium noscere,
+54	SIMO	Dum aetas, metus, magister, prohibebant?
+54b	SOSIA	Ita est.
+55	SIMO	Quod plerique omnes faciunt adolescentuli,
+56	SIMO	Ut animum ad aliquod studium adiungant, aut equos
+57	SIMO	Alere aut canes ad venandum, aut ad philosophos:
+58	SIMO	Horum ille nihil egregie praeter caetera
+59	SIMO	Studebat: et tamen omnia haec mediocriter.
+60	SIMO	Gaudebam.
+60b	SOSIA	Non iniuria: nam id arbitror
+61	SOSIA	Apprime in vita esse utile ut ne quid nimis.
+62	SIMO	Sic vita erat: facile omnes perferre ac pati
+63	SIMO	Cum quibus erat cunque una: iis sese dedere:
+64	SIMO	Eorum obsequi studiis: advorsus nemini:
+65	SIMO	Nunquam praeponens se illis: ita facillime
+66	SIMO	Sine invidia laudem invenias et amicos pares.
+67	SOSIA	Sapienter vitam instituit: namque hoc tempore
+68	SOSIA	Obsequium amicos, veritas odium parit.
+69	SIMO	Interea mulier quaedam abhinc triennium
+70	SIMO	Ex Andro commigravit huc viciniae,
+71	SIMO	Inopia et cognatorum negligentia
+72	SIMO	Coacta, egregia forma atque aetate integra.
+73	SOSIA	Hei vereor ne quid Andria apportet mali.
+74	SIMO	Primum haec pudice vitam parce ac duriter
+75	SIMO	Agebat, lana ac tela victum quaeritans.
+76	SIMO	Sed postquam amans accessit, pretium pollicens,
+77	SIMO	Unus et item alter, ita ut ingenium est omnium
+78	SIMO	Hominum a labore proclive ad libidinem,
+79	SIMO	Accepit conditionem, dein quaestum occipit.
+80	SIMO	Qui tum illam amabant forte, ita ut fit, filium
+81	SIMO	Perduxere illuc secum ut una esset meum.
+82	SIMO	Egomet continuo mecum, Certe captus est,
+83	SIMO	Habet. Observabam mane illorum servulos
+84	SIMO	Venientes aut abeuntes: rogitabam, Heus puer,
+85	SIMO	Dic sodes, quis heri Chrysidem habuit? Nam Andriae
+86	SIMO	Illi id erat nomen.
+86b	SOSIA	Teneo.
+86c	SIMO	Phaedrum, aut Cliniam
+87	SIMO	Dicebant, aut Niceratum; nam hi tres tum simul
+88	SIMO	Amabant. Eho, quid Pamphilus? Quid? symbolam
+89	SIMO	Dedit, coenavit. Gaudebam. Item alio die
+90	SIMO	Quaerebam: comperiebam nihil ad Pamphilum
+91	SIMO	Quidquam attinere. Enimvero spectatum satis
+92	SIMO	Putabam, et magnum exemplum continentiae.
+93	SIMO	Nam qui cum ingeniis conflictatur eiusmodi,
+94	SIMO	Neque commovetur animus in ea re tamen,
+95	SIMO	Scias posse habere iam ipsum suae vitae modum.
+96	SIMO	Cum id mihi placebat tum uno ore omnes omnia
+97	SIMO	Bona dicere, et laudare fortunas meas
+98	SIMO	Qui gnatum haberem tali ingenio praeditum.
+99	SIMO	Quid verbis opus est? hac fama impulsus Chremes,
+100	SIMO	Ultro ad me venit unicam gnatam suam
+101	SIMO	Cum dote summa filio uxorem ut daret.
+102	SIMO	Placuit; despondi. Hic nuptiis dictus est dies.
+103	SOSIA	Quid obstat cur non verae fiant?
+103b	SIMO	Audies.
+104	SIMO	Fere in diebus paucis quibus haec acta sunt
+105	SIMO	Chrysis vicina haec moritur.
+105b	SOSIA	O factum bene!
+106	SOSIA	Beasti; metui a Chryside.
+106b	SIMO	Ibi tum filius
+107	SIMO	Cum illis qui amabant Chrysidem una aderat frequens;
+108	SIMO	Curabat una funus, tristis interim,
+109	SIMO	Nonnunquam collacrumabat: placuit tum id mihi.
+110	SIMO	Sic cogitabam; Hic, parvae consuetudinis
+111	SIMO	Causa, mortem huius tam fert familiariter:
+112	SIMO	Quid si ipse amasset? quid mihi hic faciet patri?
+113	SIMO	Haec ego putabam esse omnia humani ingeni
+114	SIMO	Mansuetique animi officia. Quid multis moror?
+115	SIMO	Egomet quoque eius causa in funus prodeo,
+116	SIMO	Nihil suspicans etiam mali.
+116b	SOSIA	Hem, quid est?
+116c	SIMO	Scies.
+117	SIMO	Effertur: imus. Interea inter mulieres
+118	SIMO	Quae ibi aderant forte unam adspicio adolescentulam,
+119	SIMO	Forma.
+119b	SOSIA	Bona fortasse.
+119c	SIMO	Et vultu, Sosia,
+120	SIMO	Adeo modesto, adeo venusto, ut nihil supra.
+121	SIMO	Quia tum mihi lamentari praeter caeteras
+122	SIMO	Visa est, et quia erat forma praeter caeteras
+123	SIMO	Honesta et liberali, accedo ad pedisequas;
+124	SIMO	Quae sit rogo. Sororem esse aiunt Chrysidis.
+125	SIMO	Percussit illico animum: at at! hoc illud est,
+126	SIMO	Hinc illae lacrumae; haec illa est misericordia.
+127	SOSIA	Quam timeo, quorsum evadas.
+127b	SIMO	Funus interim
+128	SIMO	Procedit: sequimur: ad sepulcrum venimus:
+129	SIMO	In ignem posita est: fletur. Interea haec soror
+130	SIMO	Quam dixi ad flammam accessit imprudentius,
+131	SIMO	Satis cum periclo. Ibi tum exanimatus Pamphilus
+132	SIMO	Bene dissimulatum amorem et celatum indicat.
+133	SIMO	Accurrit: mediam mulierem complectitur:
+134	SIMO	Mea Glycerium, inquit, quid agis? cur te is perditum?
+135	SIMO	Tum illa, ut consuetum facile amorem cerneres,
+136	SIMO	Reiecit se in eum flens quam familiariter.
+137	SOSIA	Quid ais?
+137b	SIMO	Redeo inde iratus atque aegre ferens.
+138	SIMO	Nec satis ad obiurgandum causae. Diceret,
+139	SIMO	Quid feci? quid commerui aut peccavi pater?
+140	SIMO	Quae sese in ignem iniicere voluit, prohibui,
+141	SIMO	Servavi. Honesta oratio est.
+141b	SOSIA	Recte putas.
+142	SOSIA	Nam si illum obiurges vitae qui auxilium tulit,
+143	SOSIA	Quid facias illi qui dederit damnum aut malum?
+144	SIMO	Venit Chremes postridie ad me clamitans,
+145	SIMO	Indignum facinus; comperisse Pamphilum
+146	SIMO	Pro uxore habere hanc peregrinam. Ego illud sedulo
+147	SIMO	Negare factum; ille instat factum: denique
+148	SIMO	Ita tum discedo ab illo, ut qui se filiam
+149	SIMO	Neget daturum.
+149b	SOSIA	Non tu ibi gnatum?
+149c	SIMO	Ne haec quidem
+150	SIMO	Satis vehemens causa ad obiurgandum.
+150b	SOSIA	Qui cedo?
+151	SIMO	Tute ipse his rebus finem praescripsti pater.
+152	SIMO	Prope adest cum alieno more vivendum est mihi:
+153	SIMO	Sine nunc meo me vivere interea modo.
+154	SOSIA	Qui igitur relictus est obiurgandi locus?
+155	SIMO	Si propter amorem uxorem nolit ducere,
+156	SIMO	Ea primum ab illo animadvertenda iniuria est.
+157	SIMO	Et nunc id operam do ut per falsas nuptias
+158	SIMO	Vera obiurgandi causa sit si deneget:
+159	SIMO	Simul sceleratus Davus siquid consili
+160	SIMO	Habet ut consumat nunc cum nihil obsint doli;
+161	SIMO	Quem ego credo manibus pedibus obnixe omnia
+162	SIMO	Facturum; magis id adeo mihi ut incommodet
+163	SIMO	Quam ut obsequatur gnato.
+163b	SOSIA	Quapropter?
+163c	SIMO	Rogas?
+164	SIMO	Mala mens, malus animus. Quem quidem ego si sensero—
+165	SIMO	Sed quid opus est verbis? Sin eveniat quod volo,
+166	SIMO	In Pamphilo ut nil sit morae, restat Chremes,
+167	SIMO	Qui mi exorandus est: et spero confore.
+168	SIMO	Nunc tuum est officium has bene ut adsimules nuptias:
+169	SIMO	Perterrefacias Davum: observes filium,
+170	SIMO	Quid agat, quid cum illo consili captet.
+170b	SOSIA	Sat est:
+171	SOSIA	Curabo: eamus nunc iam intro.
+171b	SIMO	I prae, sequar.
+172	SIMO	Non dubium est quin uxorem nolit filius:
+173	SIMO	Ita Davum modo timere sensi, ubi nuptias
+174	SIMO	Futuras esse audivit. Sed ipse exit foras.
+175	DAVUS	Mirabar hoc si sic abiret, et heri semper lenitas
+176	DAVUS	Verebar quorsum evaderet:
+177	DAVUS	Qui postquam audierat non datum iri filio uxorem suo
+178	DAVUS	Numquam cuiquam nostrum verbum fecit, neque id aegre tulit.
+179	SIMO	At nunc faciet; neque, ut opinor, sine tuo magno malo.
+180	DAVUS	Id voluit, nos sic nec opinantes duci falso gaudio,
+181	DAVUS	Sperantes, iam amoto metu, interea oscitantes opprimi,
+182	DAVUS	Ut ne esset spatium cogitandi ad disturbandas nuptias:
+183	DAVUS	Astute.
+183b	SIMO	Carnufex, quae loquitur?
+183c	DAVUS	Herus est, neque provideram.
+184	SIMO	Dave.
+184b	DAVUS	Hem, quid est?
+184c	SIMO	Ehodum ad me!
+184d	DAVUS	Quid hic volt?
+184e	SIMO	Quid ais?
+184f	DAVUS	Qua de re?
+184g	SIMO	Rogas?
+185	SIMO	Meum gnatum rumor est amare.
+185b	DAVUS	Id populus curat scilicet.
+186	SIMO	Hocine agis, an non?
+186b	DAVUS	Ego vero istuc.
+186c	SIMO	Sed nunc ea me exquirere
+187	SIMO	Iniqui patris est. Nam quod antehac fecit nihil ad me adtinet.
+188	SIMO	Dum tempus ad eam rem tulit, sivi animum ut expleret suum:
+189	SIMO	Nunc hic dies aliam vitam affert, alios mores postulat.
+190	SIMO	Dehinc postulo, sive aequum est te oro, Dave, ut redeat iam in viam.
+191	DAVUS	Hoc quid sit?
+191b	SIMO	Omnes qui amant graviter sibi dari uxorem ferunt.
+192	DAVUS	Ita aiunt.
+192b	SIMO	Tum siquis magistrum cepit ad eam rem improbum
+193	SIMO	Ipsum animum aegrotum ad deteriorem partem plerumque applicat.
+194	DAVUS	Non hercle intelligo.
+194b	SIMO	Non? hem!
+194c	DAVUS	Non: Davus sum, non Oedipus.
+195	SIMO	Nempe ergo aperte vis quae restant me loqui.
+195b	DAVUS	Sane quidem.
+196	SIMO	Si sensero hodie quicquam in his te nuptiis
+197	SIMO	Fallaciae conari quo fiant minus,
+198	SIMO	Aut velle in ea re ostendi quam sis callidus,
+199	SIMO	Verberibus caesum te in pistrinum Dave dedam usque ad necem,
+200	SIMO	Ea lege atque omine, ut si te inde exemerim ego pro te molam.
+201	SIMO	Quid, hoc intellextin? an nondum etiam ne hoc quidem?
+201b	DAVUS	Immo callide;
+202	DAVUS	Ita aperte ipsam rem modo locutus nil circuitione usus es.
+203	SIMO	Ubi vis facilius passus sim, quam in hac re, me deludier.
+204	DAVUS	Bona verba, quaeso.
+204b	SIMO	Irrides: nil me fallis. Edico tibi
+205	SIMO	Ne temere facias: neque tu hoc dicas tibi non praedictum. Cave.
+206	DAVUS	Enimvero, Dave, nil loci est segnitiae neque socordiae,
+207	DAVUS	Quantum intellexi modo senis sententiam de nuptiis:
+208	DAVUS	Quae si non astu providentur me aut herum pessum dabunt.
+209	DAVUS	Nec quid agam certum est: Pamphilumne adiutem an auscultem seni.
+210	DAVUS	Si illum relinquo eius vitae timeo: sin opitulor huius minas;
+211	DAVUS	Cui verba dare difficile est. Primum iam de amore hoc comperit:
+212	DAVUS	Me infensus servat ne quam faciam in nuptiis fallaciam.
+213	DAVUS	Si senserit perii: aut si lubitum fuerit causam ceperit,
+214	DAVUS	Quo iure quaque iniuria praecipitem in pistrinum dabit.
+215	DAVUS	Ad haec mala hoc mihi accedit etiam: haec Andria,
+216	DAVUS	Si ista uxor sive amica est, gravida e Pamphilo est.
+217	DAVUS	Audireque eorum est operae pretium audaciam:
+218	DAVUS	Nam inceptio est amentium haud amantium:
+219	DAVUS	Quicquid peperisset decreverunt tollere:
+220	DAVUS	Et fingunt quandam inter se nunc fallaciam,
+221	DAVUS	Civem Atticam esse hanc. Fuit olim hinc quidam senex,
+222	DAVUS	Mercator: navem is fregit apud Andrum insulam:
+223	DAVUS	Is obiit mortem: ibi tum hanc eiectam Chrysidis
+224	DAVUS	Patrem recepisse orbam, parvam: Fabulae.
+225	DAVUS	Mihi quidem hercle non fit verisimile; atque ipsis commentum placet.
+226	DAVUS	Sed Mysis ab ea egreditur: at ego hinc me ad forum ut
+227	DAVUS	Conveniam Pamphilum, ne de hac re pater imprudentem opprimat.
+228	MYSIS	Audivi Archylis iamdudum: Lesbiam adduci iubes.
+229	MYSIS	Sane pol illa temulenta est mulier et temeraria,
+230	MYSIS	Nec satis digna cui committas primo partu mulierem;
+231	MYSIS	Tamen eam adducam. Importunitatem spectate aniculae,
+232	MYSIS	Quia compotrix eius est. Di date facultatem obsecro
+233	MYSIS	Huic pariundi, atque illi in aliis potius peccandi locum.
+234	MYSIS	Sed quidnam Pamphilum exanimatum video? Vereor quid siet.
+235	MYSIS	Opperiar ut sciam numquidnam haec turbae tristitia adferat.
+236	PAMPHILUS	Hocine est humanum factum aut inceptum? hocine est officium patris?
+237	MYSIS	Quid illud est?
+237b	PAMPHILUS	Pro deum atque hominum fidem, quid est si non haec contumelia est?
+238	PAMPHILUS	Uxorem decrerat dare sese mihi hodie: nonne oportuit
+239	PAMPHILUS	Praescisse me ante? nonne prius communicatum oportuit?
+240	MYSIS	Miseram me, quod verbum audio?
+241	PAMPHILUS	Quid Chremes qui denegarat se commissurum mihi
+242	PAMPHILUS	Gnatam suam uxorem? id mutavit, quia me immutatum videt.
+243	PAMPHILUS	Itan obstinate operam dat ut me a Glycerio miserum abstrahat:
+244	PAMPHILUS	Quod si fit pereo funditus.
+245	PAMPHILUS	Adeon’ hominem esse invenustum aut infelicem quemquam ut ego sum?
+246	PAMPHILUS	Pro deum atque hominum fidem!
+247	PAMPHILUS	Nullon’ ego Chremetis pacto adfinitatem effugere potero?
+248	PAMPHILUS	Quot modis contemptus, spretus? facta, transacta omnia: hem,
+249	PAMPHILUS	Repudiatus repetor: quamobrem? nisi si id est quod suspicor:
+250	PAMPHILUS	Aliquid monstri alunt: ea quoniam nemini obtrudi potest,
+251	PAMPHILUS	Itur ad me.
+251b	MYSIS	Oratio haec me miseram exanimavit metu.
+252	PAMPHILUS	Nam quid ego nunc dicam de patre? ah
+253	PAMPHILUS	Tantam rem tam neglegenter agere! praeteriens modo
+254	PAMPHILUS	Mihi apud forum, Uxor tibi ducenda est, Pamphile, hodie, inquit, para:
+255	PAMPHILUS	Abi domum. Id mi visus est dicere, Abi cito, et suspende te.
+256	PAMPHILUS	Obstipui: censen’ me verbum potuisse ullum proloqui? aut
+257	PAMPHILUS	Ullam causam, saltem ineptam, falsam, iniquam? Obmutui.
+258	PAMPHILUS	Quod si ego rescissem id prius quid facerem, si quis nunc me roget?
+259	PAMPHILUS	Aliquid facerem ut hoc ne facerem. Sed nunc quid primum exsequar?
+260	PAMPHILUS	Tot me impediunt curae, quae meum animum divorsae trahunt,
+261	PAMPHILUS	Amor, misericordia huius, nuptiarum sollicitatio,
+262	PAMPHILUS	Tum patris pudor qui me tam leni passus animo est usque adhuc
+263	PAMPHILUS	Quae meo quomque animo libitum est facere. Eine ego ut advorser? hei mihi!
+264	PAMPHILUS	Incertum est quid agam.
+264b	MYSIS	Misera timeo incertum hoc quorsum accidat.
+265	MYSIS	Sed nunc peropus est, aut hunc cum ipsa, aut me aliquid de illa adversum hunc loqui.
+266	MYSIS	Dum in dubio est animus, paulo momento huc vel illuc impellitur.
+267	PAMPHILUS	Quis hic loquitur? Mysis? salve.
+267b	MYSIS	O salve, Pamphile.
+267c	PAMPHILUS	Quid agit?
+267d	MYSIS	Rogas?
+268	MYSIS	Laborat e dolore; atque ex hoc misera sollicita est, diem
+269	MYSIS	Quia olim in hunc sunt constitutae nuptiae: tum autem hoc timet,
+270	MYSIS	Ne deseras se.
+270b	PAMPHILUS	Hem, egone istuc conari queam?
+271	PAMPHILUS	Ego propter me illam decipi miseram sinam
+272	PAMPHILUS	Quae mihi suum animum atque omnem vitam credidit,
+273	PAMPHILUS	Quam ego animo egregie caram pro uxore habuerim?
+274	PAMPHILUS	Bene et pudice eius doctum atque eductum sinam
+275	PAMPHILUS	Coactum egestate ingenium immutarier?
+276	PAMPHILUS	Non faciam.
+276b	MYSIS	Haud vereor si in te solo sit situm;
+277	MYSIS	Sed ut vim queas ferre.
+277b	PAMPHILUS	Adeone me ignavum putas,
+278	PAMPHILUS	Adeone porro ingratum, aut inhumanum, aut ferum,
+279	PAMPHILUS	Ut neque me consuetudo neque amor neque pudor
+280	PAMPHILUS	Commoveat neque commoneat ut servem fidem?
+281	MYSIS	Unum hoc scio, esse meritam ut memor esses sui.
+282	PAMPHILUS	Memor essem? o Mysis Mysis, etiam nunc mihi
+283	PAMPHILUS	Scripta illa sunt in animo dicta Chrysidis
+284	PAMPHILUS	De Glycerio. Iam ferme moriens me vocat:
+285	PAMPHILUS	Accessi: vos semotae: nos soli: incipit:
+286	PAMPHILUS	Mi Pamphile, huius formam atque aetatem vides:
+287	PAMPHILUS	Nec clam te est quam illi utraeque res nunc utiles
+288	PAMPHILUS	Et ad pudicitiam et ad rem tutandam sient.
+289	PAMPHILUS	Quod ego te per hanc dextram oro et ingenium tuum,
+290	PAMPHILUS	Per tuam fidem, perque huius solitudinem,
+291	PAMPHILUS	Te obtestor, ne abs te hanc segreges neu deseras,
+292	PAMPHILUS	Si te in germani fratris dilexi loco,
+293	PAMPHILUS	Sive haec te solum semper fecit maximi,
+294	PAMPHILUS	Seu tibi morigera fuit in rebus omnibus.
+295	PAMPHILUS	Te isti virum do amicum tutorem patrem.
+296	PAMPHILUS	Bona nostra haec tibi permitto et tuae mando fidei.
+297	PAMPHILUS	Hanc mihi in manum dat: mors continuo ipsam occupat.
+298	PAMPHILUS	Accepi: acceptam servabo.
+298b	MYSIS	Ita spero quidem.
+299	PAMPHILUS	Sed cur tu abis ab illa?
+299b	MYSIS	Obstetricem arcesso.
+299c	PAMPHILUS	Propera, atque audin’?
+300	PAMPHILUS	Verbum unum cave de nuptiis, ne ad morbum hoc etiam.
+300b	MYSIS	Teneo.
+301	CHARINUS	Quid ais Byrrhia? daturne illa Pamphilo hodie nuptum?
+301b	BYRRHIA	Sic est.
+302	CHARINUS	Qui scis?
+302b	BYRRHIA	Apud forum modo e Davo audivi.
+302c	CHARINUS	Vae misero mihi.
+303	CHARINUS	Ut animus in spe atque in timore usque antehac attentus fuit,
+304	CHARINUS	Ita postquam adempta spes est lassus cura confectus stupet.
+305	BYRRHIA	Quaeso edepol, Charine, quoniam non potest id fieri quod vis,
+306	BYRRHIA	Id velis quod possit.
+306b	CHARINUS	Nil volo aliud nisi Philumenam.
+306c	BYRRHIA	Ah,
+307	BYRRHIA	Quanto satius est te id dare operam qui istum amorem ex animo amoveas,
+308	BYRRHIA	Quam id loqui quo magis libido frustra incendatur tua.
+309	CHARINUS	Facile omnes cum valemus recta consilia aegrotis damus.
+310	CHARINUS	Tu si hic sis aliter sentias.
+310b	BYRRHIA	Age age, ut libet.
+310c	CHARINUS	Sed Pamphilum
+311	CHARINUS	Video: omnia experiri certum est prius quam pereo.
+311b	BYRRHIA	Quid hic agit?
+312	CHARINUS	Ipsum hunc orabo: huic supplicabo: amorem huic narrabo meum:
+313	CHARINUS	Credo impetrabo ut aliquot saltem nuptiis prodat dies:
+314	CHARINUS	Interea fiet aliquid, spero.
+314b	BYRRHIA	Id aliquid nihil est.
+314c	CHARINUS	Byrrhia,
+315	CHARINUS	Quid tibi videtur? adeon’ ad eum?
+315b	BYRRHIA	Quidni? Si nihil impetres,
+316	BYRRHIA	Ut te arbitretur sibi paratum moechum si illam duxerit?
+317	CHARINUS	Abin’ hinc in malam rem cum suspicione istac, scelus?
+318	PAMPHILUS	Charinum video: salve.
+318b	CHARINUS	O salve Pamphile.
+319	CHARINUS	Ad te advenio spem, salutem, auxilium, consilium expetens.
+320	PAMPHILUS	Neque pol consili locum habeo, neque auxili copiam.
+321	PAMPHILUS	Sed istuc quidnam est?
+321b	CHARINUS	Hodie uxorem ducis?
+321c	PAMPHILUS	Aiunt.
+321d	CHARINUS	Pamphile,
+322	CHARINUS	Si id facis hodie postremum me vides.
+322b	PAMPHILUS	Quid ita?
+322c	CHARINUS	Hei mihi,
+323	CHARINUS	Vereor dicere: huic dic quaeso Byrrhia.
+323b	BYRRHIA	Ego dicam.
+323c	PAMPHILUS	Quid est?
+324	BYRRHIA	Sponsam hic tuam amat.
+324b	PAMPHILUS	Nae iste haud mecum sentit: Ehodum dic mihi:
+325	PAMPHILUS	Numquidnam amplius tibi cum illa fuit Charine?
+325b	CHARINUS	Ah Pamphile
+326	CHARINUS	Nihil.
+326b	PAMPHILUS	Quam vellem.
+326c	CHARINUS	Nunc te per amicitiam et per amorem obsecro
+327	CHARINUS	Principio ut ne ducas.
+327b	PAMPHILUS	Dabo equidem operam.
+327c	CHARINUS	Sed si id non potes,
+328	CHARINUS	Aut tibi nuptiae haec sunt cordi.
+328b	PAMPHILUS	Cordi?
+328c	CHARINUS	Saltem aliquot dies
+329	CHARINUS	Profer, dum proficiscor aliquo ne videam.
+329b	PAMPHILUS	Audi nunc iam.
+330	PAMPHILUS	Ego Charine neutiquam officium liberi esse hominis puto
+331	PAMPHILUS	Cum is nihil promereat postulare id gratiae adponi sibi.
+332	PAMPHILUS	Nuptias effugere ego istas malo, quam tu adipiscier.
+333	CHARINUS	Reddidisti animum.
+333b	PAMPHILUS	Nunc si quid potes aut tute aut hic Byrrhia,
+334	PAMPHILUS	Facite, fingite, invenite, efficite qui detur tibi:
+335	PAMPHILUS	Ego id agam qui mihi ne detur.
+335b	CHARINUS	Sat habeo.
+335c	PAMPHILUS	Davom optume
+336	PAMPHILUS	Video cuius consilio fretus sum.
+336b	CHARINUS	At tu hercle haud quidquam mihi;
+337	CHARINUS	Nisi ea quae nihil opus sunt sciri. Fugin’ hinc?
+337b	BYRRHIA	Ego vero ac libens.
+338	DAVUS	Di boni, boni quid porto! sed ubi inveniam Pamphilum,
+339	DAVUS	Ut metum in quo nunc est adimam, atque expleam animum gaudio?
+340	CHARINUS	Laetus est nescio quid.
+340b	PAMPHILUS	Nihil est: nondum haec rescivit mala.
+341	DAVUS	Quem ego nunc credo, si iam audierit sibi paratas nuptias—
+342	CHARINUS	Audin’ tu illum?
+342b	DAVUS	toto me oppido exanimatum quaerere.
+343	DAVUS	Sed ubi quaeram? quo nunc primum intendam?
+343b	CHARINUS	Cessas adloqui?
+344	DAVUS	Abeo.
+344b	PAMPHILUS	Dave: ades. Resiste.
+344c	DAVUS	Quis homo est, qui me? O Pamphile,
+345	DAVUS	Te ipsum quaero. Euge Charine: ambo opportune. Vos volo.
+346	PAMPHILUS	Dave, perii.
+346b	DAVUS	Quin tu hoc audi.
+346c	PAMPHILUS	Interii.
+346d	DAVUS	Quid timeas scio.
+347	CHARINUS	Mea quidem hercle certe in dubio vita est.
+347b	DAVUS	Et quid tu scio.
+348	PAMPHILUS	Nuptiae mihi.
+348b	DAVUS	Etsi scio.
+348c	PAMPHILUS	Hodie.
+348d	DAVUS	Obtundis, tametsi intellego.
+349	DAVUS	Id paves ne ducas tu illam, tu autem ut ducas.
+349b	CHARINUS	Rem tenes.
+350	PAMPHILUS	Istuc ipsum.
+350b	DAVUS	Atque istuc ipsum nihil pericli est: me vide.
+351	PAMPHILUS	Obsecro te, quam primum hoc me libera miserum metu.
+351b	DAVUS	Hem,
+352	DAVUS	Libero; tibi uxorem non dat iam Chremes.
+352b	PAMPHILUS	Qui scis?
+352c	DAVUS	Scies.
+353	DAVUS	Tuus pater me modo prehendit: ait tibi uxorem dari
+354	DAVUS	Hodie; item alia multa quae nunc non est narrandi locus.
+355	DAVUS	Continuo ad te properans percurro ad forum ut dicam tibi haec.
+356	DAVUS	Ubi te non invenio ibi ascendo in quendam excelsum locum.
+357	DAVUS	Circumspicio; nusquam. Ibi forte huius video Byrrhiam;
+358	DAVUS	Rogo: negat vidisse. Mihi molestum. Quid agam, cogito.
+359	DAVUS	Redeunti interea ex ipsa re mihi incidit suspicio: hem,
+360	DAVUS	Paululum obsoni: ipsus tristis: de improviso nuptiae:
+361	DAVUS	Non cohaerent.
+361b	PAMPHILUS	Quorsumnam istuc?
+361c	DAVUS	Ego me continuo ad Chremem.
+362	DAVUS	Cum illo advenio solitudo ante ostium: iam id gaudeo.
+363	CHARINUS	Recte dicis.
+363b	PAMPHILUS	Perge.
+363c	DAVUS	Maneo: interea introire neminem
+364	DAVUS	Video exire neminem, matronam nullam in aedibus,
+365	DAVUS	Nil ornati, nil tumulti: accessi: intro aspexi.
+365b	PAMPHILUS	Scio.
+366	PAMPHILUS	Magnum signum.
+366b	DAVUS	Num videntur convenire haec nuptiis?
+367	PAMPHILUS	Non opinor Dave.
+367b	DAVUS	Opinor narras? non recte accipis.
+368	DAVUS	Certa res est. Etiam puerum inde abiens conveni Chremi
+369	DAVUS	Olera et pisciculos minutos ferre obolo in coenam seni.
+370	CHARINUS	Liberatus sum hodie Dave tua opera.
+370b	DAVUS	Ac nullus quidem.
+371	CHARINUS	Quid ita? Nempe huic prorsus illam non dat.
+371b	DAVUS	Ridiculum caput,
+372	DAVUS	Quasi necesse sit, si huic non dat, te illam uxorem ducere:
+373	DAVUS	Nisi vides, nisi senis amicos oras, ambis.
+373b	CHARINUS	Bene mones.
+374	CHARINUS	Ibo: etsi hercle saepe iam me spes haec frustrata est. Vale.
+375	PAMPHILUS	Quid igitur sibi vult pater? cur simulat?
+375b	DAVUS	Ego dicam tibi.
+376	DAVUS	Si id succenseat nunc quia non det tibi uxorem Chremes,
+377	DAVUS	Ipsus sibi esse iniurius videatur, neque id iniuria,
+378	DAVUS	Prius quam tuum ut sese habeat animum ad nuptias perspexerit.
+379	DAVUS	Sed si tu negaris ducere, ibi culpam in te transferet:
+380	DAVUS	Tum illae turbae fient.
+380b	PAMPHILUS	Quidvis patiar.
+380c	DAVUS	Pater est Pamphile.
+381	DAVUS	Difficile est: tum haec sola est mulier: dictum ac factum invenerit
+382	DAVUS	Aliquam causam quamobrem eiiciat oppido.
+382b	PAMPHILUS	Eiiciat?
+382c	DAVUS	Cito.
+383	PAMPHILUS	Cedo igitur quid faciam Dave?
+383b	DAVUS	Dic te ducturum.
+383c	PAMPHILUS	Hem.
+383d	DAVUS	Quid est?
+384	PAMPHILUS	Egon dicam?
+384b	DAVUS	Cur non?
+384c	PAMPHILUS	Numquam faciam.
+384d	DAVUS	Ne nega.
+385	PAMPHILUS	Suadere noli.
+385b	DAVUS	Ex ea re quid fiat vide.
+386	PAMPHILUS	Ut ab illa excludar huc concludar.
+386b	DAVUS	Non ita est.
+387	DAVUS	Nempe hoc sic esse opinor: dicturum patrem,
+388	DAVUS	Ducas volo hodie uxorem: tu, ducam, inquies:
+389	DAVUS	Cedo quid iurgabit tecum? Hic reddes omnia
+390	DAVUS	Quae nunc sunt certa ei consilia incerta ut sient,
+391	DAVUS	Sine omni periclo: nam hocce haud dubium est quin Chremes
+392	DAVUS	Tibi non det gnatam. Nec tu ea causa minueris
+393	DAVUS	Haec quae facis ne is mutet suam sententiam.
+394	DAVUS	Patri dic velle, ut cum velit tibi iure irasci non queat.
+395	DAVUS	Nam quod tu speres propulsabo facile. Uxorem his moribus
+396	DAVUS	Dabit nemo; inveniet inopem potius quam te corrumpi sinat.
+397	DAVUS	Sed si te aequo animo ferre accipiet, neglegentem feceris:
+398	DAVUS	Aliam otiosus quaeret: interea aliquid acciderit boni.
+399	PAMPHILUS	Itan credis?
+399b	DAVUS	Haud dubium id quidem est.
+399c	PAMPHILUS	Vide quo me inducas.
+399d	DAVUS	Quin taces?
+400	PAMPHILUS	Dicam. Puerum autem ne resciscat mihi esse ex illa cautio est:
+401	PAMPHILUS	Nam pollicitus sum suscepturum.
+401b	DAVUS	O facinus audax!
+401c	PAMPHILUS	Hanc fidem
+402	PAMPHILUS	Sibi me obsecravit qui se sciret non deserturum ut darem.
+403	DAVUS	Curabitur. Sed pater adest. Cave te esse tristem sentiat.
+404	SIMO	Reviso quid agant aut quid captent consili.
+405	DAVUS	Hic nunc non dubitat quin te ducturum neges.
+406	DAVUS	Venit meditatus alicunde ex solo loco:
+407	DAVUS	Orationem sperat invenisse se
+408	DAVUS	Qui differat te: proin tu fac apud te ut sies.
+409	PAMPHILUS	Modo ut possim Dave.
+409b	DAVUS	Crede inquam hoc mihi Pamphile,
+410	DAVUS	Numquam hodie tecum commutaturum patrem
+411	DAVUS	Unum esse verbum si te dices ducere.
+412	BYRRHIA	Herus me relictis rebus iussit Pamphilum
+413	BYRRHIA	Hodie observare, ut quid ageret de nuptiis
+414	BYRRHIA	Scirem: id propterea nunc hunc venientem sequor.
+415	BYRRHIA	Ipsum adeo praesto video cum Davo: hoc agam.
+416	SIMO	Utrumque adesse video.
+416b	DAVUS	Hem, serva.
+416c	SIMO	Pamphile!
+417	DAVUS	Quasi de inproviso respice ad eum.
+417b	PAMPHILUS	Ehem pater.
+418	DAVUS	Probe.
+418b	SIMO	Hodie uxorem ducas ut dixi volo.
+419	BYRRHIA	Nunc nostrae timeo parti quid hic respondeat.
+420	PAMPHILUS	Neque istic neque alibi tibi erit usquam in me mora.
+420b	BYRRHIA	Hem.
+421	DAVUS	Obmutuit.
+421b	BYRRHIA	Quid dixit?
+421c	SIMO	Facis ut te decet
+422	SIMO	Cum istuc quod postulo impetro cum gratia.
+423	DAVUS	Sum verus?
+423b	BYRRHIA	Herus, quantum audio, uxore excidit.
+424	SIMO	I nunc iam intro; ne in mora cum opus sit sies.
+425	PAMPHILUS	Eo.
+425b	BYRRHIA	Nullane in re esse homini cuiquam fidem?
+426	BYRRHIA	Verum illud verbum est, vulgo quod dici solet,
+427	BYRRHIA	Omnes sibi malle melius esse quam alteri.
+428	BYRRHIA	Ego illam vidi virginem; forma bona
+429	BYRRHIA	Memini videre: quo aequior sum Pamphilo,
+430	BYRRHIA	Si se illam in somnis quam illum amplecti maluit.
+431	BYRRHIA	Renuntiabo, ut pro hoc malo mihi det malum.
+432	DAVUS	Hic nunc me credit aliquam sibi fallaciam
+433	DAVUS	Portare, et ea me hic restitisse gratia.
+434	SIMO	Quid Davus narrat?
+434b	DAVUS	Aeque quicquam nunc quidem.
+435	SIMO	Nihilne? hem.
+435b	DAVUS	Nihil prorsus.
+435c	SIMO	Atqui expectabam quidem.
+436	DAVUS	Praeter spem evenit: sentio: hoc male habet virum.
+437	SIMO	Potin es mihi verum dicere?
+437b	DAVUS	Nihil facilius.
+438	SIMO	Num illi molestae quippiam hae sunt nuptiae
+439	SIMO	Huiusce propter consuetudinem hospitae?
+440	DAVUS	Nihil hercle: aut, si adeo, bidui est aut tridui
+441	DAVUS	Haec sollicitudo: nosti: deinde desinet.
+442	DAVUS	Etenim ipsus secum recta reputavit via.
+443	SIMO	Laudo.
+443b	DAVUS	Dum licitum est ei, dumque aetas tulit,
+444	DAVUS	Amavit: tum id clam: cavit ne umquam infamiae
+445	DAVUS	Ea res sibi esset, ut virum fortem decet:
+446	DAVUS	Nunc uxore opus est: animum ad uxorem appulit.
+447	SIMO	Subtristis visus est esse aliquantulum mihi.
+448	DAVUS	Nil propter hanc rem: sed est quod succenset tibi.
+449	SIMO	Quidnam est?
+449b	DAVUS	Puerile est.
+449c	SIMO	Quid est?
+449d	DAVUS	Nihil.
+449e	SIMO	Quin dic quid est?
+450	DAVUS	Ait nimium parce facere sumptum.
+450b	SIMO	Mene?
+450c	DAVUS	Te.
+451	DAVUS	Vix, inquit, drachmis est obsonatum decem:
+452	DAVUS	Num filio videtur uxorem dare?
+453	DAVUS	Quem, inquit, vocabo ad coenam meorum aequalium
+454	DAVUS	Potissimum nunc? et, quod dicendum hic siet,
+455	DAVUS	Tu quoque perparce nimium. Non laudo.
+455b	SIMO	Tace.
+456	DAVUS	Commovi.
+456b	SIMO	Ego istaec recte ut fiant videro.
+457	SIMO	Quidnam hoc rei est? quid hic vult veterator sibi?
+458	SIMO	Nam si hic mali est quicquam, hem illic est huic rei caput.
+459	MYSIS	Ita pol quidem res est ut dixti Lesbia:
+460	MYSIS	Fidelem haud ferme mulieri invenias virum.
+461	SIMO	Ab Andria est ancilla haec.
+461b	DAVUS	Quid narras?
+461c	SIMO	Ita est.
+462	MYSIS	Sed hic Pamphilus—
+462b	SIMO	Quid dicit?
+462c	MYSIS	firmavit fidem.
+462d	SIMO	Hem.
+463	DAVUS	Utinam aut hic surdus aut haec muta facta sit.
+464	MYSIS	Nam quod peperisset iussit tolli.
+464b	SIMO	O Iupiter!
+465	SIMO	Quid ego audio? Actum est siquidem haec vera praedicat.
+466	LESBIA	Bonum ingenium narras adolescentis.
+466b	MYSIS	Optimum.
+467	MYSIS	Sed sequere me intro, ne in mora illi sis.
+467b	LESBIA	Sequor.
+468	DAVUS	Quod remedium nunc huic malo inveniam?
+468b	SIMO	Quid hoc?
+469	SIMO	Adeone est demens? Ex peregrina? Iam scio; ah!
+470	SIMO	Vix tandem sensi stolidus.
+470b	DAVUS	Quid hic sensisse ait?
+471	SIMO	Haec primum adfertur iam mihi ab hoc fallacia:
+472	SIMO	Hanc simulant parere quo Chremetem absterreant.
+473	GLYCERIUM	Iuno Lucina fer opem, serva me, obsecro.
+474	SIMO	Hui tam cito? ridiculum: postquam ante ostium
+475	SIMO	Me audivit stare approperat. Non sat commode
+476	SIMO	Divisa sunt temporibus tibi, Dave, haec.
+476b	DAVUS	Mihin?
+477	SIMO	Num immemor es discipuli?
+477b	DAVUS	Ego quid narres nescio.
+478	SIMO	Hicine me si imparatum in veris nuptiis
+479	SIMO	Adortus esset quos mihi ludos redderet?
+480	SIMO	Nunc huius periclo fit, ego in portu navigo.
+481	LESBIA	Adhuc Archylis quae assolent quaeque oportet
+482	LESBIA	Signa esse ad salutem omnia huic esse video.
+483	LESBIA	Nunc primum fac istaec lavet: post deinde
+484	LESBIA	Quod iussi ei dari bibere et quantum imperavi
+485	LESBIA	Date: mox ego huc revertar.
+486	LESBIA	Per ecastor scitus puer est natus Pamphilo.
+487	LESBIA	Deos quaeso ut sit superstes, quandoquidem ipse est ingenio bono,
+488	LESBIA	Cumque huic est veritus optimae adulescenti facere iniuriam.
+489	SIMO	Vel hoc quis non credat qui te norit abs te esse ortum?
+489b	DAVUS	Quidnam id est?
+490	SIMO	Non imperabat coram quid opus facto esset puerperae:
+491	SIMO	Sed postquam egressa est illis quae sunt intus clamat de via.
+492	SIMO	O Dave, itan contemnor abs te? aut itane tandem idoneus
+493	SIMO	Tibi videor esse quem tam aperte fallere incipias dolis?
+494	SIMO	Saltem accurate, ut metui videar certe si resciverim.
+495	DAVUS	Certe hercle nunc hic se ipsus fallit haud ego.
+495b	SIMO	Edixin tibi,
+496	SIMO	Interminatus sum ne faceres? num veritus? quid retulit?
+497	SIMO	Credon tibi hoc, nunc peperisse hanc e Pamphilo?
+498	DAVUS	Teneo quid erret: et quid agam habeo.
+498b	SIMO	Quid taces?
+499	DAVUS	Quid credas? quasi non tibi renunciata sint haec sic fore.
+500	SIMO	Mihin quisquam?
+500b	DAVUS	Eho an tute intellexti hoc assimulari?
+500c	SIMO	Irrideor.
+501	DAVUS	Renunciatum est: nam qui istaec tibi incidit suspicio?
+502	SIMO	Qui? quia te noram.
+502b	DAVUS	Quasi tu dicas factum id consilio meo.
+503	SIMO	Certe enim scio.
+503b	DAVUS	Non satis me pernosti etiam qualis sim Simo.
+504	SIMO	Ego non te?
+504b	DAVUS	Sed si quid narrare occoepi, continuo dari
+505	DAVUS	Tibi verba censes falso: itaque hercle nihil iam muttire audeo.
+506	SIMO	Hoc ego scio unum neminem peperisse hic.
+506b	DAVUS	Intellexti.
+507	DAVUS	Sed nihilo setius mox deferent puerum huc ante ostium.
+508	DAVUS	Id ego iam nunc tibi renuntio here futurum, ut sis sciens.
+509	DAVUS	Ne tu hoc mihi posterius dicas Davi factum consilio aut dolis.
+510	DAVUS	Prorsus a me opinionem hanc tuam esse ego amotam volo.
+511	SIMO	Unde id scis?
+511b	DAVUS	Audivi et credo: multa concurrunt simul
+512	DAVUS	Qui coniecturam hanc nunc facio. Iam primum haec se e Pamphilo
+513	DAVUS	Gravidam dixit esse; inventum est falsum: nunc, postquam videt
+514	DAVUS	Nuptias domi apparari, missa est ancilla ilico
+515	DAVUS	Obstetricem arcessitum ad eam, et puerum ut afferret simul.
+516	DAVUS	Hoc nisi fit puerum ut tu videas, nihil moventur nuptiae.
+517	SIMO	Quid ais? Quom intellexeras
+518	SIMO	Id consili capere, cur non dixti extemplo Pamphilo?
+519	DAVUS	Quis igitur eum ab illa abstraxit nisi ego? nam omnes nos quidem
+520	DAVUS	Scimus quam misere hanc amarit: nunc sibi uxorem expetit.
+521	DAVUS	Postremo id mihi da negoti: tu tamen idem has nuptias
+522	DAVUS	Perge facere ita ut facis: et id spero adiuturos deos.
+523	SIMO	Immo abi intro: ibi me opperire, et quod parato opus est para.
+524	SIMO	Non impulit me haec nunc omnino ut crederem:
+525	SIMO	Atque haud scio an quae dixit sint vera omnia:
+526	SIMO	Sed parvi pendo: illud mihi multo maximum est
+527	SIMO	Quod mihi pollicitus est ipse gnatus. Nunc Chremem
+528	SIMO	Conveniam: orabo gnato uxorem: si impetro,
+529	SIMO	Quid alias malim quam hodie has fieri nuptias?
+530	SIMO	Nam gnatus quod pollicitus est haud dubium est mihi
+531	SIMO	Si nolit quin eum merito possim cogere.
+532	SIMO	Atque adeo in ipso tempore eccum ipsum obviam.
+533	SIMO	Iubeo Chremetem.
+533b	CHARINUS	O, te ipsum quaerebam.
+533c	SIMO	Et ego te.
+533d	CHARINUS	Optato advenis.
+534	CHARINUS	Aliquot me adiere ex te auditum qui aiebant hodie filiam
+535	CHARINUS	Meam nubere tuo gnato: id viso tune an illi insaniant.
+536	SIMO	Ausculta paucis: et quid ego te velim et tu quod quaeris scies.
+537	CHARINUS	Ausculto: loquere quid velis.
+538	SIMO	Per te deos oro et nostram amicitiam Chreme
+539	SIMO	Quae incepta a parvis cum aetate accrevit simul,
+540	SIMO	Perque unicam gnatam tuam et gnatum meum,
+541	SIMO	Cuius tibi potestas summa servandi datur,
+542	SIMO	Ut me adiuves in hac re, atque ita ut nuptiae
+543	SIMO	Fuerant futurae fiant.
+543b	CHARINUS	Ah ne me obsecra:
+544	CHARINUS	Quasi hoc te orando a me impetrare oporteat.
+545	CHARINUS	Alium esse censes nunc me atque olim cum dabam?
+546	CHARINUS	Si in rem est utrique ut fiant, arcessi iube.
+547	CHARINUS	Sed si ex ea re plus mali est quam commodi
+548	CHARINUS	Utrique, id oro te in commune ut consulas,
+549	CHARINUS	Quasi illa tua sit, Pamphilique ego sim pater.
+550	SIMO	Immo ita volo itaque postulo ut fiat Chreme:
+551	SIMO	Neque postulem abs te nisi ipsa res moneat.
+551b	CHARINUS	Quid est?
+552	SIMO	Irae sunt inter Glycerium et gnatum.
+552b	CHARINUS	Audio.
+553	SIMO	Ita magnae ut sperem posse avelli.
+553b	CHARINUS	Fabulae.
+554	SIMO	Profecto sic est.
+554b	CHARINUS	Sic hercle ut dicam tibi:
+555	CHARINUS	Amantium irae amoris integratio est.
+556	SIMO	Hem, id te oro ut ante eamus dum tempus datur,
+557	SIMO	Dumque eius libido occlusa est contumeliis,
+558	SIMO	Prius quam harum scelera et lacrimae confictae dolis
+559	SIMO	Reducunt animum aegrotum ad misericordiam:
+560	SIMO	Uxorem demus: spero consuetudine et
+561	SIMO	Coniugio liberali devinctum Chreme
+562	SIMO	Dein facile ex illis sese emersurum malis.
+563	CHARINUS	Tibi ita hoc videtur: at ego non posse arbitror
+564	CHARINUS	Neque illum hanc perpetuo habere, neque me perpeti.
+565	SIMO	Qui scis ergo istuc nisi periclum feceris?
+566	CHARINUS	At istuc periclum in filia fieri grave est.
+567	SIMO	Nempe incommoditas denique huc omnis redit:
+568	SIMO	Si eveniat quod Di prohibeant, discessio.
+569	SIMO	At si corrigitur, quot commoditates vide:
+570	SIMO	Principio amico filium restitueris;
+571	SIMO	Tibi generum firmum et filiae invenias virum.
+572	CHARINUS	Quid istic? si ita istuc animum induxti esse utile,
+573	CHARINUS	Nolo tibi ullum commodum in me claudier.
+574	SIMO	Merito te semper maximi feci Chreme.
+575	CHARINUS	Sed quid ais?
+575b	SIMO	Quid?
+575c	CHARINUS	Qui scis eos nunc discordare inter se?
+576	SIMO	Ipsus mihi Davus qui intimus est eorum consiliis dixit;
+577	SIMO	Et is mihi suadet nuptias quantum queam ut maturem.
+578	SIMO	Num censes faceret filium nisi sciret eadem haec velle?
+579	SIMO	Tute adeo iam eius verba audies. Heus evocate huc Davum.
+580	SIMO	Atque eccum: video ipsum foras exire.
+580b	DAVUS	Ad te ibam.
+580c	SIMO	Quidnam est?
+581	DAVUS	Cur uxor non accersitur? iam advesperascit.
+581b	SIMO	Audin tu illum?
+582	SIMO	Ego dudum non nihil veritus sum Dave abs te, ne faceres idem
+583	SIMO	Quod vulgus servorum solet dolis ut me deluderes
+584	SIMO	Propterea quod amat filius.
+584b	DAVUS	Egone istuc facerem?
+584c	SIMO	Credidi:
+585	SIMO	Idque adeo metuens vos celavi quod nunc dicam.
+585b	DAVUS	Quid?
+585c	SIMO	Scies:
+586	SIMO	Nam propemodum habeo iam fidem.
+586b	DAVUS	Tandem cognosti qui siem?
+587	SIMO	Non fuerant nuptiae futurae.
+587b	DAVUS	Quid? non?
+587c	SIMO	Sed ea gratia
+588	SIMO	Simulavi vos ut pertentarem.
+588b	DAVUS	Quid ais?
+588c	SIMO	Sic res est.
+588d	DAVUS	Vide,
+589	DAVUS	Numquam istuc ego quivi intellegere. Vah consilium callidum.
+590	SIMO	Hoc audi: ut hinc te introire iussi opportune hic fit mihi obviam.
+590b	DAVUS	Hem,
+591	DAVUS	Numnam periimus?
+591b	SIMO	Narro huic quae tu dudum narrasti mihi.
+592	DAVUS	Quidnam audio?
+592b	SIMO	Gnatam ut det oro, vixque id exoro.
+592c	DAVUS	Occidi.
+592d	SIMO	Hem,
+593	SIMO	Quid dixisti?
+593b	DAVUS	Optime inquam factum.
+593c	SIMO	Nunc per hunc nulla est mora.
+594	CHARINUS	Domum modo ibo: ut apparentur dicam: atque huc renuntio.
+595	SIMO	Nunc te oro Dave quoniam solus mihi effecisti has nuptias—
+596	DAVUS	Ego vero solus.
+596b	SIMO	corrigere mihi gnatum porro enitere.
+597	DAVUS	Faciam hercle sedulo.
+597b	SIMO	Potes nunc dum animus irritatus est.
+598	DAVUS	Quiescas.
+598b	SIMO	Age igitur ubi nunc est ipsus?
+598c	DAVUS	Mirum ni domi est.
+599	SIMO	Ibo ad eum: atque eadem haec tibi quae dixi dicam itidem illi.
+599b	DAVUS	Nullus sum.
+600	DAVUS	Quid causae est quin hinc in pistrinum recta proficiscar via?
+601	DAVUS	Nihil est preci loci relictum; iam perturbavi omnia:
+602	DAVUS	Herum fefelli; in nuptias conieci herilem filium;
+603	DAVUS	Feci hodie ut fierent insperante hoc atque invito Pamphilo. Hem
+604	DAVUS	Astutias! quod si quiessem nihil evenisset mali.
+605	DAVUS	Sed eccum video ipsum: occidi.
+606	DAVUS	Utinam mihi esset aliquid hic quo me nunc praecipitem darem.
+607	PAMPHILUS	Ubi illic est scelus qui me perdidit?
+607b	DAVUS	Perii.
+607c	PAMPHILUS	Atque hoc confiteor mihi
+608	PAMPHILUS	Iure obtigisse; quandoquidem tam iners tam nulli consili
+609	PAMPHILUS	Sum. Servon fortunas meas me commisisse futili?
+610	PAMPHILUS	Ergo pretium ob stultitiam fero: sed inultum numquam id auferet.
+611	DAVUS	Posthac incolumem sat scio fore me nunc si hoc devito malum.
+612	PAMPHILUS	Nam quid ego nunc dicam patri? Negabon velle me modo
+613	PAMPHILUS	Qui sum pollicitus ducere? Qua fiducia id facere audeam?
+614	PAMPHILUS	Nec quid me nunc faciam scio.
+614b	DAVUS	Nec quid me; atque id ago sedulo.
+615	DAVUS	Dicam aliquid iam inventurum ut huic malo aliquam producam moram.
+616	PAMPHILUS	Ohe.
+616b	DAVUS	Visus sum.
+616c	PAMPHILUS	Ehodum bone vir quid ais? viden me consiliis tuis
+617	PAMPHILUS	Miserum impeditum esse?
+617b	DAVUS	At iam expediam.
+617c	PAMPHILUS	Expedies?
+617d	DAVUS	Certe Pamphile.
+618	PAMPHILUS	Nempe ut modo.
+618b	DAVUS	Immo melius spero.
+618c	PAMPHILUS	Oh tibi ego ut credam furcifer?
+619	PAMPHILUS	Tu rem impeditam et perditam restituas? Hem quo fretus siem,
+620	PAMPHILUS	Qui me hodie ex tranquillissima re coniecisti in nuptias.
+621	PAMPHILUS	Annon dixi esse hoc futurum?
+621b	DAVUS	Dixti.
+621c	PAMPHILUS	Quid meritus?
+621d	DAVUS	Crucem.
+622	DAVUS	Sed sine paululum ad me redeam: iam aliquid dispiciam.
+622b	PAMPHILUS	Hei mihi
+623	PAMPHILUS	Cum non habeo spatium ut de te sumam supplicium ut volo:
+624	PAMPHILUS	Namque hoc tempus praecavere mihi me haud te ulcisci sinit.
+625	CHARINUS	Hocine est credibile aut memorabile
+626	CHARINUS	Tanta vecordia innata cuiquam ut siet
+627	CHARINUS	Ut malis gaudeant atque ex incommodis
+628	CHARINUS	Alterius sua ut comparent commoda? ah
+629	CHARINUS	Idne est verum? immo id est genus hominum pessimum in
+630	CHARINUS	Denegando modo quis pudor paululum adest:
+631	CHARINUS	Post ubi tempus promissa iam perfici,
+632	CHARINUS	Tum coacti necessario se aperiunt,
+633	CHARINUS	Et timent: et tamen res premit denegare:
+634	CHARINUS	Ibi tum eorum impudentissima oratio est,
+635	CHARINUS	Quis tu es? quis mihi es? cur meam tibi? Heus,
+636	CHARINUS	Proximus sum egomet mihi. Attamen Ubi fides,
+637	CHARINUS	Si roges, nihil pudet; hic ubi opus est
+638	CHARINUS	Non verentur: illic ubi nihil opus est ibi verentur.
+639	CHARINUS	Sed quid agam? adeamne ad eum, et cum eo iniuriam hanc expostulem?
+640	CHARINUS	Ingeram mala multa? Atque aliquis dicat, Nihil promoveris.
+641	CHARINUS	Multum: molestus certe ei fuero: atque animo morem gessero.
+642	PAMPHILUS	Charine et me et te imprudens, nisi quid Di respiciunt, perdidi.
+643	CHARINUS	Itane imprudens? tandem inventa est causa: solvisti fidem.
+644	PAMPHILUS	Quid tandem?
+644b	CHARINUS	Etiam nunc me ducere istis dictis postulas?
+645	PAMPHILUS	Quid istuc est?
+645b	CHARINUS	Postquam me amare dixi complacita est tibi.
+646	CHARINUS	Heu me miserum qui tuum animum ex animo spectavi meo.
+647	PAMPHILUS	Falsus es.
+647b	CHARINUS	Nonne tibi satis esse hoc visum solidum est gaudium,
+648	CHARINUS	Nisi me lactasses amantem et falsa spe produceres.
+649	CHARINUS	Habeas.
+649b	PAMPHILUS	Habeam? ah nescis quantis in malis verser miser;
+650	PAMPHILUS	Quantasque hic suis consiliis mihi confecit sollicitudines
+651	PAMPHILUS	Meus carnufex.
+651b	CHARINUS	Quid istuc tam mirum est de te si exemplum capit?
+652	PAMPHILUS	Haud istuc dicas si cognoris vel me vel amorem meum.
+653	CHARINUS	Scio: cum patre altercasti dudum: et is nunc propterea tibi
+654	CHARINUS	Succenset: nec te quivit hodie cogere illam ut duceres.
+655	PAMPHILUS	Immo etiam, quo tu minus scis aerumnas meas,
+656	PAMPHILUS	Hae nuptiae non apparabantur mihi:
+657	PAMPHILUS	Nec postulabat nunc quisquam uxorem dare.
+658	CHARINUS	Scio: tu coactus tua voluntate es.
+658b	PAMPHILUS	Mane:
+659	PAMPHILUS	Nondum scis.
+659b	CHARINUS	Scio equidem illam ducturum esse te.
+660	PAMPHILUS	Cur me enicas? Hoc audi. Numquam destitit
+661	PAMPHILUS	Instare ut dicerem me esse ducturum patri;
+662	PAMPHILUS	Suadere, orare, usque adeo donec perpulit.
+663	CHARINUS	Quis homo istuc?
+663b	PAMPHILUS	Davus.—
+663c	CHARINUS	Davus?
+663d	PAMPHILUS	interturbat.
+663e	CHARINUS	Quamobrem?
+663f	PAMPHILUS	Nescio:
+664	PAMPHILUS	Nisi mihi deos satis scio fuisse iratos qui eis auscultaverim.
+665	CHARINUS	Factum hoc est Dave?
+665b	DAVUS	Factum.
+665c	CHARINUS	Hem, quid ais scelus?
+666	CHARINUS	At tibi Di dignum factis exitium duint.
+667	CHARINUS	Eho, dic mihi, si omnes hunc coniectum in nuptias
+668	CHARINUS	Inimici vellent quod nisi hoc consilium darent?
+669	DAVUS	Deceptus sum at non defatigatus.
+669b	CHARINUS	Scio.
+670	DAVUS	Hac non successit, alia aggrediemur via.
+671	DAVUS	Nisi id putas, quia primo processit parum,
+672	DAVUS	Non posse iam ad salutem converti hoc malum.
+673	PAMPHILUS	Immo etiam: nam satis credo si advigilaveris
+674	PAMPHILUS	Ex unis geminas mihi conficies nuptias.
+675	DAVUS	Ego Pamphile hoc tibi pro servitio debeo,
+676	DAVUS	Conari manibus pedibus noctesque et dies;
+677	DAVUS	Capitis periclum adire, dum prosim tibi:
+678	DAVUS	Tuum est si quid praeter spem evenit mihi ignoscere.
+679	DAVUS	Parum succedit quod ago: at facio sedulo.
+680	DAVUS	Vel melius tute reperi, me missum face.
+681	PAMPHILUS	Cupio: restitue in quem me accepisti locum.
+682	DAVUS	Faciam.
+682b	PAMPHILUS	At iam hoc opus est.
+682c	DAVUS	Hem! sed, mane. Concrepuit a Glycerio ostium.
+683	PAMPHILUS	Nihil ad te.
+683b	DAVUS	Quaero.
+683c	PAMPHILUS	Hem, nuncin demum?
+683d	DAVUS	At iam hoc tibi inventum dabo.
+684	MYSIS	Iam ubi ubi erit inventum tibi curabo et mecum adductum
+685	MYSIS	Tuum Pamphilum: tu modo anime mi noli te macerare.
+686	PAMPHILUS	Mysis.
+686b	MYSIS	Quid est? Ehem Pamphile, opportune te mihi offers.
+686c	PAMPHILUS	Quid est?
+687	MYSIS	Orare iussit si se ames hera iam ut ad sese venias:
+688	MYSIS	Videre ait te cupere.
+688b	PAMPHILUS	Vah, perii: hoc malum integrascit.
+689	PAMPHILUS	Sicine me atque illam opera tua nunc miseros sollicitarier?
+690	PAMPHILUS	Nam idcirco arcessor, nuptias quod mihi apparari sensit.
+691	CHARINUS	Quibus quidem quam facile potuerat quiesci si hic quiesset.
+692	DAVUS	Age si hic non insanit satis sua sponte instiga.
+692b	MYSIS	Atque edepol
+693	MYSIS	Ea res est: proptereaque nunc misera in maerore est.
+693b	PAMPHILUS	Mysis,
+694	PAMPHILUS	Per omnes tibi adiuro deos numquam eam me deserturum;
+695	PAMPHILUS	Non si capiundos mihi sciam esse inimicos omnes homines.
+696	PAMPHILUS	Hanc mihi expetivi, contigit: conveniunt mores: valeant
+697	PAMPHILUS	Qui inter nos discidium volunt: hanc nisi mors mihi adimet nemo.
+698	MYSIS	Resipisco.
+698b	PAMPHILUS	Non Apollinis magis verum atque hoc responsum est.
+699	PAMPHILUS	Si poterit fieri ut ne pater per me stetisse credat
+700	PAMPHILUS	Quo minus hae fierent nuptiae, volo. Sed si id non poterit,
+701	PAMPHILUS	Id faciam in proclivi quod est per me stetisse ut credat.
+702	PAMPHILUS	Quis videor?
+702b	CHARINUS	Miser aeque atque ego.
+702c	DAVUS	Consilium quaero.
+702d	CHARINUS	Fortis!
+703	PAMPHILUS	Scio quid conere?
+703b	DAVUS	Hoc ego tibi profecto effectum reddam.
+704	PAMPHILUS	Iam hoc opus est.
+704b	DAVUS	Quin iam habeo.
+704c	CHARINUS	Quid est?
+704d	DAVUS	Huic, non tibi habeo, ne erres.
+705	CHARINUS	Sat habeo.
+705b	PAMPHILUS	Quid facies? cedo.
+705c	DAVUS	Dies mihi hic ut satis sit vereor
+706	DAVUS	Ad agendum: ne vacuum esse me nunc ad narrandum credas.
+707	DAVUS	Proinde hinc vos amolimini: nam mihi impedimento estis.
+708	PAMPHILUS	Ego hanc visam.
+708b	DAVUS	Quid tu? quo hinc te agis?
+708c	CHARINUS	Verum vis dicam?
+708d	DAVUS	Immo etiam
+709	DAVUS	Narrationis incipit mihi initium.
+709b	CHARINUS	Quid me fiet?
+710	DAVUS	Eho tu impudens non satis habes quod tibi dieculam addo
+711	DAVUS	Quantum huic promoveo nuptias?
+711b	CHARINUS	Dave attamen.
+711c	DAVUS	Quid ergo?
+712	CHARINUS	Ut ducam.
+712b	DAVUS	Ridiculum.
+712c	CHARINUS	Huc face ad me ut venias si quid poteris.
+713	DAVUS	Quid veniam? nihil habeo.
+713b	CHARINUS	At tamen siquid.
+713c	DAVUS	Age veniam.
+713d	CHARINUS	Si quid
+714	CHARINUS	Domi ero.
+714b	DAVUS	Tu Mysis dum exeo parumper opperire hic.
+715	MYSIS	Quapropter?
+715b	DAVUS	Ita facto est opus.
+715c	MYSIS	Matura.
+715d	DAVUS	Iam inquam hic adero.
+716	MYSIS	Nihilne esse proprium cuiquam? Di vestram fidem:
+717	MYSIS	Summum bonum esse herae putavi hunc Pamphilum,
+718	MYSIS	Amicum, amatorem, virum in quovis loco
+719	MYSIS	Paratum: verum ex eo nunc misera quem capit
+720	MYSIS	Dolorem! facile hic plus mali est, quam illic boni.
+721	MYSIS	Sed Davus exit. Mi homo quid istuc obsecro est?
+722	MYSIS	Quo portas puerum?
+722b	DAVUS	Mysis nunc opus est tua
+723	DAVUS	Mihi ad hanc rem exprompta memoria atque astutia.
+724	MYSIS	Quidnam incepturus?
+724b	DAVUS	Accipe a me hunc ocius,
+725	DAVUS	Atque ante nostram ianuam appone.
+725b	MYSIS	Obsecro
+726	MYSIS	Humine?
+726b	DAVUS	Ex ara hinc sume verbenas tibi
+727	DAVUS	Atque eas substerne.
+727b	MYSIS	Quamobrem id tute non facis?
+728	DAVUS	Quia si forte opus sit ad herum iurandum mihi
+729	DAVUS	Non apposuisse ut liquido possim.
+729b	MYSIS	Intelligo:
+730	MYSIS	Nova nunc religio in te istaec incessit cedo?
+731	DAVUS	Move ocius te, ut quid agam porro intelligas.
+732	DAVUS	Pro Iupiter.
+732b	MYSIS	Quid est?
+732c	DAVUS	Sponsae pater intervenit.
+733	DAVUS	Repudio quod consilium primum intenderam.
+734	MYSIS	Nescio quid narres.
+734b	DAVUS	Ego quoque hinc ab dextera
+735	DAVUS	Venire me assimulabo: tu ut subservias
+736	DAVUS	Orationi ut quomque opus sit verbis vide.
+737	MYSIS	Ego quid agas nihil intelligo: sed si quid est
+738	MYSIS	Quod mea opera opus sit vobis, aut tu plus vides,
+739	MYSIS	Manebo, ne quod vestrum remorer commodum.
+740	CHREMES	Revertor postquam quae opus fuere ad nuptias
+741	CHREMES	Gnatae paravi, ut iubeam arcessi. Sed quid hoc?
+742	CHREMES	Puer hercle est. Mulier tune apposuisti hunc?
+742b	MYSIS	Ubi illic est?
+743	CHREMES	Non mihi respondes?
+743b	MYSIS	Nusquam est: vae miserae mihi,
+744	MYSIS	Reliquit me homo atque abiit.
+744b	DAVUS	Di vestram fidem,
+745	DAVUS	Quid turbae est apud forum? quid illic hominum litigant?
+746	DAVUS	Tum annona cara est: quid dicam aliud nescio.
+747	MYSIS	Cur tu obsecro hic me solam?
+747b	DAVUS	Quae est haec fabula?
+748	DAVUS	Eho Mysis, puer hic unde est? quisve huc attulit?
+749	MYSIS	Satin sanus es qui me id rogites?
+749b	DAVUS	Quem igitur rogem?
+750	DAVUS	Qui hic neminem alium videam.
+750b	CHREMES	Miror unde sit.
+751	DAVUS	Dictura es quod rogo?
+751b	MYSIS	Au.
+751c	DAVUS	Concede ad dexteram.
+752	MYSIS	Deliras: non tute ipse?
+752b	DAVUS	Verbum si mihi
+753	DAVUS	Unum praeterquam quod te rogo faxis cave.
+754	MYSIS	Male dicis?
+754b	DAVUS	Undest? Dic clare.
+754c	MYSIS	A nobis.
+754d	DAVUS	Attatae!
+755	DAVUS	Mirum vero impudenter mulier si facit
+756	DAVUS	Meretrix.
+756b	CHREMES	Ab Andria est haec quantum intelligo.
+757	DAVUS	Adeon videmur vobis esse idonei
+758	DAVUS	In quibus sic illudatis?
+758b	CHREMES	Veni in tempore.
+759	DAVUS	Propera adeo puerum tollere hinc ab ianua:
+760	DAVUS	Mane: cave quoquam ex istoc excessis loco.
+761	MYSIS	Di te eradicent: ita me miseram territas.
+762	DAVUS	Tibi ego dico annon?
+762b	MYSIS	Quid vis?
+762c	DAVUS	At etiam rogas?
+763	DAVUS	Cedo cuium puerum hic apposuisti? dic mihi.
+764	MYSIS	Tu nescis?
+764b	DAVUS	Mitte id quod scio: dic quod rogo.
+765	MYSIS	Vestri.
+765b	DAVUS	Cuius nostri?
+765c	MYSIS	Pamphili.
+765d	DAVUS	Hem, quid? Pamphili?
+766	MYSIS	Eho, annon est?
+766b	CHREMES	Recte ego semper fugi has nuptias.
+767	DAVUS	O facinus animadvertendum.
+767b	MYSIS	Quid clamitas?
+768	DAVUS	Quemne ego heri vidi ad vos afferri vesperi?
+769	MYSIS	O hominem audacem.
+769b	DAVUS	Verum. Vidi Cantharam
+770	DAVUS	Suffarcinatam.
+770b	MYSIS	Dis pol habeo gratiam
+771	MYSIS	Quum in pariundo aliquot affuerunt liberae.
+772	DAVUS	Ne illa illum haud novit cuius causa haec incipit.
+773	DAVUS	Chremes si positum puerum ante aedes viderit
+774	DAVUS	Suam gnatam non dabit? Tanto hercle magis dabit.
+775	CHREMES	Non hercle faciet.
+775b	DAVUS	Nunc adeo ut tu sis sciens,
+776	DAVUS	Nisi puerum tollis iam ego hunc in mediam viam
+777	DAVUS	Provolvam: teque ibidem pervolvam in luto.
+778	MYSIS	Tu pol homo non es sobrius.
+778b	DAVUS	Fallacia
+779	DAVUS	Alia aliam trudit; iam susurrari audio
+780	DAVUS	Civem Atticam esse hanc.
+780b	CHREMES	Eho.
+780c	DAVUS	Coactus legibus
+781	DAVUS	Eam uxorem ducet.
+781b	MYSIS	Au obsecro an non civis est?
+782	CHREMES	Iocularium in malum insciens paene incidi.
+783	DAVUS	Quis hic loquitur? o Chreme, per tempus advenis.
+784	DAVUS	Ausculta.
+784b	CHREMES	Audivi iam omnia.
+784c	DAVUS	Ain tu? haec omnia!
+785	CHREMES	Audivi, inquam, a principio.
+785b	DAVUS	Audistine obsecro? Hem
+786	DAVUS	Scelera, hanc iam oportet in cruciatum hinc abripi.
+787	DAVUS	Hic est ille: non te credas Davum ludere.
+788	MYSIS	Me miseram: nihil pol falsi dixi mi senex.
+789	CHREMES	Novi rem omnem: est Simo intus?
+789b	DAVUS	Est.
+789c	MYSIS	Ne me attigas
+790	MYSIS	Sceleste. Si pol Glycerio non omnia haec—
+791	DAVUS	Eho inepta nescis quid sit actum?
+791b	MYSIS	Quid sciam?
+792	DAVUS	Hic socer est. Alio pacto haud poterat fieri
+793	DAVUS	Ut sciret haec quae voluimus.
+793b	MYSIS	Praediceres.
+794	DAVUS	Paullum interesse censes ex animo omnia,
+795	DAVUS	Ut fert natura, facias an de industria?
+796	CRITO	In hac habitasse platea dictum est Chrysidem
+797	CRITO	Quae sese inhoneste optavit parere hic divitias
+798	CRITO	Potius quam in patria honeste pauper viveret.
+799	CRITO	Eius morte ea ad me lege redierunt bona.
+800	CRITO	Sed quos perconter video. Salvete.
+800b	MYSIS	Obsecro
+801	MYSIS	Quem video? Estne hic Crito sobrinus Chrysidis?
+802	MYSIS	Is est.
+802b	CRITO	O Mysis, salve.
+802c	MYSIS	Salvus sis Crito.
+803	CRITO	Itan Chrysis? hem.
+803b	MYSIS	Nos quidem pol miseras perdidit.
+804	CRITO	Quid vos? quo pacto hic? satin recte?
+804b	MYSIS	Nosne? Sic
+805	MYSIS	Ut quimus aiunt, quando ut volumus non licet.
+806	CRITO	Quid Glycerium? iam hic suos parentes repperit?
+807	MYSIS	Utinam.
+807b	CRITO	An nondum etiam? Haud auspicato huc me appuli:
+808	CRITO	Nam pol si id scissem nunquam huc tetulissem pedem:
+809	CRITO	Semper enim dicta est eius haec atque habita est soror:
+810	CRITO	Quae illius fuerunt possidet: nunc me hospitem
+811	CRITO	Lites sequi quam id mihi sit facile atque utile
+812	CRITO	Aliorum exempla commonent: simul arbitror
+813	CRITO	Iam aliquem esse amicum et defensorem ei; nam fere
+814	CRITO	Grandiuscula iam profecta est illinc. Clamitent
+815	CRITO	Me sycophantam, hereditates persequi,
+816	CRITO	Mendicum: tum ipsam despoliare non licet.
+817	MYSIS	O optime hospes pol Crito antiquum obtines.
+818	CRITO	Duc me ad eam, quando huc veni, ut videam.
+818b	MYSIS	Maxime.
+819	DAVUS	Sequar hos: nolo me in tempore hoc videat senex.
+820	CHREMES	Satis iam satis Simo spectata erga te amicitia est mea:
+821	CHREMES	Satis pericli coepi adire: orandi iam finem face.
+822	CHREMES	Dum studeo obsequi tibi paene illusi vitam filiae.
+823	SIMO	Immo enim nunc quum maxime abs te postulo atque oro Chreme
+824	SIMO	Ut beneficium verbis initum dudum nunc re comprobes.
+825	CHREMES	Vide quam iniquus sis prae studio. Dum id efficias quod cupis,
+826	CHREMES	Neque modum benignitatis neque quid me ores cogitas:
+827	CHREMES	Nam si cogites, remittas iam me onerare iniuriis.
+828	SIMO	Quibus?
+828b	CHREMES	Ah! rogitas? perpulisti me ut homini adolescentulo
+829	CHREMES	In alio occupato amore, abhorrenti ab re uxoria,
+830	CHREMES	Filiam darem in seditionem atque in incertas nuptias,
+831	CHREMES	Eius labore atque eius dolore gnato ut medicarer tuo.
+832	CHREMES	Impetrasti: incepi dum res tetulit: nunc non fert; feras.
+833	CHREMES	Illam hinc civem esse aiunt: puer est natus: nos missos face.
+834	SIMO	Per ego te deos oro ut ne illis animum inducas credere
+835	SIMO	Quibus id maxime utile est illum esse quam deterrimum.
+836	SIMO	Nuptiarum gratia haec sunt ficta atque incepta omnia.
+837	SIMO	Ubi ea causa quamobrem haec faciunt erit adempta his desinent.
+838	CHREMES	Erras: cum Davo egomet vidi iurgantem ancillam.
+838b	SIMO	Scio.
+838c	CHREMES	At
+839	CHREMES	Vero vultu; quum ibi me adesse neuter tum praesenserat.
+840	SIMO	Credo; et id facturas Davus dudum praedixit mihi:
+841	SIMO	Et nescio qui tibi sum oblitus hodie ac volui dicere.
+842	DAVUS	Animo nunc iam otioso esse impero—
+842b	CHREMES	Hem Davum tibi.
+843	SIMO	Unde egreditur?
+843b	DAVUS	meo praesidio atque hospitis.
+843c	SIMO	Quid illud mali est?
+844	DAVUS	Ego commodiorem hominem, adventum, tempus non vidi.
+844b	SIMO	Scelus,
+845	SIMO	Quem nam hic laudat?
+845b	DAVUS	Omnis res est iam in vado.
+845c	SIMO	Cesso alloqui?
+846	DAVUS	Herus est: quid agam?
+846b	SIMO	O salve bone vir.
+846c	DAVUS	Ehem Simo! o noster Chreme!
+847	DAVUS	Omnia apparata iam sunt intus.
+847b	SIMO	Curasti probe.
+848	DAVUS	Ubi voles arcesse.
+848b	SIMO	Bene sane; id enimvero hinc nunc abest.
+849	SIMO	Etiam tu hoc respondes? quid istic tibi negoti est?
+849b	DAVUS	Mihine?
+850	SIMO	Ita.
+850b	DAVUS	Mihine?
+850c	SIMO	Tibi ergo.
+850d	DAVUS	Modo introii.
+850e	SIMO	Quasi ego, quam dudum, rogem.
+851	DAVUS	Cum tuo gnato una.
+851b	SIMO	Anne est intus Pamphilus? crucior miser.
+852	SIMO	Eho, non tu dixti esse inter eos inimicitias, carnufex?
+853	DAVUS	Sunt.
+853b	SIMO	Cur igitur hic est?
+853c	CHREMES	Quid illum census? cum illa litigat.
+854	DAVUS	Immo vero indignum Chreme iam facinus faxo ex me audias.
+855	DAVUS	Nescio quis senex modo venit: ellum confidens, catus.
+856	DAVUS	Quum faciem videas videtur esse quantivis preti.
+857	DAVUS	Tristis severitas inest in vultu, atque in verbis fides.
+858	SIMO	Quidnam apportas?
+858b	DAVUS	Nihil equidem nisi quod illum audivi dicere.
+859	SIMO	Quid ait tandem?
+859b	DAVUS	Glycerium se scire civem esse Atticam.
+859c	SIMO	Hem,
+860	SIMO	Dromo, Dromo.
+860b	DAVUS	Quid est?
+860c	SIMO	Dromo.
+860d	DAVUS	Audi.
+860e	SIMO	Verbum si addideris. Dromo.
+861	DAVUS	Audi, obsecro.
+861b	DROMO	Quid vis?
+861c	SIMO	Sublimem hunc intro rape, quantum potes.
+862	DROMO	Quem?
+862b	SIMO	Davum.
+862c	DAVUS	Quamobrem?
+862d	SIMO	Quia libet: rape, inquam.
+862e	DAVUS	Quid feci?
+862f	SIMO	Rape.
+863	DAVUS	Si quicquam invenies me mentitum, occidito.
+863b	SIMO	Nihil audio.
+864	SIMO	Ego iam te commotum reddam.
+864b	DAVUS	Tamen etsi hoc verum est?
+864c	SIMO	Tamen.
+865	SIMO	Cura asservandum vinctum: atque audin? quadrupedem constringito.
+866	SIMO	Age nunc iam: ego pol hodie, si vivo, tibi
+867	SIMO	Ostendam herum quid sit pericli fallere,
+868	SIMO	Et illi, patrem.
+868b	CHREMES	Ah, ne saevi tantopere.
+868c	SIMO	O Chreme,
+869	SIMO	Pietatem gnati! nonne te miseret mei;
+870	SIMO	Tantum laborem capere ob talem filium?
+871	SIMO	Age Pamphile, exi Pamphile: ecquid te pudet?
+872	PAMPHILUS	Quis me vult? perii: pater est.
+872b	SIMO	Quid ais, omnium—?
+872c	CHREMES	Ah,
+873	CHREMES	Rem potius ipsam dic, ac mitte male loqui.
+874	SIMO	Quasi quicquam in hunc iam gravius dici possiet.
+875	SIMO	Ain tandem? civis Glycerium est?
+875b	PAMPHILUS	Ita praedicant.
+876	SIMO	Ita praedicant! O ingentem confidentiam!
+877	SIMO	Num cogitat quid dicat? num facti piget?
+878	SIMO	Num eius color pudoris signum usquam indicat?
+879	SIMO	Adeo impotenti esse animo ut praeter civium
+880	SIMO	Morem atque legem et sui voluntatem patris
+881	SIMO	Tamen hanc habere studeat cum summo probro?
+882	PAMPHILUS	Me miserum!
+882b	SIMO	Hem! modone id demum sensti Pamphile?
+883	SIMO	Olim istuc, olim, cum ita animum induxti tuum
+884	SIMO	Quod cuperes aliquo pacto efficiendum tibi,
+885	SIMO	Eodem die istuc verbum vere in te accidit.
+886	SIMO	Sed quid ego? cur me excrucio? cur me macero
+887	SIMO	Cur meam senectutem huius sollicito amentia? an
+888	SIMO	Ut pro huius peccatis ego supplicium sufferam?
+889	SIMO	Immo habeat; valeat; vivat cum illa.
+889b	PAMPHILUS	Mi pater.
+890	SIMO	Quid mi pater? quasi tu huius indigeas patris.
+891	SIMO	Domus, uxor, liberi inventi invito patre:
+892	SIMO	Adducti qui illam civem hinc dicant: viceris.
+893	PAMPHILUS	Pater licetne pauca?
+893b	SIMO	Quid dices mihi?
+894	CHREMES	Tamen Simo audi.
+894b	SIMO	Ego audiam? quid ego audiam
+895	SIMO	Chreme?
+895b	CHREMES	At tandem dicat sine.
+895c	SIMO	Age dicat; sino.
+896	PAMPHILUS	Ego me amare hanc fateor: si id peccare est, fateor id quoque.
+897	PAMPHILUS	Tibi pater me dedo: quidvis oneris impone; impera.
+898	PAMPHILUS	Vis me uxorem ducere? hanc amittere? ut potero, feram.
+899	PAMPHILUS	Hoc modo te obsecro, ut ne credas a me allegatum hunc senem.
+900	PAMPHILUS	Sine me expurgem atque illum huc coram adducam.
+900b	SIMO	Adducas!
+900c	PAMPHILUS	Sine, pater.
+901	CHREMES	Aequum postulat: da veniam.
+901b	PAMPHILUS	Sine te hoc exorem.
+901c	SIMO	Sino.
+902	SIMO	Quidvis cupio dum ne ab hoc me falli comperiar Chreme.
+903	CHREMES	Pro peccato magno paulum supplici satis est patri.
+904	CRITO	Mitte orare: una harum quaevis causa me ut faciam monet;
+905	CRITO	Vel tu, vel quod verum est, vel quod ipsi cupio Glycerio.
+906	CHREMES	Andrium ego Critonem video? certe is est.
+906b	CRITO	Salvus sis, Chreme.
+907	CHREMES	Quid tu Athenas insolens?
+907b	CRITO	Evenit: sed hicine est Simo?
+908	CHREMES	Hic.
+908b	SIMO	Men quaeris? eho tu Glycerium hinc civem esse ais?
+909	CRITO	Tu negas?
+909b	SIMO	Itane huc paratus advenis?
+909c	CRITO	Qua de re?
+909d	SIMO	Rogas?
+910	SIMO	Tune impune haec facias? tune hic homines adolescentulos
+911	SIMO	Imperitos rerum, eductos libere, in fraudem illicis?
+912	SIMO	Sollicitando et pollicitando eorum animos lactas—?
+912b	CRITO	Sanusne es?
+913	SIMO	Ac meretricios amores nuptiis conglutinas?
+914	PAMPHILUS	Perii! metuo ut substet hospes.
+914b	CHREMES	Si Simo hunc noris satis,
+915	CHREMES	Non ita arbitrere: bonus est hic vir.
+915b	SIMO	Hic vir sit bonus?
+916	SIMO	Itane attemperate venit hodie in ipsis nuptiis,
+917	SIMO	Ut veniret antehac nunquam? est vero huic credendum Chreme?
+918	PAMPHILUS	Ni metuam patrem, habeo pro illa re illum quod moneam probe.
+919	SIMO	Sycophanta.
+919b	CRITO	Hem!
+919c	CHREMES	Sic Crito est hic: mitte.
+919d	CRITO	Videat qui siet.
+920	CRITO	Si mihi pergit quae volt dicere, ea quae non volt audiet.
+921	CRITO	Ego istaec moveo, aut curo? non tu tuum malum aequo animo feres?
+922	CRITO	Nam ego quae dico vera an falsa audieris iam sciri potest.
+923	CRITO	Atticus quidam olim navi fracta apud Andrum eiectus est,
+924	CRITO	Et istaec una parva virgo: tum ille egens forte applicat
+925	CRITO	Primum ad Chrysidis patrem se.
+925b	SIMO	Fabulam inceptat.
+925c	CHREMES	Sine.
+926	CRITO	Itane vero obturbat?
+926b	CHREMES	Perge.
+926c	CRITO	Tum is mihi cognatus fuit
+927	CRITO	Qui eum recepit. Ibi ego audivi ex illo sese esse Atticum.
+928	CRITO	Is ibi mortuus est.
+928b	CHREMES	Eius nomen?
+928c	CRITO	Nomen tam cito?
+928d	PAMPHILUS	Phania.
+929	CHREMES	Hem, perii.
+929b	CRITO	Verum hercle opinor fuisse Phaniam: hoc certo scio
+930	CRITO	Rhamnusium se aiebat esse.
+930b	CHREMES	O Iupiter!
+930c	CRITO	Eadem haec Chreme
+931	CRITO	Multi alii in Andro tum audivere.
+931b	CHREMES	Utinam id sit quod spero. Eho, dic mihi,
+932	CHREMES	Quid eam tum? suamne esse aibat?
+932b	CRITO	Non.
+932c	CHREMES	Cuiam igitur?
+932d	CRITO	Fratris filiam.
+933	CHREMES	Certe mea est.
+933b	CRITO	Quid ais?
+933c	SIMO	Quid tu ais?
+933d	PAMPHILUS	Arrige aures Pamphile.
+934	SIMO	Qui credis?
+934b	CHREMES	Phania ille frater meus fuit.
+934c	SIMO	Noram et scio.
+935	CHREMES	Is hinc bellum fugiens, meque in Asiam persequens, proficiscitur.
+936	CHREMES	Tum illam relinquere hic est veritus; postilla nunc primum audio
+937	CHREMES	Quid illo sit factum.
+937b	PAMPHILUS	Vix sum apud me, ita animus commotus est metu,
+938	PAMPHILUS	Spe, gaudio, mirando hoc tanto tam repentino bono.
+939	SIMO	Nae istam multimodis tuam inveniri gaudeo.
+939b	PAMPHILUS	Credo pater.
+940	CHREMES	At mihi unus scrupulus etiam restat qui me male habet.
+940b	PAMPHILUS	Dignus es
+941	PAMPHILUS	Cum tua religione odium: nodum in scirpo quaeris.
+941b	CRITO	Quid istuc est?
+942	CHREMES	Nomen non convenit.
+942b	CRITO	Fuit hercle huic aliud parvae.
+942c	CHREMES	Quid Crito?
+943	CHREMES	Numquid meministi?
+943b	CRITO	Id quaero.
+943c	PAMPHILUS	Egone huius memoriam patiar meae
+944	PAMPHILUS	Voluptati obstare, cum egomet possim in hac re medicari mihi?
+945	PAMPHILUS	Non patiar. Heus Chreme quod quaeris, Pasibula est.
+945b	CRITO	Ipsa est.
+945c	CHREMES	Ea est.
+946	PAMPHILUS	Ex ipsa millies audivi.
+946b	SIMO	Omnes nos gaudere hoc Chreme
+947	SIMO	Te credo credere.
+947b	CHREMES	Ita me Di ament, credo.
+947c	PAMPHILUS	Quid restat, pater?
+948	SIMO	Iam dudum res reduxit me ipsa in gratiam.
+948b	PAMPHILUS	O lepidum patrem!
+949	PAMPHILUS	De uxore, ita ut possedi, nihil mutat Chremes.
+949b	CHREMES	Causa optima est,
+950	CHREMES	Nisi quid pater ait aliud.
+950b	PAMPHILUS	Nempe.
+950c	SIMO	Id scilicet.
+950d	CHREMES	Dos Pamphile est
+951	CHREMES	Decem talenta.
+951b	PAMPHILUS	Accipio.
+951c	CHREMES	Propero ad filiam. Eho mecum Crito:
+952	CHREMES	Nam illam me credo haud nosse.
+952b	SIMO	Cur non illam huc transferri iubes?
+953	PAMPHILUS	Recte admones. Davo ego istuc dedam iam negoti.
+953b	SIMO	Non potest.
+954	PAMPHILUS	Qui non potest?
+954b	SIMO	Quia habet aliud magis ex sese et maius.
+954c	PAMPHILUS	Quidnam?
+954d	SIMO	Vinctus est.
+955	PAMPHILUS	Pater non recte vinctus est.
+955b	SIMO	Haud ita iussi.
+955c	PAMPHILUS	Iube solvi obsecro.
+956	SIMO	Age fiat.
+956b	PAMPHILUS	At matura.
+956c	SIMO	Eo intro.
+956d	PAMPHILUS	O faustum et felicem hunc diem!
+957	CHARINUS	Proviso quid agat Pamphilus; atque eccum.
+957b	PAMPHILUS	Aliquis forsan me putet
+958	PAMPHILUS	Non putare hoc verum: at mihi nunc sic esse hoc verum libet.
+959	PAMPHILUS	Ego Deorum vitam propterea sempiternam esse arbitror
+960	PAMPHILUS	Quod voluptates eorum propriae sunt; nam mihi immortalitas
+961	PAMPHILUS	Parta est, si nulla aegritudo huic gaudio intercesserit.
+962	PAMPHILUS	Sed quem ego mihi potissimum optem nunc cui haec narrem dari?
+963	CHARINUS	Quid illud gaudi est?
+963b	PAMPHILUS	Davum video: nemo est quem mallem omnium;
+964	PAMPHILUS	Nam hunc scio mea solide solum gavisurum gaudia.
+965	DAVUS	Pamphilus ubinam hic est?
+965b	PAMPHILUS	Dave.
+965c	DAVUS	Quis homo est?
+965d	PAMPHILUS	Ego sum.
+965e	DAVUS	O Pamphile.
+966	PAMPHILUS	Nescis quid mihi obtigerit.
+966b	DAVUS	Certe; sed quid mihi obtigerit scio.
+967	PAMPHILUS	Et quidem ego.
+967b	DAVUS	More hominum evenit ut quod sim nactus mali
+968	DAVUS	Prius rescisceres tu quam ego illud quod tibi evenit boni.
+969	PAMPHILUS	Mea Glycerium suos parentes repperit.
+969b	DAVUS	O factum bene!
+969c	CHARINUS	Hem!
+970	PAMPHILUS	Pater amicus summus nobis.
+970b	DAVUS	Quis?
+970c	PAMPHILUS	Chremes.
+970d	DAVUS	Narras probe.
+971	PAMPHILUS	Nec mora ulla est quin eam uxorem ducam.
+971b	CHARINUS	Num ille somniat
+972	CHARINUS	Ea quae vigilans voluit?
+972b	PAMPHILUS	Tum de puero Dave?
+972c	DAVUS	Ah desine.
+973	DAVUS	Solus est quem diligunt Di.
+973b	CHARINUS	Salvus sum si haec vera sunt.
+974	CHARINUS	Colloquar.
+974b	PAMPHILUS	Quis homo est? O Charine in tempore ipso mihi advenis.
+975	CHARINUS	Bene factum.
+975b	PAMPHILUS	Audistine?
+975c	CHARINUS	Omnia: age me in tuis secundis respice.
+976	CHARINUS	Tuus est nunc Chremes: facturum quae voles scio esse omnia.
+977	PAMPHILUS	Memini: atque adeo longum est nos illum expectare dum exeat.
+978	PAMPHILUS	Sequere hac me intus ad Glycerium nunc. Tu Dave abi domum:
+979	PAMPHILUS	Propere arcesse hinc qui auferant eam. Quid stas? quid cessas?
+979b	DAVUS	Eo.
+980	DAVUS	Ne expectetis dum exeant huc: intus despondebitur;
+981	DAVUS	Intus transigetur si quid est quod restet.
+981b	Ω	Plaudite.

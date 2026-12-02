@@ -1,0 +1,1186 @@
+ref	speaker	text
+1	PROLOGVS	Hoc agite sultis, spectatores, nunciam,
+2	PROLOGVS	quae quidem mihi atque vobis res vertat bene
+3	PROLOGVS	gregique huíc et dominis atque conductoribus.
+4	PROLOGVS	face nunciam tu, praeco, omnem auritum poplum.
+5	PROLOGVS	age nunc reside, cave modo ne gratiis.
+6	PROLOGVS	nunc quid processerim huc et quid mihi voluerim
+7	PROLOGVS	dicam: ut sciretis nomen huius fabulae;
+8	PROLOGVS	nam quod ad argumentum attinet, sane brevest.
+9	PROLOGVS	nunc quod me dixi velle vobis dicere,
+10	PROLOGVS	dicam: húic nomen graece Onagost fabulae;
+11	PROLOGVS	Demophilus scripsit, Maccus vortit barbare;
+12	PROLOGVS	Asinariam volt esse, si per vos licet.
+13	PROLOGVS	inest lepos ludusque in hac comoedia,
+14	PROLOGVS	ridicula res est. date benigne operam mihi,
+15	PROLOGVS	ut vos, ut alias, pariter nunc Mars adiuvet.
+16	Libanvs	Sicut tuom vis unicum gnatum tuae
+17	Libanvs	superesse vitae sospitem et superstitem,
+18	Libanvs	ita ted obtestor per senectutem tuam
+19	Libanvs	perque illam, quam tu metuis, uxorem tuam,
+20	Libanvs	si quid med erga hodie falsum dixeris,
+21	Libanvs	ut tibi superstes uxor aetatem siet
+22	Libanvs	atque illa viva vivos ut pestem oppetas.
+23	Demaenetvs	Per Dium Fidium quaeris: iurato mihi
+24	Demaenetvs	video necesse esse eloqui quidquid roges.
+25	Demaenetvs	ita me obstinate adgressu'sadgressus es, ut non audeam
+26	Demaenetvs	profecto, percontanti quin promam omnia.
+27	Demaenetvs	proinde actutum istuc quid sit quod scire expetis
+28	Demaenetvs	eloquere: ut ipse scibo, te faciam ut scias.
+29	Libanvs	Dic obsecro hercle serio quod te rogem,
+30	Libanvs	cave míhi mendaci quicquam.
+30b	Demaenetvs	Quin tu ergo rogas?
+31	Libanvs	Num me illuc ducis, ubi lapis lapidem terit?
+32	Demaenetvs	Quid istúc est? aut ubi istúc est terrarum loci?
+33	Libanvs	Vbi flent nequam homines, qui polentam pinsitant.
+34	Libanvs	apud fústitudinas, ferricrepinas insulas,
+35	Libanvs	ubi vivos homines mortui incursant boves.
+36	Demaenetvs	Modo pol percepi, Libane, quid istuc sit loci:
+37	Demaenetvs	ubi fit polenta, te fortasse dicere.
+37b	Libanvs	Ah,
+38	Libanvs	neque hercle ego istuc dico nec dictum volo,
+39	Libanvs	teque obsecro hercle ut quae locutu'slocutus es despuas.
+40	Demaenetvs	Fiat, geratur mos tibi.
+40b	Libanvs	Age, age usque excrea.
+41	Demaenetvs	Etiamne?
+41b	Libanvs	Age quaeso hercle usque ex penitis faucibus.
+42	Libanvs	etiam amplius.
+42b	Demaenetvs	Nam quo usque?
+42c	Libanvs	Vsque ad mortem volo.
+43	Demaenetvs	Cave sís malam rem.
+43b	Libanvs	Vxoris dico, non tuam.
+44_45	Demaenetvs	Dono te ob istuc dictum, ut expers sis metu.
+46	Libanvs	Di tibi dent quaecumque optes.
+46b	Demaenetvs	Redde operam mihi.
+47	Demaenetvs	cur hoc ego ex te quaeram? aut cur miniter tibi
+48	Demaenetvs	propterea quod me non scientem feceris?
+49	Demaenetvs	aut cur postremo filio suscenseam,
+50	Demaenetvs	patres ut faciunt ceteri?
+50b	Libanvs	Quid istúc novi est?
+51	Libanvs	demiror quid sit et quo evadat sum in metu.
+52	Demaenetvs	Equidem scio iam, filius quod amet meus
+53	Demaenetvs	istanc meretricem e proxumo Philaenium.
+54	Demaenetvs	estne hoc ut dico, Libane?
+54b	Libanvs	Rectam instas viam.
+55	Libanvs	ea res est. sed eum morbus invasit gravis.
+56	Demaenetvs	Quid morbi est?
+56b	Libanvs	Quia non suppetunt dictis data.
+57	Demaenetvs	Tune es adiutor nunc amanti filio?
+58	Libanvs	Sum vero, et alter noster est Leonida.
+59	Demaenetvs	Bene hercle facitis ét a me initis gratiam.
+60	Demaenetvs	verum meam uxorem, Libane, nescis qualis sit?
+61	Libanvs	Tu primus sentis, nos tamen in pretio sumus.
+62	Demaenetvs	Fateór eam esse importunam atque incommodam.
+63	Libanvs	Posterius istuc dicis quam credo tibi.
+64	Demaenetvs	Omnes parentes, Libane, liberis suis,
+65	Demaenetvs	qui mi auscultabunt, facient obsequellam†
+66	Demaenetvs	quippe quí mage amico utantur gnato et benevolo.
+67	Demaenetvs	atque ego me id facere studeo, volo amari a meis;
+68	Demaenetvs	volo mé patris mei similem, qui causa mea
+69	Demaenetvs	nauclerico ipse ornatu per fallaciam
+70	Demaenetvs	quam amabam abduxit ab lenone mulierem;
+71	Demaenetvs	neque puduit eum id aetatis sycophantias
+72	Demaenetvs	struere et beneficiis me emere gnatum suom sibi.
+73	Demaenetvs	eos mé decretumst persequi mores patris.
+74	Demaenetvs	nam me hodie oravit Argyrippus filius,
+75	Demaenetvs	uti sibi amanti facerem argenti copiam;
+76	Demaenetvs	et íd ego percupio obsequi gnato meo.
+77	Demaenetvs	volo amori obsecutum illius, volo amet me patrem.
+78	Demaenetvs	quamquam illum mater arte contenteque habet,
+79	Demaenetvs	patres ut consueverunt: ego mitto omnia haec.
+80	Demaenetvs	praesertim quom is me dignum quoi concrederet
+81	Demaenetvs	habuit, me habere honorem eius ingenio decet;
+82	Demaenetvs	quom me adiit, ut pudentem gnatum aequomst patrem,
+83	Demaenetvs	cupio esse amicae quod det argentum suae.
+84	Libanvs	Cupis id quod cupere te nequiquam intellego.
+85	Libanvs	dotalem servom Sauream uxor tua
+86	Libanvs	adduxit, cui plus in manu sit quam tibi.
+87	Demaenetvs	Argentum accepi, dote imperium vendidi.
+88	Demaenetvs	nunc verba in pauca conferam quid te velim.
+89	Demaenetvs	viginti iam usust filio argenti minis:
+90	Demaenetvs	face id ut paratum iam sit.
+90b	Libanvs	Vnde gentium?
+91	Demaenetvs	Me defraudato.
+91b	Libanvs	Maxumas nugas agis:
+92	Libanvs	nudo detrahere vestimenta me iubes.
+93	Libanvs	defraudem te ego? age sís, tu sine pennis vola.
+94	Libanvs	tene ego defraudem, cui ipsi nihil est in manu,
+95	Libanvs	nisi quid tu porro uxorem defraudaveris?
+96	Demaenetvs	Qua me, qua uxorem, qua tu servom Sauream
+97	Demaenetvs	potes, circumduce, aufer; promitto tibi
+98	Demaenetvs	non offuturum, si id hodie effeceris.
+99	Libanvs	Iubeas una opera me piscari in aere,
+100	Libanvs	venari autem rete iaculo in medio mari.†
+101	Demaenetvs	Tibi optionem sumito Leonidam,
+102	Demaenetvs	fabricare quidvis, quidvis comminiscere:
+103	Demaenetvs	perficito, argentum hodie ut habeat filius,
+104	Demaenetvs	amicae quod det.
+104b	Libanvs	Quid ais tu, Demaenete?
+105	Demaenetvs	Quid vis?
+105b	Libanvs	Si forte in insidias devenero,
+106	Libanvs	tun redimes me, si me hostes interceperint?
+107	Demaenetvs	Redimam.
+107b	Libanvs	Tum tu igitur aliud cura quid lubet.
+108	Libanvs	ego eo ad forum, nisi quid vis.
+108b	Demaenetvs	Ei, bene ambula.
+109	Demaenetvs	atque audin etiam?
+109b	Libanvs	Ecce.
+109c	Demaenetvs	Si quid te volam,
+110	Demaenetvs	ubi eris?
+110b	Libanvs	Vbicumque libitum erit animo meo.
+111	Libanvs	profecto nemo est quem iam dehinc metuam mihi
+112	Libanvs	ne quid nocere possit, cum tu mihi tua
+113	Libanvs	oratione omnem animum ostendisti tuom.
+114	Libanvs	quin te quoque ipsum facio haud magni, si hoc patro.
+115	Libanvs	pergam quo occepi atque ibi consilia exordiar.
+116	Demaenetvs	Audin tu? apud Archibulum ego ero argentarium.
+117	Libanvs	Nempe in foro?
+117b	Demaenetvs	Ibi, si quid opus fuerit.
+117c	Libanvs	Meminero.—
+118	Demaenetvs	Non esse servos peior hoc quisquam potest
+119	Demaenetvs	nec magis versutus nec quo ab caveas aegrius.
+120	Demaenetvs	eidem homini, si quid recte curatum velis,
+121	Demaenetvs	mandes: moriri sese misere mavolet,
+122	Demaenetvs	quam non perfectum reddat quod promiserit.
+123	Demaenetvs	nam ego illud argentum tam paratum filio
+124	Demaenetvs	scio esse quam me hunc scipionem contui.
+125	Demaenetvs	sed quid ego cesso ire ad forum, quo inceperam?
+126	Demaenetvs	atque ibi manebo apud argentarium.—
+127	Argyrippvs	Sícine hoc fít? foras aédibus me éici?
+128	Argyrippvs	promerenti optume hocin preti redditur?
+129	Argyrippvs	bene merenti mala es, male merenti bona es;
+130	Argyrippvs	at malo cum tuo, nam iam ex hoc loco
+131	Argyrippvs	íbo ego ad trés viros vóstraque ibi nómina
+132	Argyrippvs	faxo erunt, capitis te perdam ego et filiam,
+133	Argyrippvs	pérlecebrae, pérmities, ádulescentum exitium.
+134	Argyrippvs	nám mare haud ést mare, vós mare acérrumum;
+135	Argyrippvs	nam in mari repperi, hic elavi bonis.
+136	Argyrippvs	ingrata atque inrita esse omnia intellego
+137	Argyrippvs	quae dedi et quod bene feci, at posthac tibi
+138	Argyrippvs	mále quod potero fácere faciam, méritoque id faciám tuo.
+139	Argyrippvs	ego pol te redigam eodem unde orta es, ad egestatis terminos,
+140	Argyrippvs	ego edepol te faciam ut quae sis nunc et quae fueris scias.
+141	Argyrippvs	quae prius quam ístam adii atque amans ego animum méum isti dedi,
+142	Argyrippvs	sordido vitam oblectabas pane in pannis inopia,
+143	Argyrippvs	atque ea si érant, magnás habebas omnibus dis gratias;
+144	Argyrippvs	eadem nunc, cum est melius, me, cuius opera est, ignoras mala.
+145	Argyrippvs	reddam ego te ex fera fame mansuetem, me specta modo.
+146	Argyrippvs	nam isti quid suscenseam ipsi? nihil est, nihil quicquam meret;
+147	Argyrippvs	tuo facit iussu, tuo imperio paret: mater tu, eadem era es.
+148	Argyrippvs	té ego ulciscar, té ego ut digna es perdam atque ut de me meres.
+149	Argyrippvs	at scelesta viden ut ne id quidem, me dignum esse existumat
+150	Argyrippvs	quém adeat, quem conloquatur quoique irato supplicet?
+151	Argyrippvs	atque eccam inlecebra exit tandem; opinor hic ante ostium
+152	Argyrippvs	meo modo loquar quaé volam, quoniam intus non licitum est mihi.
+153	Cleareta	Vnum quodque istorum verbum nummis Philippis aureis
+154	Cleareta	non potest auferre hinc a me si quis emptor venerit;
+155	Cleareta	nec recte quae tu in nos dicis, aurum atque argentum merumst:
+156	Cleareta	fixus hic apud nós est animus tuos clavo Cupidinis.
+157	Cleareta	remigio veloque quantum poteris festina et fuge:
+158	Cleareta	quam magis té in altum capessis, tam aestus te in portum refert.
+159	Argyrippvs	Ego pol istum portitorem privabo portorio;
+160	Argyrippvs	ego te dehinc ut merita es de me et mea re tractare exsequar,
+161	Argyrippvs	quom tu med ut meritus sum non tractas atque eicis domo.
+162	Cleareta	Magis istuc percipimus lingua dici, quam factis fore.
+163	Argyrippvs	Solus solitudine ego ted atque ab egestate abstuli;
+164	Argyrippvs	solus si ductem, referre gratiam numquam potes.
+165	Cleareta	Solus ductato, si semper solus quae poscam dabis;
+166	Cleareta	semper tibi promissum habeto hac lege, dum superes datis.
+167	Argyrippvs	Qui modus dandi? nam numquam tu quidem expleri potes;
+168	Argyrippvs	modo quom accepisti, haud multo post aliquid quod poscas paras.
+169	Cleareta	Quid modist ductando, amando? numquamne expleri potes?
+170	Cleareta	modo remisisti, continuo iam ut remittam ad te rogas.
+171	Argyrippvs	Dedi equidem quod mecum egisti.
+171b	Cleareta	Et tibi ego misi mulierem:
+172	Cleareta	par pari datum hostimentumst, opera pro pecunia.
+173	Argyrippvs	Male agis mecum.
+173b	Cleareta	Quid me accusas, si facio officium meum?
+174	Cleareta	nam neque fictum usquamst neque pictum neque scriptum in poematis
+175	Cleareta	ubi lena bene agat cum quiquam amante, quae frugi esse volt.
+176	Argyrippvs	Mihi quidem te parcere aequomst tandem, ut tibi durem diu.
+177	Cleareta	Non tu scis? quae amanti parcet, eadem sibi parcet parum.
+178	Cleareta	quasi piscis, itidemst amator lenae: nequam est, nisi recens;
+179	Cleareta	is habet sucum, is suavitatem, eum quo vis pacto condias,
+180	Cleareta	vel patinarium vel assum, verses quo pacto lubet:
+181	Cleareta	is dare volt, is se aliquid posci, nam ibi de pleno promitur;
+182	Cleareta	neque ille scit quid det, quid damni faciat: illi rei studet.
+183	Cleareta	volt placere sese amicae, volt mihi, volt pedisequae,
+184	Cleareta	volt famulis, volt etiam ancillis; et quoque catulo meo
+185	Cleareta	subblanditur novos amator, se ut quom videat gaudeat.
+186	Cleareta	vera dico: ad suom quemque hominem quaestum esse aequomst callidum.
+187	Argyrippvs	Perdidici istaec esse vera damno cum magno meo.
+188	Cleareta	Si ecastor nunc habeas quod des, alia verba praehibeas;
+189	Cleareta	nunc quia nihil habes, maledictis te eam ductare postulas.
+190	Argyrippvs	Non meum est.
+190b	Cleareta	Nec meum quidem edepol, ad te ut mittam gratiis.
+191	Cleareta	verum aetatis atque honoris gratia hoc fiet tui,
+192	Cleareta	quia nobis lucro fuisti potius quam decori tibi:
+193	Cleareta	si mihi dantur duo talenta argenti numerata in manum,
+194	Cleareta	hanc tibi noctem honoris causa gratiis dono dabo.
+195	Argyrippvs	Quid si non est?
+195b	Cleareta	Tibi non esse credam, illa alio ibit tamen.
+196	Argyrippvs	Vbi illaec quae dedi ante?
+196b	Cleareta	Abusa. nam si ea durarent mihi,
+197	Cleareta	mulier mitteretur ad te, numquam quicquam poscerem.
+198	Cleareta	diem aquam solem lunam noctem, haec argento non emo:
+199	Cleareta	ceterum quae volumus uti Graeca mercamur fide.
+200	Cleareta	quom a pistore panem petimus, vinum ex oenopolio,
+201	Cleareta	si aes habent, dant mercem: eadem nos discipulina utimur.
+202	Cleareta	semper oculatae manus sunt nostrae, credunt quod vident.
+203	Cleareta	vetus est: nihili coactiost — scis cuius. non dico amplius.
+204	Argyrippvs	Aliam nunc mi orationem despoliato praedicas,
+205	Argyrippvs	longe aliam, inquam, praebes nunc atque olim, quom dabam,
+206	Argyrippvs	aliam atque olim, quom inliciebas me ad te blande ac benedice.
+207	Argyrippvs	tum mi aedes quoque arridebant, cum ad te veniebam, tuae;
+208	Argyrippvs	me unice unum ex omnibus te atque illam amare aibas mihi;
+209	Argyrippvs	ubi quid dederam, quasi columbae pulli in ore ambae meo
+210	Argyrippvs	usque eratis, meo de studio studia erant vostra omnia,
+211	Argyrippvs	usque adhaerebatis: quod ego iusseram, quod volueram
+212	Argyrippvs	faciebatis, quod nolebam ac votueram, de industria
+213	Argyrippvs	fugiebatis, neque conari id facere audebatis prius.
+214	Argyrippvs	nunc neque quid velim neque nolim facitis magni, pessumae.
+215	Cleareta	Non tu scis? hic noster quaestus aucupi simillimust.
+216	Cleareta	auceps quando concinnavit aream, offundit cibum;
+217	Cleareta	aves adsuescunt: nécesse est facere sumptum qui quaerit lucrum;
+218	Cleareta	saepe edunt: semel si sunt captae, rem solvont aucupi.
+219_220	Cleareta	itidem hic apud nos: aedes nobis area est, auceps sum ego,
+221	Cleareta	esca est meretrix, lectus inlex est, amatores aves;
+222	Cleareta	bene salutando consuescunt, compellando blanditer,
+223	Cleareta	osculando, oratione vinnula, venustula.
+224	Cleareta	si papillam pertractavit, haud est ab re aúcupis;
+225	Cleareta	savium si sumpsit, sumere eum licet sine retibus.
+226	Cleareta	haecine te esse oblitum, in ludo qui fuisti tam diu?
+227	Argyrippvs	Tua ista culpa est, quae discipulum semidoctum abs te amoves.
+228	Cleareta	Remeato audacter, mercedem sí eris nactus: nunc abi.
+229	Argyrippvs	Mane, mane, audi. dic, quid me aequom censes pro illa tibi dare,
+230	Argyrippvs	annum hunc ne cum quiquam alio sit?
+230b	Cleareta	Tene? viginti minas;
+231	Cleareta	atque ea lege: si alius ad me prius attulerit, tu vale.
+232	Argyrippvs	At ego est etiam prius quam abis quod volo loqui.
+232b	Cleareta	Dic quod lubet.
+233	Argyrippvs	Non omnino iam perii, est relicuom quo peream magis.
+234	Argyrippvs	habeo unde istuc tibi quod poscis dem; sed in leges meas
+235	Argyrippvs	dabo, uti scire possis, perpetuom annum hunc mihi uti serviat
+236	Argyrippvs	nec quemquam interea alium admittat prorsus quam me ad se virum.
+237	Cleareta	Quin, si tu voles, domi sérvi qui sunt castrabo viros.
+238	Cleareta	postremo ut voles nos esse, syngraphum facito adferas;
+239	Cleareta	ut voles, ut tibi lubebit, nobis legem imponito:
+240	Cleareta	modo tecum una argentum adferto, facile patiar cetera.
+241	Cleareta	portitorum símillumae sunt ianuae lenoniae:
+242	Cleareta	si adfers, tum patent, si non est quod des, aedes non patent.—
+243	Argyrippvs	Interii, si non invenio ego illas viginti minas,
+244	Argyrippvs	et profecto, nisi illud perdo argentum, pereundum est mihi.
+245	Argyrippvs	nunc pergam ad forum atque experiar opibus, omni copia,
+246	Argyrippvs	supplicabo, exobsecrabo ut quemque amicum videro,
+247	Argyrippvs	dignos indignos adire atque experiri certumst mihi,†
+248	Argyrippvs	nam si mutuas non potero, certumst sumam faenore.—
+249	Libanvs	Hercle vero, Libane, nunc te meliust expergiscier
+250	Libanvs	atque argento comparando fingere fallaciam.
+251	Libanvs	iam diu est factúm quom discesti ab ero atque abiisti ad forum,
+252	Libanvs	igitur inveniundo argento ut fingeres fallaciam.
+253	Libanvs	ibi tu ad hoc diei tempus dormitasti in otio.
+254	Libanvs	quin tu abs te socordiam omnem reice et segnitiem amove
+255	Libanvs	atque ad ingenium vetus versutum te recipis tuom.
+256	Libanvs	serva erum, cave tú idem faxis alii quod servi solent,
+257	Libanvs	quí ad eri fraudationem callidum ingenium gerunt.
+258	Libanvs	unde sumam? quem intervortam? quo hanc celocem conferam?
+259	Libanvs	impetritum, inauguratumst: quovis admittunt aves,
+260	Libanvs	picus et cornix ab laeva, corvos parra ab dextera
+261	Libanvs	consuadent; certum herclest vostram consequi sententiam.
+262	Libanvs	sed quid hoc, quod picus ulmum tundit? non temerariumst.
+263	Libanvs	certe hercle ego quantum ex augurio éius pici intellego,
+264	Libanvs	aut mihi in mundo sunt virgae aut atriensi Saureae.
+265	Libanvs	sed quid illúc, quod exanimatus currit huc Leonida?
+266	Libanvs	metuo quom illic obscaevavit meae falsae fallaciae.
+267	Leonida	Vbi ego nunc Libanum requiram aut familiarem filium,
+268	Leonida	ut ego illos lubentiores faciam quam Lubentiast?
+269	Leonida	maximam praedam et triumphum eis adfero adventu meo.
+270	Leonida	quando mecum pariter potant, pariter scortari solent,
+271	Leonida	hanc quidem, quam nactus, praedam pariter cum illis partiam.
+272	Libanvs	Illic homo aedis compilavit, more si fecit suo.
+273	Libanvs	vae illi, qui tam indiligenter observavit ianuam.
+274	Leonida	Aetatem velim servire, Libanum ut conveniam modo.
+275	Libanvs	Mea quidem hercle ópera liber numquam fies ocius.
+276	Leonida	Etiam de tergo ducentas plagas praegnatis dabo.
+277	Libanvs	Largitur peculium, omnem in tergo thensaurum gerit.
+278	Leonida	Nam si huic sése occasioni tempus supterduxerit,
+279	Leonida	numquam edepol quadrigis albis indipiscet postea;
+280	Leonida	erum in óbsidione linquet, inimicum animos auxerit.
+281	Leonida	sed si mecum occasionem opprimere hanc, quae obvenit, studet,
+282	Leonida	maximas opimitates, gaudio exfertissimas
+283	Leonida	suis eris ille una mecum pariet, gnatoque et patri,
+284	Leonida	adeo ut aetatem ambo ambobus nobis sint obnoxii,
+285	Leonida	nostro devincti beneficio.
+285b	Libanvs	Vinctos nescio quos ait;
+286	Libanvs	non placet: metuo, in commune ne quam fraudem frausus sit.
+287	Leonida	Perii ego oppido, nisi Libanum invenio iam, ubiubi est gentium.
+288	Libanvs	Illic homó socium ad malam rem quaerit quem adiungat sibi.
+289	Libanvs	non placet: pro monstro extemplo est, quando qui sudat tremit.
+290	Leonida	Sed quid ego hic properans concesso pedibus, lingua largior?
+291	Leonida	quin ego hanc iubeo tacere, quae loquens lacerat diem?
+292	Libanvs	Edepol hominem ínfelicem, qui patronam comprimat.
+293	Libanvs	nam si quid sceleste fecit, lingua pro illo perierat.
+294	Leonida	Adproperabo, ne post tempus praedae praesidium parem.
+295	Libanvs	Quae illaec praeda est? ibo advorsum atque electabo, quidquid est.
+296	Libanvs	iubeo te salvere voce summa, quo ad vires valent.
+297	Leonida	Gymnasium flagri, salveto.
+297b	Libanvs	Quid agis, custos carceris?
+298	Leonida	O catenarum colone.
+298b	Libanvs	O virgarum lascivia.
+299	Leonida	Quot pondo ted esse censes nudum?
+299b	Libanvs	Non edepol scio.
+300	Leonida	Scibam ego te nescire, at pol ego, qui ted expendi, scio:
+301	Leonida	nudus vinctus centum pondo es, quando pendes per pedes.
+302	Libanvs	Quo argumento istuc?
+302b	Leonida	Ego dicam, quo argumento et quo modo.
+303	Leonida	ad pedes quando adligatumst aequom centumpondium,
+304	Leonida	ubi manus manicae complexae sunt atque adductae ad trabem,
+305	Leonida	nec dependes nec propendes—quin malus nequamque sis.
+306	Libanvs	Vae tibi.
+306b	Leonida	Hoc testamento Servitus legat tibi.
+307	Libanvs	Verbivelitationem fieri compendi volo.
+308	Libanvs	Quid istud est negoti?
+308b	Leonida	Certum est credere.
+308c	Libanvs	Audacter licet.
+309	Leonida	Sis amanti subvenire familiari filio,
+310	Leonida	tantum adest boni improviso, verum commixtum malo:
+311	Leonida	omnes de nobis carnificum concelebrabuntur dies.
+312	Leonida	Libane, nunc audacia usust nobis inventa et dolis.
+313	Leonida	tantum facinus modo invéni ego, ut nos dicamur duo
+314	Leonida	omnium dignissumi esse, quo cruciatus confluant.
+315	Libanvs	Ergo mirabar quod dudum scapulae gestibant mihi,
+316	Libanvs	hariolari quae occeperunt, sibi esse in mundo malum.
+317	Libanvs	quidquid est, eloquere.
+317b	Leonida	Magna est praeda cum magno malo.
+318	Libanvs	Si quidem omnes coniurati cruciamenta conferant,
+319	Libanvs	habeo opinor familiare tergum, ne quaeram foris.
+320	Leonida	Si istam firmitudinem animi óptines, salvi sumus.
+321	Libanvs	Quin si tergo res solvenda est, rapere cupio publicum:
+322	Libanvs	pernegabo atque obdurabo, periurabo denique.
+323	Leonida	Em ista virtus est, quando usust qui malum fert fortiter;
+324	Leonida	fortiter malum qui patitur, idem post potitur bonum.
+325	Libanvs	Quin rem actutum edisseris? cupio malum nanciscier.
+326	Leonida	Placide ergo unum quidquid rogita, ut adquiescam. non vides
+327	Leonida	me ex cursura anhelitum etiam ducere?
+327b	Libanvs	Age, age, mansero
+328	Libanvs	tuo arbitratu, vel adeo usque dum peris.
+328b	Leonida	Vbinam est erus?
+329	Libanvs	Maior apud forumst, minor hic est intus.
+329b	Leonida	Iam satis est mihi.
+330	Libanvs	Túm igitur tu dives es factus?
+330b	Leonida	Mitte ridicularia.
+331	Libanvs	Mitto. istuc quod adfers aures exspectant meae.
+332	Leonida	Animum adverte, ut aeque mecum haéc scias.
+332b	Libanvs	Taceo.
+332c	Leonida	Beas.
+333	Leonida	meministin asinos Arcadicos mercatori Pellaeo
+334_335	Leonida	nostrum vendere atriensem?
+334_335b	Libanvs	Memini. quid tum postea?
+336	Leonida	Em ergo is argentum huc remisit, quod daretur Saureae
+337	Leonida	pró asinis. adulescens venit modo, qui id argentum attulit.
+338	Libanvs	Vbi is homost?
+338b	Leonida	Iam devorandum censes, si conspexeris?
+339	Libanvs	Ita enim vero. sed tamen, tu nempe eos asinos praedicas
+340	Libanvs	vetulos, claudos, quibus subtritae ad femina iám erant ungulae?
+341	Leonida	Ipsos, qui tibi subvectabant rure huc virgas ulmeas.
+342	Libanvs	Teneo, atque idem te hinc vexerunt vinctum rus.
+342b	Leonida	Memor es probe.
+343	Leonida	verum in tonstrina ut sedebam, me infit percontarier,
+344	Leonida	ecquem filium Stratonis noverim Demaenetum.
+345	Leonida	dico me novisse extemplo et me eius servom praedico
+346	Leonida	esse, et aedis demonstravi nostras.
+346b	Libanvs	Quid tum postea?
+347	Leonida	Ait se ob asinos ferre argentum átriensi Saureae,
+348	Leonida	viginti minas, séd eum sese non nosse hominem qui siet,
+349	Leonida	ipsum vero se novisse callide Demaenetum.
+350	Leonida	quoniam ille elocutus haec sic—
+350b	Libanvs	Quid tum?
+350c	Leonida	Ausculta ergo, scies.
+351	Leonida	extemplo facio facetum me atque magnificum virum,
+352	Leonida	dico med esse atriensem. sic hoc respondit mihi:
+353	Leonida	“ego pol Sauream non novi neque qua facie sit scio.
+354	Leonida	te non aequomst suscensere. sí erum vis Demaenetum,
+355	Leonida	quém ego novi, adduce: argentum non morabor quin feras.”
+356	Leonida	ego me dixi erum adducturum et me domi praesto fore;
+357	Leonida	ille in balineas iturust, inde huc veniet postea.
+358	Leonida	quid nunc consili captandum censes? dic.
+358b	Libanvs	Em istuc ago,
+359	Libanvs	quo modo argento intervortam et adventorem et Sauream.
+360	Libanvs	iam hoc opus est † exasceatum; nam si ille argentum prius
+361	Libanvs	hospes huc affert, continuo nos ambo exclusi sumus.
+362	Libanvs	nam me hodie senex seduxit solum sorsum ab aedibus,
+363	Libanvs	mihi tibique interminatust nos futuros ulmeos,
+364	Libanvs	ní hodie Argyrippo éssent viginti argenti minae;
+365	Libanvs	iussit vel nos atriensem vel nos uxorem suam
+366	Libanvs	defraudare, dixit sese óperam promiscam dare.
+367	Libanvs	nunc tu abi ad forum ad erum et narra haec ut nos acturi sumus:
+368	Libanvs	te ex Leonida futurum esse atriensem Sauream,
+369	Libanvs	dum argentum afferat mercator pró asinis.
+369b	Leonida	Faciam ut iubes.
+370	Libanvs	Ego illum interea hic oblectabo, prius si forte advenerit.
+371	Leonida	Quid ais?
+371b	Libanvs	Quid vis?
+371c	Leonida	Pugno malam si tibi percussero,
+372	Leonida	mox cum Sauream imitabor, caveto ne suscenseas.
+373	Libanvs	Hercle vero tu cavebis ne me attingas, si sapis,
+374	Libanvs	né hodie malo cum auspicio nomen commutaveris.
+375	Leonida	Quaeso, aequo animo patitor.
+375b	Libanvs	Patitor tú item, cum ego te referiam.
+376	Leonida	Dico ut usust fieri.
+376b	Libanvs	Dico hercle ego quoque ut facturus sum.
+377	Leonida	Ne nega.
+377b	Libanvs	Quin promitto, inquam, hostire contra ut merueris.
+378	Leonida	Ego abeo, tu iam, scio, patiere. sed quis hic est? is est,
+379	Leonida	ille est ipsus. iam ego recurro húc. tu hunc interea hic tene.
+380	Leonida	volo seni narrare.
+380b	Libanvs	Quin tuom officium facis ergo ac fugis?
+381	Mercator	Vt démonstratae súnt mihi, hasce aédis esse opórtet,
+382	Mercator	Demaenetus ubi dicitur habitare. i, puere, pulta
+383	Mercator	atque atriensem Sauream, si est intus, evocato huc.
+384	Libanvs	Quis nostras sic frangit fores? ohe, inquam, si quid audis.
+385	Mercator	Nemo etiam tetigit. sanun es?
+385b	Libanvs	At censebam attigisse
+386	Libanvs	propterea, huc quia habebas iter. nolo ego fores conservas
+387	Libanvs	meas á te verberarier. sane ego sum amicus nostris.
+388	Mercator	Pol haud periclum est, cardines ne foribus effringantur,
+389	Mercator	si istoc exemplo omnibus qui quaerunt respondebis.
+390	Libanvs	Ita haec morata est ianua: extemplo ianitorem
+391	Libanvs	clamat, procul si quem videt ire ad se calcitronem.
+392	Libanvs	sed quid venis? quid quaeritas?
+392b	Mercator	Demaenetum volebam.
+393	Libanvs	Si sit domi, dicam tibi.
+393b	Mercator	Quid eius atriensis?
+394	Libanvs	Nihilo mage intus est.
+394b	Mercator	Vbi est?
+394c	Libanvs	Ad tonsorem ire dixit.
+395	Mercator	Conveni. sed post non redit?
+395b	Libanvs	Non edepol. quid volebas?
+396	Mercator	Argenti viginti minas, si adesset, accepisset.
+397	Libanvs	Qui pro istuc?
+397b	Mercator	Asinos vendidit Pellaeo mercatori
+398	Mercator	mercatu.
+398b	Libanvs	Scio. tu id nunc refers? iam hic credo eum adfuturum.
+399	Mercator	Qua facie voster Saurea est? si is est, iam scire potero.
+400	Libanvs	Macilentis malis, rufulus aliquantum, ventriosus,
+401	Libanvs	truculentis oculis, commoda statura, tristi fronte.
+402	Mercator	Non potuit pictor rectius describere eius formam.
+403	Libanvs	Atque hercle ipsum adeo contuor, quassanti capite incedit.
+404	Libanvs	quisque obviam huic occesserit irato, vapulabit.
+405	Mercator	Siquidem hércle Aeacidinis minis animisque expletus incedit,
+406	Mercator	si med iratus tetigerit, iratus vapulabit.
+407	Leonida	Quid hoc sít negoti, neminem meum dictum magni facere?
+408	Leonida	Libanum in tonstrinam ut iusseram venire, is nullus venit.
+409	Leonida	ne ille edepol tergo et cruribus consuluit haud decore.
+410	Mercator	Nimis imperiosust.
+410b	Libanvs	Vae mihi.
+410c	Leonida	Hodie salvere iussi
+411	Leonida	Libanum libertum? iam manu emíssu'semissus es?
+411b	Libanvs	Obsecro te.
+412	Leonida	Ne tu hercle cum magno malo mihi obviam occessisti.
+413	Leonida	cur non venisti, ut iusseram, in tonstrinam?
+413b	Libanvs	Hic me moratust.
+414	Leonida	Siquidem hércle nunc summum Iovem te dicas detinuisse
+415	Leonida	atque is precator adsiet, malam rem effugies numquam.
+416	Leonida	tu, verbero, imperium meum contempsisti?
+416b	Libanvs	Perii, hospes.
+417	Mercator	Quaeso hercle noli, Saurea, mea causa hunc verberare.
+418	Leonida	Vtinam nunc stimulus in manu mihi sit.
+418b	Mercator	Quiesce quaeso.
+419	Leonida	Qui latera conteram tua, quae occalluere plagis.
+420	Leonida	abscede ac sine me hunc perdere, qui semper me ira incendit,
+421	Leonida	cui numquam unam rem me licet semel praecipere furi,
+422	Leonida	quin centiens eadem imperem atque ogganniam, itaque iam hercle
+423	Leonida	clamore ac stomacho non queo labori suppeditare.
+424	Leonida	iussin, sceleste, ab ianua hoc stercus hinc auferri?
+425	Leonida	iussin columnis deici operas araneorum?
+426	Leonida	iussin in splendorem dari bullas has foribus nostris?
+427	Leonida	nihil est: tamquam si claudus sim, cum fustist ambulandum.
+428	Leonida	quia triduom hoc unum modo foro operam adsiduam dedo,
+429	Leonida	dum reperiam qui quaeritet argentum in faenus, hic vos
+430	Leonida	dormitis interea domi, atque erus in hara, haud aedibus, habitat.
+431	Leonida	em ergo hóc tibi.
+431b	Libanvs	Hospes, te obsecro, defende.
+431c	Mercator	Saurea, oro,
+432	Mercator	mea causa ut mittás.
+432b	Leonida	Eho, ecquis pro vectura olivi
+433	Leonida	rem solvit?
+433b	Libanvs	Solvit.
+433c	Leonida	Cui datumst?
+433d	Libanvs	Sticho vicario ipsi
+434	Libanvs	tuo.
+434b	Leonida	Váh, delenire apparas, scio mihi vicarium esse,
+435	Leonida	neque eo esse servom in aedibus eri quí sit pluris quam illest.
+436	Leonida	sed vina quaé heri vendidi vinario Exaerambo,
+437	Leonida	iam pró eis satis fecit Sticho?
+437b	Libanvs	Fecisse satis opinor,
+438	Libanvs	nam vidi huc ipsum adducere trapezitam Exaerambum.
+439	Leonida	Sic dedero. prius quae credidi vix anno post exegi;
+440	Leonida	nunc satagit: adducit domum etiam ultro et scribit nummos.
+441	Leonida	Dromo mercedem rettulit?
+441b	Libanvs	Dimidio minus opinor.
+442	Leonida	Quid relicuom?
+442b	Libanvs	Aibat reddere quom extemplo redditum esset;
+443	Libanvs	nam retineri, ut quod sit sibi operis locatum efficeret.
+444	Leonida	Scyphos quos utendos dedi Philodamo, rettulitne?
+445	Libanvs	Non etiam.
+445b	Leonida	Hem non? si velis da , commoda homini amico.
+446	Mercator	Perii hercle, iam hic me abegerit suo odio.
+446b	Libanvs	Heús iam satis tu.
+447	Libanvs	audin quae loquitur?
+447b	Leonida	Audio et quiesco.
+447c	Mercator	Tandem, opinor,
+448	Mercator	conticuit. nunc adeam optimum est, prius quam incipit tinnire.
+449	Mercator	quam mox mi operam das?
+449b	Leonida	Ehem, óptume. quam dudum tu advenisti?
+450	Leonida	non hercle te provideram (quaeso, ne vitio vortas),
+451	Leonida	ita iracundia obstitit oculis.
+451b	Mercator	Non mirum factum est.
+452	Mercator	sed si domi est, Demaenetum volebam.
+452b	Leonida	Negat esse intus.
+453	Leonida	verum istuc argentum tamen mihi si vis denumerare,
+454	Leonida	repromittam istoc nomine solutam rem futuram.
+455	Mercator	Sic potius, ut Demaeneto tibi ero praesente reddam.
+456	Libanvs	Erus istunc novit atque erum hic.
+456b	Mercator	Ero huic praesente reddam.
+457	Libanvs	Da modo meo periculo, rem salvam ego exhibebo;
+458	Libanvs	nam si sciat noster senex fidem non esse huic habitam,
+459	Libanvs	suscenseat, quoi ómnium rerum ipsus semper credit.
+460	Leonida	Non magni pendo. ne duit, si non volt. sic sine astet.
+461	Libanvs	Da, inquam. vah, formido miser, ne hic me tibi arbitretur
+462	Libanvs	suasisse, sibi ne crederes. da, quaeso, ac ne formida:
+463	Libanvs	salvom hercle erit.
+463b	Mercator	Credam fore, dum quidem ipse in mánu habebo.
+464	Mercator	peregrinus ego sum, Sauream non novi.
+464b	Libanvs	At nosce sane.
+465	Mercator	Sit, non sit, non edepol scio. si is est, eum esse oportet.
+466	Mercator	ego certe me incerto scio hoc daturum nemini homini.
+467	Leonida	Hercle istum di omnes perduint. verbo cave supplicassis.
+468	Leonida	ferox est viginti minas meas tractare sese.
+469	Leonida	nemo accipit, aufer te domum, abscede hinc, molestus ne sis.
+470	Mercator	Nimis iracunde. non decet superbum esse hominem servom.
+471	Leonida	Malo hercle iam magno tuo, ni isti nec recte dicis.
+472	Libanvs	Impure, nihili. non vides irasci?
+472b	Leonida	Perge porro.
+473	Libanvs	Flagitium hominis. da, óbsecro, argentum huic, ne male loquatur.
+474	Mercator	Malum hercle vobis quaeritis.
+474b	Leonida	Crura hercle diffringentur,
+475	Leonida	ni istum impudicum percies.
+475b	Libanvs	Perii hercle. age impudice,
+476	Libanvs	sceleste, non audes mihi scelesto subvenire?
+477	Leonida	Pergin precari pessimo?
+477b	Mercator	Quae res? tun libero homini
+478	Mercator	male servos loquere?
+478b	Leonida	Vapula.
+478c	Mercator	Id quidém tibi hercle fiet,
+479	Mercator	ut vapules, Demaenetum simul ac conspexero hodie.
+480	Mercator	in ius voco te.
+480b	Leonida	Non eo.
+480c	Mercator	Non is? memento.
+480d	Leonida	Memini.
+481	Mercator	Dabitur pol supplicium mihi de tergo vostro.
+481b	Leonida	Vae te.
+482	Leonida	tibi quidem supplicium, carnufex, de nobis detur?†
+482b	Mercator	Atque etiam
+483	Mercator	pro dictis vostris maledicis poenae pendentur mi hodie.
+484_485	Leonida	Quid, verbero? ain tu, furcifer? erum nos fugitare censes?
+486	Leonida	ei nunciam ad erum, quo vocas, iam dudum quo volebas.
+487	Mercator	Nunc demum? tamen numquam hinc feres argenti nummum, nisi me
+488	Mercator	dare iusserit Demaenetus.
+488b	Leonida	Ita facito, age ambula ergo.
+489	Leonida	tu contumeliam alteri facias, tibi non dicatur?
+490	Leonida	tam ego homo sum quam tu.
+490b	Mercator	Scilicet. ita res est.
+490c	Leonida	Sequere hac ergo.
+491	Leonida	praefiscini hoc nunc dixerim: nemo etiam me accusavit
+492	Leonida	merito meo, neque me alter est Athenis hodie quisquam,
+493	Leonida	cui credi recte aeque putent.
+493b	Mercator	Fortassis. sed tamen me
+494	Mercator	numquam hodie induces, ut tibi credam hoc argentum ignoto.
+495	Mercator	lupus est homo homini, non homo, quom qualis sit non novit.
+496	Leonida	Iam nunc secunda mihi facis. scibam huic te capitulo hodie
+497	Leonida	facturum satis pro iniuria; quamquam ego sum sordidatus,
+498	Leonida	frugi tamen sum, nec potest peculium enumerari.
+499	Mercator	Fortasse.
+499b	Leonida	Etiam † nunc dico Periphanes Rhodo mercator dives
+500	Leonida	absente ero solus mihi talentum argenti soli
+501	Leonida	adnumeravit et mihi crédidit, nequest deceptus in eo.
+502	Mercator	Fortasse.
+502b	Leonida	Atque etiam tu quoque ipse, si esses percontatus
+503	Leonida	me ex aliis, scio pol crederes nunc quod fers.
+503b	Mercator	Haud negassim.—
+504	Cleareta	Néqueon ego ted interdictis facere mansuetem meis?
+505	Cleareta	an ita tu es animata, ut qui matris éxpers imperio sies?
+506	Philaenivm	Vbi piem Pietatem, si istoc more moratam tibi
+507	Philaenivm	postulem placere, mater, mihi quo pacto praecipis?
+508	Cleareta	An decorum est adversari meis te praeceptis?
+508b	Philaenivm	Quid est?
+509	Cleareta	Hocine est pietatem colere, matris impérium minuere?
+510	Philaenivm	Neque quae recte faciunt culpo neque quae delinquont amo.
+511	Cleareta	Satis dicacula es amatrix.
+511b	Philaenivm	Mater, is quaestus mihi est:
+512	Philaenivm	lingua poscit, corpus quaerit; animus orat, res monet.
+513	Cleareta	Ego te volui castigare, tu mi accusatrix ades.
+514	Philaenivm	Neque edepol te accuso neque id me facere fas existimo.
+515	Philaenivm	verum ego meas queror fortunas, cum illo quém amo prohibeor.
+516	Cleareta	Ecqua pars orationis de die dabitur mihi?
+517	Philaenivm	Et meam partem loquendi ét tuam trado tibi;
+518	Philaenivm	ad loquendum atque ad tacendum tute habeas portisculum.
+519	Philaenivm	quin pol si reposivi remum, sola ego in casteria
+520	Philaenivm	ubi quiesco, omnis familiae causa consistit tibi.
+521	Cleareta	Quid ais tu, quam ego unam vidi mulierem audacissimam?
+522	Cleareta	quotiens te votui Argyrippum filium Demaeneti
+523	Cleareta	compellare aut contrectare, conloquive aut contui?
+524	Cleareta	quid dedit? quid ad nos iussit deportari? an tu tibi
+525	Cleareta	verba blanda esse aurum rere, dicta docta pro datis?
+526	Cleareta	ultro amas, ultro expetessis, ultro ad te accersi iubes.
+527	Cleareta	illos qui dant, eos derides; qui deludunt, deperis.
+528	Cleareta	an te id exspectare oportet, si quis promittat tibi
+529	Cleareta	te facturum divitem, si moriatur mater sua?
+530	Cleareta	†ecastor nobis periclum magnum et familiae portenditur,
+531	Cleareta	dum eius exspectamus mortem, ne nos moriamur fame.
+532	Cleareta	nunc adeo nisi mi huc argenti ádfert viginti minas,
+533	Cleareta	ne ille ecastor hinc trudetur largus lacrumarum foras.
+534	Cleareta	hic dies summust apud me inópiae excusatio.
+535	Philaenivm	Patiar, si cibo carere me iubes, mater mea.
+536	Cleareta	Non voto téd amare qui dant quoia amentur gratia.
+537	Philaenivm	Quid si hic animus occupatust, mater, quid faciam? mone.
+537b	Cleareta	Em,
+538	Cleareta	meum caput contemples, si quidem ex re consultas tua.
+539_540	Philaenivm	Etiam ópilio qui pascit, mater, alienas ovis,
+541	Philaenivm	aliquam habet peculiarem, qui spem soletur suam.
+542	Philaenivm	sine me amare unum Argyrippum ánimi causa, quem volo.
+543	Cleareta	Intro abi, nam te quidem edepol nihil est impudentius.
+544	Philaenivm	Audientem dicto, mater, produxisti filiam.
+545	Libanvs	Perfídiae laudes grátiasque habémus merito mágnas,
+546	Libanvs	quom nostris sycophantiis, dolis astutiisque,
+547	Libanvs	scapularum confidentia, virtute ulmorum freti
+548	Libanvs	qui advorsum stimulos, lamminas, crucesque compedesque,
+549_550	Libanvs	nervos, catenas, carceres, numellas, pedicas, boias
+551	Libanvs	†indoctoresque acerrumos gnarosque nostri tergi,
+552	Libanvs	qui saepe ante in nostras scapulas cicatrices indiderunt
+554	Libanvs	eae núnc legiones, copiae exercitusque eorum
+555	Libanvs	vi pugnando periuriis nostris fugae potiti.
+556	Libanvs	id virtute huius † collegae meaque comitate
+557	Libanvs	factumst. qui me vir fortior ad sufferundas plagas?
+558	Leonida	Edepol virtutes qui tuas non possis conlaudare
+559	Leonida	sic ut ego possim, quae domi duellique male fecisti.
+560	Leonida	ne illa edepol pro merito tuo memorari multa possunt:
+561	Leonida	ubi fidentem fraudaveris, ubi ero infidelis fueris,
+562	Leonida	ubi verbis conceptis sciens libenter periuraris,
+563	Leonida	ubi parietes perfoderis, in furto ubi sis prehensus,
+564	Leonida	ubi saepe causam dixeris pendens adversus octo
+565	Leonida	artutos, audacis viros, valentis virgatores.
+566	Libanvs	Fateor profecto ut praedicas, Leonida, esse vera;
+567	Libanvs	verum edepol ne etiam túa quoque malefacta iterari multa
+568	Libanvs	et vero possunt: ubi sciens fideli infidus fueris,
+569	Libanvs	ubi prensus in furto sies manifesto et verberatus,
+570	Libanvs	ubi periuraris, ubi sacro manus sis admolitus,
+571	Libanvs	ubi eris damno, molestiae et dedecori saepe fueris,
+572	Libanvs	ubi creditum quod sit tibi datum esse pernegaris,
+573	Libanvs	ubi amicae quám amico tuo fueris magis fidelis,
+574	Libanvs	ubi saepe ad languorem tua duritia dederis octo
+575	Libanvs	validos lictores, ulmeis adfectos lentis virgis.
+576	Libanvs	num male relata est gratia, ut collegam collaudavi?
+577	Leonida	Vt meque teque maxime atque ingenio nostro decuit.
+578	Libanvs	Iam omitte ista atque hoc quod rogo responde.
+578b	Leonida	Rogita quod vis.
+579	Libanvs	Argenti vinginti minas habesne?
+579b	Leonida	Hariolare.
+580	Leonida	edepol senem Demaenetum lepidum fuisse nobis:
+581	Leonida	ut adsimulabat Sauream med esse quam facete!
+582	Leonida	nimis aegre risum contini, ubi hospitem inclamavit,
+583	Leonida	quod se absente mihi fidem habere noluisset.
+584	Leonida	ut memoriter me Sauream vocabat atriensem!
+585	Libanvs	Mane dúm.
+585b	Leonida	Quid est?
+585c	Libanvs	Philaenium estne haéc quae intus exit
+586	Libanvs	atque Argyrippus una?
+586b	Leonida	Opprime os, is est. subauscultemus.
+587	Libanvs	Lacrumantem lacinia tenet lacrumans. quidnam esse dicam?
+588	Libanvs	taciti auscultemus.
+588b	Leonida	Attatae, modo hercle in mentem venit,
+589	Leonida	nimis véllem habere perticam.
+589b	Libanvs	Quoi rei?
+589c	Leonida	Qui verberarem
+590	Leonida	asinos, si forte occeperint clamare hinc ex crumina.
+591	Argyrippvs	Cur me retentas?
+591b	Philaenivm	Quia tui amans abeuntis egeo.
+592	Argyrippvs	Vale.
+592b	Philaenivm	Aliquanto ámplius valerem, si hic maneres.
+593	Argyrippvs	Salve.
+593b	Philaenivm	Salvere me iubes, quoi tu abiens offers morbum.
+594	Argyrippvs	Mater supremam mihi tua dixit, domum ire iussit.
+595	Philaenivm	Acerbum funus filiae faciet, si te carendum est.
+596	Libanvs	Homo hercle hinc exclusust foras.
+596b	Leonida	Ita res est.
+596c	Argyrippvs	Mitte quaeso.
+597	Philaenivm	Quo nunc abis? quin tu hic manes?
+597b	Argyrippvs	Nox, si voles, manebo.
+598	Libanvs	Audin hunc opera ut largus est nocturna? nunc enim esse
+599	Libanvs	negotiosum interdius videlicet Solonem,
+600	Libanvs	leges ut conscribat, quibus se populus teneat. gerrae!
+601	Libanvs	qui sese parere apparent huius légibus, profecto
+602	Libanvs	numquam bonae frugi sient, dies noctesque potent.
+603	Leonida	Ne iste hercle ab ista non pedem discedat, si licessit,
+604	Leonida	qui nunc festinat atque ab hac minatur sese abire.
+605	Libanvs	Sermoni iam finem face tuo, huius sermonem accipiam.
+606	Argyrippvs	Vale.
+606b	Philaenivm	Quo properas?
+606c	Argyrippvs	Bene vale, apud Orcum te videbo.
+607	Argyrippvs	nam equidem me iam quantum potest a vita abiudicabo.
+608	Philaenivm	Cur tu, obsecro, immerito meo me morti dedere optas?
+609	Argyrippvs	Ego te? quam si intellegam deficere vita, iam ipse
+610	Argyrippvs	vitam meam tibi largiar et de mea ad tuam addam.
+611	Philaenivm	Cur ergo minitaris mihi, te vitam esse amissurum?
+612	Philaenivm	nam quid me facturam putas, si istuc quod dicis faxis?
+613	Philaenivm	mihi certum est facere in me omnia eadem quae tu in te faxis.
+614	Argyrippvs	Oh melle dulci dulcior tu es.
+614b	Philaenivm	Certe enim tú vita es mi.
+615	Philaenivm	complectere.
+615b	Argyrippvs	Facio lubens.
+615c	Philaenivm	Vtinam sic efferamur.
+616	Leonida	O Libane, uti miser est homo qui amat.
+616b	Libanvs	Immo hercle vero,
+617	Libanvs	qui pendet multo est miserior.
+617b	Leonida	Scio qui periclum feci.
+618	Leonida	circum sistamus, alter hinc, hinc alter appellemus.
+619	Leonida	ere, salve. sed num fumus est haec mulier quam amplexare?
+620	Argyrippvs	Quidum?
+620b	Leonida	Quia oculi sunt tibi lacrumantes, eo rogavi.
+621	Argyrippvs	Patronus qui vobis fuit futurus, perdidistis.
+622	Leonida	Equidem hercle nullum perdidi, ideo quia numquam ullum habui.
+623	Libanvs	Philaenium, salve.
+623b	Philaenivm	Dabunt di quae velitis vobis.
+624	Libanvs	Noctem tuam et vini cadum velim, si optata fiant.
+625	Argyrippvs	Verbum cave fáxis, verbero.
+625b	Libanvs	Tibi equidem, non mihi opto.
+626	Argyrippvs	Tum tu igitur loquere quod lubet.
+626b	Libanvs	Hunc hercle verberare.
+627	Leonida	Quisnam istuc adcredat tibi, cinaede calamistrate?
+628	Leonida	tun verberes, qui pro cibo habeas te verberari?
+629	Argyrippvs	Vt vostrae fortunae meis praecedunt, Libane, longe,
+630	Argyrippvs	qui hódie numquam ad vesperum vivam.
+630b	Libanvs	Quapropter, quaeso?
+631	Argyrippvs	Quia ego hanc amó et haec me amat, huic quod dem nusquam quicquam est,
+632	Argyrippvs	hinc med amantem ex aedibus eiecit huius mater.
+633	Argyrippvs	argenti viginti minae me ad mórtem appulerunt,
+634	Argyrippvs	quas hodie aduléscens Diabolus ipsi daturus dixit,
+635	Argyrippvs	ut hanc ne quoquam mitteret nisi ad se hunc annum totum.
+636	Argyrippvs	videtin viginti minae quid pollent quidve possunt?
+637	Argyrippvs	ille qui íllas perdit salvos est, ego qui non perdo pereo.
+638	Libanvs	Iam dedit argentum?
+638b	Argyrippvs	Non dedit.
+638c	Libanvs	Bono animo es, ne formida.
+639	Leonida	Secede huc, Libane, te volo.
+639b	Libanvs	Si quid vis.
+639c	Argyrippvs	Obsecro vos,
+640	Argyrippvs	eadem istac opera suaviust complexos fabulari.
+641	Libanvs	Non omnia eadem aeque omnibus, ere, suavia esse scito:
+642	Libanvs	vobis est suave amantibus complexos fabulari,
+643	Libanvs	ego complexum huius nil moror, meum autem hic aspernatur.
+644	Libanvs	proinde istud facias ipse quod faciamus nobis suades.
+645	Argyrippvs	Ego vero, et quidem edepol lubens. interea, si videtur,
+646	Argyrippvs	concedite istuc.
+646b	Leonida	Vin erum deludi?
+646c	Libanvs	Dignust sane.
+647	Leonida	Vin faciam ut te Philaenium praesente hoc amplexetur?
+648	Libanvs	Cupio hercle.
+648b	Leonida	Sequere hac.
+648c	Argyrippvs	Ecquid est salutis? satis locuti.
+649	Leonida	Auscultate atque operam date et mea dicta devorate.
+650	Leonida	primum omnium servos tuos nos esse non negamus;
+651	Leonida	sed tibi si viginti minae argenti proferentur,
+652	Leonida	quo nos vocabis nomine?
+652b	Argyrippvs	Libertos.
+652c	Leonida	Non patronos?
+653	Argyrippvs	Id potius.
+653b	Leonida	Viginti minae hic insunt in crumina,
+654	Leonida	has ego, si vis, tibi dabo.
+654b	Argyrippvs	Di te servassint semper,
+655	Argyrippvs	custos erilis, decus popli, thensaurus copiarum,
+656	Argyrippvs	salus interioris † corporis amorisque imperator.
+657	Argyrippvs	hic pone, hic istam colloca cruminam in collo plane.
+658	Leonida	Nolo ego te, quí erus sis, mihi onus istuc sustinere.
+659	Argyrippvs	Quin tu labore liberas te atque istam imponis in me?
+660	Leonida	Ego baiulabo, tu, ut decet dominum, ante me ito inanis.
+661	Argyrippvs	Quid nunc?
+661b	Leonida	Quid est?
+661c	Argyrippvs	Quin tradis huc cruminam pressatum umerum?
+662	Leonida	Hanc, cui daturu's hancdaturus es, iube petere atque orare mecum.
+663	Leonida	nam istuc proclive est, quo iubes me plane collocare.
+664	Philaenivm	Da, meus ocellus, mea rosa, mi ánime, mea voluptas,
+665	Philaenivm	Leonida, argentum mihi, ne nos diiunge amantis.
+666	Leonida	Dic me igitur tuom passerculum, gallinam, coturnicem,
+667	Leonida	agnellum, haedillum me tuom dic esse vel vitellum,
+668	Leonida	prehende auriculis, compara labella cum labellis.
+669	Argyrippvs	Ten osculetur, verbero?
+669b	Leonida	Quam vero indignum visum est?
+670	Leonida	at qui pol hodie non feres, ni genua confricantur.
+671	Argyrippvs	Quidvis egestas imperat: fricentur. dan quod oro?
+672	Philaenivm	Age, mi Leonida, obsecro, fer amanti ero salutem,
+673	Philaenivm	redime istoc benefició te ab hoc, et tibi eme hunc isto argento.
+674	Leonida	Nimis bélla es atque amabilis, et si hoc meum esset, hodie
+675	Leonida	numquam me orares quin darem: illum te orare meliust,
+676	Leonida	illic hánc mihi servandam dedit. ei sane bella belle.
+677	Leonida	cape hoc sis, Libane.
+677b	Argyrippvs	Furcifer, etiam me delusisti?
+678	Leonida	Numquam hercle facerem, genua ni tam nequiter fricares.
+679	Leonida	age sis tu in partem nunciam hunc delude atque amplexare hanc.
+680	Libanvs	Taceas, me spectes.
+680b	Argyrippvs	Quin ad hunc, Philaenium, adgredimur,
+681	Argyrippvs	virum quidem pol optimum et non similem furis huius?
+682	Libanvs	Inambulandum est: nunc mihi vicissim supplicabunt.
+683	Argyrippvs	Quaeso hercle, Libane, sis erum tuis factis sospitari,
+684	Argyrippvs	da mi istas viginti minas. vides me amantem egere.
+685	Libanvs	Videbitur. factum volo. redito huc conticinno.
+686	Libanvs	nunc istanc tantisper iube petere atque orare mecum.
+687	Philaenivm	Amandone exorarier vis ted an osculando?
+688	Libanvs	Enim véro utrumque.
+688b	Philaenivm	Ergo, obsecro, ét tu utrumque nostrum serva.
+689	Argyrippvs	O Libane, mi patrone, mi trade istuc. magis decorumst
+690	Argyrippvs	libertum potius quam patronum onus in via portare.
+691	Philaenivm	Mi Libane, ocellus aureus, donum decusque amoris,
+692	Philaenivm	amabo, faciam quod voles, da istuc argentum nobis.
+693	Libanvs	Dic igitur med aniticulam, columbam vel catellum,
+694	Libanvs	hirundinem, monerulam, passerculum putillum,
+695	Libanvs	fac proserpentem bestiam me, duplicem ut habeam linguam,
+696	Libanvs	circumda torquem brachiis, meum collum circumplecte.
+697	Argyrippvs	Ten complectatur, carnufex?
+697b	Libanvs	Quam vero indignus videor?
+698	Libanvs	ne istuc nequiquam dixeris tam indignum dictum in me,
+699	Libanvs	vehes pól hodie me, si quidem hoc argentum ferre speres.
+700	Argyrippvs	Ten ego veham?
+700b	Libanvs	Tun hoc feras argentum áliter a me?
+701	Argyrippvs	Perii hercle. si verum quidem et decorum erum vehere servom,
+702	Argyrippvs	inscende.
+702b	Libanvs	Sic isti solent superbi subdomari.
+703	Libanvs	asta igitur, ut consuetus es puer olim. scin ut dicam?
+704	Libanvs	em sic. abi, laúdo, nec te equo magis est equos ullus sapiens.
+705	Argyrippvs	Inscende actutum.
+705b	Libanvs	Ego fecero. hem quid istúc est? ut tu incedis?
+706	Libanvs	demam hercle iam de hórdeo, tolutim ni badizas.
+707	Argyrippvs	Amabo, Libane, iam sat est.
+707b	Libanvs	Numquam hercle hodie exorabis.
+708	Libanvs	nam iam calcari quadrupedo agitabo advorsum clivom,
+709	Libanvs	postidea ad pistores dabo, ut ibí cruciere currens.
+710	Libanvs	asta ut descendam nunciam in proclivi, quamquam nequam es.
+711	Argyrippvs	Quid nunc, amabo? quoniam, ut est libitum, nos delusistis,
+712	Argyrippvs	datisne argentum?
+712b	Libanvs	Si quidem mihi statuam et aram statuis
+713	Libanvs	atque ut deo mi hic immolas bovem: nam ego tibi Salus sum.
+714	Leonida	Etiam tu, ere, istunc amoves abs te atque † ipse me adgredere
+715	Leonida	atque illa, sibi quae hic iusserat, mihi statuis supplicasque?
+716	Argyrippvs	Quem te autem divom nominem?
+716b	Leonida	Fortunam, atque Obsequentem.
+717	Argyrippvs	Iam istoc es melior.
+717b	Libanvs	An quid est homini Salute melius?
+718	Argyrippvs	Licet laúdem Fortunam, tamen ut ne Salutem culpem.
+719	Philaenivm	Ecastor ambae sunt bonae.
+719b	Argyrippvs	Sciam ubi boni quid dederint.
+720	Leonida	Opta id quod ut cóntingat tibi vis.
+720b	Argyrippvs	Quid si optaro?
+720c	Leonida	Eveniet.
+721	Argyrippvs	Opto annum hunc perpetuom mihi huius operas.
+721b	Leonida	Impetrasti.
+722	Argyrippvs	Ain vero?
+722b	Leonida	Certe inquam.
+722c	Libanvs	Ad me adi vicissim atque experire.
+723	Libanvs	exopta id quod vis maxime tibi evenire: fiet.
+724	Argyrippvs	Quid ego aliud exoptem amplius nisi illud cuius inópiast,
+725	Argyrippvs	viginti argenti commodas minas, huius quas dem matri.
+726	Libanvs	Dabuntur, animo sis bono face, exoptata optingent.
+727	Argyrippvs	Vt consuevere, homines Salus frustratur et Fortuna.
+728	Leonida	Ego caput huic argento fui hodie reperiundo.
+729	Libanvs	Ego pes fui.
+729b	Argyrippvs	Quin nec caput nec pes sermoni apparet.
+730	Argyrippvs	nec quid dicatis scire nec me cur ludatis possum.
+731	Libanvs	Satis iám delusum censeo. nunc rém ut est eloquamur.
+732	Libanvs	animum, Argyrippe, advorte sis. pater nos ferre hoc iussit
+733	Libanvs	argentum ad ted.
+733b	Argyrippvs	Vt temperi opportuneque attulistis.
+734	Libanvs	Hic inerunt viginti minae bonae, mala opera partae;
+735	Libanvs	has tibi nos pactis legibus dare iussit.
+735b	Argyrippvs	Quid id est, quaeso?
+736	Libanvs	Noctem huius et cénam sibi ut dares.
+736b	Argyrippvs	Iube advenire quaeso:
+737	Argyrippvs	meritissimo eius quae volet faciemus, qui hosce amores
+738	Argyrippvs	nostros dispulsos compulit.
+738b	Leonida	Patierin, Argyrippe,
+739	Leonida	patrem hanc amplexari tuom?
+739b	Argyrippvs	Haec faciet facile ut patiar.
+740	Argyrippvs	Leonida, curre obsecro, patrem huc orato ut veniat.
+741	Leonida	Iam dudum est intus.
+741b	Argyrippvs	Hac quidem non venit.
+741c	Leonida	Angiporto
+742	Leonida	illac per hortum circum iit clam, ne quis se videret
+743	Leonida	huc ire familiarium: ne uxor resciscat metuit.
+744	Leonida	de argento si mater tua sciát ut sit factum—
+744b	Argyrippvs	Heia,
+745	Argyrippvs	bene dicite.
+745b	Libanvs	Ite intro cito.
+745c	Argyrippvs	Valete.—
+745d	Leonida	Et vos amate.—
+746	Diabolvs	Agedum istum ostende quem conscripsti syngraphum
+747	Diabolvs	inter me et amicam et lenam. leges pellege.
+748	Diabolvs	nam tu poeta es prorsus ad eam rem unicus.
+749	Parasitvs	Horrescet faxo lena, leges cum audiet.
+750	Diabolvs	Age quaeso mi hercle translege.
+750b	Parasitvs	Audin?
+750c	Diabolvs	Audio.
+751	Parasitvs	“Diabolus Glauci filius Clearetae
+752	Parasitvs	lenae dedit dóno argenti viginti minas,
+753	Parasitvs	Philaenium ut secum esset noctes et dies
+754	Parasitvs	hunc annum totum.”
+754b	Diabolvs	Neque cum quiquam alio qui Demaenetvs
+755	Parasitvs	Addone?
+755b	Diabolvs	Ádde, et scribas víde plane et probe.
+756	Parasitvs	“Alienum hóminem intro mittat neminem.
+757	Parasitvs	quod illa aút amicum aút patronum nominet,
+758	Parasitvs	aut quód illa amicae amatorem praedicet,
+759	Parasitvs	fores occlusae ómnibus sint nisi tibi.
+760	Parasitvs	in foribus scribat occupatam ésse se.
+761	Parasitvs	aut quod illa dicat peregre allatam epistulam,
+762	Parasitvs	ne epistula quidem ulla sit in aedibus
+763	Parasitvs	nec cerata adeo tabula; et si qua inutilis
+764	Parasitvs	pictura sit, eam vendat: ni in quadriduo
+765	Parasitvs	abalienarit, quo abs te argentum acceperit,
+766	Parasitvs	tuos arbitratus sit, comburas, si velis,
+767	Parasitvs	ne illi sit cera, ubi facere possit litteras.
+768	Parasitvs	vocet convivam neminem illa, tu voces;
+769	Parasitvs	ad eorum ne quem óculos adiciat suos.
+770	Parasitvs	si quem alium aspexit, caeca continuo siet.
+771	Parasitvs	tecum una potet, aeque pocla potitet:
+772	Parasitvs	abs ted accipiat, tibi propinet, tu bibas,
+773	Parasitvs	ne illa minus aut plus quam tu sapiat.”
+773b	Diabolvs	Satis placet.
+774	Parasitvs	“Suspiciones omnes ab se segreget.
+775	Parasitvs	neque illaec ulli pede pedém homini premat,
+776	Parasitvs	cum surgat, neque cum in lectum inscendat proximum,
+777	Parasitvs	neque cum descendat inde, det cuiquam manum:
+778	Parasitvs	spectandum ne cui ánulum det neque roget.
+779	Parasitvs	talos ne cuiquam hómini admoveat nisi tibi.
+780	Parasitvs	cum iaciat, te ne dicat: nomen nominet.
+781	Parasitvs	deam invocet sibi quam libebit propitiam,
+782	Parasitvs	deum nullum; si magis religiosa fuerit,
+783	Parasitvs	tibi dicat: tu pro illa ores ut sit propitius.
+784	Parasitvs	neque illa ulli homini nutet, nictet, annuat.
+785	Parasitvs	post, si lucerna exstincta sit, ne quid sui
+786	Parasitvs	membri commoveat quicquam in tenebris.”
+786b	Diabolvs	Optumest.
+787	Diabolvs	ita scilicet facturam. verum in cubiculo—
+788	Diabolvs	deme istuc—equidem illam moveri gestio.
+789	Diabolvs	nolo illam habere causam et votitam dicere.
+790	Parasitvs	Scio, cáptiones metuis.
+790b	Diabolvs	Verum.
+790c	Parasitvs	Ergo ut iubes
+791	Parasitvs	tollam.
+791b	Diabolvs	Quid ni?
+791c	Parasitvs	Audi relicua.
+791d	Diabolvs	Loquere, audio.
+792	Parasitvs	“Neque ullum verbum faciat perplexabile,
+793	Parasitvs	neque ulla lingua sciat loqui nisi Attica.
+794	Parasitvs	forte sí tussire occepsit, ne sic tussiat,
+795	Parasitvs	ut cuiquam linguam in tussiendo proserat.
+796	Parasitvs	quod illa aútem simulet, quasi gravedo profluat,
+797	Parasitvs	hoc ne sic faciat: tu labellum abstergeas
+798	Parasitvs	potius quam cuiquam savium faciat palam.
+799	Parasitvs	nec mater lena ad vinum accedat interim,
+800	Parasitvs	nec ulli verbo male dicat. si dixerit,
+801	Parasitvs	haec multa ei esto, vino viginti dies
+802	Parasitvs	ut careat.”
+802b	Diabolvs	Pulchre scripsti. scitum syngraphum.
+803	Parasitvs	“Tum si coronas, serta, unguenta iusserit
+804	Parasitvs	ancillam ferre Veneri aút Cupidini,
+805	Parasitvs	tuos servos servet, Venerine eas det an viro.
+806	Parasitvs	si forte pure velle habere dixerit,
+807	Parasitvs	tot noctes reddat spurcas quot pure habuerit.”
+808	Parasitvs	haec sunt non nugae, non enim mortualia.
+809	Diabolvs	Placent profecto leges. sequere intro.—
+809b	Parasitvs	Sequor.—
+810	Diabolvs	Sequere hac. egone haec patiar aut taceam? emori
+811	Diabolvs	me malim, quam haec non eius uxori indicem.
+812	Diabolvs	ain tu? ápud amicam munus adulescentuli
+813	Diabolvs	fungare, uxori excuses te et dicas senem?
+814	Diabolvs	praeripias scortum amanti atque argentum obicias
+815	Diabolvs	lenae? suppiles clam domi uxorem tuam?
+816	Diabolvs	suspendam potius me, quam tu haec tacita auferas.
+817	Diabolvs	iam quidem hercle ad illam hinc ibo, quam tu propediem,
+818	Diabolvs	nisi quídem illa ante occupassit te, effliges scio,
+819	Diabolvs	luxuriae sumptus suppeditare ut possies.
+820	Parasitvs	Ego sic faciundum censeo: me honestiust,
+821	Parasitvs	quam te palam hanc rem facere, ne illa existimet
+822	Parasitvs	amoris causa percitum id fecisse te
+823	Parasitvs	magis quám sua caúsa.
+823b	Diabolvs	At pol qui dixti rectius.
+824	Diabolvs	tu ergo fac ut illi turbas lites concias;
+825	Diabolvs	cum suo sibí gnato unam ad amicam de die
+826	Diabolvs	potare, illam expilare narra.
+826b	Parasitvs	Ne mone,
+827	Parasitvs	ego istud curabo.—
+827b	Diabolvs	At ego te opperiar domi.—
+828	Argyrippvs	Age decumbamus sis, pater.
+828c	Demaenetvs	Vt iusseris,
+829	Demaenetvs	mi gnate, ita fiet.
+829b	Argyrippvs	Pueri, mensam adponite.
+830	Demaenetvs	Numquídnam tibi moléstumst, gnate mí, si haec nunc mecum áccubat?
+831	Argyrippvs	Pietas, pater, oculis dolorem prohibet. quamquam ego istánc amo,
+832	Argyrippvs	possum equidem inducere animum, ne aegre patiar quia tecum accubat.
+833	Demaenetvs	Decet verecundum esse adulescentem, Argyrippe.
+833b	Argyrippvs	Edepol, pater,
+834	Argyrippvs	merito tuo facere possum.
+834b	Demaenetvs	Age ergo, hoc agitemus convivium
+835	Demaenetvs	vino ut sermone suavi. nolo ego metui, amari mavolo,
+836	Demaenetvs	mi gnate, me abs te.
+836b	Argyrippvs	Pol ego utrumque facio, ut aequom est filium.
+837	Demaenetvs	Credam istuc, si esse te hilarum videro.
+837b	Argyrippvs	An tu me tristem putas?
+838	Demaenetvs	Putem ego, quem videam aeque esse maestum ut quasi dies si dicta sit?
+839_840	Argyrippvs	Ne dixis istuc.
+839_840b	Demaenetvs	Ne sic fueris: ilico ego non dixero.
+841	Argyrippvs	Em aspecta: rideo.
+841b	Demaenetvs	Vtinam male qui mihi volunt sic rideant.
+842	Argyrippvs	Scio equidem quam ob rem me, pater, tu tristem credas nunc tibi:
+843	Argyrippvs	quia istaéc est tecum. atque ego quidem hercle ut verum tibi dicam, pater,
+844	Argyrippvs	ea res me male habet; at non eo, quia tibi non cupiam quae velis;
+845	Argyrippvs	verum istam amo. aliam tecum esse equidem facile possum perpeti.
+846	Demaenetvs	At ego hanc volo.
+846b	Argyrippvs	Ergo sunt quae exoptas: mihi quae ego exoptem volo.
+847	Demaenetvs	Vnum hunc diem perpetere, quoniam tibi potestatem dedi,
+848	Demaenetvs	cum hac annum ut esses, atque amanti argenti feci copiam.
+849_850	Argyrippvs	Em istoc me facto tibi devinxti.
+849_850b	Demaenetvs	Quin te ergo hilarum das mihi?
+851	Artemona	Áin tu meum virum híc potare, óbsecro, cum fílio
+852	Artemona	et ad amicam detulisse argenti viginti minas
+853	Artemona	meoque filio sciente id facere flagitium patrem?
+854	Parasitvs	Neque divini neque mi humani posthac quicquam accreduas,
+855	Parasitvs	Artemona, si huius rei mé mendacem inveneris.
+856	Artemona	At scelesta ego praeter alios meum virum † frugi rata,
+857	Artemona	siccum, frugi, continentem, amantem uxoris maxume.
+858	Parasitvs	At nunc dehinc scito illum ante omnes minimi mortalem preti,
+859	Parasitvs	madidum, nihili, incontinentem atque osorem uxoris suae.
+860	Artemona	Pol ni istaec vera essent, numquam faceret ea quae nunc facit.
+861	Parasitvs	Ego quoque hercle illum antehac hominem semper sum frugi ratus,
+862	Parasitvs	verum hoc facto sese ostendit, qui quidem cum filio
+863	Parasitvs	potet una atque una amicam ductet, decrepitus senex.
+864	Artemona	Hoc ecastor est quod ille it ad cenam cottidie.
+865	Artemona	ait sese ire ad Archidemum, Chaeream, Chaerestratum,
+866	Artemona	Cliniam, Chremem, Cratinum, Diniam, Demosthenem:
+867	Artemona	is apud scortum corruptelae est liberis, lustris studet.
+868	Parasitvs	Quin tu illum iubes ancillas rapere sublimen domum?
+869	Artemona	Tace modo. ne ego illum ecastor miserum habebo.
+869b	Parasitvs	Ego istúc scio,
+870	Parasitvs	ita fore illi dum quidem cum íllo nupta eris.
+870b	Artemona	Ego censeo.
+871	Artemona	†eum etiam hominem in senatu dare operam aut clientibus,
+872	Artemona	ibi labore delassatum noctem totam stertere:
+873	Artemona	ille operé foris faciendo lassus noctu ad me advenit;
+874	Artemona	fundum alienum arat, incultum familiarem deserit.
+875	Artemona	is etiam corruptus porro suom corrumpit filium.
+876	Parasitvs	Sequere hac me modó, iam faxo ipsum hominem manifesto opprimas.
+877	Artemona	Nihil ecastor est quod facere mavelim.
+877b	Parasitvs	Mane dum.
+877c	Artemona	Quid est?
+878	Parasitvs	Possis, si forte accubantem tuom virum conspexeris
+879	Parasitvs	cum corona amplexum amicam, si videas, cognoscere?
+880	Artemona	Possum ecastor.
+880b	Parasitvs	Em tibi hominem.
+880c	Artemona	Perii.
+880d	Parasitvs	Paulisper mane.
+881	Parasitvs	aucupemus ex insidiis clanculum quam rem gerant.
+882	Argyrippvs	Quid modi, pater, amplexando facies?
+882b	Demaenetvs	Fateor, gnate mi—
+883	Argyrippvs	Quid fatere?
+883b	Demaenetvs	Me ex amore húius corruptum oppido.
+884	Parasitvs	Audin quid ait?
+884b	Artemona	Audio.
+884c	Demaenetvs	Egon ut non domo uxori meae
+885	Demaenetvs	subripiam in deliciis pallam quam hábet, atque ad te deferam,
+886	Demaenetvs	non edepol conduci possum vita uxoris annua.
+887	Parasitvs	Censen tu illum hodié primum ire ádsuetum esse in ganeum?
+888	Artemona	Ille ecastor suppilabat me, quod ancillas meas
+889	Artemona	suspicabar atque insontis miseras cruciabam.
+889b	Argyrippvs	Pater,
+890	Argyrippvs	iube dari vinum; iam dudum factum est cum primum bibi.
+891	Demaenetvs	Da, puere, ab summo. áge tu interibi ab infimo da savium.
+892	Artemona	Perii misera, ut osculatur carnufex, capuli decus.
+893	Demaenetvs	Edepol animam suaviorem aliquanto quam uxoris meae.
+894	Philaenivm	Dic amabo, an fetet anima úxoris tuae?
+894b	Demaenetvs	Nauteam
+895	Demaenetvs	bibere malim, si necessum sit, quam illam oscularier.
+896	Artemona	Ain tandem? edepol ne tu istuc cum malo magno tuo
+897	Artemona	Dixisti in me. sine, revenias modo domum, faxo ut scias
+898	Artemona	quid pericli sit dotatae uxori vitium dicere.
+899	Philaenivm	Miser ecastor es.
+899b	Artemona	Ecastor dignus est.
+899c	Argyrippvs	Quid ais, pater?
+900	Argyrippvs	ecquid matrem amas?
+900b	Demaenetvs	Egone illam? nunc amo, quia non adest.
+901	Argyrippvs	Quid cum adest?
+901b	Demaenetvs	Periisse cupio.
+901c	Parasitvs	Amat homo hic te, ut praedicat.
+902	Artemona	Ne illa ecastor faenerato funditat: nam si domum
+903	Artemona	redierit hodie, osculando ego ulciscar potissimum.
+904	Argyrippvs	Iace, pater, talos, ut porro nos iaciamus.
+904b	Demaenetvs	Maxime.
+905	Demaenetvs	te, Philaenium, mihi atque uxoris mortem. hoc Venerium est.
+906	Demaenetvs	pueri, plaudite et mi ob iactum cantharo mulsum date.
+907	Artemona	Non queo durare.
+907b	Parasitvs	Si non didicisti fulloniam,
+908	Parasitvs	non mirandum est. in oculos invadi optumum est.
+909	Artemona	Ego pol vivam et tu istaec hodie cum tuo magno malo
+910	Artemona	invocavisti.
+910b	Parasitvs	Ecquis currit pollictorem accersere?
+911	Argyrippvs	Mater, salve.
+911b	Artemona	Sat salutis.
+911c	Parasitvs	Mortuost Demaenetus.
+912	Parasitvs	tempus est subducere hinc me; pulchre hoc gliscit proelium.
+913	Parasitvs	ibo ad Diabolum, mandata dicam facta ut voluerit,
+914	Parasitvs	atque interea ut decumbamus suadebo, hi dum litigant.
+915	Parasitvs	poste demum huc cras adducam ad lenam, ut viginti minas
+916	Parasitvs	ei det, in partem hac amanti ut liceat ei potirier.
+917	Parasitvs	Argyrippus exorari spero poterit, ut sinat
+918	Parasitvs	sese alternas cum illo noctes hac frui. nam ni impetro,
+919	Parasitvs	regem perdidi: ex amore tantum est homini incendium.—
+920	Artemona	Quid tibi hunc receptio ad te est meum virum?
+920b	Philaenivm	Pol me quidem
+921	Philaenivm	miseram odio énicavit.
+921b	Artemona	Surge, amator, i domum.
+922	Demaenetvs	Nullus sum.
+922b	Artemona	Immo es, ne nega, omnium unus pol nequissimus.
+923	Artemona	at etiam cubat cuculus. surge, amator, i domum.
+924	Demaenetvs	Vae mihi.
+924b	Artemona	Vera hariolare. surge, amator, i domum.
+925	Demaenetvs	Abscede ergo paululum istuc.
+925b	Artemona	Surge, amator, i domum.
+926	Demaenetvs	Iam obsecro, uxor.
+926b	Artemona	Nunc uxorem me esse meministi tuam?
+927	Artemona	modo, cum dicta in me ingerebas, odium, non uxor eram.
+928	Demaenetvs	Totus perii.
+928b	Artemona	Quid tandem? anima fetetne uxoris tuae?
+929	Demaenetvs	Murram olet.
+929b	Artemona	Iam subrupuisti pallam, quam scorto dares?
+930	Philaenivm	Ecastor qui subrupturum pallam promisit tibi.
+931	Demaenetvs	Non taces?
+931b	Argyrippvs	Ego dissuadebam, mater.
+931c	Artemona	Bellum filium.
+932	Artemona	istoscine patrem aequom est mores liberis largirier?
+933	Artemona	nilne te pudet?
+933b	Demaenetvs	Pol, si aliud nil sit, tui me, uxor, pudet.
+934	Artemona	Cano capite te cuculum uxor ex lustris rapit.
+935	Demaenetvs	Non licet manere (cena coquitur) dum cenem modo?
+936	Artemona	Ecastor cenabis hodie, ut dignus es, magnum malum.
+937	Demaenetvs	Male cubandum est: iudicatum me uxor abducit domum.
+938	Argyrippvs	Dicebam, pater, tibi, ne matri consuleres male.
+939	Philaenivm	De palla memento, amabo.
+939b	Demaenetvs	Iuben hanc hinc abscedere?
+940	Artemona	I domum.
+940b	Philaenivm	Da savium etiam prius quam abis.
+940c	Demaenetvs	I in crucem.
+941	Philaenivm	Immo intro potius. sequere hac me, mí anime.
+941b	Argyrippvs	Ego vero sequor.
+942	Grex	Hic senex si quid clam uxorem suo animo fecit volup,
+943	Grex	neque novom neque mirum fecit nec secus quam alii solent;
+944	Grex	nec quisquam est tam ingenio duro nec tam firmo pectore,
+945	Grex	quin ubi quicque occasionis sit sibi faciat bene.
+946	Grex	nunc si voltis deprecari huic seni ne vapulet,
+947	Grex	remur impetrari posse, plausum si clarum datis.
